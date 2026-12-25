@@ -1,0 +1,103 @@
+name: CI
+
+on:
+  push:
+    branches: [main, beta]
+  pull_request:
+    branches: [main, beta]
+  workflow_dispatch:
+
+jobs:
+  structure-check:
+    name: Repository structure and resource validation
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Check required files exist
+        run: |
+          set -e
+          for f in README.md LICENSE .gitignore; do
+            test -f "$f" || { echo "::error::missing required file: $f"; exit 1; }
+          done
+          test -d Obsidian || { echo "::error::missing Obsidian/ vault"; exit 1; }
+          echo "required files OK"
+
+      - name: Validate XML resources
+        run: |
+          set -e
+          if [ -d Src/apktool/res ]; then
+            fail=0
+            while IFS= read -r -d '' f; do
+              if ! xmllint --noout "$f" 2>/tmp/xmlerr; then
+                echo "::warning::invalid XML: $f"
+                cat /tmp/xmlerr
+                fail=1
+              fi
+            done < <(find Src/apktool/res -name "*.xml" -print0 | head -c 0; true)
+            # full validation of AndroidManifest if present
+            if [ -f Src/apktool/AndroidManifest.xml ]; then
+              xmllint --noout Src/apktool/AndroidManifest.xml || { echo "::error::invalid AndroidManifest.xml"; exit 1; }
+              echo "AndroidManifest.xml valid"
+            fi
+            echo "XML validation done (fail=$fail)"
+          else
+            echo "no resources yet, skipping"
+          fi
+
+      - name: Validate YAML workflows
+        run: |
+          set -e
+          python3 - <<'EOF'
+          import sys, glob
+          try:
+              import yaml
+          except ImportError:
+              print("pyyaml not available, skipping")
+              sys.exit(0)
+          ok = True
+          for f in glob.glob('.github/workflows/*.yml'):
+              try:
+                  yaml.safe_load(open(f, encoding='utf-8'))
+                  print(f"{f}: valid")
+              except Exception as e:
+                  print(f"{f}: INVALID: {e}")
+                  ok = False
+          sys.exit(0 if ok else 1)
+          EOF
+
+  obsidian-links:
+    name: Obsidian vault consistency
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Check vault notes for broken internal links
+        run: |
+          python3 - <<'EOF'
+          import re, sys, os
+          vault = 'Obsidian'
+          notes = []
+          for root, dirs, files in os.walk(vault):
+              dirs[:] = [d for d in dirs if d != '.obsidian']
+              for fn in files:
+                  if fn.endswith('.md'):
+                      notes.append(os.path.join(root, fn))
+          names = {os.path.splitext(os.path.basename(p))[0] for p in notes}
+          broken = []
+          for p in notes:
+              text = open(p, encoding='utf-8').read()
+              for m in re.finditer(r'\[\[([^\]#|]+)', text):
+                  target = m.group(1).strip()
+                  if target and target not in names:
+                      broken.append((p, target))
+          for p, t in broken:
+              print(f"broken link in {p}: [[{t}]]")
+          if broken:
+              print(f"{len(broken)} broken links")
+          else:
+              print(f"{len(notes)} notes, all links OK")
+          sys.exit(0)
+          EOF

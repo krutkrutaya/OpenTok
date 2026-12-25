@@ -1,0 +1,33 @@
+# === Local-only files (must never enter the repo) ===
+ai-rules.md
+AGENTS.md
+
+# === Source APK and work areas ===
+SourceApk/
+work/
+*.apk
+
+# === Downloaded archives / installers ===
+*.zip
+*.rar
+*.7z
+*.tar.gz
+
+# === Decompile scratch output (canonical sources live under Src/) ===
+Src/jadx-scratch/
+Src/apktool-scratch/
+*.log
+
+# === OS / IDE junk ===
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# === Obsidian workspace state (vault content is tracked, UI state is not) ===
+Obsidian/.obsidian/workspace.json
+Obsidian/.obsidian/workspace-mobile.json
+Obsidian/.obsidian/cache
+
+# === JVM crash dumps ===
+hs_err_pid*
+replay_pid*
