@@ -1,0 +1,74 @@
+.class public Lcom/bytedance/geckox/settings/model/GlobalConfigSettings$ResourceMeta;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/bytedance/geckox/settings/model/GlobalConfigSettings;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "ResourceMeta"
+.end annotation
+
+
+# instance fields
+.field public accessKeys:Ljava/util/Map;
+    .annotation runtime LX/03EW;
+        value = "access_keys"
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Lcom/bytedance/geckox/settings/model/GlobalConfigSettings$AccessKeyMetaInfo;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public config:Lcom/bytedance/geckox/settings/model/GlobalConfigSettings$CurrentLevelConfig;
+    .annotation runtime LX/03EW;
+        value = "config"
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getAccessKeys()Ljava/util/Map;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Lcom/bytedance/geckox/settings/model/GlobalConfigSettings$AccessKeyMetaInfo;",
+            ">;"
+        }
+    .end annotation
+
+    iget-object v0, p0, Lcom/bytedance/geckox/settings/model/GlobalConfigSettings$ResourceMeta;->accessKeys:Ljava/util/Map;
+
+    return-object v0
+.end method
+
+.method public getConfig()Lcom/bytedance/geckox/settings/model/GlobalConfigSettings$CurrentLevelConfig;
+    .locals 1
+
+    iget-object v0, p0, Lcom/bytedance/geckox/settings/model/GlobalConfigSettings$ResourceMeta;->config:Lcom/bytedance/geckox/settings/model/GlobalConfigSettings$CurrentLevelConfig;
+
+    return-object v0
+.end method
