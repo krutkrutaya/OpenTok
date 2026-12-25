@@ -1,0 +1,16 @@
+package com.bytedance.android.livesdk.interaction.custompoll.shorttouch.setting;
+
+import com.bytedance.android.live.annotation.SettingsKey;
+import com.bytedance.android.live_settings.SettingsManager;
+import org.lsposed.hiddenapibypass.library.BuildConfig;
+
+@SettingsKey(preciseExperiment = BuildConfig.DEBUG, value = "ttlive_quick_gift_vote_short_touch_schema")
+/* loaded from: D:\OpenTok\work\dex\classes38.dex */
+public final class TtliveQuickGiftVoteShortTouchSchemaSetting {
+    public static final String DEFAULT = "aweme://roma_redirect/?roma_group_key=roma_schema_group_gift_vote&roma_page_key=roma_schema_page_short_touch_quick_vote";
+    public static final TtliveQuickGiftVoteShortTouchSchemaSetting INSTANCE = new TtliveQuickGiftVoteShortTouchSchemaSetting();
+
+    public final String getValue() {
+        return SettingsManager.INSTANCE.getStringValue("ttlive_quick_gift_vote_short_touch_schema", DEFAULT);
+    }
+}

@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:focusable="false" n1:visibility="gone" n1:clickable="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:importantForAccessibility="noHideDescendants" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <View n1:background="?a0j" n1:focusable="false" n1:clickable="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:importantForAccessibility="no" />
-    <View n1:layout_gravity="end" n1:id="@id/kfh" n1:focusable="false" n1:clickable="false" n1:layout_width="50.0dip" n1:layout_height="fill_parent" n1:importantForAccessibility="no" />
-    <X.01de n1:layout_gravity="end|top" n1:id="@id/kfj" n1:focusable="false" n1:clickable="false" n1:layout_width="210.0dip" n1:layout_height="210.0dip" n1:translationX="58.0dip" n1:importantForAccessibility="no" fc_="tt_swipe_left_tux_lottie.json" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="@android:color/white" n1:layout_gravity="start|top" n1:id="@id/kfl" n1:focusable="false" n1:clickable="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="4" n1:shadowColor="?a2n" n1:shadowDx="0.0" n1:shadowDy="0.0" n1:shadowRadius="4.0" n1:importantForAccessibility="no" n1:layout_marginStart="20.0dip" n1:layout_marginEnd="152.0dip" gcz="bjo" />
-</FrameLayout>

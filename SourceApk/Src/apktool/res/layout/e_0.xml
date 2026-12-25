@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="horizontal" n1:id="@id/bv1" n1:background="@drawable/d1s" n1:layout_width="fill_parent" n1:layout_height="60.0dip" n1:layout_marginLeft="12.0dip" n1:layout_marginRight="12.0dip" n1:layout_marginBottom="-121.0dip" n1:layout_alignParentBottom="true" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" n1:elevation="2.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0339 n1:layout_gravity="center" n1:id="@id/buo" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:layout_marginStart="16.0dip" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="start|center" n1:layout_gravity="center" n1:id="@id/txt_ad_bottom_des" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:text="@null" n1:maxLines="1" n1:layout_weight="1.0" n1:textAlignment="viewStart" n1:layout_marginStart="8.0dip" gcz="bkc" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/bv2" n1:background="@drawable/cts" n1:paddingTop="6.5dip" n1:paddingBottom="6.5dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginRight="8.0dip" n1:text="@string/cnq" n1:paddingStart="14.0dip" n1:paddingEnd="14.0dip" n1:layout_marginEnd="8.0dip" gcz="bkb" />
+    <ImageView n1:layout_gravity="center" n1:id="@id/buz" n1:layout_width="25.0dip" n1:layout_height="25.0dip" n1:src="@drawable/d3y" n1:layout_marginEnd="12.0dip" />
+</LinearLayout>

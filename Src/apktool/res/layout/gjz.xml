@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/qvr" n1:background="@drawable/ds1" n1:paddingLeft="8.0dip" n1:paddingTop="16.0dip" n1:paddingRight="8.0dip" n1:paddingBottom="8.0dip" n1:layout_width="114.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="4.0dip" n1:layout_marginRight="4.0dip" n1:layout_marginHorizontal="4.0dip" n1:paddingHorizontal="8.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.035M n1:id="@id/kgh" n1:layout_width="48.0dip" n1:layout_height="48.0dip" c5j="sac" c62="sac" c66="sac" />
-    <X.030i n1:ellipsize="end" n1:id="@id/kgj" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="12.0dip" n1:singleLine="true" n1:layout_marginVertical="12.0dip" c5e="@id/kgi" c5j="sac" c62="sac" c65="@id/kgh" style="@style/a_x" />
-    <X.0367 n1:id="@id/kgi" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" style="@style/a8t" />
-</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/title_layout" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5e="@id/tv_filtered_keywords" c5j="sac" c62="sac" c66="sac" />
+    <View n1:id="@id/n2u" n1:background="@drawable/cc0" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5d="@id/yq_" c65="@id/title_layout" />
+    <com.bytedance.tux.input.TuxTextView n1:id="@id/tv_filtered_keywords" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="22.0dip" n1:text="@null" n1:layout_marginStart="16.0dip" c5e="@id/tv_filtered_keywords_sub" c5k="@id/ztn" c62="@id/n2u" c65="@id/title_layout" gcz="bjo" />
+    <X.03A0 n1:id="@id/ztn" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="16.0dip" c5d="@id/tv_filtered_keywords" c5j="@id/n2u" c61="@id/tv_filtered_keywords" c66="@id/tv_filtered_keywords" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tv_filtered_keywords_sub" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_margin="@dimen/vl" n1:text="@null" c5e="@id/tags" c5j="@id/n2u" c5s="0.0" c62="@id/n2u" c65="@id/tv_filtered_keywords" gcz="bk_" />
+    <X.1CHS n1:id="@id/tags" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5e="@id/yq_" c65="@id/tv_filtered_keywords_sub" />
+    <Space n1:id="@id/yq_" n1:layout_width="fill_parent" n1:layout_height="10.0dip" c65="@id/tags" />
+    <com.bytedance.tux.input.TuxTextView n1:id="@id/tv_debug_clear_cache" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="22.0dip" n1:text="Clear Add Keywords Bottom Sheet Cache" n1:layout_marginStart="16.0dip" c65="@id/yq_" gcz="bjo" />
+</androidx.constraintlayout.widget.ConstraintLayout>

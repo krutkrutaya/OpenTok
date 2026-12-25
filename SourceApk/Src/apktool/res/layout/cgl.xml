@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/h93" n1:layout_width="fill_parent" n1:layout_height="44.0dip" c62="sac" c66="sac">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/tv_edit_panel_reset" n1:layout_width="0.0dip" n1:layout_height="28.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5d="sac" c5k="@id/nsi" c62="sac" c66="sac">
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/w0j" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" c5d="sac" c62="sac" c66="sac" gdn="@raw/icon_arrow_counter_clockwise" ggv="?a30" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:layout_width="wrap_content" n1:layout_height="17.0dip" n1:text="@null" n1:maxLines="1" n1:layout_marginStart="4.0dip" c5d="sac" c5j="sac" c61="@id/w0j" c66="sac" gcz="bke" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <FrameLayout n1:id="@id/ryc" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.0cG1 n1:id="@id/h95" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginTop="2.0dip" c5d="sac" c5e="@id/e4w" c5j="sac" c62="sac" c65="@id/h93" />
+    <FrameLayout n1:id="@id/e4w" n1:layout_width="fill_parent" n1:layout_height="48.0dip" c5d="sac">
+        <LinearLayout n1:layout_gravity="start|center" n1:orientation="horizontal" n1:id="@id/h94" n1:layout_width="wrap_content" n1:layout_height="16.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a38" n1:id="@id/tv_src_duration" n1:layout_width="wrap_content" n1:layout_height="fill_parent" gcz="bkg" />
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:layout_marginLeft="4.0dip" n1:layout_marginRight="4.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_arrow_right_fill_ltr" ggv="?a1c" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_dst_duration" n1:layout_width="wrap_content" n1:layout_height="fill_parent" gcz="bkg" />
+        </LinearLayout>
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/nsi" n1:visibility="gone" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:scaleType="centerInside" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+        <X.031L n1:textColor="?gi" n1:layout_gravity="end|center" n1:id="@id/tv_points_edit" n1:background="@drawable/bsf" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="196.0dip" n1:text="@null" n1:layout_marginEnd="16.0dip" gc5="true" gc9="tiny" gca="rjb" ge1="@raw/icon_plus_fill" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,525 @@
+.class public final Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftV2Entity;
+.super LX/0Pr9;
+.source "SourceFile"
+
+
+# instance fields
+.field public final LLLI:LX/0scj;
+
+.field public LLLII:LX/0zeG;
+
+.field public LLLIIII:Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftConfig;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 12
+
+    invoke-direct {p0}, LX/0Pr9;-><init>()V
+
+    const-string v0, "always_true"
+
+    invoke-static {v0}, Ljava/util/Collections;->singletonList(Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object v9
+
+    new-instance v2, LX/0scj;
+
+    const-string v3, "designated_gift_v2"
+
+    const-wide/16 v4, 0x0
+
+    const-wide/32 v6, 0x25317c3
+
+    const/4 v8, 0x1
+
+    const/4 v10, 0x0
+
+    const/16 v11, 0x67f0
+
+    invoke-direct/range {v2 .. v11}, LX/0scj;-><init>(Ljava/lang/String;JJILjava/util/List;Ljava/lang/String;I)V
+
+    iput-object v2, p0, Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftV2Entity;->LLLI:LX/0scj;
+
+    new-instance v3, Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftConfig;
+
+    const-string v2, ""
+
+    const-string v1, "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/gift_only_all_gifts~tplv-obj.png"
+
+    const-string v0, "https://p19-webcast.tiktokcdn.com/img/alisg/webcast-sg/gift_only_all_gifts~tplv-obj.png"
+
+    filled-new-array {v1, v0}, [Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/0304;->LJIIJJI([Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object v0
+
+    invoke-direct {v3, v4, v5, v2, v0}, Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftConfig;-><init>(JLjava/lang/String;Ljava/util/List;)V
+
+    iput-object v3, p0, Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftV2Entity;->LLLIIII:Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftConfig;
+
+    return-void
+.end method
+
+.method public static LJJLIIIIJ(Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftConfig;)Ljava/lang/String;
+    .locals 3
+
+    invoke-static {}, LX/0J9T;->LIZLLL()Lcom/bytedance/android/live/liveinteract/api/IInteractService;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Lcom/bytedance/android/live/liveinteract/api/IInteractService;->Ch0()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    const-class v0, Lcom/bytedance/android/live/gift/IGiftService;
+
+    invoke-static {v0}, LX/04jJ;->LIZJ(Ljava/lang/Class;)LX/04jR;
+
+    move-result-object v2
+
+    check-cast v2, Lcom/bytedance/android/live/gift/IGiftService;
+
+    iget-wide v0, p0, Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftConfig;->giftId:J
+
+    invoke-interface {v2, v0, v1}, Lcom/bytedance/android/live/gift/IGiftService;->findGiftById(J)Lcom/bytedance/android/livesdk/model/Gift;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, v0, Lcom/bytedance/android/livesdk/model/Gift;->name:Ljava/lang/String;
+
+    if-nez v0, :cond_1
+
+    :cond_0
+    iget-object v0, p0, Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftConfig;->giftName:Ljava/lang/String;
+
+    :cond_1
+    return-object v0
+
+    :cond_2
+    iget-object v0, p0, Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftConfig;->giftName:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public final LJIILIIL(LX/0sdN;LX/0zeG;Landroidx/lifecycle/LifecycleOwner;)V
+    .locals 12
+
+    move-object v9, p0
+
+    iput-object p2, v9, Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftV2Entity;->LLLII:LX/0zeG;
+
+    move-object v10, p1
+
+    iget-object v0, v10, LX/0sdN;->LJI:Ljava/lang/String;
+
+    const/4 v2, 0x0
+
+    if-eqz v0, :cond_2
+
+    invoke-static {v0}, Lkotlin/text/c0;->LJJJJJ(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_2
+
+    iget-object v8, v10, LX/0sdN;->LJI:Ljava/lang/String;
+
+    const-class v7, Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftConfig;
+
+    new-instance v6, Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftConfig;
+
+    const-wide/16 v0, 0x0
+
+    const-string v5, ""
+
+    const-string v4, "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/gift_only_all_gifts~tplv-obj.png"
+
+    const-string v3, "https://p19-webcast.tiktokcdn.com/img/alisg/webcast-sg/gift_only_all_gifts~tplv-obj.png"
+
+    filled-new-array {v4, v3}, [Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-static {v3}, LX/0304;->LJIIJJI([Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object v3
+
+    invoke-direct {v6, v0, v1, v5, v3}, Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftConfig;-><init>(JLjava/lang/String;Ljava/util/List;)V
+
+    invoke-static {v7, v8, v6}, LX/0s8f;->LIZJ(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v8
+
+    check-cast v8, Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftConfig;
+
+    :goto_0
+    iput-object v8, v9, Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftV2Entity;->LLLIIII:Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftConfig;
+
+    iget-object v0, v10, LX/0sdN;->LJI:Ljava/lang/String;
+
+    if-eqz v0, :cond_0
+
+    invoke-static {v0}, Lkotlin/text/c0;->LJJJJJ(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    :cond_0
+    sget-object v7, LX/05MK;->LIZJ:Lcom/google/gson/Gson;
+
+    new-instance v6, Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftConfig;
+
+    const-wide/16 v0, 0x0
+
+    const-string v5, ""
+
+    const-string v4, "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/gift_only_all_gifts~tplv-obj.png"
+
+    const-string v3, "https://p19-webcast.tiktokcdn.com/img/alisg/webcast-sg/gift_only_all_gifts~tplv-obj.png"
+
+    filled-new-array {v4, v3}, [Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-static {v3}, LX/0304;->LJIIJJI([Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object v3
+
+    invoke-direct {v6, v0, v1, v5, v3}, Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftConfig;-><init>(JLjava/lang/String;Ljava/util/List;)V
+
+    invoke-static {v7, v6}, Lcom/bytedance/mt/protector/impl/GsonProtectorUtils;->toJson(Lcom/google/gson/Gson;Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v3
+
+    iget-wide v0, v10, LX/0sdN;->LIZIZ:J
+
+    invoke-interface {p2, v0, v1, v3, v2}, LX/0zeG;->LIZJ(JLjava/lang/String;Z)V
+
+    :cond_1
+    iget-object v7, v9, LX/0Pr9;->LLJJJJLIIL:Lcom/bytedance/ies/sdk/datachannel/DataChannel;
+
+    if-nez v7, :cond_3
+
+    return-void
+
+    :cond_2
+    new-instance v8, Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftConfig;
+
+    const-wide/16 v0, 0x0
+
+    const-string v5, ""
+
+    const-string v4, "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/gift_only_all_gifts~tplv-obj.png"
+
+    const-string v3, "https://p19-webcast.tiktokcdn.com/img/alisg/webcast-sg/gift_only_all_gifts~tplv-obj.png"
+
+    filled-new-array {v4, v3}, [Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-static {v3}, LX/0304;->LJIIJJI([Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object v3
+
+    invoke-direct {v8, v0, v1, v5, v3}, Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftConfig;-><init>(JLjava/lang/String;Ljava/util/List;)V
+
+    goto :goto_0
+
+    :cond_3
+    const-class v0, LX/0S2W;
+
+    invoke-virtual {v7, v0}, Lcom/bytedance/ies/sdk/datachannel/DataChannel;->fY(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Landroidx/fragment/app/FragmentManager;
+
+    if-eqz v3, :cond_4
+
+    new-instance v6, Lcom/bytedance/android/live/liveinteract/multiguestv3/main/play/playbook/common/editor/pgc/DesignatedGiftEditDialog;
+
+    new-instance v11, LX/1JoV;
+
+    invoke-direct {v11, v9, p2, v10}, LX/1JoV;-><init>(Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftV2Entity;LX/0zeG;LX/0sdN;)V
+
+    invoke-direct/range {v6 .. v11}, Lcom/bytedance/android/live/liveinteract/multiguestv3/main/play/playbook/common/editor/pgc/DesignatedGiftEditDialog;-><init>(Lcom/bytedance/ies/sdk/datachannel/DataChannel;Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftConfig;LX/0Pr9;LX/0sdN;Lkotlin/jvm/functions/Function1;)V
+
+    iget-object v0, v9, Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftV2Entity;->LLLI:LX/0scj;
+
+    iget-object v1, v0, LX/0scj;->LIZ:Ljava/lang/String;
+
+    const/4 v0, 0x0
+
+    invoke-static {v3, v6, v1, v0, v2}, LX/0TJX;->LJIIIIZZ(Landroidx/fragment/app/FragmentManager;LX/17hC;Ljava/lang/String;LX/0VWT;I)J
+
+    move-result-wide v3
+
+    const-wide/16 v1, 0x0
+
+    cmp-long v0, v3, v1
+
+    if-gtz v0, :cond_4
+
+    iget-object v0, v9, Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftV2Entity;->LLLI:LX/0scj;
+
+    iget-wide v1, v0, LX/0scj;->LIZLLL:J
+
+    const-string v0, "open sheet fail"
+
+    invoke-interface {p2, v1, v2, v0}, LX/0zeG;->LJFF(JLjava/lang/String;)V
+
+    :cond_4
+    return-void
+.end method
+
+.method public final LJJJI()LX/0scj;
+    .locals 1
+
+    iget-object v0, p0, Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftV2Entity;->LLLI:LX/0scj;
+
+    return-object v0
+.end method
+
+.method public final LJJJJZI(LX/1ZYK;ILjava/lang/String;)LX/0sdO;
+    .locals 24
+
+    move-object/from16 v0, p1
+
+    iget-object v8, v0, LX/1ZYK;->LJII:Ljava/lang/String;
+
+    const-class v6, Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftConfig;
+
+    new-instance v5, Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftConfig;
+
+    const/4 v7, 0x0
+
+    const-wide/16 v0, 0x0
+
+    const-string v4, ""
+
+    const-string v3, "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/gift_only_all_gifts~tplv-obj.png"
+
+    const-string v2, "https://p19-webcast.tiktokcdn.com/img/alisg/webcast-sg/gift_only_all_gifts~tplv-obj.png"
+
+    filled-new-array {v3, v2}, [Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-static {v2}, LX/0304;->LJIIJJI([Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object v2
+
+    invoke-direct {v5, v0, v1, v4, v2}, Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftConfig;-><init>(JLjava/lang/String;Ljava/util/List;)V
+
+    invoke-static {v6, v8, v5}, LX/0s8f;->LIZJ(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v5
+
+    check-cast v5, Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftConfig;
+
+    move-object/from16 v6, p0
+
+    iput-object v5, v6, Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftV2Entity;->LLLIIII:Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftConfig;
+
+    iget-wide v2, v5, Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftConfig;->giftId:J
+
+    invoke-static {v2, v3}, Ljava/lang/String;->valueOf(J)Ljava/lang/String;
+
+    iget-boolean v2, v6, LX/0Pr9;->LLJJLIIIJLLLLLLLZ:Z
+
+    const/16 v17, 0x0
+
+    const/4 v10, 0x1
+
+    if-eqz v2, :cond_4
+
+    iget-boolean v2, v6, LX/0Pr9;->LLJLIL:Z
+
+    if-nez v2, :cond_4
+
+    const/4 v4, 0x0
+
+    :goto_0
+    iget-object v3, v5, Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftConfig;->giftImageUrls:Ljava/util/List;
+
+    invoke-interface {v3}, Ljava/util/Collection;->isEmpty()Z
+
+    move-result v2
+
+    xor-int/lit8 v2, v2, 0x1
+
+    if-eqz v2, :cond_3
+
+    new-instance v15, LX/0sdQ;
+
+    const/16 v18, 0x0
+
+    new-instance v2, LX/0zPb;
+
+    invoke-direct {v2, v3}, LX/0zPb;-><init>(Ljava/util/List;)V
+
+    const v22, 0x3f19999a    # 0.6f
+
+    const/16 v23, 0x6f
+
+    move-object v15, v15
+
+    move-object/from16 v16, v7
+
+    move-object/from16 v19, v2
+
+    move-object/from16 v20, v7
+
+    move-object/from16 v21, v7
+
+    invoke-direct/range {v15 .. v23}, LX/0sdQ;-><init>(LX/02xh;IFLkotlin/jvm/functions/Function1;Ljava/lang/String;Ljava/lang/String;FI)V
+
+    :goto_1
+    iget-object v3, v6, LX/0Pr9;->LLJJJIL:Ljava/lang/String;
+
+    const-string v2, "editor"
+
+    invoke-static {v3, v2}, Lkotlin/jvm/internal/Intrinsics;->LJI(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_2
+
+    const-string v2, "Editor"
+
+    move-object/from16 v3, p3
+
+    invoke-static {v3, v2, v10}, Lkotlin/text/c0;->LJJIJIIJI(Ljava/lang/CharSequence;Ljava/lang/CharSequence;Z)Z
+
+    move-result v2
+
+    if-nez v2, :cond_2
+
+    const-string v2, "edit_playbook"
+
+    invoke-static {v3, v2}, Lkotlin/jvm/internal/Intrinsics;->LJI(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_2
+
+    const/4 v9, 0x0
+
+    :goto_2
+    iget-wide v2, v5, Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftConfig;->giftId:J
+
+    cmp-long v8, v2, v0
+
+    if-nez v8, :cond_1
+
+    const v0, 0x7f1194cf
+
+    invoke-static {v0}, LX/050n;->LJIJI(I)Ljava/lang/String;
+
+    move-result-object v10
+
+    :goto_3
+    const v12, 0x7f040f08
+
+    sget-object v17, LX/0ses;->DRAWABLE:LX/0ses;
+
+    invoke-static {}, LX/0BDo;->LIZJ()Z
+
+    move-result v18
+
+    if-nez v9, :cond_0
+
+    new-instance v7, LX/1JoP;
+
+    invoke-direct {v7, v5, v6, v4}, LX/1JoP;-><init>(Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftConfig;Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftV2Entity;Z)V
+
+    :cond_0
+    new-instance v9, LX/0sdO;
+
+    const-string v11, "Designated gift"
+
+    const/4 v13, 0x0
+
+    const/4 v14, 0x0
+
+    const/16 v20, 0xc18
+
+    move/from16 v16, p2
+
+    move-object/from16 v19, v7
+
+    invoke-direct/range {v9 .. v20}, LX/0sdO;-><init>(Ljava/lang/String;Ljava/lang/String;IILjava/util/List;LX/0sdQ;ILX/0ses;ZLkotlin/jvm/functions/Function2;I)V
+
+    return-object v9
+
+    :cond_1
+    new-array v1, v10, [Ljava/lang/Object;
+
+    invoke-static {v5}, Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftV2Entity;->LJJLIIIIJ(Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftConfig;)Ljava/lang/String;
+
+    move-result-object v0
+
+    aput-object v0, v1, v17
+
+    const v0, 0x7f1194d0
+
+    invoke-static {v0, v1}, LX/050n;->LJIJJ(I[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v10
+
+    goto :goto_3
+
+    :cond_2
+    const/4 v9, 0x1
+
+    goto :goto_2
+
+    :cond_3
+    move-object v15, v7
+
+    goto :goto_1
+
+    :cond_4
+    const/4 v4, 0x1
+
+    goto/16 :goto_0
+.end method
+
+.method public final LJJJLIIL(LX/0sdN;LX/1KyU;Landroidx/lifecycle/LifecycleOwner;Ljava/lang/String;Ljava/lang/Long;Ljava/lang/String;Ljava/lang/String;)V
+    .locals 9
+
+    move-object v0, p0
+
+    iget-object v1, v0, LX/0Pr9;->LLJJJJLIIL:Lcom/bytedance/ies/sdk/datachannel/DataChannel;
+
+    iget-object v3, v0, Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftV2Entity;->LLLIIII:Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftConfig;
+
+    iget-object v4, v0, Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftV2Entity;->LLLII:LX/0zeG;
+
+    new-instance v7, LX/1JoW;
+
+    invoke-direct {v7, v0}, LX/1JoW;-><init>(Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftV2Entity;)V
+
+    const/4 v8, 0x0
+
+    move-object v6, p3
+
+    move-object v5, p2
+
+    move-object v2, p1
+
+    invoke-static/range {v0 .. v8}, LX/0skU;->LIZ(LX/0Pr9;Lcom/bytedance/ies/sdk/datachannel/DataChannel;LX/0sdN;Lcom/bytedance/android/live/liveinteract/cohost/playentity/DesignatedGiftConfig;LX/0zeG;LX/1KyU;Landroidx/lifecycle/LifecycleOwner;Lkotlin/jvm/functions/Function1;Z)V
+
+    return-void
+.end method

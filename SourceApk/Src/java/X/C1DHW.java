@@ -1,0 +1,10 @@
+package X;
+
+import com.ss.android.ugc.aweme.ecommerce.showcase.settings.StoreMynaFirstScreenPreloadConfig;
+import com.ss.android.ugc.aweme.ecommerce.showcase.settings.StoreMynaFirstScreenPreloadItem;
+
+/* renamed from: X.1DHW, reason: invalid class name */
+/* loaded from: D:\OpenTok\work\dex\classes35.dex */
+public final class C1DHW {
+    public static final StoreMynaFirstScreenPreloadItem[] LIZ = {new StoreMynaFirstScreenPreloadItem("single", new StoreMynaFirstScreenPreloadConfig[]{new StoreMynaFirstScreenPreloadConfig("aweme://myna?biz=store_raven_tab&url=https://sf-teko-source.tiktokcdn.com/obj/tiktok-teko-source-sg/tiktok/fe/live/tiktok_shop_showcase_myna/back_to_top/index.json", 1, "myna"), new StoreMynaFirstScreenPreloadConfig("aweme://myna?biz=store_raven_tab&url=https://sf-teko-source.tiktokcdn.com/obj/tiktok-teko-source-sg/tiktok/fe/live/tiktok_shop_showcase_myna/us_single_product_card/index.json", 5, "myna"), new StoreMynaFirstScreenPreloadConfig("aweme://myna?biz=store_raven_tab&url=https://sf-teko-source.tiktokcdn.com/obj/tiktok-teko-source-sg/tiktok/fe/live/tiktok_shop_showcase_myna/us_double_product_card/index.json", 6, "myna")}), new StoreMynaFirstScreenPreloadItem("double", new StoreMynaFirstScreenPreloadConfig[]{new StoreMynaFirstScreenPreloadConfig("aweme://myna?biz=store_raven_tab&url=https://sf-teko-source.tiktokcdn.com/obj/tiktok-teko-source-sg/tiktok/fe/live/tiktok_shop_showcase_myna/back_to_top/index.json", 1, "myna"), new StoreMynaFirstScreenPreloadConfig("aweme://myna?biz=store_raven_tab&url=https://sf-teko-source.tiktokcdn.com/obj/tiktok-teko-source-sg/tiktok/fe/live/tiktok_shop_showcase_myna/us_double_product_card/index.json", 6, "myna"), new StoreMynaFirstScreenPreloadConfig("aweme://myna?biz=store_raven_tab&url=https://sf-teko-source.tiktokcdn.com/obj/tiktok-teko-source-sg/tiktok/fe/live/tiktok_shop_showcase_myna/us_single_product_card/index.json", 5, "myna")}), new StoreMynaFirstScreenPreloadItem("filter", new StoreMynaFirstScreenPreloadConfig[]{new StoreMynaFirstScreenPreloadConfig("aweme://roma_redirect/?spark_page=shop_mix_page_filter_lynx", 1, "lynx")})};
+}

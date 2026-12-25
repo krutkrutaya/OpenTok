@@ -1,3 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:gravity="center_vertical" n1:layout_gravity="start|center" n1:id="@id/tv_static_text" n1:background="@null" n1:paddingLeft="0.0dip" n1:focusable="true" n1:focusableInTouchMode="true" n1:clickable="false" n1:layout_width="fill_parent" n1:layout_height="36.0dip" n1:lines="1" n1:textAlignment="viewStart" n1:paddingStart="0.0dip" gcz="bjq" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android" />

@@ -1,0 +1,28 @@
+package X;
+
+/* renamed from: X.0hQP, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes21.dex */
+public /* synthetic */ class C159200hQP {
+    public static final /* synthetic */ int[] LIZ;
+
+    static {
+        int[] iArr = new int[EnumC159210hQQ.values().length];
+        try {
+            iArr[EnumC159210hQQ.INIT.ordinal()] = 1;
+        } catch (NoSuchFieldError unused) {
+        }
+        try {
+            iArr[EnumC159210hQQ.LOADING.ordinal()] = 2;
+        } catch (NoSuchFieldError unused2) {
+        }
+        try {
+            iArr[EnumC159210hQQ.SUCCESS.ordinal()] = 3;
+        } catch (NoSuchFieldError unused3) {
+        }
+        try {
+            iArr[EnumC159210hQQ.FAILURE.ordinal()] = 4;
+        } catch (NoSuchFieldError unused4) {
+        }
+        LIZ = iArr;
+    }
+}

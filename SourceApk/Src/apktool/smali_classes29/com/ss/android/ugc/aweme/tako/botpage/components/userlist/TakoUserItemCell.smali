@@ -1,0 +1,38 @@
+.class public final Lcom/ss/android/ugc/aweme/tako/botpage/components/userlist/TakoUserItemCell;
+.super Lcom/bytedance/ext_power_list/AssemPowerCell;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/bytedance/ext_power_list/AssemPowerCell<",
+        "Lcom/ss/android/ugc/aweme/tako/botpage/components/user/TakoUserAssem;",
+        "LX/10hQ;",
+        ">;"
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Lcom/bytedance/ext_power_list/AssemPowerCell;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final g6()Lcom/bytedance/assem/arch/reused/ReusedUISlotAssem;
+    .locals 2
+
+    new-instance v1, Lcom/ss/android/ugc/aweme/tako/botpage/components/user/TakoUserAssem;
+
+    const v0, 0x7f0d207b
+
+    invoke-direct {v1, v0}, Lcom/ss/android/ugc/aweme/tako/botpage/components/user/TakoUserAssem;-><init>(I)V
+
+    return-object v1
+.end method

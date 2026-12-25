@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/zn6" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ViewStub n1:id="@id/vs_start_icon" n1:layout="@layout/fg3" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="12.0dip" />
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="vertical" n1:id="@id/zn3" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0">
+        <X.08X6 n1:id="@id/tvl_unified_sug" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <X.08X6 n1:id="@id/tvl_unified_sug_subtitle" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    </LinearLayout>
+    <ViewStub n1:id="@id/vs_avatar" n1:layout="@layout/ffz" n1:layout_width="44.0dip" n1:layout_height="44.0dip" n1:layout_marginStart="10.0dip" />
+    <ViewStub n1:id="@id/vs_cover" n1:layout="@layout/fg0" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:layout_marginStart="10.0dip" />
+    <ViewStub n1:id="@id/vs_end_icon" n1:layout="@layout/fg1" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:layout_marginStart="10.0dip" />
+</LinearLayout>

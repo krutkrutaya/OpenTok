@@ -1,9 +1,0 @@
-package com.bytedance.android.live.liveinteract.gamelink.model;
-
-import com.bytedance.ies.sdk.datachannel.Event;
-import kotlin.Unit;
-
-/* loaded from: D:\OpenTok\work\dex\classes16.dex */
-public final class AnchorPermitGuestEvent extends Event<Unit> {
-    public static final int $stable = 8;
-}

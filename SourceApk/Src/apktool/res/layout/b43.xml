@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/sap" n1:paddingTop="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/l54" n1:background="@drawable/ba5" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5j="sac" c62="sac" c66="sac">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/saq" n1:padding="12.0dip" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:importantForAccessibility="no" c5j="sac" c66="sac" gdn="@raw/icon_x_mark" ggv="?a30" />
+        <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_margin="24.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/sas" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5j="sac" c62="sac" c66="sac" gcz="bju" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="center" n1:id="@id/sar" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" c5j="sac" c62="sac" c65="@id/sas" gcz="bk_" />
+            <com.bytedance.lighten.loader.SmartImageView n1:gravity="center_vertical" n1:id="@id/xxm" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_marginTop="10.0dip" n1:importantForAccessibility="no" c5i="930:408" c5j="sac" c62="sac" c65="@id/sar" />
+            <X.031L n1:gravity="center" n1:id="@id/fjo" n1:paddingTop="8.0dip" n1:paddingBottom="8.0dip" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" n1:paddingStart="10.0dip" n1:paddingEnd="10.0dip" c5j="sac" c62="sac" c65="@id/xxm" gc9="qcv" gca="ufs" ggv="?a30" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <View n1:id="@id/hxk" n1:background="?od" n1:layout_width="0.0dip" n1:layout_height="0.5dip" n1:layout_marginTop="24.0dip" c5j="sac" c62="sac" c65="@id/l54" />
+</androidx.constraintlayout.widget.ConstraintLayout>

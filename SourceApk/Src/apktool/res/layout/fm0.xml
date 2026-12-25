@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/title_layout" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5w="sac" c60="sac" c66="sac" />
+    <FrameLayout n1:id="@id/oh4" n1:background="?cl" n1:padding="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5w="sac" c60="sac" c65="@id/title_layout">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a1c" n1:id="@id/tv_status" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:alpha="0.75" gcz="bjq" />
+    </FrameLayout>
+    <ScrollView n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:fillViewport="true" n1:layout_weight="1.0">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:padding="16.0sp" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_keyword" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="9.0sp" n1:text="@null" c62="sac" c66="sac" gcz="bjs" />
+            <com.bytedance.tux.input.TuxTextView n1:id="@id/tv_keyword_count" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="0" c5d="@id/tv_keyword" c5k="@id/tv_keyword_ct_seperate" c66="@id/tv_keyword" gcz="bk_" />
+            <com.bytedance.tux.input.TuxTextView n1:id="@id/tv_keyword_ct_seperate" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="/" c5d="@id/tv_keyword_count" c5k="@id/tv_keyword_maximum" c66="@id/tv_keyword_count" gcz="bk_" />
+            <com.bytedance.tux.input.TuxTextView n1:id="@id/tv_keyword_maximum" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="40" c5d="@id/tv_keyword_ct_seperate" c5j="sac" c66="@id/tv_keyword_ct_seperate" gcz="bk_" />
+            <X.0311 n1:id="@id/iqn" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="23.0dip" n1:hint="@null" n1:textDirection="locale" c65="@id/tv_keyword" gcz="bjq" />
+            <View n1:id="@id/hxr" n1:background="?oa" n1:layout_width="fill_parent" n1:layout_height="1.0px" n1:layout_marginTop="14.5dip" c65="@id/iqn" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_message" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="25.0sp" n1:text="@null" c62="sac" c65="@id/hxr" gcz="bjs" />
+            <com.bytedance.tux.input.TuxTextView n1:id="@id/tv_message_count" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="0" c5d="@id/tv_message" c5k="@id/tv_message_ct_seperate" c66="@id/tv_message" gcz="bk_" />
+            <com.bytedance.tux.input.TuxTextView n1:id="@id/tv_message_ct_seperate" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="/" c5d="@id/tv_message_count" c5k="@id/tv_message_maximum" c66="@id/tv_message_count" gcz="bk_" />
+            <com.bytedance.tux.input.TuxTextView n1:id="@id/tv_message_maximum" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="500" c5d="@id/tv_message_count" c5j="sac" c66="@id/tv_message_count" gcz="bk_" />
+            <X.0311 n1:gravity="top" n1:id="@id/iqv" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="23.0dip" n1:minHeight="60.0sp" n1:hint="@null" n1:inputType="textMultiLine" n1:textDirection="locale" c65="@id/tv_message" gcz="bjq" />
+            <View n1:id="@id/hxs" n1:background="?oa" n1:paddingLeft="0.0dip" n1:paddingRight="0.0dip" n1:layout_width="fill_parent" n1:layout_height="1.0px" n1:layout_marginTop="14.5dip" c65="@id/iqv" />
+            <LinearLayout n1:orientation="vertical" n1:id="@id/oc_" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginTop="28.0dip" c5d="sac" c65="@id/hxs">
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bkc" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bkc" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bkc" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bkc" />
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+    <X.031L n1:id="@id/f15" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_margin="15.0dip" n1:text="@null" gc9="o7y" gca="ufs" gcz="bjs" />
+    <X.031L n1:id="@id/f0_" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="15.0dip" n1:layout_marginTop="-7.0dip" n1:layout_marginRight="15.0dip" n1:layout_marginBottom="15.0dip" n1:text="@null" n1:layout_marginHorizontal="15.0dip" gc9="o7y" gca="x7g" gcz="bjs" />
+</LinearLayout>

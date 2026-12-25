@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:background="@drawable/dg_" n1:focusable="true" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.icon.TuxIconView n1:id="@id/ddr" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="15.0dip" n1:layout_centerVertical="true" n1:layout_marginStart="16.0dip" c62="sac" c66="sac" gdn="?fjx" ggv="?flc" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?flc" n1:gravity="center" n1:id="@id/title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="15.0dip" n1:text="@null" n1:layout_marginEnd="40.0dip" c5j="sac" c61="@id/ddr" c66="sac" style="@style/lc" />
-    <View n1:id="@id/title_line" n1:background="?fl1" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_marginTop="15.0dip" c65="@id/title" />
-    <FrameLayout n1:id="@id/jue" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/title_line" />
-</androidx.constraintlayout.widget.ConstraintLayout>

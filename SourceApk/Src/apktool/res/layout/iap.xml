@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <view n1:id="@id/view_shadow" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5e="@id/z4g" c66="sac" class="X.035U" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/z4g" n1:background="@color/ay" n1:paddingTop="8.0dip" n1:paddingBottom="8.0dip" n1:focusable="true" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac">
+        <com.bytedance.android.live.design.widget.LiveEditText n1:textColor="@color/cy" n1:gravity="start|center" n1:layout_gravity="center_vertical" n1:id="@id/text_sticker_edit_text" n1:background="@drawable/fis" n1:padding="12.0dip" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:inputType="text" n1:textCursorDrawable="@drawable/eky" n1:textAlignment="viewStart" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="14.0dip" c5d="sac" c5k="@id/text_sticker_send_message" c62="sac" c66="sac" style="@style/a_g" />
+        <X.030v n1:textColor="@color/d6" n1:gravity="start|center" n1:layout_gravity="center_vertical" n1:id="@id/iso" n1:background="@null" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:focusable="false" n1:clickable="false" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="6.0dip" n1:maxLines="1" n1:singleLine="true" n1:textAlignment="viewStart" n1:paddingStart="19.0dip" n1:paddingEnd="12.0dip" n1:layout_marginStart="6.0dip" n1:layout_marginEnd="14.0dip" c5d="sac" c5k="@id/text_sticker_send_message" c62="sac" c66="sac" style="@style/a_g" />
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center_vertical" n1:id="@id/text_sticker_send_message" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:layout_marginEnd="12.0dip" bzt="?ef9" c0a="?g_b" c5d="sac" c5j="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

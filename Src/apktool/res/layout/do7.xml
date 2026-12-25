@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout n1:id="@id/wdj" n1:background="@drawable/azq" n1:paddingLeft="16.0dip" n1:paddingTop="20.0dip" n1:paddingRight="12.0dip" n1:paddingBottom="20.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:scaleType="centerCrop" n1:paddingStart="16.0dip" n1:paddingEnd="12.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <ImageView n1:id="@id/nen" n1:background="?a30" n1:layout_width="48.0dip" n1:layout_height="62.0dip" n1:scaleType="centerCrop" n1:layout_alignParentLeft="true" n1:layout_alignParentTop="true" n1:layout_alignParentStart="true" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_tips" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="60.0dip" n1:text="@null" n1:layout_toRightOf="@id/nen" n1:layout_centerVertical="true" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="60.0dip" n1:layout_toEndOf="@id/nen" gcz="bjq" />
-    <com.bytedance.tux.icon.TuxIconView n1:id="@id/ndg" n1:padding="4.0dip" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:layout_alignParentRight="true" n1:layout_centerVertical="true" n1:layout_alignParentEnd="true" gdn="@raw/icon_x_mark" ggv="?a30" />
-</RelativeLayout>

@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout n1:layout_width="fill_parent" n1:layout_height="52.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.icon.TuxIconView n1:id="@id/l2n" n1:padding="10.0dip" n1:visibility="gone" n1:layout_width="44.0dip" n1:layout_height="44.0dip" n1:layout_centerVertical="true" gdn="@raw/icon_chevron_right_ltr" ggv="?a30" />
-    <com.bytedance.tux.icon.TuxIconView n1:id="@id/lqp" n1:padding="10.0dip" n1:visibility="gone" n1:layout_width="44.0dip" n1:layout_height="44.0dip" n1:layout_centerVertical="true" n1:layout_toEndOf="@id/l2n" gdn="@raw/icon_watch_history" ggv="?a30" />
-    <com.bytedance.tux.badge.TuxAlertBadgeLayout n1:id="@id/w9b" n1:layout_width="44.0dip" n1:layout_height="44.0dip" n1:layout_centerVertical="true" n1:layout_toEndOf="@id/lqp" gc3="i2e">
-        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/w9a" n1:visibility="visible" n1:layout_width="24.0dip" n1:layout_height="24.0dip" gdn="@raw/icon_ellipsis_vertical" ggv="?a30" />
-    </com.bytedance.tux.badge.TuxAlertBadgeLayout>
-</RelativeLayout>

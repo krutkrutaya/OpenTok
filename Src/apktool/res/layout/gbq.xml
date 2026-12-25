@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:id="@id/mp5" n1:layout_width="fill_parent" n1:layout_height="40.0dip" n1:layout_marginLeft="13.0dip" n1:layout_marginRight="13.0dip" n1:layout_marginStart="13.0dip" n1:layout_marginEnd="13.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.0323 n1:textSize="14.0sp" n1:textColor="@color/a_d" n1:gravity="start|center" n1:id="@id/z4q" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:textDirection="locale" n1:textAlignment="viewStart" />
-</FrameLayout>

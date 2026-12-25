@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView n1:orientation="vertical" n1:scrollbars="none" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:id="@id/pnz" n1:background="@drawable/eaq" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="215.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginHorizontal="16.0dip">
+            <X.0385 n1:id="@id/uab" n1:layout_width="@dimen/b8w" n1:layout_height="199.0dip" c5d="sac" c5j="sac" c62="sac" />
+            <X.0IXz n1:id="@id/vca" n1:layout_width="@dimen/b8w" n1:layout_height="wrap_content" n1:layout_marginTop="102.0dip" n1:layout_marginStart="13.0dip" c62="@id/uab" c66="sac" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <View n1:background="?f6h" n1:layout_width="fill_parent" n1:layout_height="1.0dip" n1:layout_marginLeft="20.0dip" n1:layout_marginRight="20.0dip" n1:layout_marginHorizontal="20.0dip" />
+        <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="20.0dip" n1:layout_marginTop="17.0dip" n1:layout_marginRight="20.0dip" n1:minHeight="32.0dip" n1:layout_marginHorizontal="20.0dip">
+            <X.030i n1:textColor="?fan" n1:layout_gravity="center_vertical" n1:id="@id/tv_rank_sticker_toggle_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_weight="1.0" style="@style/s4" />
+            <X.03A0 n1:layout_gravity="center_vertical" n1:id="@id/d6t" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+        </LinearLayout>
+        <X.030i n1:textColor="?faq" n1:id="@id/tv_rank_sticker_toggle_desc" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="20.0dip" n1:layout_marginRight="20.0dip" n1:layout_marginBottom="14.0dip" n1:layout_marginHorizontal="20.0dip" style="@style/a_y" />
+    </LinearLayout>
+</ScrollView>

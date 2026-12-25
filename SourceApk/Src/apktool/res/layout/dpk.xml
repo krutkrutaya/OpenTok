@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/so_" n1:background="?es" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0yls n1:id="@id/soo" n1:layout_width="0.0dip" n1:layout_height="fill_parent" c5j="sac" c62="sac" c66="sac" />
+    <X.039y n1:id="@id/u7h" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="@id/soo" c5j="sac" c62="sac" c66="@id/soo" />
+    <View n1:id="@id/u7w" n1:layout_width="0.0dip" n1:layout_height="72.0dip" n1:pivotX="187.5" n1:pivotY="36.0" n1:scaleX="1.948" n1:scaleY="1.948" n1:rotation="180.0" c5j="sac" c62="sac" c66="sac" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/ljn" n1:background="?cb" n1:paddingTop="12.0dip" n1:descendantFocusability="blocksDescendants" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:alpha="0.0" c5j="sac" c62="sac" c65="@id/soo">
+        <FrameLayout n1:id="@id/knn" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5e="@id/u7v" c5j="sac" c62="sac" c65="@id/soo">
+            <X.0NJs n1:layout_gravity="center" n1:id="@id/knm" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        </FrameLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/wge" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="32.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textColor="?f8i" n1:ellipsize="end" n1:gravity="start" n1:id="@id/tv_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:singleLine="true" c5d="sac" c5j="sac" c62="sac" c66="sac" style="@style/a_n" />
+    <include n1:id="@id/zi0" layout="@layout/iot" />
+    <include n1:id="@id/zi1" layout="@layout/ios" />
+</LinearLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:background="?fab" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textColor="?fan" n1:gravity="center" n1:id="@id/tv_search_cancel" n1:layout_width="wrap_content" n1:layout_height="36.0dip" n1:text="@null" n1:lineSpacingExtra="2.0dip" n1:paddingStart="8.0dip" n1:layout_alignParentEnd="true" />
+    <FrameLayout n1:id="@id/wvo" n1:background="@drawable/fhp" n1:layout_width="fill_parent" n1:layout_height="36.0dip" n1:layout_toStartOf="@id/tv_search_cancel">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="start|center" n1:id="@id/nw3" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginLeft="10.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="10.0dip" bzt="?eav" g6b="?faq" />
+        <X.0311 n1:textColor="?f8i" n1:textColorHint="?fav" n1:ellipsize="end" n1:gravity="start|center" n1:layout_gravity="start|center" n1:id="@id/jen" n1:focusable="true" n1:focusableInTouchMode="true" n1:layout_width="fill_parent" n1:layout_height="36.0dip" n1:cursorVisible="false" n1:singleLine="true" n1:imeOptions="actionSearch" n1:textAlignment="viewStart" n1:paddingStart="32.5dip" n1:paddingEnd="32.5dip" gcz="bjq" />
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="end|center" n1:id="@id/ef4" n1:visibility="gone" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="6.0dip" bzt="?ez7" g6b="?cch" />
+    </FrameLayout>
+    <FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_below="@id/wvo">
+        <FrameLayout n1:id="@id/x3f" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <X.1Klj n1:id="@id/x0f" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    </FrameLayout>
+</RelativeLayout>

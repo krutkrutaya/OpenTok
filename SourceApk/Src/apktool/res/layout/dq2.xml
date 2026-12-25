@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0P0d n1:theme="@style/a07" n1:orientation="vertical" n1:id="@id/ppg" n1:background="?a0t" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="185.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:id="@id/go7" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <ViewStub n1:id="@id/view_stub_title_bar_container" n1:layout="@layout/dzm" n1:inflatedId="@id/vg5" n1:layout_width="fill_parent" n1:layout_height="42.0dip" c5j="sac" c62="sac" c66="sac" />
+        <androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:id="@id/pco" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <FrameLayout n1:id="@id/title_container" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c62="sac" c66="sac" />
+            <FrameLayout n1:id="@id/jh4" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c62="sac" c65="@id/title_container" />
+            <FrameLayout n1:id="@id/kaq" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:minHeight="115.0dip" c5j="sac" c62="sac" c65="@id/jh4" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+    <FrameLayout n1:id="@id/j3d" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="135.0dip">
+        <X.030i n1:textSize="14.0dip" n1:textColor="?f8" n1:layout_gravity="center" n1:id="@id/tv_empty_desc" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" style="@style/a_x" />
+        <ViewStub n1:id="@id/view_stub_loading_container" n1:layout="@layout/dy5" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    </FrameLayout>
+    <X.0P1e n1:id="@id/lh7" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="12.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginRight="12.0dip" n1:layout_marginHorizontal="12.0dip" />
+    <ViewStub n1:id="@id/view_stub_nearby_entrance_container_v2" n1:layout="@layout/dy7" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="12.0dip" n1:layout_marginRight="12.0dip" n1:layout_marginHorizontal="12.0dip" />
+    <View n1:id="@id/e72" n1:layout_width="0.0dip" n1:layout_height="50.0dip" />
+</X.0P0d>

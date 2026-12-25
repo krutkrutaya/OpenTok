@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns="">
+    <item n1:state_enabled="true" fzk="true"
+      xmlns:n1="http://schemas.android.com/apk/res/android">
+        <set>
+            <objectAnimator n1:interpolator="@interpolator/k" n1:duration="@integer/c1" n1:valueTo="@dimen/adt" n1:valueType="floatType" n1:propertyName="translationZ" n1:startDelay="@integer/c0" />
+        </set>
+    </item>
+    <item n2:state_enabled="true"
+      xmlns:n2="http://schemas.android.com/apk/res/android">
+        <set>
+            <objectAnimator n2:interpolator="@anim/e8" n2:duration="@integer/c1" n2:valueTo="0.0dip" n2:valueType="floatType" n2:propertyName="translationZ" />
+        </set>
+    </item>
+</selector>

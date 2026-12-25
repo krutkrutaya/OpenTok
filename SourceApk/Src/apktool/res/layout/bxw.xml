@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:theme="@style/a07" n1:padding="12.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:layout_gravity="bottom" n1:orientation="horizontal" n1:id="@id/qlt" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="122.0dip" c5d="sac" c5j="sac" c62="sac">
+        <View n1:background="?a0q" n1:layout_width="0.0dip" n1:layout_height="1.0dip" n1:layout_weight="1.0" n1:layout_marginEnd="12.0dip" />
+        <FrameLayout n1:id="@id/h7x" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+            <LinearLayout n1:gravity="center" n1:layout_gravity="center" n1:orientation="horizontal" n1:id="@id/y02" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+                <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/i8n" n1:focusable="false" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_series_fill" ggv="?f6" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/tv_drama_tips" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Tap to watch Drama" n1:layout_marginStart="8.0dip" gcz="bjo" />
+            </LinearLayout>
+        </FrameLayout>
+        <View n1:background="?a0q" n1:layout_width="0.0dip" n1:layout_height="1.0dip" n1:layout_weight="1.0" n1:layout_marginStart="12.0dip" />
+    </LinearLayout>
+    <include n1:id="@id/mju" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" layout="@layout/bxx" />
+    <include n1:id="@id/mjv" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" layout="@layout/bxy" />
+</androidx.constraintlayout.widget.ConstraintLayout>

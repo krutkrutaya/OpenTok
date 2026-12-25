@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/n20" n1:background="@drawable/bdx" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/n1x" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <X.032w n1:id="@id/n21" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/n1z" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="24.0dip" n1:layout_marginTop="167.0dip" n1:layout_marginRight="24.0dip" n1:text="@null" n1:maxLines="3" n1:paddingStart="35.0dip" n1:paddingEnd="35.0dip" n1:layout_marginHorizontal="24.0dip" c66="sac" gcz="bje" />
+    <X.1GHf n1:id="@id/n1y" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginTop="32.0dip" c5e="@id/n22" c65="@id/n1z" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/n22" n1:paddingTop="17.0dip" n1:paddingBottom="17.0dip" n1:layout_width="20.0dip" n1:layout_height="54.0dip" n1:contentDescription="icon chevron up double" c5d="sac" c5j="sac" c62="sac" gdn="@raw/icon_chevron_up_double" ggv="?f6" />
+</androidx.constraintlayout.widget.ConstraintLayout>

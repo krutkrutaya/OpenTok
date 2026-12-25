@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:paddingTop="4.0dip" n1:paddingBottom="16.0dip" n1:layout_width="68.0dip" n1:layout_height="wrap_content" n1:paddingStart="4.0dip" n1:paddingEnd="4.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/lzz" n1:layout_width="60.0dip" n1:layout_height="60.0dip" c5j="sac" c62="sac" c66="sac">
+        <ImageView n1:id="@id/nma" n1:background="@drawable/dwr" n1:padding="8.0dip" n1:layout_width="52.0dip" n1:layout_height="52.0dip" n1:scaleType="fitCenter" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+        <ImageView n1:id="@id/dq3" n1:visibility="gone" n1:layout_width="52.0dip" n1:layout_height="52.0dip" n1:src="@drawable/elk" c62="@id/nma" c66="@id/nma" />
+        <ImageView n1:id="@id/ngl" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:src="@drawable/elw" c5d="sac" c5j="sac" />
+        <ImageView n1:id="@id/ngr" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:src="@drawable/elr" c5d="sac" c5j="sac" />
+        <X.034n n1:id="@id/ps9" n1:background="@drawable/eme" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" c5d="sac" c5j="sac" g8n="5.0dip" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.030i n1:textColor="@color/a3n" n1:gravity="center" n1:id="@id/tv_sound_effect_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:layout_marginBottom="4.0dip" n1:singleLine="true" c5w="sac" c60="sac" c65="@id/lzz" fq3="true" style="@style/si" />
+</androidx.constraintlayout.widget.ConstraintLayout>

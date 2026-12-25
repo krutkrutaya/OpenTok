@@ -1,8 +1,0 @@
-.class public interface abstract LX/0P5y;
-.super Ljava/lang/Object;
-.source "SourceFile"
-
-
-# virtual methods
-.method public abstract onEventV3(Ljava/lang/String;Lorg/json/JSONObject;)V
-.end method

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:background="@drawable/ahy" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.150k n1:id="@id/mtf" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:maxLines="1" n1:paddingStart="16.0dip" n1:paddingEnd="8.0dip" c1h="fsp" />
+</FrameLayout>

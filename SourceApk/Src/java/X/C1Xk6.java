@@ -1,0 +1,32 @@
+package X;
+
+import kotlin.Unit;
+import kotlin.jvm.functions.Function0;
+
+/* renamed from: X.1Xk6, reason: invalid class name */
+/* loaded from: D:\OpenTok\work\dex\classes45.dex */
+public final class C1Xk6 extends 02zD implements Function0<Unit> {
+    public final /* synthetic */ C1Xk7 LL;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C1Xk6(C1Xk7 c1Xk7) {
+        super(0);
+        this.LL = c1Xk7;
+    }
+
+    /* JADX WARN: Removed duplicated region for block: B:10:0x0013 A[PHI: r4
+  0x0013: PHI (r4v5 java.lang.String) = (r4v0 java.lang.String), (r4v6 java.lang.String) binds: [B:9:0x0011, B:7:0x000e] A[DONT_GENERATE, DONT_INLINE]] */
+    /* JADX WARN: Removed duplicated region for block: B:14:0x001b A[PHI: r4
+  0x001b: PHI (r4v1 java.lang.String) = (r4v0 java.lang.String), (r4v5 java.lang.String), (r4v5 java.lang.String) binds: [B:9:0x0011, B:11:0x0015, B:13:0x0019] A[DONT_GENERATE, DONT_INLINE]] */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public final java.lang.Object invoke() {
+        /*
+            Method dump skipped, instructions count: 352
+            To view this dump add '--comments-level debug' option
+        */
+        throw new UnsupportedOperationException("Method not decompiled: X.C1Xk6.invoke():java.lang.Object");
+    }
+}

@@ -1,3 +1,0 @@
-.class public Lcom/bytedance/android/live/slot/R$id;
-.super Lcom/ss/android/ugc/aweme/app/R$id;
-.source "SourceFile"

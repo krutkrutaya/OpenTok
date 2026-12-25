@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/p5p" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="76.0dip" n1:layout_marginBottom="16.0dip" n1:layout_marginStart="@dimen/vl" n1:layout_marginEnd="@dimen/vl" c5d="sac" c62="sac" c66="sac">
+        <View n1:id="@id/da8" n1:background="@drawable/fk_" n1:layout_width="56.0dip" n1:layout_height="56.0dip" n1:layout_marginStart="12.0dip" bw6="ff9" c5d="sac" c62="sac" c66="sac" />
+        <View n1:id="@id/d9b" n1:background="@drawable/fk3" n1:layout_width="52.0dip" n1:layout_height="52.0dip" bw6="ff9" c5d="sac" c5j="@id/da8" c62="@id/da8" c66="sac" />
+        <X.0353 n1:id="@id/d8j" n1:layout_width="48.0dip" n1:layout_height="48.0dip" bw5="@drawable/f61" bw6="ff9" c5d="sac" c5j="@id/da8" c62="@id/da8" c66="sac" fn6="?cce" frc="true" />
+        <View n1:id="@id/d94" n1:background="@drawable/fk3" n1:layout_width="18.0dip" n1:layout_height="18.0dip" bw6="ff9" c5d="@id/d9b" c5j="@id/d9b" />
+        <X.0353 n1:id="@id/da1" n1:layout_width="14.0dip" n1:layout_height="14.0dip" bw6="ff9" c5d="@id/d94" c5j="@id/d94" c62="@id/d94" c66="@id/d94" fn6="@drawable/fk_" frc="true" />
+        <LinearLayout n1:orientation="vertical" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginEnd="@dimen/vl" c5d="sac" c5j="sac" c61="@id/da8" c66="sac">
+            <X.030i n1:textColor="?f8i" n1:ellipsize="end" n1:gravity="start" n1:id="@id/oyi" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:lines="1" n1:layout_marginStart="10.0dip" c5d="sac" c62="sac" c66="sac" style="@style/a_i" />
+            <X.030i n1:textColor="?f8p" n1:gravity="start" n1:id="@id/pe8" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:layout_marginStart="10.0dip" c5d="sac" c62="sac" c66="sac" style="@style/a_y" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

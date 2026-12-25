@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView n1:id="@id/wqx" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:id="@id/wf8" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="start" n1:id="@id/unr" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/ka" n1:text="@null" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" c62="sac" c66="sac" gcz="bjh" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="start" n1:id="@id/unq" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/kp" n1:text="@null" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" c62="sac" c65="@id/unr" gcz="bk_" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <include n1:layout_gravity="center_horizontal" n1:id="@id/d_u" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" layout="@layout/ahg" />
+        <FrameLayout n1:orientation="horizontal" n1:id="@id/ir_" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="26.0dip">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:layout_gravity="start" n1:id="@id/h1u" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bke" style="@style/aaw" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:layout_gravity="end" n1:id="@id/rgs" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="0/30" gcz="bkc" style="@style/aaw" />
+        </FrameLayout>
+        <include n1:id="@id/xkn" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" layout="@layout/ahi" style="@style/aaw" />
+        <X.031L n1:id="@id/xks" n1:layout_width="fill_parent" n1:layout_height="44.0dip" n1:layout_marginTop="@dimen/ke" n1:text="@null" style="@style/aaw" />
+    </LinearLayout>
+</ScrollView>

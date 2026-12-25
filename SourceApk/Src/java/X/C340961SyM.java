@@ -1,0 +1,18 @@
+package X;
+
+import com.ss.android.ugc.aweme.textemplate.k;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function0;
+
+/* renamed from: X.1SyM, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes42.dex */
+public final /* synthetic */ class C340961SyM extends 03Js implements Function0<Unit> {
+    public C340961SyM(k kVar) {
+        super(0, kVar, k.class, "retryTabData", "retryTabData()V", 0);
+    }
+
+    public final Object invoke() {
+        ((k) ((02zp) this).receiver).S8();
+        return Unit.LIZ;
+    }
+}

@@ -1,0 +1,12 @@
+.class public abstract LX/028L;
+.super LX/01kQ;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/util/RandomAccess;
+.implements LX/00j9;
+
+
+# virtual methods
+.method public abstract LJ()V
+.end method

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0xPP n1:id="@id/irw" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:splitMotionEvents="false" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/it8" n1:background="@drawable/bra" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="82.0dip" />
+    <FrameLayout n1:id="@id/video_record_gesture_layout" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/iqa" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/iq8" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/is1" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/is3" n1:background="@color/da" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/it7" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/is2" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/is4" n1:background="@color/da" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:layout_gravity="bottom" n1:id="@id/io_" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    <FrameLayout n1:layout_gravity="bottom" n1:id="@id/e34" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    <FrameLayout n1:id="@id/oet" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/d6y" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/ojm" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/obx" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/knp" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/yfz" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/odb" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ViewStub n1:id="@id/irb" n1:layout="@layout/ach" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?cb" n1:gravity="center" n1:id="@id/tv_debug_social_edit" n1:background="?pb" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="400.0dip" n1:text="Social" gcz="bkb" />
+</X.0xPP>

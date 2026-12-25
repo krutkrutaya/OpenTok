@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="36.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.0353 n1:id="@id/ttlive_expandable_section_header_icon" n1:background="@drawable/f1u" n1:layout_width="10.0dip" n1:layout_height="10.0dip" n1:layout_marginBottom="@dimen/vx" n1:layout_marginStart="@dimen/w5" c5d="sac" c62="sac" />
-    <X.030i n1:ellipsize="end" n1:id="@id/ttlive_expandable_section_header_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="6.0dip" n1:layout_marginEnd="@dimen/w5" c5d="@id/ttlive_expandable_section_header_icon" c5k="@id/ttlive_expandable_section_header_right_text" c61="@id/ttlive_expandable_section_header_icon" c66="@id/ttlive_expandable_section_header_icon" />
-    <X.030i n1:textSize="11.0sp" n1:textColor="?ccg" n1:gravity="end|center" n1:id="@id/ttlive_expandable_section_header_right_text" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="@dimen/w9" c5d="@id/ttlive_expandable_section_header_title" c5j="sac" c61="@id/ttlive_expandable_section_header_title" c66="@id/ttlive_expandable_section_header_title" style="@style/aa5" />
-</androidx.constraintlayout.widget.ConstraintLayout>

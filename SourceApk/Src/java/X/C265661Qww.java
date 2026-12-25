@@ -1,0 +1,15 @@
+package X;
+
+import kotlin.jvm.functions.Function1;
+
+/* renamed from: X.1Qww, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes41.dex */
+public final class C265661Qww extends 02zD implements Function1<0TKy, 0TKy> {
+    public C265661Qww() {
+        super(1);
+    }
+
+    public final Object invoke(Object obj) {
+        return 0TKy.LIZ((0TKy) obj, new 084X(Boolean.FALSE), (084X) null, (084X) null, 62);
+    }
+}

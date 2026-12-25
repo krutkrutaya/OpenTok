@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <FrameLayout n1:layout_width="fill_parent" n1:layout_height="1000.0px">
-        <androidx.recyclerview.widget.RecyclerView n1:id="@id/wl7" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
-    </FrameLayout>
-</FrameLayout>

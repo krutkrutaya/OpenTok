@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:gravity="center_vertical" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="25.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="81.0dip" n1:paddingHorizontal="16.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/toolbar_icon" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="12.0dip" bzt="@drawable/flj" c0a="?a38" c62="sac" c66="sac" />
-    <X.030i n1:textSize="15.0sp" n1:textColor="?a38" n1:gravity="center_vertical" n1:id="@id/toolbar_title" n1:paddingLeft="8.0dip" n1:paddingRight="8.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="8.0dip" n1:paddingHorizontal="8.0dip" c5d="@id/toolbar_icon" c61="@id/toolbar_icon" c66="@id/toolbar_icon" style="@style/a_j" />
-    <X.030i n1:textSize="12.0sp" n1:textColor="?a38" n1:ellipsize="end" n1:id="@id/toolbar_desc" n1:paddingLeft="8.0dip" n1:paddingRight="8.0dip" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:text="@null" n1:maxLines="2" n1:paddingHorizontal="8.0dip" c5j="sac" c62="@id/toolbar_title" c65="@id/toolbar_title" style="@style/aa1" />
-</androidx.constraintlayout.widget.ConstraintLayout>

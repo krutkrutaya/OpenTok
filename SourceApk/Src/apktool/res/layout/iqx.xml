@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:background="@drawable/foc" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:layout_marginBottom="2.0dip" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="4.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <FrameLayout n1:background="@drawable/fod" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:outlineProvider="background" n1:clipToOutline="true" c5i="1:1" c5j="sac" c62="sac" c66="sac">
+            <View n1:background="?a1e" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        </FrameLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:paddingStart="8.0dip" n1:paddingEnd="8.0dip">
+        <View n1:background="@drawable/fov" n1:layout_width="120.0dip" n1:layout_height="14.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="@android:color/transparent" n1:id="@id/vSkeletonShopName" n1:background="@drawable/fov" n1:visibility="gone" n1:layout_width="70.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:text="0" gcz="bkf" />
+        <View n1:id="@id/vSkeletonRating" n1:background="@drawable/fov" n1:visibility="gone" n1:layout_width="90.0dip" n1:layout_height="18.0dip" n1:layout_marginTop="4.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="@android:color/transparent" n1:background="@drawable/fov" n1:layout_width="60.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" n1:text="0" gcz="bjk" />
+    </LinearLayout>
+</LinearLayout>

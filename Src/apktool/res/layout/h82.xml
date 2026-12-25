@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout n1:id="@id/title_bar" n1:background="@color/au" n1:layout_width="0.0dip" n1:layout_height="52.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <ImageView n1:id="@id/title_bar_back_iv" n1:visibility="gone" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:src="@drawable/eqr" n1:layout_alignParentLeft="true" n1:layout_centerVertical="true" n1:layout_marginStart="15.269989dip" />
-    <ImageView n1:id="@id/title_bar_close_iv" n1:visibility="gone" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:src="@drawable/er5" n1:layout_centerVertical="true" n1:layout_marginStart="15.269989dip" n1:layout_toEndOf="@id/title_bar_back_iv" />
-    <X.030i n1:textSize="17.0dip" n1:textColor="@color/cy" n1:ellipsize="end" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/title_bar_title_tv" n1:background="@color/a9x" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="41.0dip" n1:layout_marginRight="41.0dip" n1:maxLines="2" n1:layout_centerInParent="true" bxt="e04" />
-    <ImageView n1:id="@id/title_bar_share_iv" n1:visibility="gone" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:src="@drawable/ewu" n1:layout_alignParentRight="true" n1:layout_centerVertical="true" n1:layout_marginEnd="15.269989dip" />
-</RelativeLayout>

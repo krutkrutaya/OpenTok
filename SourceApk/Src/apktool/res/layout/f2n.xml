@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:background="#e6000000" n1:paddingLeft="15.0dip" n1:paddingTop="10.0dip" n1:paddingRight="15.0dip" n1:paddingBottom="10.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:id="@id/mhr" n1:layout_width="44.0dip" n1:layout_height="44.0dip" n1:layout_marginRight="15.0dip" />
+    <TextView n1:textSize="12.0sp" n1:textColor="?f6" n1:id="@id/title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="220.0dip" n1:maxLines="1" n1:includeFontPadding="false" n1:layout_toRightOf="@id/mhr" n1:layout_alignTop="@id/mhr" />
+    <TextView n1:textSize="12.0sp" n1:textColor="#99ffffff" n1:id="@id/time" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="8.0dip" n1:layout_marginRight="8.0dip" n1:includeFontPadding="false" n1:layout_toRightOf="@id/title" n1:layout_alignTop="@id/title" />
+    <TextView n1:textSize="12.0sp" n1:textColor="#99ffffff" n1:ellipsize="end" n1:id="@id/APKTOOL_DUPLICATE_id_0x7f0a9711" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="3.0dip" n1:maxLines="2" n1:includeFontPadding="false" n1:layout_toRightOf="@id/mhr" n1:layout_below="@id/title" n1:lineSpacingExtra="1.0dip" />
+</RelativeLayout>

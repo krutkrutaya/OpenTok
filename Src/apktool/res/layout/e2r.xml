@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="64.0dip" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.ss.android.ugc.aweme.avatar.AvatarComponentView n1:id="@id/vye" n1:layout_width="48.0dip" n1:layout_height="48.0dip" c5j="sac" c62="sac" c66="sac" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:ellipsize="end" n1:id="@id/vyi" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:maxLines="2" n1:textAlignment="center" c5_="true" c5j="sac" c62="sac" c65="@id/vye" gcz="bkh" />
-    <com.bytedance.tux.icon.TuxIconView n1:id="@id/vyf" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:contentDescription="@null" c5d="@id/vye" c5j="@id/vye" gdn="@raw/icon_tick_tiny_fill" ggv="?f6" />
-    <X.0buF n1:id="@id/vyg" n1:layout_width="22.0dip" n1:layout_height="22.0dip" c5d="@id/vyf" c5j="@id/vyf" c62="@id/vyf" c66="@id/vyf" />
-    <TextView n1:textSize="9.0sp" n1:textColor="@android:color/white" n1:id="@id/qe7" n1:paddingTop="1.0dip" n1:paddingBottom="1.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:paddingStart="4.0dip" n1:paddingEnd="4.0dip" c62="sac" c66="sac" />
-</androidx.constraintlayout.widget.ConstraintLayout>

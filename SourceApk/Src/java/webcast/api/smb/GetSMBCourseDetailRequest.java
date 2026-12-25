@@ -1,0 +1,19 @@
+package webcast.api.smb;
+
+import X.03EW;
+
+/* loaded from: D:\OpenTok\work\dex\classes21.dex */
+public final class GetSMBCourseDetailRequest {
+
+    @03EW("anchor_id")
+    public long anchorId;
+
+    @03EW("course_id")
+    public long courseId;
+
+    @03EW("iap_country_code")
+    public String iapCountryCode = "";
+
+    @03EW("scene")
+    public int scene;
+}

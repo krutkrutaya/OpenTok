@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/nmr" n1:visibility="gone" n1:layout_width="90.0dip" n1:layout_height="116.0dip" n1:elevation="0.0dip" bc0="ff9" c5d="sac" c5j="sac" c62="sac" c66="sac"
+      xmlns:n1="http://schemas.android.com/apk/res/android" />
+    <com.bytedance.android.live.design.view.icon.LiveIconView n2:id="@id/nmn" n2:visibility="gone" n2:layout_width="108.0dip" n2:layout_height="140.0dip" n2:elevation="0.0dip" bc0="ff9" c5d="sac" c5j="sac" c62="sac" c66="sac"
+      xmlns:n2="http://schemas.android.com/apk/res/android" />
+    <com.bytedance.android.live.design.view.icon.LiveIconView n3:id="@id/nms" n3:visibility="gone" n3:layout_width="90.0dip" n3:layout_height="116.0dip" n3:elevation="0.0dip" bc0="ff9" c5d="sac" c5j="sac" c62="sac" c66="sac"
+      xmlns:n3="http://schemas.android.com/apk/res/android" />
+</merge>

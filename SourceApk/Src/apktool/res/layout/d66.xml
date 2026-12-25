@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1Iyf n1:layout_gravity="center_horizontal" n1:id="@id/vf4" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" />
+    <FrameLayout n1:layout_width="fill_parent" n1:layout_height="60.0dip" n1:layout_marginTop="2.0dip" n1:layout_marginBottom="6.0dip">
+        <ViewFlipper n1:id="@id/vf5" n1:layout_width="fill_parent" n1:layout_height="60.0dip" n1:inAnimation="@anim/ch" n1:outAnimation="@anim/ci">
+            <androidx.recyclerview.widget.RecyclerView n1:layout_gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/j1k" n1:layout_width="fill_parent" n1:layout_height="44.0dip" />
+            <LinearLayout n1:gravity="center_vertical" n1:layout_gravity="center" n1:orientation="horizontal" n1:id="@id/cgx" n1:layout_width="fill_parent" n1:layout_height="44.0dip">
+                <X.00H7 n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+                <com.bytedance.lighten.loader.SmartImageView n1:id="@id/cgy" n1:layout_width="90.0dip" n1:layout_height="42.0dip" n1:contentDescription="@null" />
+                <X.00H7 n1:layout_width="8.0dip" n1:layout_height="0.0dip" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?vj" n1:id="@id/cgu" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="@integer/p" />
+                <X.00H7 n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+            </LinearLayout>
+            <androidx.recyclerview.widget.RecyclerView n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/ch3" n1:paddingLeft="12.0dip" n1:paddingRight="12.0dip" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="60.0dip" n1:paddingHorizontal="12.0dip" />
+        </ViewFlipper>
+        <View n1:layout_gravity="start" n1:id="@id/vf2" n1:clickable="false" n1:layout_width="28.0dip" n1:layout_height="60.0dip" />
+        <View n1:layout_gravity="end" n1:id="@id/vf3" n1:clickable="false" n1:layout_width="28.0dip" n1:layout_height="60.0dip" />
+        <ViewStub n1:id="@id/vex" n1:layout="@layout/d5n" n1:inflatedId="@id/vew" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    </FrameLayout>
+</LinearLayout>

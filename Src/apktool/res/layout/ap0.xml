@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.031L n1:id="@id/eyf" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gc9="ydc" gca="ufs" />
-</FrameLayout>

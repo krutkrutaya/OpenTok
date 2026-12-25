@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<merge xmlns="">
-    <LinearLayout n1:orientation="vertical" n1:id="@id/m12" n1:paddingLeft="4.0dip" n1:paddingTop="10.0dip" n1:paddingRight="4.0dip" n1:paddingBottom="8.0dip" n1:layout_width="56.0dip" n1:layout_height="wrap_content" n1:paddingHorizontal="4.0dip"
-      xmlns:n1="http://schemas.android.com/apk/res/android">
-        <com.bytedance.lighten.loader.SmartImageView n1:layout_gravity="center_horizontal" n1:id="@id/o24" n1:layout_width="24.0dip" n1:layout_height="24.0dip" />
-        <com.bytedance.tux.input.TuxTextView n1:textColor="?a31" n1:ellipsize="end" n1:gravity="center" n1:layout_gravity="center_horizontal" n1:id="@id/tv_widget_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:maxLines="2" gcz="bku" />
-    </LinearLayout>
-</merge>

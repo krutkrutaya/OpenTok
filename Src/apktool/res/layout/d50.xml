@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<com.ss.android.ugc.aweme.social.thought.view.SocialThoughtBaseBubbleBackgroundView n1:id="@id/thought_bubble_text" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.10Tv n1:textColor="?a31" n1:ellipsize="end" n1:id="@id/thought_bubble_text_inner" n1:paddingTop="4.0dip" n1:paddingBottom="4.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:paddingStart="8.0dip" n1:paddingEnd="8.0dip" gcz="bkr" />
-</com.ss.android.ugc.aweme.social.thought.view.SocialThoughtBaseBubbleBackgroundView>

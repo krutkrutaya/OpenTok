@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="?fab" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/fqb" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" c5j="sac" c62="sac" c66="sac">
+        <X.0329 n1:textColor="?faq" n1:id="@id/tv_my_playbook" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="My Playbook" n1:layout_marginStart="16.0dip" c62="sac" c66="sac" style="@style/a_m" />
+        <androidx.recyclerview.widget.RecyclerView n1:id="@id/wjl" n1:paddingTop="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c53="@null" c5j="sac" c62="sac" c65="@id/tv_my_playbook" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/fot" n1:paddingTop="10.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5j="sac" c62="sac" c65="@id/fqb">
+        <include layout="@layout/hzc" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/vg_recommend" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5j="sac" c62="sac" c65="@id/fot">
+        <X.0329 n1:textColor="?faq" n1:id="@id/tv_recommend" n1:paddingBottom="8.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="18.0dip" n1:text="@null" n1:layout_marginStart="16.0dip" c62="sac" c66="sac" style="@style/a_m" />
+        <X.034Y n1:id="@id/wku" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:overScrollMode="never" c65="@id/tv_recommend" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

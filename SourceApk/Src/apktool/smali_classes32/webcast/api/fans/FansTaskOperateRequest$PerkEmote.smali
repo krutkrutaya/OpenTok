@@ -1,0 +1,44 @@
+.class public final Lwebcast/api/fans/FansTaskOperateRequest$PerkEmote;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lwebcast/api/fans/FansTaskOperateRequest;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "PerkEmote"
+.end annotation
+
+
+# instance fields
+.field public benefitId:Ljava/lang/String;
+    .annotation runtime LX/03EW;
+        value = "benefit_id"
+    .end annotation
+.end field
+
+.field public uri:Ljava/lang/String;
+    .annotation runtime LX/03EW;
+        value = "uri"
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const-string v0, ""
+
+    iput-object v0, p0, Lwebcast/api/fans/FansTaskOperateRequest$PerkEmote;->uri:Ljava/lang/String;
+
+    iput-object v0, p0, Lwebcast/api/fans/FansTaskOperateRequest$PerkEmote;->benefitId:Ljava/lang/String;
+
+    return-void
+.end method

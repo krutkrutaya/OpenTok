@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:orientation="horizontal" n1:id="@id/id7" n1:paddingTop="4.0dip" n1:paddingBottom="4.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="65.0dip" n1:paddingStart="8.0dip" n1:paddingEnd="8.0dip" n1:layout_marginStart="@dimen/vl" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/eoh" n1:visibility="visible" n1:layout_width="16.0dip" n1:layout_height="16.0dip" c5d="sac" c62="sac" c66="sac" />
-    <com.bytedance.tux.input.TuxTextView n1:ellipsize="end" n1:id="@id/eoo" n1:visibility="visible" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxWidth="239.0dip" n1:maxLines="1" n1:layout_marginStart="4.0dip" c5d="sac" c5j="sac" c5s="0.0" c61="@id/eoh" c66="sac" c6_="wrap" gcz="bkh" />
-</androidx.constraintlayout.widget.ConstraintLayout>

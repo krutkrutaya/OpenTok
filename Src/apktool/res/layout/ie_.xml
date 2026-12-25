@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/oov" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.android.live.design.view.icon.LiveIconView n1:gravity="center_horizontal" n1:id="@id/nux" n1:layout_width="56.0dip" n1:layout_height="21.0dip" n1:layout_marginBottom="26.0dip" c5d="sac" c5w="sac" c60="sac" />
-</androidx.constraintlayout.widget.ConstraintLayout>

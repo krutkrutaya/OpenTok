@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/u4n" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/u4g" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:contentDescription="@null" />
+    <LinearLayout n1:layout_gravity="center|bottom" n1:orientation="vertical" n1:id="@id/u4h" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <FrameLayout n1:layout_gravity="center_horizontal" n1:id="@id/u4p" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        <X.10Zf n1:id="@id/u4l" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    </LinearLayout>
+</FrameLayout>

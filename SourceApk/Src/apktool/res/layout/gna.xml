@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="@drawable/e48" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textColor="?a30" n1:gravity="center" n1:id="@id/title" n1:layout_width="fill_parent" n1:layout_height="50.0dip" c66="sac" style="@style/a_h" />
+    <View n1:id="@id/hxq" n1:background="@color/a77" n1:layout_width="fill_parent" n1:layout_height="0.5dip" c65="@id/title" />
+    <androidx.recyclerview.widget.RecyclerView n1:id="@id/vo3" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c65="@id/hxq" />
+    <ViewStub n1:id="@id/j4p" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c65="@id/hxq" />
+    <ViewStub n1:id="@id/e9b" n1:layout_width="fill_parent" n1:layout_height="68.0dip" c5d="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

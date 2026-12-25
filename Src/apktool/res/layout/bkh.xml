@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:gravity="center_horizontal" n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.icon.TuxIconView n1:id="@id/tv_bt1" n1:focusable="true" n1:focusableInTouchMode="true" n1:clickable="true" n1:layout_width="@dimen/e9" n1:layout_height="@dimen/e9" n1:contentDescription="@null" n1:importantForAccessibility="yes" gdn="@raw/icon_play_previous_fill" ggv="?f7" />
-    <com.bytedance.tux.icon.TuxIconView n1:id="@id/tv_bt2" n1:focusable="true" n1:focusableInTouchMode="true" n1:clickable="true" n1:layout_width="@dimen/e9" n1:layout_height="@dimen/e9" n1:contentDescription="@string/p31" n1:importantForAccessibility="yes" n1:layout_marginStart="@dimen/e9" gdn="@raw/icon_pause_fill" ggv="?f7" />
-    <com.bytedance.tux.icon.TuxIconView n1:id="@id/tv_bt3" n1:focusable="true" n1:focusableInTouchMode="true" n1:clickable="true" n1:layout_width="@dimen/e9" n1:layout_height="@dimen/e9" n1:contentDescription="@string/o8c" n1:importantForAccessibility="yes" n1:layout_marginStart="@dimen/e9" gdn="@raw/icon_play_next_fill" ggv="?f7" />
-</LinearLayout>

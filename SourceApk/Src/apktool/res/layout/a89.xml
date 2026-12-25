@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.032w n1:id="@id/dpg" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <X.01de n1:id="@id/nst" n1:layout_width="200.0dip" n1:layout_height="200.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+</merge>

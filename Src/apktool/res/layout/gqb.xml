@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:background="@drawable/f9r" n1:paddingTop="24.0dip" n1:paddingBottom="15.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.030i n1:gravity="center" n1:id="@id/tv_dialog_tips_content" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="20.0dip" n1:layout_marginEnd="20.0dip" c5j="sac" c62="sac" c66="sac" style="@style/a_d" />
-    <View n1:id="@id/view_dialog_line" n1:background="@color/bv" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_marginTop="20.0dip" c65="@id/tv_dialog_tips_content" />
-    <X.030i n1:gravity="center" n1:id="@id/tv_dialog_got_it" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="14.5dip" n1:text="@null" n1:layout_marginStart="20.0dip" n1:layout_marginEnd="20.0dip" c5j="sac" c62="sac" c65="@id/view_dialog_line" style="@style/a_l" />
-</androidx.constraintlayout.widget.ConstraintLayout>

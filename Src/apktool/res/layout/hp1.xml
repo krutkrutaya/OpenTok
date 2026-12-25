@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:paddingTop="8.0dip" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.0385 n1:id="@id/z04" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:src="@drawable/eyt" n1:scaleType="fitCenter" n1:layout_marginStart="0.0dip" c62="sac" c66="@id/z07" />
-    <X.030i n1:textColor="?fan" n1:id="@id/z07" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" c5j="sac" c61="@id/z04" c66="sac" style="@style/a_x" />
-    <X.030i n1:textColor="?faq" n1:id="@id/z06" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="12.0dip" c5e="@id/z05" c5j="sac" c62="sac" c65="@id/z07" style="@style/a_v" />
-    <X.030i n1:textColor="?faq" n1:id="@id/z05" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="12.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/z06" style="@style/a_v" />
-</androidx.constraintlayout.widget.ConstraintLayout>
