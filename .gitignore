@@ -1,7 +1,8 @@
 # === Local-only files (must never enter the repo) ===
 ai-rules.md
 AGENTS.md
-workflow.md
+/workflow.md
+!Obsidian/Plan/Workflow.md
 
 # === Source APK and work areas ===
 SourceApk/*
