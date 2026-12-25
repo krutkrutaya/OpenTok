@@ -1,0 +1,55 @@
+.class public final LX/0dqi;
+.super LX/02zD;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function0;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LX/02zD;",
+        "Lkotlin/jvm/functions/Function0<",
+        "Lkotlin/Unit;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic LL:LX/0345;
+
+.field public final synthetic LLJJIJI:Landroid/graphics/drawable/Drawable;
+
+
+# direct methods
+.method public constructor <init>(LX/0345;Landroid/graphics/drawable/Drawable;)V
+    .locals 1
+
+    iput-object p1, p0, LX/0dqi;->LL:LX/0345;
+
+    iput-object p2, p0, LX/0dqi;->LLJJIJI:Landroid/graphics/drawable/Drawable;
+
+    const/4 v0, 0x0
+
+    invoke-direct {p0, v0}, LX/02zD;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .locals 2
+
+    iget-object v1, p0, LX/0dqi;->LL:LX/0345;
+
+    iget-object v0, p0, LX/0dqi;->LLJJIJI:Landroid/graphics/drawable/Drawable;
+
+    invoke-virtual {v1, v0}, LX/0345;->setIconDrawable(Landroid/graphics/drawable/Drawable;)V
+
+    sget-object v0, Lkotlin/Unit;->LIZ:Lkotlin/Unit;
+
+    return-object v0
+.end method

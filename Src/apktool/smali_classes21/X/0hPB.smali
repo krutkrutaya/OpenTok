@@ -1,0 +1,61 @@
+.class public final LX/0hPB;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LX/00Gq;
+
+
+# instance fields
+.field public final synthetic LL:Landroidx/fragment/app/Fragment;
+
+.field public final synthetic LLJJIJI:Lcom/bytedance/android/livesdk/comp/impl/pcs/business/foundation/serviceplus/servicesku/assem/sku/PcsServiceSkuDMAssem;
+
+
+# direct methods
+.method public constructor <init>(Landroidx/fragment/app/Fragment;Lcom/bytedance/android/livesdk/comp/impl/pcs/business/foundation/serviceplus/servicesku/assem/sku/PcsServiceSkuDMAssem;)V
+    .locals 0
+
+    iput-object p1, p0, LX/0hPB;->LL:Landroidx/fragment/app/Fragment;
+
+    iput-object p2, p0, LX/0hPB;->LLJJIJI:Lcom/bytedance/android/livesdk/comp/impl/pcs/business/foundation/serviceplus/servicesku/assem/sku/PcsServiceSkuDMAssem;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final LIZ(Landroidx/fragment/app/Fragment;)V
+    .locals 4
+
+    iget-object v0, p0, LX/0hPB;->LL:Landroidx/fragment/app/Fragment;
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->LJI(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, p0, LX/0hPB;->LLJJIJI:Lcom/bytedance/android/livesdk/comp/impl/pcs/business/foundation/serviceplus/servicesku/assem/sku/PcsServiceSkuDMAssem;
+
+    invoke-static {v0}, Landroidx/lifecycle/LifecycleOwnerKt;->getLifecycleScope(Landroidx/lifecycle/LifecycleOwner;)Landroidx/lifecycle/LifecycleCoroutineScope;
+
+    move-result-object v3
+
+    new-instance v2, LX/0hPY;
+
+    iget-object v0, p0, LX/0hPB;->LLJJIJI:Lcom/bytedance/android/livesdk/comp/impl/pcs/business/foundation/serviceplus/servicesku/assem/sku/PcsServiceSkuDMAssem;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v2, p1, v0, v1}, LX/0hPY;-><init>(Landroidx/fragment/app/Fragment;Lcom/bytedance/android/livesdk/comp/impl/pcs/business/foundation/serviceplus/servicesku/assem/sku/PcsServiceSkuDMAssem;LX/03z4;)V
+
+    const/4 v0, 0x3
+
+    invoke-static {v3, v1, v1, v2, v0}, LX/040A;->LIZLLL(LX/033M;Lkotlin/coroutines/CoroutineContext;LX/040F;Lkotlin/jvm/functions/Function2;I)LX/040a;
+
+    :cond_0
+    return-void
+.end method

@@ -1,0 +1,68 @@
+.class public final LX/0hn4;
+.super LX/02zD;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function1;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LX/02zD;",
+        "Lkotlin/jvm/functions/Function1<",
+        "LX/0haN;",
+        "LX/0haN;",
+        ">;"
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    const/4 v0, 0x1
+
+    invoke-direct {p0, v0}, LX/02zD;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 11
+
+    move-object v1, p1
+
+    check-cast v1, LX/0haN;
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    new-instance v9, LX/084X;
+
+    sget-object v0, LX/0hn7;->LIZ:LX/0hn7;
+
+    invoke-direct {v9, v0}, LX/084X;-><init>(Ljava/lang/Object;)V
+
+    const/16 v10, 0x7f
+
+    move v4, v3
+
+    move v5, v3
+
+    move-object v6, v2
+
+    move v7, v3
+
+    move-object v8, v2
+
+    invoke-static/range {v1 .. v10}, LX/0haN;->LIZ(LX/0haN;LX/07Pa;ZZZLjava/lang/Boolean;ZLX/084X;LX/084X;I)LX/0haN;
+
+    move-result-object v0
+
+    return-object v0
+.end method

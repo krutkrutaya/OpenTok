@@ -1,0 +1,84 @@
+.class public final LX/0fZV;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LX/038G;
+
+
+# instance fields
+.field public final synthetic LL:Landroidx/lifecycle/LifecycleOwner;
+
+.field public final synthetic LLJJIJI:LX/02LM;
+
+
+# direct methods
+.method public constructor <init>(Landroidx/lifecycle/LifecycleOwner;LX/02LM;)V
+    .locals 0
+
+    iput-object p1, p0, LX/0fZV;->LL:Landroidx/lifecycle/LifecycleOwner;
+
+    iput-object p2, p0, LX/0fZV;->LLJJIJI:LX/02LM;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final gM()Z
+    .locals 2
+
+    iget-object v0, p0, LX/0fZV;->LL:Landroidx/lifecycle/LifecycleOwner;
+
+    invoke-interface {v0}, Landroidx/lifecycle/LifecycleOwner;->getLifecycle()Landroidx/lifecycle/Lifecycle;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroidx/lifecycle/Lifecycle;->getCurrentState()Landroidx/lifecycle/Lifecycle$State;
+
+    move-result-object v1
+
+    sget-object v0, Landroidx/lifecycle/Lifecycle$State;->CREATED:Landroidx/lifecycle/Lifecycle$State;
+
+    invoke-virtual {v1, v0}, Landroidx/lifecycle/Lifecycle$State;->isAtLeast(Landroidx/lifecycle/Lifecycle$State;)Z
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final getPopupContext()LX/06oi;
+    .locals 4
+
+    iget-object v3, p0, LX/0fZV;->LLJJIJI:LX/02LM;
+
+    iget-object v2, p0, LX/0fZV;->LL:Landroidx/lifecycle/LifecycleOwner;
+
+    new-instance v1, LX/06oi;
+
+    const/4 v0, 0x0
+
+    invoke-direct {v1, v3, v2, v0}, LX/06oi;-><init>(Landroid/content/Context;Landroidx/lifecycle/LifecycleOwner;Landroid/os/Bundle;)V
+
+    return-object v1
+.end method
+
+.method public final getSceneId()Ljava/lang/String;
+    .locals 1
+
+    invoke-static {p0}, LX/0fZT;->LIZ(LX/038F;)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final z2()Z
+    .locals 1
+
+    const/4 v0, 0x1
+
+    return v0
+.end method
