@@ -1,0 +1,67 @@
+.class public final LX/1KXO;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LX/03C7;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "LX/03C7;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic LL:Lcom/bytedance/android/livesdk/comp/impl/gameanchor/dualdevice/fragement/GameDualDeviceInvitingFragment;
+
+
+# direct methods
+.method public constructor <init>(Lcom/bytedance/android/livesdk/comp/impl/gameanchor/dualdevice/fragement/GameDualDeviceInvitingFragment;)V
+    .locals 0
+
+    iput-object p1, p0, LX/1KXO;->LL:Lcom/bytedance/android/livesdk/comp/impl/gameanchor/dualdevice/fragement/GameDualDeviceInvitingFragment;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final accept(Ljava/lang/Object;)V
+    .locals 4
+
+    const-string v3, "GameDualDeviceInvitingFragment@7f5f.onResume$4"
+
+    invoke-static {v3}, LX/02xm;->LIZ(Ljava/lang/String;)V
+
+    iget-object v0, p0, LX/1KXO;->LL:Lcom/bytedance/android/livesdk/comp/impl/gameanchor/dualdevice/fragement/GameDualDeviceInvitingFragment;
+
+    invoke-static {v0}, LX/0SaX;->LJ(Landroidx/fragment/app/Fragment;)Lcom/bytedance/ies/sdk/datachannel/DataChannel;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_0
+
+    const-class v1, Lcom/bytedance/android/livesdk/comp/api/gameanchor/GameDualDevicePageChannel;
+
+    const/4 v0, 0x6
+
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v0
+
+    invoke-virtual {v2, v1, v0}, Lcom/bytedance/ies/sdk/datachannel/DataChannel;->L90(Ljava/lang/Class;Ljava/lang/Object;)Lcom/bytedance/ies/sdk/datachannel/DataChannel;
+
+    :cond_0
+    invoke-static {v3}, LX/02xm;->LIZIZ(Ljava/lang/String;)V
+
+    return-void
+.end method

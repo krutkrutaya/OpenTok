@@ -1,0 +1,192 @@
+.class public final Lcom/ss/android/ugc/aweme/socialgame/impl/playable/remix/assem/PlayableRemixChatAssem;
+.super Lcom/bytedance/assem/arch/view/UIContentAssem;
+.source "SourceFile"
+
+
+# static fields
+.field public static final synthetic LLJJIJIL:[LX/02zm;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "[",
+            "LX/02zm<",
+            "Ljava/lang/Object;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# instance fields
+.field public final LLJJIJI:LX/055q;
+
+.field public final LLJJIJIIJIL:Lcom/bytedance/assem/arch/viewModel/AssemVMLazy;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 6
+
+    const/4 v0, 0x1
+
+    new-array v5, v0, [LX/02zm;
+
+    new-instance v4, LX/02zt;
+
+    const-class v3, Lcom/ss/android/ugc/aweme/socialgame/impl/playable/remix/assem/PlayableRemixChatAssem;
+
+    const-string v2, "vm"
+
+    const-string v0, "getVm()Lcom/ss/android/ugc/aweme/socialgame/impl/playable/remix/PlayableRemixVM;"
+
+    const/4 v1, 0x0
+
+    invoke-direct {v4, v3, v2, v0, v1}, LX/02zt;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+
+    sget-object v0, LX/02zz;->LIZ:LX/039X;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    aput-object v4, v5, v1
+
+    sput-object v5, Lcom/ss/android/ugc/aweme/socialgame/impl/playable/remix/assem/PlayableRemixChatAssem;->LLJJIJIL:[LX/02zm;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 12
+
+    move-object v4, p0
+
+    invoke-direct {v4}, Lcom/bytedance/assem/arch/view/UIContentAssem;-><init>()V
+
+    new-instance v3, LX/055q;
+
+    invoke-virtual {v4}, LX/03e4;->checkSupervisorPrepared()Z
+
+    move-result v2
+
+    const-class v1, LX/1I0B;
+
+    new-instance v0, LX/05A1;
+
+    const/4 v10, 0x0
+
+    invoke-direct {v0, v4, v1, v10}, LX/05A1;-><init>(LX/03e4;Ljava/lang/Class;Ljava/lang/String;)V
+
+    invoke-direct {v3, v2, v0}, LX/055q;-><init>(ZLkotlin/jvm/functions/Function0;)V
+
+    iput-object v3, v4, Lcom/ss/android/ugc/aweme/socialgame/impl/playable/remix/assem/PlayableRemixChatAssem;->LLJJIJI:LX/055q;
+
+    sget-object v6, LX/058C;->LIZ:LX/058C;
+
+    const-class v0, Lcom/ss/android/ugc/aweme/socialgame/impl/playable/remix/PlayableRemixVM;
+
+    invoke-static {v0}, LX/02zz;->LIZ(Ljava/lang/Class;)LX/039j;
+
+    move-result-object v0
+
+    sget-object v7, LX/057Y;->LIZ:LX/057V;
+
+    invoke-static {v4, v0}, LX/057X;->LJIIL(Landroidx/lifecycle/LifecycleOwner;LX/039i;)Lkotlin/jvm/functions/Function0;
+
+    move-result-object v5
+
+    new-instance v8, LX/057b;
+
+    invoke-direct {v8, v0}, LX/057b;-><init>(LX/039i;)V
+
+    new-instance v9, LX/0575;
+
+    invoke-direct {v9}, LX/0575;-><init>()V
+
+    const/4 v11, 0x1
+
+    invoke-static/range {v4 .. v11}, LX/057X;->LIZ(LX/03e4;Lkotlin/jvm/functions/Function0;LX/057Q;LX/057V;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Z)Lcom/bytedance/assem/arch/viewModel/AssemVMLazy;
+
+    move-result-object v0
+
+    iput-object v0, v4, Lcom/ss/android/ugc/aweme/socialgame/impl/playable/remix/assem/PlayableRemixChatAssem;->LLJJIJIIJIL:Lcom/bytedance/assem/arch/viewModel/AssemVMLazy;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onViewCreated(Landroid/view/View;)V
+    .locals 3
+
+    invoke-super {p0, p1}, Lcom/bytedance/assem/arch/core/UIAssem;->onViewCreated(Landroid/view/View;)V
+
+    const v0, 0x7f0a7b2a
+
+    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v2
+
+    check-cast v2, Landroidx/appcompat/widget/AppCompatTextView;
+
+    if-eqz v2, :cond_1
+
+    iget-object v0, p0, Lcom/ss/android/ugc/aweme/socialgame/impl/playable/remix/assem/PlayableRemixChatAssem;->LLJJIJI:LX/055q;
+
+    invoke-virtual {v0}, LX/055q;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, LX/1I0B;
+
+    invoke-virtual {v0}, LX/1I0B;->LIZIZ()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, p0, Lcom/ss/android/ugc/aweme/socialgame/impl/playable/remix/assem/PlayableRemixChatAssem;->LLJJIJI:LX/055q;
+
+    invoke-virtual {v0}, LX/055q;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, LX/1I0B;
+
+    invoke-virtual {v0}, LX/1I0B;->LIZ()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    const/16 v1, 0x33
+
+    const/16 v0, 0xff
+
+    invoke-static {v1, v0, v0, v0}, Landroid/graphics/Color;->argb(IIII)I
+
+    move-result v0
+
+    invoke-virtual {v2, v0}, Landroid/widget/TextView;->setTextColor(I)V
+
+    const v0, 0x7f041300
+
+    invoke-virtual {v2, v0}, Landroidx/appcompat/widget/AppCompatTextView;->setBackgroundResource(I)V
+
+    :cond_0
+    :goto_0
+    new-instance v1, Lux6/AbS668S0100000_35_I1;
+
+    const/16 v0, 0xc
+
+    invoke-direct {v1, p0, v0}, Lux6/AbS668S0100000_35_I1;-><init>(Ljava/lang/Object;I)V
+
+    invoke-static {v1, v2}, LX/00fM;->L7(Landroid/view/View$OnClickListener;Landroid/view/View;)V
+
+    :cond_1
+    return-void
+
+    :cond_2
+    const v0, 0x7f041301
+
+    invoke-virtual {v2, v0}, Landroidx/appcompat/widget/AppCompatTextView;->setBackgroundResource(I)V
+
+    goto :goto_0
+.end method

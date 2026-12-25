@@ -1,0 +1,122 @@
+.class public final LX/1GzZ;
+.super LX/0L99;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LX/0L99<",
+        "LX/1GzZ;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final LJI:LX/1GzZ;
+
+.field public static LJII:Ljava/lang/String;
+
+.field public static final LJIIIIZZ:LX/1GzY;
+
+.field public static LJIIIZ:Ljava/lang/String;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, LX/1GzZ;
+
+    invoke-direct {v0}, LX/1GzZ;-><init>()V
+
+    sput-object v0, LX/1GzZ;->LJI:LX/1GzZ;
+
+    new-instance v0, LX/1GzY;
+
+    invoke-direct {v0}, LX/1GzY;-><init>()V
+
+    sput-object v0, LX/1GzZ;->LJIIIIZZ:LX/1GzY;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    const-string v0, "activity_change_tab_perf"
+
+    invoke-direct {p0, v0}, LX/0L99;-><init>(Ljava/lang/String;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final LJII()V
+    .locals 4
+
+    iget-object v3, p0, LX/0L99;->LIZ:Ljava/lang/String;
+
+    new-instance v2, LX/07vz;
+
+    invoke-direct {v2}, LX/07vz;-><init>()V
+
+    sget-object v1, LX/1GzZ;->LJII:Ljava/lang/String;
+
+    if-nez v1, :cond_0
+
+    const-string v1, ""
+
+    :cond_0
+    const-string v0, "state"
+
+    invoke-virtual {v2, v0, v1}, LX/07vz;->LIZLLL(Ljava/lang/String;Ljava/lang/String;)V
+
+    sget-object v0, LX/1GzZ;->LJIIIIZZ:LX/1GzY;
+
+    invoke-virtual {v0}, LX/1GzY;->LIZ()J
+
+    move-result-wide v0
+
+    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v1
+
+    const-string v0, "total_time"
+
+    invoke-virtual {v2, v1, v0}, LX/07vz;->LIZJ(Ljava/lang/Long;Ljava/lang/String;)V
+
+    const-string v1, "tab_name"
+
+    sget-object v0, LX/1GzZ;->LJIIIZ:Ljava/lang/String;
+
+    invoke-virtual {v2, v1, v0}, LX/07vz;->LIZLLL(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {v2}, LX/07vz;->LJ()Lorg/json/JSONObject;
+
+    move-result-object v0
+
+    invoke-static {v3, v0}, LX/047M;->LJIJI(Ljava/lang/String;Lorg/json/JSONObject;)V
+
+    return-void
+.end method
+
+.method public final LJIIIIZZ()V
+    .locals 1
+
+    invoke-super {p0}, LX/0L99;->LJIIIIZZ()V
+
+    sget-object v0, LX/1GzZ;->LJIIIIZZ:LX/1GzY;
+
+    invoke-virtual {v0}, LX/1GzY;->LIZLLL()V
+
+    const/4 v0, 0x0
+
+    sput-object v0, LX/1GzZ;->LJIIIZ:Ljava/lang/String;
+
+    sput-object v0, LX/1GzZ;->LJII:Ljava/lang/String;
+
+    return-void
+.end method
