@@ -6,7 +6,7 @@
 # Requires: java, apktool.jar, a complete apktool project (manifest + res + smali + assets)
 set -euo pipefail
 
-PROJECT="${1:-Src/apktool}"
+PROJECT="${1:-SourceApk/Src/apktool}"
 OUT="${2:-build}"
 APKTOOL_JAR="${APKTOOL_JAR:-apktool.jar}"
 ORIG_ID='com.zhiliaoapp.musically'
@@ -16,7 +16,7 @@ mkdir -p "$OUT"
 
 # --- orig: build the project as-is ---
 echo "[orig] building from $PROJECT"
-java -Xmx4g -jar "$APKTOOL_JAR" b "$PROJECT" -o "$OUT/OpenTok-orig.apk"
+java -Xmx8g -jar "$APKTOOL_JAR" b "$PROJECT" -o "$OUT/OpenTok-orig.apk"
 echo "[orig] done: $OUT/OpenTok-orig.apk"
 
 # --- clone: patch applicationId, rebuild ---
@@ -36,7 +36,7 @@ if [ -f "$CLONE_SRC/apktool.yml" ]; then
 fi
 
 echo "[clone] building from $CLONE_SRC"
-java -Xmx4g -jar "$APKTOOL_JAR" b "$CLONE_SRC" -o "$OUT/OpenTok-clone.apk"
+java -Xmx8g -jar "$APKTOOL_JAR" b "$CLONE_SRC" -o "$OUT/OpenTok-clone.apk"
 echo "[clone] done: $OUT/OpenTok-clone.apk"
 
 ls -la "$OUT"/*.apk

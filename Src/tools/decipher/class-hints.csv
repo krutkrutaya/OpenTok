@@ -1,0 +1,410 @@
+﻿file;count;hooks;activities;storage;ui;net;urls;sample
+com\windukk\mod\hooks\commentsticker\a.smali;1;0;0;0;0;0;0;Enabling comment sticker click
+com\windukk\mod\hooks\commentsticker\b.smali;11;1;0;0;0;4;4;Built comment sticker template with TikTok generator for type=%s ~ a:sticker_id ~ a:sticker_type
+com\windukk\mod\hooks\h.smali;1;0;0;0;1;0;0;long_press
+com\windukk\mod\Main.smali;57;1;2;0;48;1;0;also(...) ~ component ~ Live Remote Config requires a newer Stable APK
+com\windukk\mod\p0.smali;37;0;0;0;21;1;0;dynamic_open_reading ~ ic_dynamic_update ~ Variant mismatch
+com\windukk\mod\ui\b.smali;2;0;0;0;1;1;1;https://ttyou.app/legal.html
+Z\a0.smali;3;1;1;0;1;0;0;getApplicationContext(...) ~ heartbeat ~ Heartbeat failed
+Z\a2.smali;12;0;0;0;2;2;2;supporter.png ~ developer.png ~ supporter
+Z\a3.smali;10;0;0;0;2;2;0;config_hooks ~ comment_new_long_press_panel ~ com.ss.android.ugc.aweme.comment.experiment.CommentLongPressConfig
+Z\a4.smali;2;0;0;0;1;0;0;session=%d MediaStore insert uri=%s audio=%s
+Z\a7.smali;21;1;0;0;18;0;0;ic_restart_line ~ reset_settings_title ~ reset_settings_desc
+Z\a9.smali;3;0;0;0;3;2;0;
+Z\ac.smali;23;3;1;0;17;2;0;auto_streak_recipients_all ~ auto_streak_recipients_excluded ~ auto_streak_sticker
+Z\ad.smali;3;0;0;0;1;1;0;OtaCatalogEntry(stable= ~ , dynamic=
+Z\af.smali;26;0;0;0;15;0;0;region_picker_title ~ sans-serif-medium ~ region_picker_title
+Z\ag.smali;3;0;1;0;2;0;0;ModSettingsView ~ sans-serif-medium
+Z\ak.smali;3;0;0;0;3;0;0;forward_limit
+Z\al.smali;57;0;23;0;39;0;0;sans-serif ~ sans-serif ~ color_preview_phone
+Z\am.smali;1;0;0;0;0;0;0;Mention badge strip failed
+Z\an.smali;4;1;1;0;2;0;0;access$getSheet$p(...) ~ profile_cleanup_preview
+Z\ao.smali;43;2;0;0;35;2;1;tty_performance ~ last_payload ~ startup_consent_accepted
+Z\aq.smali;1;0;0;0;1;0;0;
+Z\as.smali;5;0;0;0;2;0;0;DmVideoPage(items= ~ , skipped= ~ , consumed=
+Z\at.smali;39;29;0;0;2;1;1;Required value was null. ~ Required value was null. ~ call to 'resume' before 'invoke' with coroutine
+Z\b0.smali;41;6;3;0;12;0;0;com.windukk.mod.AUTO_STREAK_NUDGE ~ com.windukk.mod.AUTO_STREAK_NUDGE_BACKUP ~ ttmod_auto_streak_send
+Z\b3.smali;158;2;12;0;108;0;0;ttmod_remote_configs ~ config_overrides ~ config_field_overrides
+Z\b4.smali;3;0;0;0;2;0;0;session=%d MediaStore output opened uri=%s
+Z\b7.smali;17;0;0;0;11;0;0;ic_radio_inactive ~ icon_picker_empty ~ status_bar_height
+Z\bc.smali;137;27;7;0;134;12;0;ttmod_settings ~ region_spoof_enabled ~ selected_region
+Z\be.smali;1;0;0;0;0;0;0;Attach failed
+Z\bg$e.smali;2;0;0;0;0;0;0;com.zhiliaoapp.musically ~ com.android.vending
+Z\bg$f.smali;1;0;0;0;0;0;0;com.zhiliaoapp.musically
+Z\bg$h.smali;1;0;0;0;0;0;0;PackageInfo CREATOR recursion blocked
+Z\bg$i.smali;2;2;0;0;0;0;0;getPackageInfo ~ getPackageInfoVersioned
+Z\bg.smali;52;11;1;0;21;2;0;com.zhiliaoapp.musically ~ signingInfo ~ signingInfo
+Z\bi.smali;2;0;0;0;0;0;0;sans-serif-medium
+Z\bk.smali;11;1;0;0;1;0;0;forward_limit ~ Unlocked category share recipients via  ~ Unexpected category share-recipient limit return type: 
+Z\bm.smali;5;0;0;0;0;0;0;Mention sticker badge strip installed on %s ~ Mention sticker badge strip hook error
+Z\bn.smali;7;2;1;0;3;0;0;profile_cleanup_no_caption ~ profile_cleanup_private_short ~ getText(...)
+Z\bo.smali;6;2;0;0;4;1;0;updates catalog must be an array ~ updates catalog is not JSON
+Z\bq.smali;2;0;0;0;1;0;0;null cannot be cast to non-null type kotlin.Long
+Z\br.smali;6;0;0;0;6;0;0;displayedThrough
+Z\bt.smali;1;0;0;0;1;0;0;
+Z\c0.smali;1;0;0;0;1;0;0;
+Z\c2.smali;3;0;0;0;3;0;0;navigation_bar_height
+Z\c3.smali;2;2;0;0;1;0;0;showSenders ~ showSenders()V
+Z\c4.smali;5;0;0;0;5;0;0;relative_path ~ _display_name
+Z\c5.smali;1;0;0;0;1;0;0;panel_download_bar
+Z\c6.smali;30;1;0;0;21;0;0;filter_words ~ sans-serif-medium ~ filter_words_desc
+Z\cd.smali;5;0;0;0;5;0;0;UP_TO_DATE ~ OTA_AVAILABLE ~ OTA_INSTALLED
+Z\cf.smali;3;0;0;0;1;0;0;Comment photo saved %s watermark: %s
+Z\ci.smali;4;0;0;0;4;0;0;VIDEO_ONLY ~ AUDIO_ONLY ~ DASH_VIDEO_AUDIO
+Z\ck.smali;19;5;5;0;15;1;1;OTA close failed ~ ic_mod_update_bottomsheet ~ update_available_title
+Z\cl.smali;2;0;0;0;2;0;0;color_custom_title ~ filter_save
+Z\cn.smali;32;1;2;0;26;6;0;tty_api_sync ~ api/v1/sync ~ Cache-Control
+Z\co.smali;1;0;0;0;1;0;0;animation
+Z\cq.smali;1;0;0;0;1;0;0;
+Z\cr.smali;6;0;0;0;2;0;0;, content= ~ , previousBadge= ~ , started=
+Z\ct.smali;29;2;7;0;17;0;0;dm_feed/checked ~ dm_feed/off ~ dm_feed_direct
+Z\d0.smali;6;0;0;0;4;0;0;conversationId ~ streakData ~ targetUid
+Z\d1.smali;1;0;0;0;0;0;0;Failed to resolve uid for ChatListNameModel#getName
+Z\d3.smali;2;0;0;0;1;0;0;openChat()V
+Z\d4.smali;22;0;0;0;8;0;0;tiktokyou_photo_save ~ Hooked photo gallery temp dir (%s) ~ _display_name
+Z\d7.smali;2;0;0;0;1;0;0;InboxHooks error
+Z\dd.smali;43;3;1;0;21;4;0;tty_ota_catalog ~ api/v1/updates ~ tty_ota_catalog
+Z\df.smali;13;0;0;0;4;0;0;Hooked Comment Photo Saver (%s) ~ Exception during init ~ Failed to invoke callback
+Z\dg.smali;37;2;1;0;19;3;2;https://ttyou.app/kb ~ android.intent.action.VIEW ~ Open url failed
+Z\di.smali;1;0;0;0;1;0;0;
+Z\dj.smali;4;0;0;0;1;0;0;, progress= ~ , seconds=
+Z\dk.smali;4;0;0;0;4;0;0;CONFIRMED_CLEAN ~ KNOWN_WATERMARKED ~ POST_PROCESS_REQUIRED
+Z\dl.smali;1;0;0;0;0;0;0;Comment image menu inject error
+Z\dn.smali;2;2;0;0;1;0;0;showConfirmation ~ showConfirmation(Ljava/util/List.)V
+Z\dq.smali;1;0;0;0;1;0;0;
+Z\dr.smali;2;0;0;0;1;0;0;
+Z\ds.smali;2;2;0;0;0;0;0;isFeatureEnabled ~ isFeatureEnabled(Ljava/lang/String.)Z
+Z\dt.smali;2;0;0;0;2;0;0;
+Z\e0.smali;3;0;0;0;1;0;0;, streakDays= ~ , isGroup=
+Z\e2.smali;2;0;0;0;1;0;0;android.intent.action.BOOT_COMPLETED
+Z\e4.smali;3;0;0;0;2;0;0;, choices=
+Z\e7.smali;2;0;0;0;0;0;0;$this$Json
+Z\ec.smali;1;0;0;0;1;0;0;input_method
+Z\ed.smali;4;0;0;0;3;0;0;Local image watermark bypassed via %s
+Z\ee.smali;2;0;0;0;2;0;0;LEFT_ALIGNED
+Z\eg.smali;3;0;0;0;3;0;0;
+Z\ei.smali;7;1;2;0;4;0;0;Dynamic version (\d+) is not newer than the accepted version (\d+) ~ aweme_info/Inter.ttf ~ ic_dynamic_update
+Z\el.smali;62;1;1;0;40;0;0;ttu_save_comment_image ~ ttu_share_comment ~ translate
+Z\en.smali;2;0;0;0;1;1;0;target()Lcom/windukk/mod/hooks/ProfileCleanupHost$RemovalTarget.
+Z\eo.smali;1;0;0;0;1;0;0;
+Z\ep.smali;6;0;1;0;2;0;0;comment_preview_title ~ Сохранение комментария ~ comment_select_save
+Z\eq.smali;1;0;0;0;1;0;0;
+Z\er.smali;6;3;0;0;1;0;0;getConversationId ~ getReadIndex ~ null cannot be cast to non-null type kotlin.Long
+Z\et.smali;4;0;0;0;2;0;0;DmSenderTitle(names= ~ , maxNameDp=
+Z\f0.smali;4;2;0;0;0;0;0;getDefault(...) ~ toLowerCase(...) ~ getDefault(...)
+Z\f2.smali;4;3;1;0;0;3;0;getContext ~ getBioUrl ~ getBioSecureUrl
+Z\f3.smali;6;0;1;0;2;0;0;TikTokYou-CrashHandler ~ clipboard ~ tiktok_you_java_crash
+Z\f8.smali;2;0;0;0;2;0;0;FRIENDS_TAB
+Z\fc.smali;9;0;0;0;3;0;0;sans-serif ~ sans-serif-medium ~ mod_icons/
+Z\fd.smali;1;0;0;0;1;0;0;
+Z\fe.smali;18;3;3;0;5;2;0;tty_banners/test.png ~ tty_banners ~ Cache write failed for %s: %s
+Z\fg.smali;5;0;0;0;1;0;0;Stock download progress provider unavailable ~ Stock download progress could not be shown ~ Stock download progress update failed
+Z\fk.smali;37;1;2;0;36;0;0;rec_finish ~ open_comments ~ rec_click_comment_model_score
+Z\fl.smali;29;0;1;0;10;0;0;No valid comment snapshots to stitch ~ Comment view is not laid out ~ TikTokYou-CommentImage
+Z\fm.smali;47;0;3;0;28;0;0;native_crash_share ~ native_crash_share_hint ~ ic_download
+Z\fn.smali;46;5;7;0;23;0;0;onDismiss ~ onPreview ~ onLoadMore
+Z\fq.smali;2;2;0;0;1;0;0;updateTab ~ updateTab()V
+Z\fr.smali;15;4;0;0;8;0;0;setContentReadIndex ~ readBadgeCount ~ find(...)
+Z\fs.smali;2;2;0;0;0;0;0;isFeatureEnabled ~ isFeatureEnabled(Ljava/lang/String.)Z
+Z\ft.smali;16;1;0;0;13;0;0;discovered ~ <get-keys>(...) ~ Check failed.
+Z\g0.smali;30;11;0;0;12;0;0;ttmod_streak_recipients ~ IMUser lookup failed for uid=%s ~ getCoreInfo
+Z\g2.smali;5;0;1;0;4;2;0;com.bytedance.hybrid.spark.third.router.SparkThirdContext ~ seclinkConfig
+Z\g6.smali;4;2;0;0;1;0;0;setSecure ~ FlagSecure fail
+Z\g8.smali;2;0;0;0;2;0;0;FRIENDS_TAB
+Z\gd.smali;3;0;0;0;2;0;0;Converted photo container to JPEG path=%s
+Z\ge.smali;2;2;0;0;1;0;0;update(I)V
+Z\gg.smali;1;0;1;0;0;0;0;Story digg count view failed
+Z\gk.smali;6;0;0;0;3;0;0;Fonts(medium= ~ , semibold=
+Z\gl.smali;1;0;0;0;0;0;0;Comment timestamp span error
+Z\gm.smali;3;0;0;0;1;0;0;CacheEntry(profile= ~ , createdAtMs=
+Z\gn.smali;7;0;4;0;4;0;0;null cannot be cast to non-null type android.view.View ~ Could not create profile cover view ~ Could not load profile cover
+Z\go.smali;3;0;0;0;3;2;0;
+Z\gr.smali;1;0;0;0;1;0;0;
+Z\gs.smali;14;0;0;0;13;0;0;remote_feed_disabled ~ remote_captions_disabled ~ remote_audio_disabled
+Z\h0.smali;12;1;1;0;8;0;0;recipients ~ onChanged ~ Failed to show recipients sheet
+Z\h2.smali;40;0;4;0;18;21;1;com.bytedance.hybrid.spark.third.router.SparkThirdContext ~ target_url ~ redirect_url
+Z\h3.smali;2;2;0;0;1;0;0;update(I)V
+Z\h4.smali;2;2;0;0;1;0;0;Loading(loader=
+Z\h6.smali;1;0;0;0;1;0;0;
+Z\hd.smali;6;0;0;0;3;1;0;null cannot be cast to non-null type com.ss.android.ugc.aweme.feed.model.Aweme ~ null cannot be cast to non-null type kotlin.Int ~ Photo download URL replaced saveAsVideo=%s contai
+Z\he.smali;2;2;0;0;0;0;0;onSuccess ~ onSuccess()V
+Z\hg.smali;1;0;0;0;0;0;0;Story digg count update failed
+Z\hi.smali;24;0;1;0;12;0;0;mod_icons/ ~ ic_check_active ~ ic_check_inactive
+Z\hk.smali;1;0;0;0;1;0;0;
+Z\hl.smali;4;0;0;0;0;0;0;Comment timestamp seek skipped: no player ~ Comment timestamp seek skipped: unknown duration ~ Comment timestamp seek to %ds (%.2f%% of %dms)
+Z\hm.smali;29;0;0;0;20;0;0;__UNIVERSAL_DATA_FOR_REHYDRATION__ ~ Accept-Language ~ en-US,en.q=0.9
+Z\hn.smali;2;0;0;0;1;0;0;Publish overrides failed
+Z\ho.smali;9;0;0;0;9;0;0;
+Z\hr.smali;1;0;0;0;1;0;0;
+Z\ht.smali;1;0;0;0;0;0;0;dm_feed/menu_check
+Z\i0.smali;1;1;0;0;0;0;0;settings_streak
+Z\i2.smali;2;2;1;0;0;0;0;getImUser
+Z\i3.smali;2;2;0;0;1;0;0;update(I)V
+Z\i4.smali;2;0;0;0;1;0;0;Ready(choices=
+Z\i6.smali;1;0;0;0;1;0;0;
+Z\id.smali;1;0;0;0;1;0;0;
+Z\ie.smali;74;2;1;0;23;7;3;null cannot be cast to non-null type java.net.HttpURLConnection ~ video/mp4,video/*.q=0.9,*/*.q=0.8 ~ Accept-Encoding
+Z\ig.smali;2;0;1;0;0;0;0;Story share count view failed ~ Story share count scheduling failed
+Z\ii.smali;4;1;0;0;1;0;0;ic_mod_logo_status.png ~ createScaledBitmap(...) ~ Error setting small icon
+Z\ik.smali;118;0;9;0;88;0;0;medium(...) ~ semibold(...) ~ DEFAULT_BOLD
+Z\il.smali;4;1;1;0;0;0;0;(?<![\d:])(?:(\d{1,2}):)?(\d{1,2}):([0-5]\d)(?![\d:]) ~ Comment timestamp hook installed on %s ~ Comment timestamp hook error
+Z\im.smali;6;0;0;0;0;0;0;, privateAccount= ~ , secret= ~ , followerCount=
+Z\in.smali;8;0;0;0;8;0;0;ttmod_publish_overrides ~ last_before ~ last_after
+Z\io.smali;13;0;0;0;9;0;0;com.ss.android.ugc.aweme.intent.extra.TAB_HOX_AND_PROTOCOL_TAG ~ FRIENDS_TAB ~ EXTRA_TOPIC_TAB_INDEX
+Z\iq.smali;4;0;1;0;2;0;0;null cannot be cast to non-null type android.view.ViewGroup ~ null cannot be cast to non-null type kotlin.Float
+Z\ir.smali;3;0;1;0;2;0;0;thisObject ~ bottom_button_dm_box_unread_video
+Z\j0.smali;2;0;0;0;1;0;0;Ready(partners=
+Z\j2.smali;2;0;0;0;2;0;0;
+Z\j3.smali;2;2;0;0;0;0;0;onSuccess ~ onSuccess()V
+Z\j6.smali;1;0;0;0;1;0;0;
+Z\j7.smali;3;1;0;0;2;0;0;getLauncherIcon(...)
+Z\jc.smali;1;0;0;0;0;0;0;Sheet dismiss action failed
+Z\jd.smali;1;0;0;0;1;0;0;
+Z\je.smali;1;0;0;0;1;0;0;
+Z\jg.smali;1;0;0;0;0;0;0;Story share count update failed
+Z\ji.smali;1;0;0;0;1;0;0;
+Z\jk.smali;2;0;0;0;0;0;0;aweme_info/Inter.ttf
+Z\jl.smali;9;0;2;0;9;0;0;unsent_message_transparency ~ keep_unsent_messages ~ ic_avatar_default
+Z\jm.smali;1;0;0;0;1;0;0;
+Z\jn.smali;11;0;0;0;2;0;0;tty_share ~ androidx.core.content.FileProvider ~ tty_share
+Z\jo.smali;40;1;4;0;27;0;0;sheet_title ~ select_help ~ nudge_minus
+Z\jq.smali;1;0;0;0;1;0;0;
+Z\jr.smali;2;0;1;0;1;0;0;bottom_button_dm_box_unread_video
+Z\js.smali;9;0;7;0;9;0;0;
+Z\jt.smali;4;1;0;0;2;0;0;getChildAt(...)
+Z\k0.smali;1;0;0;0;1;0;0;
+Z\k2.smali;30;1;0;0;26;2;0;https?://[^\s\''<>]+ ~ share_item_id ~ share_link_id
+Z\k3.smali;72;3;1;0;20;4;2;TikTokYou-DashMux ~ session=%d DASH %s downloaded attempt=%d bytes=%d ~  track is empty
+Z\k4.smali;3;1;0;0;3;0;0;SCHEDULED ~ UNAVAILABLE
+Z\k6.smali;1;0;0;0;1;0;0;
+Z\k7.smali;2;2;0;2;0;0;0;getString(...) ~ getString(...)
+Z\k8.smali;1;0;0;0;1;0;0;
+Z\kc.smali;1;0;0;0;0;0;0;Sheet window bind failed
+Z\kd.smali;1;0;0;0;1;0;0;
+Z\ke.smali;1;0;0;0;1;0;0;
+Z\kg.smali;8;2;5;0;0;0;0;onViewCreated ~ onViewCreated ~ Story viewer engagement counts initialized
+Z\ki.smali;2;0;0;0;2;0;0;
+Z\kk.smali;3;0;0;0;2;0;0;audio_banner_skip ~ Audio banner progress error ~ caption_ad_skip
+Z\kl.smali;10;0;0;0;7;3;0;connection ~ toLowerCase(...) ~ tiktok.com
+Z\kp.smali;1;0;0;0;0;0;0;Comment avatar field resolution failed
+Z\kq.smali;4;0;0;0;3;0;0;thisObject ~ DM feed load failed ~ dm_feed_error
+Z\kr.smali;2;0;0;0;2;0;0;thisObject
+Z\kt.smali;2;0;0;0;2;0;0;caption_ad_skipped
+Z\l2.smali;1;0;0;0;0;0;0;CommentHooks copy (mGv) error
+Z\l3.smali;4;0;0;0;2;0;0;DashSelection(video=
+Z\l4.smali;2;1;0;0;1;0;0;unavailable
+Z\l6.smali;1;0;0;0;1;0;0;
+Z\l8.smali;1;0;0;0;1;0;0;
+Z\ld.smali;8;0;0;0;6;0;0;watermarkBuilderField ~ watermarkInputPathField ~ watermarkOutPathField
+Z\le.smali;7;0;0;0;0;0;0;findIn(...) ~ hookMethod(...) ~ findIn(...)
+Z\li.smali;2;0;0;0;1;0;0;Provided settings row state
+Z\ll.smali;1;0;0;0;0;0;0;FavoriteListReorderGuard: reorder failed, keeping original order: 
+Z\lm.smali;48;27;0;0;7;2;0;com.ss.android.ugc.aweme.services.ProfileDependentComponentImpl ~ com.ss.android.ugc.aweme.profile.presenter.UserResponse ~ /aweme/v1/user/profile/other/
+Z\lp.smali;23;1;0;0;11;0;0;comment_select_cancel ~ comment_select_save ~ Сохранить
+Z\lq.smali;1;0;0;0;1;0;0;
+Z\lr.smali;2;0;0;0;2;0;0;thisObject
+Z\ls.smali;1;0;0;0;1;0;0;
+Z\m0.smali;2;0;0;0;1;0;0;interactionName ~ , isDefault=
+Z\m2.smali;2;0;1;0;1;0;0;Copy (Collect) error
+Z\m3.smali;5;0;0;0;2;2;0;requestHeaders ~ DashTrack(urlModel= ~ , bitRate=
+Z\m4.smali;62;1;1;0;26;0;0;download_quality_best ~ format(...) ~ format(...)
+Z\m5.smali;53;21;0;0;18;0;0;FeedHooks ~ bottom_banner_series_mini_drama ~ save_photo
+Z\m6.smali;1;0;0;0;1;0;0;
+Z\m7.smali;6;0;0;0;4;0;0;checkDynamicMandatoryLoginRegionSettings ~ checkForceLoginForBR ~ enableForcedLogin
+Z\md.smali;3;0;0;0;2;0;0;WaterMarkServiceImpl.waterMark bypassed
+Z\mi.smali;55;13;0;0;17;0;0;ttmod_settings ~ ttmod_settings_cell ~ kotlin.jvm.functions.Function1
+Z\ml.smali;2;0;0;0;1;0;0;FavoriteListReorderGuard ~ FavoriteListReorderGuard init failed
+Z\mo.smali;4;0;0;0;2;0;0;%02d:%02d%c%d ~ audio_banner_ ~ ttmod-audio-editor
+Z\mp.smali;1;0;0;0;1;0;0;TTModCommentSelectionGuard
+Z\mr.smali;1;0;0;0;1;0;0;
+Z\n.smali;35;4;9;0;13;0;0;widget_container ~ title_bar_container ~ com.ss.android.ugc.aweme.main.MainActivity
+Z\n0.smali;1;0;0;0;1;0;0;animation
+Z\n3.smali;3;0;0;0;1;0;0;
+Z\n4.smali;3;0;0;0;1;0;0;CacheEntry(choices= ~ , createdAtMs=
+Z\n6.smali;19;6;0;0;7;0;0;mod_fonts/ ~ FontHooks: failed to load font '%s' ~ setTypeface
+Z\nc.smali;1;0;0;0;0;0;0;Sanitized %s result
+Z\nd.smali;3;0;0;0;2;0;0;WaterMarkServiceImpl.watermarkForTikTokNow bypassed
+Z\ng.smali;29;0;4;0;22;2;1;TikTok You ~ %02d:%02d ~ auto_streak_preview_today
+Z\nl.smali;8;0;1;0;5;0;0;spanStart ~ mentionUserId ~ mentionType
+Z\nm.smali;6;0;1;0;6;0;0;initialText ~ filter_cancel ~ profile_cleanup_stopping
+Z\nn.smali;4;0;0;0;3;0;0;support_sheet/
+Z\np.smali;12;3;4;0;4;0;0;TTModCommentSelectionGuard ~ onBackPressed ~ Comment selection Dialog#onBackPressed hook failed
+Z\nq.smali;3;0;0;0;3;0;0;dm_feed_tab
+Z\nr.smali;1;0;0;0;1;0;0;
+Z\ns.smali;19;0;0;0;7;0;0;Banner pack op ~ audio_banners_remote.bin ~ audio_banners_remote.bin
+Z\o.smali;9;0;5;0;7;0;0;ic_preview_signal ~ ic_preview_wifi ~ ic_preview_battery
+Z\o0.smali;14;1;1;0;10;0;0;onChanged ~ auto_streak_sticker ~ null cannot be cast to non-null type kotlin.Int
+Z\o3.smali;26;0;2;0;8;2;0;sourceKind ~ watermarkStatus ~ originalStatus
+Z\o4.smali;107;2;0;0;76;16;1;__UNIVERSAL_DATA_FOR_REHYDRATION__ ~ TikTokYou-DownloadWeb ~ Unexpected aweme id
+Z\o6.smali;3;1;0;0;0;0;0;onFrameMetricsAvailable ~ Disabled TikTok MainThreadMonitor FrameMetrics leak ~ FrameMetricsLeakHooks init failed
+Z\o7.smali;2;0;0;0;0;0;0;твой высокий шанс на большой дроп мусор дроп ~ жми апгрейд будет дроп повезло ты на мусор дроп
+Z\oc.smali;1;0;0;0;0;0;0;sanitized %s arg0
+Z\od.smali;3;0;0;0;3;0;0;
+Z\of.smali;16;9;0;0;1;0;0;SearchHooks ~ Failed to hook ~ getAdData
+Z\og.smali;61;0;0;0;26;0;0;audio_banner_key_removed ~ TTModBannerKey ~ audio_banner_key
+Z\ol.smali;10;0;2;0;0;0;0;com.ss.android.ugc.aweme.friendstab.repo.FriendsV3RepostModel ~ com.ss.android.ugc.aweme.friendstab.repo.RepostTextExtra ~ com.ss.android.ugc.aweme.friendstab.repo.FriendsV3RepostM
+Z\om.smali;9;0;2;0;5;0;0;Session(activity= ~ , section= ~ , account=
+Z\on.smali;13;0;1;0;7;1;1;support_sheet/ ~ support_sheet/icon ~ badge_sheet_title
+Z\op.smali;7;1;0;0;5;0;0;overrides
+Z\oq.smali;3;0;0;0;3;0;0;FRIENDS_TAB
+Z\or.smali;22;4;4;0;1;0;0;bottom_button_dm_box_unread_video ~ hookMethod(...) ~ findMethodByParameterPrefix(...)
+Z\os.smali;33;0;0;0;14;3;0;anonymous ~ android_id ~ [0-9a-fA-F]{1,16}
+Z\p.smali;9;0;0;0;8;0;0;ic_antiburnin_show_on_main_page ~ antiburnout_show_on_main ~ antiburnout_hide_system_bars
+Z\p0.smali;2;0;1;0;2;0;0;
+Z\p2.smali;1;1;0;0;0;0;0;getCommonModel
+Z\p3.smali;1;0;0;0;0;0;0;session=%d picker unavailable. invoking official flow
+Z\p4.smali;9;0;0;0;3;1;0;downloadData ~ DownloadSession(id= ~ , downloadData=
+Z\p6.smali;1;0;0;0;1;0;0;
+Z\pc.smali;11;7;2;0;2;0;0;onCreateView ~ onDestroyView ~ onDestroy
+Z\pd.smali;3;0;0;0;2;0;0;Watermark asset creation bypassed
+Z\pg.smali;39;9;1;0;24;0;0;ttmod_aweme_info ~ ttmod_audio_banner ~ save_photo
+Z\pk.smali;27;1;0;0;8;2;0;Caption ad segment aid=%s %d-%dms ~ ttmod-caption-skip ~ Caption overlay hook error
+Z\pl.smali;1;0;0;0;1;0;0;
+Z\pm.smali;2;0;0;0;1;0;0;Tab(index=
+Z\pp.smali;1;0;0;0;1;0;0;
+Z\pq.smali;1;0;0;0;1;0;0;
+Z\pr.smali;4;0;0;0;2;0;0;, memberCount=
+Z\ps.smali;2;0;0;0;1;0;0;payload()Ljava/lang/String.
+Z\q3.smali;5;0;0;0;3;1;0;awemeDownloadProtocolClass ~ ability started without factory session. official URL retained ~ session=%d ability start observed
+Z\q4.smali;4;0;0;0;1;0;0;MediaTarget(sessionId= ~ , audioOnly= ~ , createdAtMs=
+Z\q6.smali;18;1;1;0;7;0;0;TikTokYou ~ tty_heap_dumps ~ Cannot create heap dump directory
+Z\qc.smali;3;1;0;0;1;0;0;keva_cache_count ~ Cache-count restore (runtime) error: 
+Z\qd.smali;97;1;1;0;31;2;0;synchronizedSet(...) ~ displayNoWatermarkField ~ bitrateImagesField
+Z\qg.smali;15;9;0;0;6;0;0;SupportOnlyGuard ~ getUserId ~ getCurUserId
+Z\qj.smali;3;0;0;0;3;0;0;ic_restart ~ ui_hide_clear_all ~ ui_hide_section
+Z\ql.smali;5;0;0;0;5;0;0;imBodyField ~ readField ~ typingField
+Z\qm.smali;1;0;0;0;1;0;0;
+Z\qn.smali;2;0;0;0;1;0;0;Kept unsent message from recall
+Z\qo.smali;12;0;0;0;4;0;0;Audio banner index local=%d remote=%d usable=%d ~ ttmod-audio-skip ~ Audio banner trigger timestamp update failed
+Z\qq.smali;7;0;1;0;5;0;0;FRIENDS_FEED ~ null cannot be cast to non-null type android.content.Context ~ homepage_ttmod_dm
+Z\qr.smali;2;0;0;0;1;0;0;elapsedRealtime ~ elapsedRealtime()J
+Z\qs.smali;27;1;3;0;20;4;0;getDefault(...) ~ ttyou.app ~ attention_time
+Z\r.smali;2;0;0;0;1;2;0;
+Z\r0.smali;29;4;4;0;17;3;1;null cannot be cast to non-null type java.net.HttpURLConnection ~ auto_streak_sticker_loading ~ ttmod-streak-sticker-image
+Z\r3.smali;4;0;0;0;4;0;0;downloadDataClass
+Z\r4.smali;12;0;0;0;8;0;0;_display_name ~ relative_path ~ <get-values>(...)
+Z\rf.smali;6;0;0;0;0;0;0;Hooked SeekBar visibility controller (%s#%s & %s#%s) ~ Unexpected SeekBar show-type return type:  ~ Unexpected SeekBar should-show return type: 
+Z\rg.smali;2;0;2;0;2;0;0;
+Z\rh.smali;1;0;0;0;1;0;0;addValueCallback
+Z\rj.smali;8;0;0;0;8;0;0;ic_hideui_opacity ~ ui_hide_type_alpha_short ~ ui_hide_restore
+Z\rk.smali;58;1;2;0;45;0;0;ttmod-adskip-settings ~ ic_musordrop ~ %d%c%d %s
+Z\rl.smali;3;0;0;0;1;2;0;Ghost mode blocked request %s ~ ttmod ghost mode: blocked 
+Z\rm.smali;53;7;4;0;33;0;0;profile_tab_private ~ format(...) ~ profile_cleanup_preparing
+Z\rn.smali;8;1;1;0;7;0;0;messageHolderField ~ itemDataMethod ~ holderMessageField
+Z\rp.smali;3;0;0;0;2;0;0;, attentionSeconds=
+Z\rq.smali;107;23;6;0;16;0;0;FRIENDS_TAB ~ FRIENDS_FEED ~ homepage_ttmod_dm
+Z\rr.smali;2;0;0;0;1;0;0;account()Ljava/lang/String.
+Z\rs.smali;1;0;0;0;1;0;0;
+Z\s.smali;2;0;0;0;2;1;0;
+Z\s0.smali;3;0;1;0;1;0;0;Missing string resource 0x%s ~ Missing text resource 0x%s
+Z\s3.smali;5;0;0;0;4;0;0;session=%s WaterMarkAbility disabled
+Z\s4.smali;10;0;0;0;10;0;0;OFFICIAL_SELECTED ~ NO_WATERMARK_ADDRESS ~ DOWNLOAD_ADDRESS
+Z\s5.smali;20;1;0;0;7;0;0;FeedPagerHooks ~ homepage_hot ~ homepage_follow
+Z\sd.smali;15;0;3;0;8;0;0;Kept edge source local source=%s ~ long_press ~ click_share_button
+Z\se.smali;6;0;0;0;0;0;0;
+Z\sl.smali;4;0;0;0;2;1;0;Ghost mode dropped story AppLog event %s
+Z\sm.smali;1;0;0;0;1;0;0;
+Z\sn.smali;33;3;1;0;11;0;0;ttmod_unsent ~ ttmod_keep_unsent ~ synchronizedMap(...)
+Z\so.smali;13;0;0;0;2;0;0;audio_banners_v1.bin ~ Unknown banner format ~ Invalid fingerprint
+Z\sp.smali;11;2;0;0;8;2;0;update_policy ~ snooze_days ~ min_dynamic
+Z\sq.smali;22;8;0;0;7;0;0;null cannot be cast to non-null type kotlin.Number ~ getConversationId ~ getConversationId
+Z\sr.smali;2;0;0;0;1;0;0;posts(Ljava/util/List.)Ljava/util/Map.
+Z\ss.smali;57;6;0;0;56;3;0;remote_all_hooks ~ region_spoof ~ region_spoof
+Z\t.smali;54;1;0;0;30;16;1;urlString ~ urlString ~ contentType
+Z\t0.smali;2;1;0;0;1;0;0;getResources(...)
+Z\t2.smali;2;0;1;0;1;0;0;substring(...)
+Z\t4.smali;2;1;0;0;1;0;0;audioOnly ~ getAudioOnly()Z
+Z\t5.smali;15;4;0;0;14;3;0;ttmod_section ~ anti_burnout ~ caption_ad_skip
+Z\tf.smali;7;0;1;0;5;0;0;bulletin_button ~ bulletin_title ~ bulletin_subtitle
+Z\tg.smali;1;0;0;0;1;0;0;animation
+Z\tl.smali;4;0;0;0;2;1;0;Ghost mode dropped story AppLog event %s
+Z\tm.smali;3;0;0;0;0;0;0;, publishedAt= ~ , isPrivate=
+Z\tn.smali;9;0;0;0;9;0;0;
+Z\tp.smali;9;5;0;0;1;2;0;createBitmap(...) ~ null cannot be cast to non-null type java.net.HttpURLConnection ~ getDisplayAvatar
+Z\tq.smali;4;0;0;0;4;0;0;
+Z\tr.smali;6;0;0;0;4;0;0;DM startup preload finished, cached=%s ~ DM startup preload failed
+Z\ts.smali;5;0;0;0;5;0;0;FRIENDS_TAB ~ fromStart ~ FRIENDS_TAB
+Z\u.smali;1;0;0;0;1;0;0;section_appearance
+Z\u0.smali;101;27;3;0;35;24;3;https://p16-tiktokcdn-com.akamaized.net/obj/im-resource-tiktok/fire.webp ~ com.ss.android.ugc.aweme.im.lightinteract.impl.serviceimpl.LightInteractionManager ~ streak_inbox
+Z\u2.smali;32;8;3;0;4;0;0;Comment translation toggle write compatibility hook installed ~ Comment translation toggle write hook error ~ Comment translation feature and panel button unlocked
+Z\u3.smali;2;0;0;0;1;0;0;DASH failed, starting progressive fallback source=%s
+Z\u4.smali;2;0;0;0;1;0;0;compareQuality
+Z\u5.smali;47;5;2;0;40;0;0;ic_lightbulb_off ~ anti_burnout ~ dm_feed/chat_play
+Z\uk.smali;9;0;0;0;7;0;0;caption_pick_added ~ caption_pick_title ~ caption_pick_subtitle
+Z\ul.smali;4;0;0;0;2;1;0;Ghost mode dropped story AppLog event %s
+Z\um.smali;3;0;0;0;1;0;0;Page(items= ~ , nextCursor=
+Z\un.smali;1;0;0;0;1;0;0;
+Z\uo.smali;1;0;0;0;0;0;0;PCM range
+Z\up.smali;2;0;0;0;2;0;0;
+Z\uq.smali;3;0;0;0;1;0;0;DmPage(items=
+Z\ur.smali;37;0;0;0;28;0;0;dm_feed_loading ~ DM inbox retry finished, ready=%s ~ DM inbox check failed
+Z\us.smali;2;0;0;0;2;0;0;thisObject
+Z\v1.smali;158;28;11;2;19;4;0;supporter.png ~ developer.png ~ asset:supporter.png
+Z\v2.smali;2;0;0;0;0;0;0;Sticker click failed ~ Sticker click type=%s hasSetId=%s
+Z\v3.smali;95;10;3;0;42;5;0;downloadContextField ~ format(...) ~ getBytes(...)
+Z\v4.smali;274;94;1;0;96;45;4;toLowerCase(...) ~ no_watermark ~ nowatermark
+Z\vd.smali;4;0;0;0;2;0;0;ttmod_restore_ ~ swipe_up_lock_persist ~ Restored %.2fx reason=%s
+Z\vg.smali;1;0;1;0;0;0;0;TuxIconView.setTintColor: %08X -> %08X
+Z\vj.smali;5;0;0;0;0;0;0;Gson is not available ~ Gson is not available ~ Expected JSON object or array
+Z\vl.smali;2;0;0;0;1;1;0;Ghost mode skipped story play stats
+Z\vm.smali;31;8;0;0;14;0;0;maxCursor ~ Favorites response is missing the next cursor ~ Required value was null.
+Z\vn.smali;2;0;0;0;2;1;0;
+Z\vp.smali;50;3;3;0;37;0;0;updateTab ~ null cannot be cast to non-null type android.view.View ~ DM loading indicator unavailable
+Z\vr.smali;8;1;0;0;3;0;0;, message= ~ , created= ~ , contentIndex=
+Z\vs.smali;2;0;0;0;2;0;0;thisObject
+Z\w1.smali;1;0;0;0;0;0;0;Skipped badge draw: %s
+Z\w2.smali;2;0;1;0;0;0;0;Sticker sheet bind, hasSticker=%s ~ Exception during addButton
+Z\w3.smali;39;1;0;0;21;0;0;TikTokYou ~ external_primary ~ getContentUri(...)
+Z\w4.smali;9;0;0;0;0;0;0;Failed to normalize bitmap: %s ~ Failed to normalize bitmap cache %s: %s ~ Failed to decode bitmap cache %s: %s
+Z\w5.smali;18;0;2;0;15;0;0;filter_error_too_big ~ ic_restart ~ dd.MM.yyyy
+Z\we.smali;20;0;0;0;14;0;0;mod_icons/flags_new/ic_flag_ ~ region_kazakhstan ~ ic_flag_kazakhstan
+Z\wf.smali;66;19;2;0;36;5;2;ModSettingsView ~ settings_community ~ settings_more
+Z\wk.smali;4;0;0;0;0;0;0;((?:\d+:)?\d{1,2}:\d{2}[.,]\d{1,3})\s*-->\s*((?:\d+:)?\d{1,2}:\d{2}[.,]\d{1,3}) ~ [\p{L}\p{N}]+
+Z\wl.smali;2;0;1;0;1;1;0;Ghost mode skipped story view report
+Z\wn.smali;8;1;0;0;6;0;0;tty_schedule ~ install_seed ~ Europe/Moscow
+Z\wo.smali;34;0;0;0;8;2;0;User-Agent ~ Accept-Encoding ~ Audio source too large
+Z\wp.smali;3;0;2;0;1;0;0;null cannot be cast to non-null type android.view.MotionEvent ~ null cannot be cast to non-null type android.view.View
+Z\wq.smali;1;0;0;0;1;0;0;
+Z\wr.smali;1;0;0;0;0;0;0;
+Z\ws.smali;3;0;0;0;3;0;0;thisObject
+Z\x.smali;49;0;0;0;26;0;0;ic_tiktok ~ ic_android ~ ic_pencil
+Z\x0.smali;15;0;0;0;4;0;0;BadgeHooks ~ X-Badges-Delta ~ Cache-Control
+Z\x3.smali;1;0;0;0;1;0;0;
+Z\xb.smali;3;0;0;0;2;0;0;MentionHookDisabler ~ MentionHookDisabler ~ Mention badge suppression ON (%s)
+Z\xe.smali;1;0;0;0;1;0;0;region_spoof
+Z\xj.smali;2;1;0;0;1;0;0;getUiHideRules(...)
+Z\xk.smali;1;0;0;0;1;0;0;
+Z\xl.smali;53;3;8;0;8;6;0;com.bytedance.retrofit2.CallServerInterceptor ~ com.bytedance.retrofit2.client.Request ~ com.bytedance.im.core.proto.Request
+Z\xm.smali;63;10;2;0;26;4;0;personal_homepage ~ getAuthor ~ Profile item has a different owner
+Z\xn.smali;22;0;0;0;19;4;0;RATE_LIMIT
+Z\xp.smali;1;0;0;0;1;0;0;
+Z\xr.smali;2;0;0;0;0;0;0;Entry(video=
+Z\xs.smali;7;0;1;0;4;0;0;dm_feed/chevron ~ dm_feed/chat ~ dm_feed_open_chat
+Z\y.smali;1;1;0;0;0;0;0;isAvailable
+Z\y0.smali;20;0;0;0;11;0;0;<get-values>(...) ~ developer ~ asset:supporter.png
+Z\y1.smali;11;1;1;0;9;2;0;com.windukk.mod.hooks.badge.BadgePayload ~ isDeveloper ~ bannerUrl
+Z\y3.smali;1;0;0;0;1;0;0;
+Z\yb.smali;1;0;0;0;1;0;0;MentionHookDisabler
+Z\yc.smali;21;0;0;0;0;0;0;DOWNLOAD_50_VIDEOS ~ DOWNLOAD_60_VIDEOS ~ DOWNLOAD_100_VIDEOS
+Z\yd.smali;18;0;1;0;7;0;0;long_press ~ click_share_button ~ swipe_up_lock_persist
+Z\ye.smali;12;12;0;0;0;0;0;getNetworkType ~ getDataNetworkType ~ getVoiceNetworkType
+Z\yi.smali;1;0;0;0;1;0;0;ui_hide_guide_shown
+Z\yl.smali;13;0;3;0;13;8;0;ghost_mode ~ ic_hideonline ~ ghost_hide_online
+Z\ym.smali;16;0;0;0;16;0;0;profile_tab_public_post ~ profile_cleanup_posts ~ profile_cleanup_delete
+Z\yn.smali;43;1;2;0;23;2;0;yyyy-MM-dd'T'HH:mm:ss'Z' ~ , android  ~ network: 
+Z\yp.smali;1;0;0;0;1;0;0;
+Z\yr.smali;3;0;0;0;3;0;0;
+Z\ys.smali;4;0;0;0;2;0;0;ellipsize(...) ~ dm_feed_tab
+Z\z.smali;14;2;0;0;6;0;0;getCurUserId ~ userStreak ~ CONVERSATION
+Z\z1.smali;2;0;0;0;0;0;0;, isDeveloper= ~ , tinted=
+Z\z2.smali;47;1;1;0;19;8;4;image/webp ~ image/png ~ image/gif
+Z\z3.smali;1;0;0;0;1;0;0;
+Z\zb.smali;3;2;0;0;2;0;0;ic_mod_update ~ Show failed
+Z\zc.smali;4;0;0;0;4;0;0;VERIFIED_ORIGINAL ~ SERVER_DOWNLOAD ~ TRANSCODED_PLAYBACK
+Z\zf.smali;2;0;0;0;1;0;0;ic_arrow_right ~ dm_feed/updown
+Z\zh.smali;49;27;7;0;4;0;0;system_accent1_500 ~ system_accent1_600 ~ system_accent2_500
+Z\zm.smali;11;0;0;0;9;3;1;tty_api_hosts ~ preferred ~ tty_api_hosts
+Z\zn.smali;2;0;0;0;2;0;0;dm_feed_tab
+Z\zp.smali;1;0;0;0;1;0;0;
+Z\zr.smali;6;1;0;0;5;0;0;Check failed.
+Z\zs.smali;4;1;0;0;0;0;0;isGroupChat ~ call to 'resume' before 'invoke' with coroutine ~ null cannot be cast to non-null type kotlin.collections.List<*>

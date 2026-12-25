@@ -1,0 +1,673 @@
+
+===== a\b.smali =====
+L190   | ConfigRecovery(active=
+L206   | , pending=
+L222   | , hold=
+L238   | , trial=
+
+===== a\d.smali =====
+L153   | Unterminated dex string
+L174   | Truncated uleb128
+L190   | Invalid uleb128
+L242   | string_ids_size
+L263   | string_ids_off
+L282   | type_ids_size
+L303   | type_ids_off
+L322   | class_defs_size
+L343   | class_defs_off
+L422   | string_data_off
+L448   | Invalid descriptor index
+L464   | Invalid class type index
+L483   | Truncated dex header
+L523   | Dex table outside file
+L575   | string_ids_size
+L596   | string_ids_off
+L615   | type_ids_size
+L636   | type_ids_off
+L695   | string_data_off
+L721   | Invalid type descriptor index
+L740   | Truncated dex header
+
+===== a\e.smali =====
+L34    | Lcom/windukk/stable/
+L42    | Lcom/windukk/hook/
+L50    | Lcom/ss/android/ugc/aweme/utils/CommonUtils
+L58    | Lni/shikatu/RuntimeRegistered
+L66    | Lni/shikatu/kotlin/
+L74    | Lni/shikatu/okhttp3/
+L82    | Lni/shikatu/okio/
+L123   | Lkotlin/
+L131   | Lokhttp3/
+L139   | Lokio/
+L256   | Invalid dex magic
+L487   | Dynamic payload is not a dex file
+L506   | Dynamic dex set is empty
+
+===== a\i.smali =====
+L30    | tty/bundled
+L36    | tty/bundled/manifest.json
+L70    | tty_dynamic
+L83    | release
+L107   | classes.dex
+L127   | classes
+L143   | .dex
+L201   | SHA-256
+L323   | SHA-256
+L423   | SHA-256
+L491   | Cannot copy directory
+L525   | healthy
+L609   | classes.dex
+L624   | classes
+L642   | .dex
+L702   | Bundled dex set is empty
+L743   | Cannot create destination
+L830   | Cannot create state directory
+L920   | Cannot delete 
+L969   | .tmp
+L1114  | Dynamic dex set is empty in 
+L1256  | classes(?:[2-9][0-9]*)?\.dex
+L1343  | manifest.json
+L1395  | active
+L1425  | healthy
+L1512  | failure.txt
+L1533  | entrypoint
+L1658  | Invalid startup crash count
+L1734  | force_bundled
+L1758  | force_bundled
+L1783  | Cannot cancel the bundled dex request
+L1837  | verified_install.lock
+L1899  | highest_accepted_version
+L1945  | force_bundled
+L1969  | force_bundled
+L1994  | Cannot cancel the bundled dex request
+L2143  | quarantine
+L2205  | Cannot create quarantine
+L2243  | highest_accepted_version
+L2264  | highest_accepted_version
+L2379  | Invalid highest accepted dynamic version
+L2406  | startup_attempt
+L2441  | verified_install.lock
+L2612  | manifest.json
+L2698  | pending.tmp
+L2730  | Cannot create pending staging directory
+L2796  | Dynamic version 
+L2812  |  is not newer than the accepted version 
+L2856  | tty/bundled
+L2890  | classes(?:[2-9][0-9]*)?\.dex
+L2932  | bundled
+L2947  | bundled.tmp
+L3186  | bundled
+L3210  | Cannot create bundled staging directory
+L3226  | Bundled dex is unavailable without Android context
+L3259  | tty/bundled/manifest.json
+L3311  | Bundled dex manifest is too large
+L3365  | Bundled dex manifest is incompatible
+L3427  | Cannot create dynamic store
+L3522  | highest_accepted_version
+L3546  | highest_accepted_version
+L3602  | Invalid highest accepted dynamic version
+L3754  | healthy
+L3797  | pending
+L3820  | previous
+L3887  | startup-crash
+L3996  | Invalid startup crash count
+L4024  | force_bundled
+L4081  | force_bundled
+L4135  | incompatible-pending
+L4203  | unhealthy-active
+L4246  | active
+L4259  | pending
+L4311  | active
+L4444  | active
+L4457  | active
+L4513  | unhealthy-active
+L4537  | previous
+L4593  | unhealthy-previous
+L4624  | Invalid startup crash count
+L4657  | startup_crashes
+
+===== a\j.smali =====
+L92    | kind=java
+pid=
+L108   | 
+time_ms=
+L128   | 
+startup=
+L145   | 
+hooks=
+L161   | 
+ttmod_frame=
+L214   | com.windukk.mod.
+L228   | com.windukk.hook.
+L243   | com.windukk.stable.
+L289   | 
+config_revision=
+L310   | 
+dynamic_version=
+L331   | 
+exception=
+L356   | 
+thread=
+L585   | TTModCrashGuard
+L593   | Failed to write Java crash report
+
+===== a\k.smali =====
+L23    | tty-manifest-command
+L107   | {filesDir}
+L120   | {cacheDir}
+L133   | {noBackupFilesDir}
+L263   | Command failed (
+L279   | ): 
+L367   | Command interrupted
+
+===== a\l.smali =====
+L55    | tty_dynamic_oat
+L86    | Cannot create dynamic oat directory
+L105   | pathList
+L147   | dexElements
+L198   | makeDexElements
+L268   | makeDexElements
+L334   | Cannot create dynamic dex elements
+L426   | Expected 
+L448   |  dynamic dex elements, got 
+L572   | Application classloader is not BaseDexClassLoader: 
+L602   | Dynamic dex set is empty
+L620   | Dynamic dex was already prepended
+
+===== a\m.smali =====
+L22    | boot
+L53    | document
+L64    | document
+L112   | Check failed.
+
+===== a\n.smali =====
+L37    | tiktokyoulogs
+L66    | ttmod-native.log
+
+===== b\a.smali =====
+L24    | 0123456789abcdef
+
+===== com\windukk\hook\HookBridge$HiddenApiAccess$InvokeStub.smali =====
+L39    | Hidden method trampoline was not replaced
+
+===== com\windukk\hook\HookBridge$HiddenApiAccess.smali =====
+L55    | getUnsafe
+L80    | override
+L103   | methods
+L126   | artMethod
+L149   | first
+L164   | second
+L241   | dalvik.system.VMRuntime
+L254   | getRuntime
+L273   | setHiddenApiExemptions
+L309   | invoke
+
+===== com\windukk\hook\HookBridge.smali =====
+L53    | HookBridge
+L243   | HookBridge
+L251   | Native ProfileSaver disable failed
+L302   | ttmod
+L329   | HookBridge
+L339   | Failed to load ttmod native library
+L446   | hookClass
+L549   | methodName
+L565   | hookClass
+L629   | hook 
+L674   | Failed to hook method
+L723   | callback
+L775   | HookBridge
+L783   | Failed to install native crash guard
+L910   | Constructor invocation failed
+L1042  | HookBridge
+L1052  | Hidden API bypass was not confirmed before native initialization
+L1078  | lsplant init
+L1107  | HookBridge
+L1117  | Failed to initialize LSPlant runtime
+L1143  | HookBridge
+L1153  | ART ProfileSaver disable was not confirmed
+L1187  | HookBridge
+L1195  | Uncaught hook callback exception
+L1246  | clazz
+L1301  | HookBridge
+L1309  | Failed to pause native logging
+L1344  | method must be a Method or Constructor
+L1375  | method must not be abstract
+L1391  | method
+L1422  | ttmod hook runtime is not initialized
+L1444  | callback
+L1476  | Failed to initialize callback bridge
+L1517  | HookBridge
+L1525  | Failed to resume native logging
+L1617  | HookBridge
+L1625  | Failed to update native crash context
+L1666  | HookBridge
+L1674  | Failed to update native crash startup state
+L1731  | HookBridge
+L1739  | LSPosed HiddenApiBypass failed, trying local fallback
+L1768  | HookBridge
+L1776  | Failed to disable hidden API restrictions
+L1820  | HookBridge
+L1828  | Native hidden API bypass failed
+
+===== com\windukk\stable\DynamicStatus.smali =====
+L79    | bundled=
+L100   | none
+L141   | 
+active=
+L154   | none
+L193   | 
+previous=
+L206   | none
+L245   | 
+pending=
+L258   | none
+L297   | 
+unfinishedStartup=
+
+===== com\windukk\stable\DynamicUpdates.smali =====
+L32    | release
+L131   | Selected file is too large
+L189   | tty/public_key.der
+L302   | tty-dynamic-import-
+L310   | .tmp
+L365   | Cannot open selected file
+L512   | Raw dex import is disabled in release builds
+L548   | Package does not exist
+L636   | release
+L647   | release
+L690   | Stable API mismatch: expected 
+L706   | , package is 
+L736   | Cannot open selected file
+L803   | force_bundled
+L873   | healthy
+L899   | No previous compatible healthy dynamic dex
+
+===== com\windukk\stable\NativeCrashGuard.smali =====
+L42    | report.txt
+L52    | TTModCrashGuard
+L58    | meta.txt
+L64    | exit_info.txt
+L70    | tombstone.pb
+L76    | seen
+L235   | TTModCrashGuard
+L243   | Cannot read process exit reasons
+L290   | /proc/self/cmdline
+L416   | TTModCrashGuard
+L428   | Tombstone is not available yet for pid 
+L611   | TTModCrashGuard
+L619   | Cannot save tombstone
+L647   | TTModCrashGuard
+L659   | Cannot delete 
+L713   | hooks
+L768   | time_ms=
+L788   | 
+dynamic_version=
+L809   | 
+config_revision=
+L830   | 
+hooks=
+L883   | TTModCrashGuard
+L891   | Cannot install native crash guard
+L925   | hooks
+L954   | reports
+L969   | yyyyMMdd-HHmmss-SSS
+L1016  | java
+L1024  | kind
+L1042  | _java
+L1088  | Cannot create 
+L1117  | report.txt
+L1145  | pid
+L1221  | exit_info.txt
+L1283  | signal=?
+L1300  | 
+pid=
+L1320  | 
+startup=1
+hooks=
+L1347  | 
+context=no in-process report, see 
+L1359  | exit_info.txt
+L1403  | tombstone.pb
+L1439  | tiktokyoulogs
+L1460  | _pid
+L1476  | .log
+L1520  | session.log
+L1536  | ttmod-native.log
+L1555  | ttmod-native.log
+L1571  | meta.txt
+L1585  | process=
+L1603  | 
+safe_mode=
+L1639  | 
+config_revision=
+L1651  | config_revision
+L1672  | 
+dynamic_version=
+L1684  | dynamic_version
+L1712  | 
+stable_version=
+L1730  | 
+android=
+L1748  |  (API 
+L1766  | )
+device=
+L1796  | 
+fingerprint=
+L1814  | 
+abis=
+L1887  | time_ms
+L1944  | pid
+L2023  | startup
+L2072  | tty_crash
+L2082  | native
+L2111  | TTModCrashGuard
+L2119  | Cannot archive crash
+L2143  | TTModCrashGuard
+L2155  | Cannot delete 
+L2226  | TTModCrashGuard
+L2238  | Cannot delete 
+L2454  | session_
+L2498  | hooks
+L2520  | hooks
+L2549  | startup
+L2582  | ttmod_frame
+L2648  | tombstone.pb
+L2671  | report.txt
+L2686  | pid
+L2728  | meta.txt
+L2742  | process
+L2763  | java
+L2771  | kind
+L2922  | TTModCrashGuard
+L2934  | Cannot delete 
+L3145  | TTModCrashGuard
+L3157  | Cannot read 
+L3190  | meta.txt
+L3205  | safe_mode
+L3246  | seen
+L3274  | TTModCrashGuard
+L3282  | Cannot mark crash report as seen
+L3353  | seen
+L3398  | tty_crash
+L3408  | native
+L3419  | reports
+
+===== com\windukk\stable\RemoteConfig.smali =====
+L130   | TTModConfig
+L143   | https://api.ttyou.app/
+L151   | https://tyfb.yze.ee/
+L243   | prefs
+L272   | target
+L337   | TTModConfig
+L406   | api/v1/config
+L427   | User-Agent
+L435   | TTMod-Config/1
+L448   | X-Stable-Api
+L462   | target
+L488   | X-Dynamic-Version
+L500   | target
+L526   | X-TikTok-Version
+L538   | target
+L560   | X-Build-Variant
+L572   | target
+L594   | Cache-Control
+L602   | no-cache
+L617   | If-None-Match
+L724   | target
+L750   | prefs
+L767   | etag
+L775   | ETag
+L807   | prefs
+L820   | highest
+L839   | prefs
+L878   | highest
+L894   | next
+L914   | next
+L922   | good
+L975   | prefs
+L1004  | etag
+L1012  | ETag
+L1038  | document
+L1084  | live_trial
+L1112  | TTModConfig
+L1128  | Applied config revision 
+L1201  | TTModConfig
+L1209  | Config listener failed
+L1230  | Cannot persist live config
+L1263  | Stale or quarantined revision
+L1284  | Oversized config
+L1312  | HTTP 
+L1387  | prefs
+L1401  | etag
+L1450  | prefs
+L1464  | failed
+L1508  | prefs
+L1522  | checked
+L1592  | prefs
+L1610  | checked
+L1622  | failed
+L1652  | TTModConfig
+L1668  | Config unavailable on 
+L1708  | prefs
+L1729  | failed
+L1777  | context
+L1787  | store
+L1799  | selection
+L1814  | release
+L1872  | tty_remote_config
+L1884  | getSharedPreferences(...)
+L1903  | target
+L1924  | target
+L1982  | prefs
+L1995  | scope
+L2025  | prefs
+L2046  | scope
+L2066  | prefs
+L2079  | trial
+L2098  | prefs
+L2111  | live_trial
+L2128  | prefs
+L2141  | hold
+L2154  | good
+L2167  | next
+L2324  | prefs
+L2341  | live_trial
+L2353  | hold
+L2370  | trial
+L2410  | prefs
+L2423  | good
+L2445  | good
+L2466  | next
+L2484  | prefs
+L2497  | next
+L2519  | next
+L2562  | prefs
+L2575  | highest
+L2592  | etag
+L2635  | TTModConfig
+L2643  | Skipping config trial: cannot persist boot state
+L2685  | TTModConfig
+L2693  | Cannot load local config
+L2756  | prefs
+L2776  | good
+L2792  | trial
+L2823  | target
+L2880  | hooks
+L3005  | prefs
+L3022  | hold
+L3073  | listener
+
+===== com\windukk\stable\ResourceOverlay.smali =====
+L121   | Unsafe resource path
+L195   | Unsafe resource path
+L223   | Unsafe resource path
+
+===== com\windukk\stable\StableBootstrap.smali =====
+L20    | TTModBootstrap
+L58    | com.windukk.mod.Main
+L73    | start
+L121   | TTModBootstrap
+L133   | Dynamic module health confirmed (
+L171   | TTModBootstrap
+L179   | Cannot confirm dynamic module health
+L262   | [^A-Za-z0-9._-]
+L287   | tty_crash
+L299   | native
+L336   | pending_
+L354   | .txt
+L383   | startup_
+L416   | java_
+L434   | .txt
+L550   | TTModCrashGuard
+L560   | Crash guard boot failed
+L624   | resources
+L677   | TTModBootstrap
+L691   | Dynamic module started from 
+L790   | TTModBootstrap
+L800   | Dynamic module startup failed
+
+===== c\a.smali =====
+L16    | raw
+L26    | target
+L91    | body
+L101   | target
+L121   | No compatible config
+L166   | schema
+L190   | stable_api
+L295   | variant
+L397   | tiktok_version
+L502   | min_dynamic
+L533   | max_dynamic
+L588   | revision
+L628   | disabled_features
+L738   | overrides
+L765   | overrides
+L910   | body
+L920   | target
+L937   | getBytes(...)
+L1005  | Invalid or incompatible config
+L1070  | Conflicting configs for revision 
+L1110  | Failed requirement.
+
+===== c\b.smali =====
+L33    | [a-z][a-z0-9_]{0,63}
+
+===== c\c.smali =====
+L26    | tiktok
+L36    | variant
+L196   | ConfigTarget(stable=
+L212   | , dynamic=
+L228   | , tiktok=
+L244   | , variant=
+
+===== c\e.smali =====
+L34    | full
+L170   | full
+L178   | payloadType
+L197   | variant
+L210   | debug
+L224   | release
+L244   | variant must be debug or release
+L259   | dynamicVersion
+L272   | stableApiVersion
+L306   | dexFiles
+L325   | targetDexSha256
+L337   | targetDexSha256
+L350   | targetSize
+L364   | targetSize
+L379   | classes.dex
+L462   | classes.dex
+L477   | classes
+L493   | .dex
+L511   | name
+L531   | payload
+L550   | targetSha256
+L574   | .targetSha256
+L595   | targetSize
+L617   | .targetSize
+L722   | dexFiles entries must be objects
+L742   | hashes
+L822   | hashes.
+L858   | hashes must map names to SHA-256 strings
+L877   | commands
+L953   | commands must contain non-empty strings
+L985   | commands must be an array
+L1001  | hashes must be an object
+L1017  | dexFiles must be a non-empty array
+L1033  | Invalid numeric manifest field
+L1049  | Only full .ttydyn payloads are supported
+L1065  | manifest.json must be an object
+L1092  | [0-9a-fA-F]{64}
+
+===== c\f.smali =====
+L239   | Trailing data
+L270   |  at JSON offset 
+L506   | Object key expected
+L558   | true
+L578   | false
+L598   | null
+L632   | Unexpected token
+L703   | Truncated number
+L754   | Leading zero
+L906   | Invalid fraction
+L1066  | Invalid exponent
+L1116  | Invalid number
+L1130  | Invalid number
+L1144  | Missing value
+L1158  | JSON nesting limit exceeded
+L1247  | Expected '
+L1373  | Invalid escape
+L1436  | Invalid unicode escape
+L1450  | Truncated unicode escape
+L1520  | Truncated escape
+L1534  | Control character in string
+L1548  | Unterminated string
+
+===== c\g.smali =====
+L81    | Entry exceeds size limit
+L144   | Entry exceeds size limit
+
+===== c\i.smali =====
+L51    | manifest.json
+L104   | manifest.json is too large
+L140   | Missing manifest.json
+L208   | Cannot create staging directory
+L236   | manifest.json
+L333   | classes(?:[2-9][0-9]*)?\.dex
+L374   | signature.der
+L431   | manifest.json
+L445   | signature.der
+L529   | SHA-256
+L622   | Hash mismatch for 
+L767   | SHA-256
+L864   | Target dex SHA-256 mismatch for 
+L943   | Target dex size mismatch for 
+L973   | Missing 
+L1008  | resources
+L1037  | resources/
+L1055  | resources/
+L1105  | Empty resource path
+L1146  | manifest.json
+L1171  | manifest.json
+L1202  | Manifest hashes do not exactly cover payload/resources
+L1218  | <FAIL: Given final block not properly padded. Such issues can arise if a bad key is used during decryption.>
+L1252  | Stable API mismatch: expected 
+L1268  | , package is 
+L1298  | Package dex payloads do not match manifest
+L1314  | <FAIL: Given final block not properly padded. Such issues can arise if a bad key is used during decryption.>
+L1366  | Package does not exist
+L1446  | Cannot create resource directory
+L1466  | Resource path escapes root
+L1622  | manifest.json
+L1636  | signature.der
+L1651  | classes(?:[2-9][0-9]*)?\.dex
+L1666  | resources/
+L1820  | Variant mismatch: expected 
+L1836  | , package is 
+L1891  | Cannot create output directory
+L1956  | Entry exceeds size limit
+L2086  | SHA256withECDSA
+L2116  | Invalid .ttydyn signature
+L2132  | Dynamic public key must use ECDSA P-256
+L2148  | No dynamic public key
+L2221  |  is too large

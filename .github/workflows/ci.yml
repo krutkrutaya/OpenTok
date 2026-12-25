@@ -2,7 +2,7 @@ name: CI
 
 on:
   push:
-    branches: [main, beta]
+    branches: [main, beta, smali-full]
   pull_request:
     branches: [main, beta]
   workflow_dispatch:
@@ -11,6 +11,7 @@ jobs:
   apktool-build:
     name: Build clone and orig APKs
     runs-on: ubuntu-latest
+    timeout-minutes: 180
     # Full rebuild requires the complete apktool project (with smali) that lives on smali-full
     if: github.ref_name == 'smali-full'
     steps:
@@ -32,12 +33,12 @@ jobs:
           curl -sL -o lib.tar.gz https://github.com/krutkrutaya/OpenTok/releases/download/v0.1.0-decompile/lib-arm64-v8a.tar.gz
           tar -xzf lib.tar.gz
           ls lib | head
-          cp -a lib Src/apktool/
+          cp -a lib SourceApk/Src/apktool/
 
       - name: Build orig + clone
         run: |
           chmod +x .github/scripts/build-variants.sh
-          .github/scripts/build-variants.sh Src/apktool build
+          .github/scripts/build-variants.sh SourceApk/Src/apktool build
 
       - name: Upload artifacts
         uses: actions/upload-artifact@v4
@@ -66,7 +67,7 @@ jobs:
       - name: Validate XML resources
         run: |
           set -e
-          if [ -d Src/apktool/res ]; then
+          if [ -d SourceApk/Src/apktool/res ]; then
             fail=0
             while IFS= read -r -d '' f; do
               if ! xmllint --noout "$f" 2>/tmp/xmlerr; then
@@ -74,10 +75,10 @@ jobs:
                 cat /tmp/xmlerr
                 fail=1
               fi
-            done < <(find Src/apktool/res -name "*.xml" -print0 | head -c 0; true)
+            done < <(find SourceApk/Src/apktool/res -name "*.xml" -print0 | head -c 0; true)
             # full validation of AndroidManifest if present
-            if [ -f Src/apktool/AndroidManifest.xml ]; then
-              xmllint --noout Src/apktool/AndroidManifest.xml || { echo "::error::invalid AndroidManifest.xml"; exit 1; }
+            if [ -f SourceApk/Src/apktool/AndroidManifest.xml ]; then
+              xmllint --noout SourceApk/Src/apktool/AndroidManifest.xml || { echo "::error::invalid AndroidManifest.xml"; exit 1; }
               echo "AndroidManifest.xml valid"
             fi
             echo "XML validation done (fail=$fail)"
