@@ -1,9 +1,11 @@
 # === Local-only files (must never enter the repo) ===
 ai-rules.md
 AGENTS.md
+workflow.md
 
 # === Source APK and work areas ===
-SourceApk/
+SourceApk/*
+!SourceApk/Src/
 work/
 *.apk
 
