@@ -1,0 +1,37 @@
+.class public abstract LX/0tED;
+.super Landroid/graphics/drawable/Drawable;
+.source "SourceFile"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Landroid/graphics/drawable/Drawable;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getOpacity()I
+    .locals 1
+    .annotation runtime LX/06mP;
+    .end annotation
+
+    const/4 v0, -0x1
+
+    return v0
+.end method
+
+.method public final setAlpha(I)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final setColorFilter(Landroid/graphics/ColorFilter;)V
+    .locals 0
+
+    return-void
+.end method

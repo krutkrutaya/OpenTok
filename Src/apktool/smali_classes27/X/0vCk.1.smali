@@ -1,0 +1,70 @@
+.class public final LX/0vCk;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LX/01Av;
+
+
+# instance fields
+.field public final synthetic LL:LX/0vCb;
+
+
+# direct methods
+.method public constructor <init>(LX/0vCb;)V
+    .locals 0
+
+    iput-object p1, p0, LX/0vCk;->LL:LX/0vCb;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final LIZ(Landroid/view/View;LX/01AQ;)LX/01AQ;
+    .locals 4
+
+    iget-object v0, p0, LX/0vCk;->LL:LX/0vCb;
+
+    iget v0, v0, LX/0vCb;->LIZJ:I
+
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/04BV;->LIZIZ(Ljava/lang/Number;)F
+
+    move-result v0
+
+    invoke-static {v0}, LX/05Bb;->LIZJ(F)I
+
+    move-result v3
+
+    const/4 v0, 0x2
+
+    invoke-virtual {p2, v0}, LX/01AQ;->LIZIZ(I)LX/00ev;
+
+    move-result-object v0
+
+    iget v0, v0, LX/00ev;->LIZLLL:I
+
+    add-int/2addr v3, v0
+
+    invoke-virtual {p1}, Landroid/view/View;->getPaddingLeft()I
+
+    move-result v2
+
+    invoke-virtual {p1}, Landroid/view/View;->getPaddingTop()I
+
+    move-result v1
+
+    invoke-virtual {p1}, Landroid/view/View;->getPaddingRight()I
+
+    move-result v0
+
+    invoke-virtual {p1, v2, v1, v0, v3}, Landroid/view/View;->setPadding(IIII)V
+
+    return-object p2
+.end method

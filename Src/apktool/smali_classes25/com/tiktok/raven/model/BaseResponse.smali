@@ -1,0 +1,215 @@
+.class public Lcom/tiktok/raven/model/BaseResponse;
+.super LX/0qhi;
+.source "SourceFile"
+
+
+# instance fields
+.field public error_code:I
+
+.field public extra:Lcom/tiktok/raven/model/BaseResponse$ServerTimeExtra;
+
+.field public extraMap:Ljava/util/Map;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public mLocalExtra:Ljava/util/Map;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/Object;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public message:Ljava/lang/String;
+
+.field public prompts:Ljava/lang/String;
+
+.field public status_code:I
+
+.field public status_msg:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, LX/0qhi;-><init>()V
+
+    return-void
+.end method
+
+.method private checkStatusCode()V
+    .locals 2
+
+    iget v0, p0, Lcom/tiktok/raven/model/BaseResponse;->status_code:I
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    new-instance v1, LX/0qhk;
+
+    iget v0, p0, Lcom/tiktok/raven/model/BaseResponse;->status_code:I
+
+    invoke-direct {v1, v0}, LX/0qhk;-><init>(I)V
+
+    iget-object v0, p0, Lcom/tiktok/raven/model/BaseResponse;->status_msg:Ljava/lang/String;
+
+    invoke-virtual {v1, v0}, LX/0qhk;->setErrorMsg(Ljava/lang/String;)LX/0qhk;
+
+    iget-object v0, p0, Lcom/tiktok/raven/model/BaseResponse;->prompts:Ljava/lang/String;
+
+    invoke-virtual {v1, v0}, LX/0qhk;->setPrompt(Ljava/lang/String;)LX/0qhk;
+
+    invoke-virtual {v1, p0}, LX/0qhk;->setResponse(Ljava/lang/Object;)LX/0qhk;
+
+    throw v1
+.end method
+
+
+# virtual methods
+.method public checkValid()Ljava/lang/Object;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
+            ">()TT;"
+        }
+    .end annotation
+
+    invoke-direct {p0}, Lcom/tiktok/raven/model/BaseResponse;->checkStatusCode()V
+
+    invoke-super {p0}, LX/0qhi;->checkValid()Ljava/lang/Object;
+
+    return-object p0
+.end method
+
+.method public getLocalExtra()Ljava/util/Map;
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/Object;",
+            ">;"
+        }
+    .end annotation
+
+    iget-object v0, p0, Lcom/tiktok/raven/model/BaseResponse;->mLocalExtra:Ljava/util/Map;
+
+    if-nez v0, :cond_1
+
+    monitor-enter p0
+
+    :try_start_0
+    iget-object v0, p0, Lcom/tiktok/raven/model/BaseResponse;->mLocalExtra:Ljava/util/Map;
+
+    if-nez v0, :cond_0
+
+    new-instance v1, Ljava/util/concurrent/ConcurrentHashMap;
+
+    const/4 v0, 0x4
+
+    invoke-direct {v1, v0}, Ljava/util/concurrent/ConcurrentHashMap;-><init>(I)V
+
+    iput-object v1, p0, Lcom/tiktok/raven/model/BaseResponse;->mLocalExtra:Ljava/util/Map;
+
+    :cond_0
+    monitor-exit p0
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception v0
+
+    monitor-exit p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v0
+
+    :cond_1
+    :goto_0
+    iget-object v0, p0, Lcom/tiktok/raven/model/BaseResponse;->mLocalExtra:Ljava/util/Map;
+
+    return-object v0
+.end method
+
+.method public toString()Ljava/lang/String;
+    .locals 3
+
+    invoke-static {}, LX/02y4;->LIZ()Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    const-string v0, "BaseResponse{status_code="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v0, p0, Lcom/tiktok/raven/model/BaseResponse;->status_code:I
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v0, ", message=\'"
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v0, p0, Lcom/tiktok/raven/model/BaseResponse;->message:Ljava/lang/String;
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const/16 v1, 0x27
+
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    const-string v0, ", status_msg=\'"
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v0, p0, Lcom/tiktok/raven/model/BaseResponse;->status_msg:Ljava/lang/String;
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    const-string v0, ", prompts=\'"
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v0, p0, Lcom/tiktok/raven/model/BaseResponse;->prompts:Ljava/lang/String;
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    const-string v0, ", extra="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v0, p0, Lcom/tiktok/raven/model/BaseResponse;->extra:Lcom/tiktok/raven/model/BaseResponse$ServerTimeExtra;
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const/16 v0, 0x7d
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-static {v2}, LX/02y4;->LIZIZ(Ljava/lang/StringBuilder;)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

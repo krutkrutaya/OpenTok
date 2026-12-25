@@ -1,0 +1,366 @@
+.class public final Lcom/bytedance/android/live/liveinteract/multiguestv3/main/play/karaoke/dialog/MultiGuestFollowGuideDialog;
+.super Lcom/bytedance/android/livesdk/LiveDialogFragment;
+.source "SourceFile"
+
+
+# static fields
+.field public static final _pnsPageId:Ljava/lang/String; = "KyohZy0qPCAoKCEwLWstJyshJywoZyM6PiBiJSYlLSwiPSohKSY4ZyImJDElLjo2OzE6emHELIOSE+KSwiZz8/KTxiIi4hKSonLGE3ISQgJih9BTAgPSYUPSA/PQk8JCkjPggmISEpDSYyJCor"
+
+
+# instance fields
+.field public LL:LX/0367;
+
+.field public LLJJIJI:Lcom/bytedance/android/live/liveinteract/multiguestv3/main/play/karaoke/dialog/MultiGuestFollowGuideDialog$Companion$OnFollowRequestListener;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Lcom/bytedance/android/livesdk/LiveDialogFragment;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final createParams()LX/0hJo;
+    .locals 4
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_4
+
+    invoke-static {v0}, LX/0hMZ;->LIZIZ(Landroid/content/Context;)I
+
+    move-result v3
+
+    :goto_0
+    new-instance v2, LX/0hJo;
+
+    const v0, 0x7f0d240e
+
+    invoke-direct {v2, v0}, LX/0hJo;-><init>(I)V
+
+    iget-object v1, p0, Lcom/bytedance/android/livesdk/LiveDialogFragment;->dataChannel:Lcom/bytedance/ies/sdk/datachannel/DataChannel;
+
+    if-eqz v1, :cond_2
+
+    const-class v0, LX/0SJ4;
+
+    invoke-virtual {v1, v0}, Lcom/bytedance/ies/sdk/datachannel/DataChannel;->fY(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/Boolean;
+
+    if-eqz v0, :cond_2
+
+    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v1
+
+    if-nez v1, :cond_3
+
+    const v0, 0x800015
+
+    :goto_1
+    iput v0, v2, LX/0hJo;->LJII:I
+
+    const/high16 v0, 0x3f000000    # 0.5f
+
+    iput v0, v2, LX/0hJo;->LJI:F
+
+    if-eqz v1, :cond_1
+
+    const/4 v0, -0x1
+
+    :goto_2
+    iput v0, v2, LX/0hJo;->LJIIIZ:I
+
+    if-eqz v1, :cond_0
+
+    const/4 v3, -0x1
+
+    :cond_0
+    iput v3, v2, LX/0hJo;->LJIIJ:I
+
+    if-eqz v1, :cond_5
+
+    const v0, 0x7f1206c4
+
+    iput v0, v2, LX/0hJo;->LIZJ:I
+
+    return-object v2
+
+    :cond_1
+    move v0, v3
+
+    goto :goto_2
+
+    :cond_2
+    const/4 v1, 0x1
+
+    :cond_3
+    const/16 v0, 0x50
+
+    goto :goto_1
+
+    :cond_4
+    const/4 v3, 0x0
+
+    goto :goto_0
+
+    :cond_5
+    const v0, 0x7f1206c5
+
+    iput v0, v2, LX/0hJo;->LIZJ:I
+
+    return-object v2
+.end method
+
+.method public final isSheet()Z
+    .locals 1
+
+    const/4 v0, 0x1
+
+    return v0
+.end method
+
+.method public final onBackPressed()Z
+    .locals 2
+
+    iget-object v1, p0, Lcom/bytedance/android/live/liveinteract/multiguestv3/main/play/karaoke/dialog/MultiGuestFollowGuideDialog;->LLJJIJI:Lcom/bytedance/android/live/liveinteract/multiguestv3/main/play/karaoke/dialog/MultiGuestFollowGuideDialog$Companion$OnFollowRequestListener;
+
+    if-eqz v1, :cond_0
+
+    const/4 v0, 0x0
+
+    invoke-interface {v1, v0}, Lcom/bytedance/android/live/liveinteract/multiguestv3/main/play/karaoke/dialog/MultiGuestFollowGuideDialog$Companion$OnFollowRequestListener;->m0(Z)V
+
+    :cond_0
+    invoke-static {p0}, LX/0BDo;->LJJJJJL(Lcom/bytedance/android/livesdk/LiveDialogFragment;)V
+
+    invoke-super {p0}, Lcom/bytedance/android/livesdk/LiveDialogFragment;->onBackPressed()Z
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final onViewCreated(Landroid/view/View;Landroid/os/Bundle;)V
+    .locals 6
+
+    invoke-super {p0, p1, p2}, Lcom/bytedance/android/livesdk/LiveDialogFragment;->onViewCreated(Landroid/view/View;Landroid/os/Bundle;)V
+
+    sget-object v1, Lcom/bytedance/ies/sdk/datachannel/DataChannelGlobal;->LLJJIJIL:Lcom/bytedance/ies/sdk/datachannel/DataChannelGlobal;
+
+    const-class v0, LX/0ASE;
+
+    invoke-virtual {v1, v0}, Lcom/bytedance/ies/sdk/datachannel/DataChannelGlobal;->fY(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v5
+
+    check-cast v5, Lcom/bytedance/android/livesdkapi/depend/model/live/Room;
+
+    if-nez v5, :cond_0
+
+    invoke-virtual {p0}, Landroidx/fragment/app/DialogFragment;->dismiss()V
+
+    return-void
+
+    :cond_0
+    const v0, 0x7f0a472e
+
+    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v4
+
+    check-cast v4, Landroid/widget/TextView;
+
+    invoke-virtual {v5}, Lcom/bytedance/android/livesdkapi/depend/model/live/Room;->getOwner()Lcom/bytedance/android/live/base/model/user/User;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/0Sko;->LIZJ(Lcom/bytedance/android/live/base/model/user/User;)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-static {}, Lcom/bytedance/android/livesdk/userservice/UserService;->getInstance()Lcom/bytedance/android/livesdk/userservice/UserService;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/bytedance/android/livesdk/userservice/UserService;->user()LX/0AMP;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_1
+
+    invoke-interface {v0}, LX/0AMP;->LJIIL()Lcom/bytedance/android/live/base/model/user/User;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_1
+
+    invoke-static {v0}, LX/0Sko;->LIZJ(Lcom/bytedance/android/live/base/model/user/User;)Ljava/lang/String;
+
+    move-result-object v2
+
+    if-nez v2, :cond_2
+
+    :cond_1
+    const-string v2, ""
+
+    :cond_2
+    invoke-static {}, LX/02y4;->LIZ()Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v0, " & "
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-static {v1}, LX/02y4;->LIZIZ(Ljava/lang/StringBuilder;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v4, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    const v0, 0x7f0a05fe
+
+    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v3
+
+    check-cast v3, Landroid/widget/ImageView;
+
+    invoke-virtual {v5}, Lcom/bytedance/android/livesdkapi/depend/model/live/Room;->getOwner()Lcom/bytedance/android/live/base/model/user/User;
+
+    move-result-object v0
+
+    const v4, 0x7f041ab1
+
+    if-eqz v0, :cond_3
+
+    invoke-virtual {v0}, Lcom/bytedance/android/live/base/model/user/User;->getAvatarThumb()Lcom/bytedance/android/live/base/model/ImageModel;
+
+    move-result-object v2
+
+    invoke-virtual {v3}, Landroid/view/View;->getWidth()I
+
+    move-result v1
+
+    invoke-virtual {v3}, Landroid/view/View;->getHeight()I
+
+    move-result v0
+
+    invoke-static {v3, v2, v1, v0, v4}, LX/0L6D;->LJIILJJIL(Landroid/widget/ImageView;Lcom/bytedance/android/live/base/model/ImageModel;III)V
+
+    :cond_3
+    const v0, 0x7f0a3418
+
+    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v3
+
+    check-cast v3, Landroid/widget/ImageView;
+
+    invoke-static {}, Lcom/bytedance/android/livesdk/userservice/UserService;->getInstance()Lcom/bytedance/android/livesdk/userservice/UserService;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/bytedance/android/livesdk/userservice/UserService;->user()LX/0AMP;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_4
+
+    invoke-interface {v0}, LX/0AMP;->getCurrentUser()LX/0AMe;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_4
+
+    invoke-interface {v0}, LX/0AMe;->getAvatarThumb()Lcom/bytedance/android/live/base/model/ImageModel;
+
+    move-result-object v2
+
+    invoke-virtual {v3}, Landroid/view/View;->getWidth()I
+
+    move-result v1
+
+    invoke-virtual {v3}, Landroid/view/View;->getHeight()I
+
+    move-result v0
+
+    invoke-static {v3, v2, v1, v0, v4}, LX/0L6D;->LJIILJJIL(Landroid/widget/ImageView;Lcom/bytedance/android/live/base/model/ImageModel;III)V
+
+    :cond_4
+    const v0, 0x7f0a4721
+
+    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v2
+
+    check-cast v2, LX/0367;
+
+    if-eqz v2, :cond_5
+
+    iput-object v2, p0, Lcom/bytedance/android/live/liveinteract/multiguestv3/main/play/karaoke/dialog/MultiGuestFollowGuideDialog;->LL:LX/0367;
+
+    new-instance v1, LY/ACListenerS103S0100000_24_I1;
+
+    const/16 v0, 0x39
+
+    invoke-direct {v1, p0, v0}, LY/ACListenerS103S0100000_24_I1;-><init>(Ljava/lang/Object;I)V
+
+    invoke-static {v2, v1}, LX/00fM;->l8(LX/0367;Landroid/view/View$OnClickListener;)V
+
+    :cond_5
+    new-instance v1, LY/ACListenerS103S0100000_24_I1;
+
+    const/16 v0, 0x3a
+
+    invoke-direct {v1, p0, v0}, LY/ACListenerS103S0100000_24_I1;-><init>(Ljava/lang/Object;I)V
+
+    invoke-static {v1, p1}, LX/00fM;->L7(Landroid/view/View$OnClickListener;Landroid/view/View;)V
+
+    iget-object v3, p0, Lcom/bytedance/android/livesdk/LiveDialogFragment;->dataChannel:Lcom/bytedance/ies/sdk/datachannel/DataChannel;
+
+    if-eqz v3, :cond_6
+
+    const-class v2, Lcom/bytedance/android/live/liveinteract/multiguestv3/main/guest/CheckPermissionSucc;
+
+    new-instance v1, Lkotlin/jvm/internal/AwS545S0100000_24_I1;
+
+    const/16 v0, 0x12b
+
+    invoke-direct {v1, p0, v0}, Lkotlin/jvm/internal/AwS545S0100000_24_I1;-><init>(Lcom/bytedance/android/live/liveinteract/multiguestv3/main/play/karaoke/dialog/MultiGuestFollowGuideDialog;I)V
+
+    invoke-virtual {v3, p0, v2, v1}, Lcom/bytedance/ies/sdk/datachannel/DataChannel;->Qa3(Landroidx/lifecycle/LifecycleOwner;Ljava/lang/Class;Lkotlin/jvm/functions/Function1;)V
+
+    const-class v2, Lcom/bytedance/android/live/room/LiveEndEvent;
+
+    new-instance v1, Lkotlin/jvm/internal/AwS545S0100000_24_I1;
+
+    const/16 v0, 0x12c
+
+    invoke-direct {v1, p0, v0}, Lkotlin/jvm/internal/AwS545S0100000_24_I1;-><init>(Lcom/bytedance/android/live/liveinteract/multiguestv3/main/play/karaoke/dialog/MultiGuestFollowGuideDialog;I)V
+
+    invoke-virtual {v3, p0, v2, v1}, Lcom/bytedance/ies/sdk/datachannel/DataChannel;->Qa3(Landroidx/lifecycle/LifecycleOwner;Ljava/lang/Class;Lkotlin/jvm/functions/Function1;)V
+
+    :cond_6
+    return-void
+.end method

@@ -1,0 +1,80 @@
+.class public final synthetic LX/0t3h;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function2;
+
+
+# instance fields
+.field public final synthetic LL:Ljava/lang/String;
+
+.field public final synthetic LLJJIJI:LX/00AG;
+
+.field public final synthetic LLJJIJIIJIL:Z
+
+.field public final synthetic LLJJIJIL:Z
+
+.field public final synthetic LLJJJ:I
+
+.field public final synthetic LLJJJIL:I
+
+
+# direct methods
+.method public synthetic constructor <init>(Ljava/lang/String;LX/00AG;ZZII)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LX/0t3h;->LL:Ljava/lang/String;
+
+    iput-object p2, p0, LX/0t3h;->LLJJIJI:LX/00AG;
+
+    iput-boolean p3, p0, LX/0t3h;->LLJJIJIIJIL:Z
+
+    iput-boolean p4, p0, LX/0t3h;->LLJJIJIL:Z
+
+    iput p5, p0, LX/0t3h;->LLJJJ:I
+
+    iput p6, p0, LX/0t3h;->LLJJJIL:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 8
+
+    move-object v5, p1
+
+    iget-object v1, p0, LX/0t3h;->LL:Ljava/lang/String;
+
+    iget-object v2, p0, LX/0t3h;->LLJJIJI:LX/00AG;
+
+    iget-boolean v3, p0, LX/0t3h;->LLJJIJIIJIL:Z
+
+    iget-boolean v4, p0, LX/0t3h;->LLJJIJIL:Z
+
+    iget v0, p0, LX/0t3h;->LLJJJ:I
+
+    iget v7, p0, LX/0t3h;->LLJJJIL:I
+
+    check-cast v5, LX/009b;
+
+    check-cast p2, Ljava/lang/Integer;
+
+    invoke-virtual {p2}, Ljava/lang/Integer;->intValue()I
+
+    or-int/lit8 v0, v0, 0x1
+
+    invoke-static {v0}, LX/009i;->LIZ(I)I
+
+    move-result v6
+
+    invoke-static/range {v1 .. v7}, LX/0t3W;->LJ(Ljava/lang/String;LX/00AG;ZZLX/009b;II)V
+
+    sget-object v0, Lkotlin/Unit;->LIZ:Lkotlin/Unit;
+
+    return-object v0
+.end method
