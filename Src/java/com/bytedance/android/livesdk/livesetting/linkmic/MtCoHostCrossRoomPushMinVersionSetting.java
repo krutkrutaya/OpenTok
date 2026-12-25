@@ -1,0 +1,15 @@
+package com.bytedance.android.livesdk.livesetting.linkmic;
+
+import com.bytedance.android.live.annotation.SettingsKey;
+import com.bytedance.android.live_settings.SettingsManager;
+
+@SettingsKey("live_cohost_cross_room_push_arch_min_version")
+/* loaded from: D:\OpenTok\work\dex\classes38.dex */
+public final class MtCoHostCrossRoomPushMinVersionSetting {
+    public static final int DEFAULT = 2790;
+    public static final MtCoHostCrossRoomPushMinVersionSetting INSTANCE = new MtCoHostCrossRoomPushMinVersionSetting();
+
+    public final int getValue() {
+        return SettingsManager.INSTANCE.getIntValue("live_cohost_cross_room_push_arch_min_version", DEFAULT);
+    }
+}

@@ -1,0 +1,76 @@
+package com.ss.android.ugc;
+
+import com.bytedance.ies.ugc.appcontext.AppBuildConfig;
+
+/* loaded from: D:\OpenTok\work\dex\classes.dex */
+public class AwemeAppBuildConfig implements AppBuildConfig {
+    public static volatile /* synthetic */ AwemeAppBuildConfig LIZ;
+
+    public static /* synthetic */ AwemeAppBuildConfig LJIILIIL() {
+        AwemeAppBuildConfig awemeAppBuildConfig;
+        AwemeAppBuildConfig awemeAppBuildConfig2 = LIZ;
+        if (awemeAppBuildConfig2 != null) {
+            return awemeAppBuildConfig2;
+        }
+        synchronized (AwemeAppBuildConfig.class) {
+            awemeAppBuildConfig = LIZ;
+            if (awemeAppBuildConfig == null) {
+                awemeAppBuildConfig = new AwemeAppBuildConfig();
+                LIZ = awemeAppBuildConfig;
+            }
+        }
+        return awemeAppBuildConfig;
+    }
+
+    @Override // com.bytedance.ies.ugc.appcontext.AppBuildConfig
+    public final void LIZ() {
+    }
+
+    @Override // com.bytedance.ies.ugc.appcontext.AppBuildConfig
+    public final void LIZIZ() {
+    }
+
+    @Override // com.bytedance.ies.ugc.appcontext.AppBuildConfig
+    public final void LIZJ() {
+    }
+
+    @Override // com.bytedance.ies.ugc.appcontext.AppBuildConfig
+    public final void LIZLLL() {
+    }
+
+    @Override // com.bytedance.ies.ugc.appcontext.AppBuildConfig
+    public final void LJ() {
+    }
+
+    @Override // com.bytedance.ies.ugc.appcontext.AppBuildConfig
+    public final void LJFF() {
+    }
+
+    @Override // com.bytedance.ies.ugc.appcontext.AppBuildConfig
+    public final void LJI() {
+    }
+
+    @Override // com.bytedance.ies.ugc.appcontext.AppBuildConfig
+    public final void LJII() {
+    }
+
+    @Override // com.bytedance.ies.ugc.appcontext.AppBuildConfig
+    public final void LJIIIIZZ() {
+    }
+
+    @Override // com.bytedance.ies.ugc.appcontext.AppBuildConfig
+    public final void LJIIIZ() {
+    }
+
+    @Override // com.bytedance.ies.ugc.appcontext.AppBuildConfig
+    public final void LJIIJ() {
+    }
+
+    @Override // com.bytedance.ies.ugc.appcontext.AppBuildConfig
+    public final void LJIIJJI() {
+    }
+
+    @Override // com.bytedance.ies.ugc.appcontext.AppBuildConfig
+    public final void LJIIL() {
+    }
+}

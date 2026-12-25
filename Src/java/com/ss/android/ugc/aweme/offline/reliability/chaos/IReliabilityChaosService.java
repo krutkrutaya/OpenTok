@@ -1,0 +1,6 @@
+package com.ss.android.ugc.aweme.offline.reliability.chaos;
+
+/* loaded from: D:\OpenTok\work\dex\classes2.dex */
+public interface IReliabilityChaosService {
+    void LIZ();
+}

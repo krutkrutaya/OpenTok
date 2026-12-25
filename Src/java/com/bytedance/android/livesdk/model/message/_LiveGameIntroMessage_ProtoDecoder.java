@@ -1,0 +1,50 @@
+package com.bytedance.android.livesdk.model.message;
+
+import X.0HSW;
+import X.0Hat;
+import X.0HfH;
+import com.bytedance.android.livesdk.model.message.common.Text;
+import com.bytedance.android.livesdk.model.message.common._Text_ProtoDecoder;
+import com.bytedance.android.livesdkapi.message.BaseMessage;
+import com.bytedance.android.livesdkapi.message.CommonMessageData;
+import com.bytedance.android.livesdkapi.message._CommonMessageData_ProtoDecoder;
+import java.util.List;
+
+/* loaded from: D:\OpenTok\work\dex\classes17.dex */
+public final class _LiveGameIntroMessage_ProtoDecoder implements 0HSW<LiveGameIntroMessage> {
+    public final void LIZ(Object obj) {
+        LiveGameIntroMessage liveGameIntroMessage = (LiveGameIntroMessage) obj;
+        CommonMessageData commonMessageData = ((BaseMessage) liveGameIntroMessage).baseMessage;
+        if (commonMessageData != null) {
+            _CommonMessageData_ProtoDecoder.LJ(commonMessageData);
+        }
+        Text text = liveGameIntroMessage.content;
+        if (text != null) {
+            _Text_ProtoDecoder.LJ(text);
+        }
+    }
+
+    public final /* bridge */ /* synthetic */ void LIZIZ(0Hat r1, Object obj, List list) {
+    }
+
+    public final Object LIZJ(0Hat r6) {
+        LiveGameIntroMessage liveGameIntroMessage = new LiveGameIntroMessage();
+        long jLIZJ = r6.LIZJ();
+        while (true) {
+            int iLJI = r6.LJI();
+            if (iLJI == -1) {
+                r6.LJ(jLIZJ);
+                return liveGameIntroMessage;
+            }
+            if (iLJI == 1) {
+                ((BaseMessage) liveGameIntroMessage).baseMessage = _CommonMessageData_ProtoDecoder.LIZLLL(r6);
+            } else if (iLJI == 2) {
+                liveGameIntroMessage.content = _Text_ProtoDecoder.LIZLLL(r6);
+            } else if (iLJI != 3) {
+                0HfH.LJ(r6);
+            } else {
+                liveGameIntroMessage.hasRankInfo = 0HfH.LIZ(r6);
+            }
+        }
+    }
+}

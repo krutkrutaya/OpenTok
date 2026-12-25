@@ -1,0 +1,16 @@
+package com.bytedance.android.livesdk.broadcast.setting;
+
+import com.bytedance.android.live.annotation.SettingsKey;
+import com.bytedance.android.live_settings.SettingsManager;
+
+@SettingsKey("mock_link_mic_aab_download_fail")
+/* loaded from: D:\OpenTok\work\dex\classes16.dex */
+public final class MockLinkMicAabDownloadFail {
+    public static final MockLinkMicAabDownloadFail INSTANCE = new MockLinkMicAabDownloadFail();
+    public static final int DEFAULT = 0;
+    public static final int setting = SettingsManager.INSTANCE.getIntValue("mock_link_mic_aab_download_fail", DEFAULT);
+
+    public final boolean enable() {
+        return setting == 1;
+    }
+}

@@ -1,0 +1,21 @@
+package com.ss.android.ugc.aweme.verify;
+
+import X.02zF;
+import X.02zH;
+import kotlin.jvm.internal.AFwS151S0000000_22_I1;
+
+/* loaded from: D:\OpenTok\work\dex\classes24.dex */
+public final class FwhcLeftSidebarI2iRecallAB {
+    public static final boolean DISABLE = false;
+    public static final boolean ENABLE = true;
+    public static final FwhcLeftSidebarI2iRecallAB INSTANCE = new FwhcLeftSidebarI2iRecallAB();
+    public static final 02zH value$delegate = 02zF.LIZJ(AFwS151S0000000_22_I1.get$arr$(225));
+
+    private final boolean getValue() {
+        return ((Boolean) value$delegate.getValue()).booleanValue();
+    }
+
+    public static final boolean isEnabled() {
+        return INSTANCE.getValue();
+    }
+}

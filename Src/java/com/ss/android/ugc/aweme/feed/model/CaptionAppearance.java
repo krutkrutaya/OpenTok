@@ -1,0 +1,90 @@
+package com.ss.android.ugc.aweme.feed.model;
+
+import X.03EW;
+import java.io.Serializable;
+
+/* loaded from: D:\OpenTok\work\dex\classes6.dex */
+public final class CaptionAppearance implements Serializable {
+
+    @03EW("bg_color")
+    public String bgColor;
+
+    @03EW("bg_corner_radius")
+    public Float bgCornerRadius;
+
+    @03EW("caption_text_color")
+    public String captionTextColor;
+
+    @03EW("caption_text_size")
+    public Integer captionTextSize;
+
+    @03EW("caption_text_stroke_color")
+    public String captionTextStrokeColor;
+
+    @03EW("caption_text_stroke_width")
+    public Float captionTextStrokeWidth;
+
+    @03EW("expansion_direction")
+    public Integer expansionDirection;
+
+    @03EW("instruction_text_color")
+    public String instructionTextColor;
+
+    @03EW("instruction_text_size")
+    public Integer instructionTextSize;
+
+    @03EW("instruction_text_stroke_color")
+    public String instructionTextStrokeColor;
+
+    @03EW("instruction_text_stroke_width")
+    public Float instructionTextStrokeWidth;
+
+    @03EW("should_show_caption_off")
+    public Boolean shouldShowCaptionOff;
+
+    @03EW("should_show_caption_on")
+    public Boolean shouldShowCaptionOn;
+
+    @03EW("should_show_control_when_collapsed")
+    public Boolean shouldShowControlWhenCollapsed;
+
+    @03EW("should_show_control_when_expanded")
+    public Boolean shouldShowControlWhenExpanded;
+
+    @03EW("should_show_instruction_text")
+    public Boolean shouldShowInstructionText;
+
+    @03EW("text_label_alignment")
+    public Integer textLabelAlignment;
+
+    @03EW("text_label_inset_info")
+    public CaptionInsetInfo textLabelInsetInfo;
+
+    @03EW("tooltip_hide_enabled")
+    public Boolean tooltipHideEnabled;
+
+    public CaptionAppearance() {
+    }
+
+    public CaptionAppearance(String str, Float f, Integer num, CaptionInsetInfo captionInsetInfo, Integer num2, String str2, Float f2, String str3, Boolean bool, Boolean bool2, Boolean bool3, Integer num3, String str4, Float f3, String str5, Integer num4, Boolean bool4, Boolean bool5, Boolean bool6) {
+        this.bgColor = str;
+        this.bgCornerRadius = f;
+        this.textLabelAlignment = num;
+        this.textLabelInsetInfo = captionInsetInfo;
+        this.captionTextSize = num2;
+        this.captionTextColor = str2;
+        this.captionTextStrokeWidth = f2;
+        this.captionTextStrokeColor = str3;
+        this.shouldShowCaptionOn = bool;
+        this.shouldShowCaptionOff = bool2;
+        this.shouldShowInstructionText = bool3;
+        this.instructionTextSize = num3;
+        this.instructionTextColor = str4;
+        this.instructionTextStrokeWidth = f3;
+        this.instructionTextStrokeColor = str5;
+        this.expansionDirection = num4;
+        this.shouldShowControlWhenCollapsed = bool4;
+        this.shouldShowControlWhenExpanded = bool5;
+        this.tooltipHideEnabled = bool6;
+    }
+}

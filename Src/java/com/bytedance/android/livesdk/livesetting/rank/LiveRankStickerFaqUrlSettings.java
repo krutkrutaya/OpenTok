@@ -1,0 +1,23 @@
+package com.bytedance.android.livesdk.livesetting.rank;
+
+import com.bytedance.android.live.annotation.SettingsKey;
+import com.bytedance.android.live_settings.SettingsManager;
+import java.util.LinkedHashMap;
+import java.util.Map;
+
+@SettingsKey("live_ranking_sticker_faq_urls")
+/* loaded from: D:\OpenTok\work\dex\classes21.dex */
+public final class LiveRankStickerFaqUrlSettings {
+    public static final LiveRankStickerFaqUrlSettings INSTANCE = new LiveRankStickerFaqUrlSettings();
+    public static final Map<String, String> DEFAULT = new LinkedHashMap();
+
+    public final Map<String, String> getValue() {
+        return (Map) SettingsManager.INSTANCE.getValueSafely("live_ranking_sticker_faq_urls", DEFAULT);
+    }
+
+    public final String obtainRankFaqUrl(String str) {
+        Map<String, String> value;
+        String str2;
+        return (str == null || (value = getValue()) == null || (str2 = value.get(str)) == null) ? "" : str2;
+    }
+}

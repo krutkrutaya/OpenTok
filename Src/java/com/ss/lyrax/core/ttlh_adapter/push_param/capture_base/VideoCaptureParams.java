@@ -1,0 +1,60 @@
+package com.ss.lyrax.core.ttlh_adapter.push_param.capture_base;
+
+/* loaded from: D:\OpenTok\work\dex\classes25.dex */
+public class VideoCaptureParams {
+    public boolean cameraRotationFix;
+    public boolean enableCameraNonFatalErrRetry;
+    public boolean enableFallback;
+    public boolean enableMinCapFpsChange;
+    public boolean enableOverrideCaptureResolution;
+    public boolean fixCameraFatalErrNotClose;
+    public int fps;
+    public boolean frameScheduleOpt;
+    public int height;
+    public boolean incrementalParsing;
+    public boolean isCameraOpenCloseSync;
+    public boolean syncParamsFromBuilder;
+    public boolean syncStopVECapture;
+    public boolean useCamera2Api;
+    public int width;
+
+    public VideoCaptureParams() {
+        this.width = 720;
+        this.height = 1280;
+        this.fps = -1;
+        this.useCamera2Api = true;
+        this.enableFallback = true;
+        this.isCameraOpenCloseSync = true;
+        this.enableOverrideCaptureResolution = true;
+    }
+
+    public VideoCaptureParams(int i, int i2, int i3, boolean z, boolean z2, boolean z3, boolean z4, boolean z5, boolean z6, boolean z7, boolean z8, boolean z9, boolean z10, boolean z11) {
+        this.width = i;
+        this.height = i2;
+        this.fps = i3;
+        this.useCamera2Api = z;
+        this.enableMinCapFpsChange = z2;
+        this.syncParamsFromBuilder = z3;
+        this.enableFallback = z4;
+        this.isCameraOpenCloseSync = z5;
+        this.fixCameraFatalErrNotClose = z6;
+        this.enableCameraNonFatalErrRetry = z7;
+        this.syncStopVECapture = z8;
+        this.cameraRotationFix = z9;
+        this.enableOverrideCaptureResolution = z10;
+        this.frameScheduleOpt = z11;
+    }
+
+    public final int LIZ() {
+        if (this.fps == -1) {
+            this.fps = 30;
+        }
+        return this.fps;
+    }
+
+    public final void LIZIZ(int i) {
+        if (this.fps == -1 || !this.incrementalParsing) {
+            this.fps = i;
+        }
+    }
+}

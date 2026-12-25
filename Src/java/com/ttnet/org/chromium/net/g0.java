@@ -1,0 +1,5 @@
+package com.ttnet.org.chromium.net;
+
+/* loaded from: D:\OpenTok\work\dex\classes46.dex */
+public abstract class g0 {
+}

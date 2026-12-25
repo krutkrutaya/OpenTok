@@ -1,0 +1,15 @@
+package com.bytedance.android.livesdk.livesetting.feed;
+
+import com.bytedance.android.live.annotation.SettingsKey;
+import com.bytedance.android.live_settings.SettingsManager;
+
+@SettingsKey(preciseExperiment = false, value = "skylight_show_record_cache_time")
+/* loaded from: D:\OpenTok\work\dex\classes16.dex */
+public final class SkylightShowRecordCacheTimeSetting {
+    public static final int DEFAULT = 600;
+    public static final SkylightShowRecordCacheTimeSetting INSTANCE = new SkylightShowRecordCacheTimeSetting();
+
+    public final int getValue() {
+        return SettingsManager.INSTANCE.getIntValue("skylight_show_record_cache_time", DEFAULT);
+    }
+}

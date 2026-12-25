@@ -1,0 +1,74 @@
+package com.ss.android.ugc.feed.platform.cell.interact.view;
+
+import X.05Cf;
+import X.05MC;
+import X.07lb;
+import X.C274806t8;
+import X.InterfaceC275606tG;
+import android.content.Context;
+import android.util.AttributeSet;
+import android.view.ViewPropertyAnimator;
+import android.widget.FrameLayout;
+import java.util.Map;
+
+/* loaded from: D:\OpenTok\work\dex\classes4.dex */
+public class InteractFrameLayout extends FrameLayout implements 05Cf {
+    public InteractFrameLayout(int i, Context context, AttributeSet attributeSet) {
+        super(context, (i & 2) != 0 ? null : attributeSet, 0, 0);
+    }
+
+    public InteractFrameLayout(Context context) {
+        this(14, context, null);
+    }
+
+    public InteractFrameLayout(Context context, AttributeSet attributeSet) {
+        this(12, context, attributeSet);
+    }
+
+    public InteractFrameLayout(Context context, AttributeSet attributeSet, int i, int i2) {
+        super(context, attributeSet, i, i2);
+    }
+
+    @Override // android.view.View
+    public final ViewPropertyAnimator animate() {
+        Map<05MC, InterfaceC275606tG<?>> map = C274806t8.LIZ;
+        05MC r2 = 05MC.V_ANIMATE;
+        C274806t8.LIZIZ(r2, this, "");
+        ViewPropertyAnimator viewPropertyAnimatorAnimate = super.animate();
+        C274806t8.LIZ(r2, this, "");
+        return viewPropertyAnimatorAnimate;
+    }
+
+    public String getCustomRiskId() {
+        return null;
+    }
+
+    public String getRiskId() {
+        return getCustomRiskId();
+    }
+
+    @Override // android.view.View
+    public void setAlpha(float f) {
+        05MC r1 = 05MC.V_ALPHA;
+        if (07lb.LIZIZ(r1, Float.valueOf(f))) {
+            super.setAlpha(f);
+            return;
+        }
+        Map<05MC, InterfaceC275606tG<?>> map = C274806t8.LIZ;
+        C274806t8.LIZIZ(r1, this, Float.valueOf(f));
+        super.setAlpha(f);
+        C274806t8.LIZ(r1, this, Float.valueOf(f));
+    }
+
+    public void setCustomRiskId(String str) {
+    }
+
+    @Override // android.view.View
+    public void setVisibility(int i) {
+        Map<05MC, InterfaceC275606tG<?>> map = C274806t8.LIZ;
+        05MC r1 = 05MC.V_VISIBLITY;
+        C274806t8.LIZIZ(r1, this, Integer.valueOf(i));
+        super.setVisibility(i);
+        C274806t8.LIZ(r1, this, Integer.valueOf(i));
+    }
+}
