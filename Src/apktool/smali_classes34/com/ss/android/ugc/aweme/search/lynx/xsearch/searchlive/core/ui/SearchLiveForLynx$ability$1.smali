@@ -1,0 +1,135 @@
+.class public final Lcom/ss/android/ugc/aweme/search/lynx/xsearch/searchlive/core/ui/SearchLiveForLynx$ability$1;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/ss/android/ugc/aweme/search/arch/v2/services/SearchServiceCenter$AutoPlayAbility;
+
+
+# instance fields
+.field public final synthetic LL:LX/0Rif;
+
+
+# direct methods
+.method public constructor <init>(LX/0Rif;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/ss/android/ugc/aweme/search/lynx/xsearch/searchlive/core/ui/SearchLiveForLynx$ability$1;->LL:LX/0Rif;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final Ct()Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final H3()V
+    .locals 1
+
+    iget-object v0, p0, Lcom/ss/android/ugc/aweme/search/lynx/xsearch/searchlive/core/ui/SearchLiveForLynx$ability$1;->LL:LX/0Rif;
+
+    invoke-virtual {v0}, LX/0Rif;->e5()V
+
+    return-void
+.end method
+
+.method public final LJLIL()V
+    .locals 1
+
+    iget-object v0, p0, Lcom/ss/android/ugc/aweme/search/lynx/xsearch/searchlive/core/ui/SearchLiveForLynx$ability$1;->LL:LX/0Rif;
+
+    invoke-virtual {v0}, LX/0Rif;->getLiveCore()LX/1BQc;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, LX/1BQc;->LJLIL()V
+
+    return-void
+.end method
+
+.method public final P2()V
+    .locals 1
+
+    iget-object v0, p0, Lcom/ss/android/ugc/aweme/search/lynx/xsearch/searchlive/core/ui/SearchLiveForLynx$ability$1;->LL:LX/0Rif;
+
+    invoke-virtual {v0}, LX/0Rif;->LLJLIL()V
+
+    return-void
+.end method
+
+.method public final Q0()Z
+    .locals 1
+
+    const/4 v0, 0x1
+
+    return v0
+.end method
+
+.method public final Uj(LX/0Ga6;)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final Vd(LX/0Ga6;)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final ej()Landroid/view/View;
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public final getDetectView()Landroid/view/View;
+    .locals 1
+
+    iget-object v0, p0, Lcom/ss/android/ugc/aweme/search/lynx/xsearch/searchlive/core/ui/SearchLiveForLynx$ability$1;->LL:LX/0Rif;
+
+    return-object v0
+.end method
+
+.method public final isPlaying()Z
+    .locals 1
+
+    iget-object v0, p0, Lcom/ss/android/ugc/aweme/search/lynx/xsearch/searchlive/core/ui/SearchLiveForLynx$ability$1;->LL:LX/0Rif;
+
+    iget-boolean v0, v0, LX/0Rif;->LLJJJJ:Z
+
+    return v0
+.end method
+
+.method public final oX1(I)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final rk2(LX/1Aco;Lkotlin/jvm/functions/Function0;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "LX/1Aco;",
+            "Lkotlin/jvm/functions/Function0<",
+            "Lkotlin/Unit;",
+            ">;)V"
+        }
+    .end annotation
+
+    invoke-interface {p2}, Lkotlin/jvm/functions/Function0;->invoke()Ljava/lang/Object;
+
+    return-void
+.end method

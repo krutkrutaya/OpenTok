@@ -1,0 +1,130 @@
+.class public final Lcom/ss/android/ugc/gamora/editorpro/capabilities/effects/filter/logic/EditFilterFuncItemController;
+.super Lcom/ss/android/ugc/gamora/editorpro/guide/logic/BaseFuncItemGuideController;
+.source "SourceFile"
+
+
+# instance fields
+.field public final LLJJLIIIJLLLLLLLZ:LX/02LM;
+
+.field public final LLJL:LX/18Z9;
+
+.field public final LLJLIL:Lcom/ss/android/ugc/aweme/shortvideo/edit/VideoPublishEditModel;
+
+.field public final LLJLILLLLZIIL:LX/18LM;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public constructor <init>(LX/02LM;Landroidx/lifecycle/Lifecycle;Lcom/ss/android/ugc/aweme/shortvideo/edit/VideoPublishEditModel;LX/18Z9;LX/18lN;LX/18LM;)V
+    .locals 0
+
+    invoke-direct {p0, p1, p2, p4, p5}, Lcom/ss/android/ugc/gamora/editorpro/guide/logic/BaseFuncItemGuideController;-><init>(LX/02LM;Landroidx/lifecycle/Lifecycle;LX/18Z9;LX/18lN;)V
+
+    iput-object p1, p0, Lcom/ss/android/ugc/gamora/editorpro/capabilities/effects/filter/logic/EditFilterFuncItemController;->LLJJLIIIJLLLLLLLZ:LX/02LM;
+
+    iput-object p4, p0, Lcom/ss/android/ugc/gamora/editorpro/capabilities/effects/filter/logic/EditFilterFuncItemController;->LLJL:LX/18Z9;
+
+    iput-object p3, p0, Lcom/ss/android/ugc/gamora/editorpro/capabilities/effects/filter/logic/EditFilterFuncItemController;->LLJLIL:Lcom/ss/android/ugc/aweme/shortvideo/edit/VideoPublishEditModel;
+
+    iput-object p6, p0, Lcom/ss/android/ugc/gamora/editorpro/capabilities/effects/filter/logic/EditFilterFuncItemController;->LLJLILLLLZIIL:LX/18LM;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final LJ()V
+    .locals 4
+
+    invoke-virtual {p0}, Lcom/ss/android/ugc/gamora/editorpro/capabilities/effects/filter/logic/EditFilterFuncItemController;->LJI()LX/18dO;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, LX/18dO;->LIZ()LX/18dN;
+
+    move-result-object v3
+
+    invoke-virtual {p0}, Lcom/ss/android/ugc/gamora/editorpro/guide/logic/BaseFuncItemGuideController;->LIZIZ()LX/18Uf;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_0
+
+    const-string v1, "bottom_item_edit_filter"
+
+    const/4 v0, 0x0
+
+    invoke-interface {v2, v1, v3, v0}, LX/18Uf;->LJIIJ(Ljava/lang/String;LX/18dN;Z)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public final LJI()LX/18dO;
+    .locals 4
+
+    new-instance v3, LX/18dO;
+
+    invoke-direct {v3}, LX/18dO;-><init>()V
+
+    iget-object v1, p0, Lcom/ss/android/ugc/gamora/editorpro/capabilities/effects/filter/logic/EditFilterFuncItemController;->LLJJLIIIJLLLLLLLZ:LX/02LM;
+
+    const v0, 0x7f113a76
+
+    invoke-virtual {v1, v0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    iput-object v0, v3, LX/18dO;->LIZ:Ljava/lang/CharSequence;
+
+    const-string v0, "bottom_item_edit_filter"
+
+    iput-object v0, v3, LX/18dO;->LJ:Ljava/lang/String;
+
+    const-string v0, "bottom_item_root_edit"
+
+    iput-object v0, v3, LX/18dO;->LJIIIIZZ:Ljava/lang/String;
+
+    sget-object v2, Lpop/t;->LIZ:Lpop/t;
+
+    invoke-static {}, LX/18dZ;->LJI()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const v1, 0x7f010376
+
+    :goto_0
+    iget-object v0, p0, Lcom/ss/android/ugc/gamora/editorpro/capabilities/effects/filter/logic/EditFilterFuncItemController;->LLJJLIIIJLLLLLLLZ:LX/02LM;
+
+    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {v1, v0}, Lpop/t;->LJJIJ(ILandroid/content/Context;)Lcom/bytedance/tux/drawable/TuxIconDrawable;
+
+    move-result-object v0
+
+    iput-object v0, v3, LX/18dO;->LIZJ:Landroid/graphics/drawable/Drawable;
+
+    const-wide/16 v0, 0x3e8
+
+    iput-wide v0, v3, LX/18dO;->LJI:J
+
+    return-object v3
+
+    :cond_0
+    const v1, 0x7f010377
+
+    goto :goto_0
+.end method
+
+.method public final onStateChanged(Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V
+    .locals 0
+
+    return-void
+.end method

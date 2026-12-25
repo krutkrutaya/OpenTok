@@ -1,0 +1,30 @@
+.class public final LX/1DZf;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = LX/0GM2;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "b"
+.end annotation
+
+
+# instance fields
+.field public final LIZ:Landroid/graphics/drawable/Drawable;
+
+
+# direct methods
+.method public constructor <init>(Lcom/bytedance/tux/drawable/TuxIconDrawable;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LX/1DZf;->LIZ:Landroid/graphics/drawable/Drawable;
+
+    return-void
+.end method

@@ -1,0 +1,138 @@
+.class public final LX/1D1a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LX/1D1x;
+
+
+# instance fields
+.field public final LIZ:LX/10Xz;
+
+.field public final LIZIZ:LX/02zH;
+
+.field public LIZJ:Lkotlin/jvm/functions/Function0;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lkotlin/jvm/functions/Function0<",
+            "Lkotlin/Unit;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(LX/10Xz;)V
+    .locals 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LX/1D1a;->LIZ:LX/10Xz;
+
+    new-instance v1, Lkotlin/jvm/internal/AwS523S0100000_33_I1;
+
+    const/16 v0, 0x412
+
+    invoke-direct {v1, p0, v0}, Lkotlin/jvm/internal/AwS523S0100000_33_I1;-><init>(LX/1D1a;I)V
+
+    invoke-static {v1}, LX/02zF;->LIZJ(Lkotlin/jvm/functions/Function0;)LX/02zH;
+
+    move-result-object v0
+
+    iput-object v0, p0, LX/1D1a;->LIZIZ:LX/02zH;
+
+    const v0, 0x7f0d0c5d
+
+    invoke-virtual {p1, v0}, LX/10Xz;->setSubLayoutId(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final LIZ(Lcom/ss/android/ugc/aweme/influencer/ecommercelive/common/business/effect2/model/TemplateItem;)V
+    .locals 4
+
+    invoke-interface {p1}, Lcom/ss/android/ugc/aweme/influencer/ecommercelive/common/business/effect2/model/TemplateItem;->getType()I
+
+    move-result v1
+
+    const/4 v0, 0x2
+
+    if-eq v1, v0, :cond_0
+
+    return-void
+
+    :cond_0
+    iget-object v3, p0, LX/1D1a;->LIZ:LX/10Xz;
+
+    invoke-interface {p1}, Lcom/ss/android/ugc/aweme/influencer/ecommercelive/common/business/effect2/model/TemplateItem;->JN()Ljava/lang/String;
+
+    move-result-object v2
+
+    new-instance v1, Lkotlin/jvm/internal/AwS523S0100000_33_I1;
+
+    const/16 v0, 0x411
+
+    invoke-direct {v1, p0, v0}, Lkotlin/jvm/internal/AwS523S0100000_33_I1;-><init>(LX/1D1a;I)V
+
+    invoke-static {v3, v2, v1}, LX/1D1Y;->LIZLLL(LX/10Xz;Ljava/lang/String;Lkotlin/jvm/functions/Function0;)V
+
+    invoke-interface {p1}, Lcom/ss/android/ugc/aweme/influencer/ecommercelive/common/business/effect2/model/TemplateItem;->G4()Ljava/util/List;
+
+    move-result-object v1
+
+    const/4 v0, 0x0
+
+    invoke-static {v0, v1}, LX/03SI;->LJJLIIIJ(ILjava/util/List;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/ss/android/ugc/aweme/influencer/ecommercelive/common/business/effect2/model/TemplateField;
+
+    if-eqz v0, :cond_1
+
+    iget-object v0, v0, Lcom/ss/android/ugc/aweme/influencer/ecommercelive/common/business/effect2/model/TemplateField;->fieldData:Lcom/ss/android/ugc/aweme/influencer/ecommercelive/common/business/effect2/model/TemplateFieldData;
+
+    if-eqz v0, :cond_1
+
+    iget-object v2, v0, Lcom/ss/android/ugc/aweme/influencer/ecommercelive/common/business/effect2/model/TemplateFieldData;->fieldText:Lcom/ss/android/ugc/aweme/influencer/ecommercelive/common/business/effect2/model/TemplateFieldText;
+
+    if-eqz v2, :cond_1
+
+    iget-object v0, p0, LX/1D1a;->LIZIZ:LX/02zH;
+
+    invoke-interface {v0}, LX/02zH;->getValue()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Landroid/widget/TextView;
+
+    iget-object v0, v2, Lcom/ss/android/ugc/aweme/influencer/ecommercelive/common/business/effect2/model/TemplateFieldText;->content:Ljava/lang/String;
+
+    invoke-virtual {v1, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    iget-object v0, p0, LX/1D1a;->LIZIZ:LX/02zH;
+
+    invoke-interface {v0}, LX/02zH;->getValue()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/bytedance/tux/input/TuxTextView;
+
+    iget-object v0, v2, Lcom/ss/android/ugc/aweme/influencer/ecommercelive/common/business/effect2/model/TemplateFieldText;->lineLimit:Ljava/lang/Integer;
+
+    invoke-static {v1, v0}, LX/1D1Y;->LIZJ(Lcom/bytedance/tux/input/TuxTextView;Ljava/lang/Integer;)V
+
+    :cond_1
+    return-void
+.end method
+
+.method public final LIZIZ(Lkotlin/jvm/internal/AwS405S0200000_33_I1;)V
+    .locals 0
+
+    iput-object p1, p0, LX/1D1a;->LIZJ:Lkotlin/jvm/functions/Function0;
+
+    return-void
+.end method

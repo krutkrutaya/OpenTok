@@ -1,0 +1,99 @@
+.class public final LX/18RG;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic LL:I
+
+.field public final synthetic LLJJIJI:I
+
+.field public final synthetic LLJJIJIIJIL:F
+
+.field public final synthetic LLJJIJIL:Ljava/lang/String;
+
+.field public final synthetic LLJJJ:LX/18RF;
+
+
+# direct methods
+.method public constructor <init>(LX/18RF;IIFLjava/lang/String;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    iput-object p1, p0, LX/18RG;->LLJJJ:LX/18RF;
+
+    iput p2, p0, LX/18RG;->LL:I
+
+    iput p3, p0, LX/18RG;->LLJJIJI:I
+
+    iput p4, p0, LX/18RG;->LLJJIJIIJIL:F
+
+    iput-object p5, p0, LX/18RG;->LLJJIJIL:Ljava/lang/String;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 6
+
+    const-string v5, "VEEditor@7fe9.<field>$4$onCallback$1"
+
+    invoke-static {v5}, LX/02xm;->LIZ(Ljava/lang/String;)V
+
+    :try_start_0
+    iget-object v0, p0, LX/18RG;->LLJJJ:LX/18RF;
+
+    iget-object v0, v0, LX/18RF;->LIZ:Lcom/ss/android/vesdk/VEEditor;
+
+    iget-object v0, v0, Lcom/ss/android/vesdk/VEEditor;->LLJJLIIIJLLLLLLLZ:LX/18Qr;
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, p0, LX/18RG;->LLJJJ:LX/18RF;
+
+    iget-object v0, v0, LX/18RF;->LIZ:Lcom/ss/android/vesdk/VEEditor;
+
+    iget-object v4, v0, Lcom/ss/android/vesdk/VEEditor;->LLJJLIIIJLLLLLLLZ:LX/18Qr;
+
+    iget v3, p0, LX/18RG;->LL:I
+
+    iget v2, p0, LX/18RG;->LLJJIJI:I
+
+    iget v1, p0, LX/18RG;->LLJJIJIIJIL:F
+
+    iget-object v0, p0, LX/18RG;->LLJJIJIL:Ljava/lang/String;
+
+    invoke-interface {v4, v3, v2, v1, v0}, LX/18Qr;->onCompileError(IIFLjava/lang/String;)V
+
+    goto :goto_0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    :catchall_0
+    move-exception v1
+
+    invoke-static {v1}, LX/08pR;->LIZ(Ljava/lang/Throwable;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    throw v1
+
+    :cond_0
+    :goto_0
+    invoke-static {v5}, LX/02xm;->LIZIZ(Ljava/lang/String;)V
+
+    return-void
+.end method
