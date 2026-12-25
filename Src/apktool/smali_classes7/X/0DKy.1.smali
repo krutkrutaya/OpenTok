@@ -1,0 +1,79 @@
+.class public final LX/0DKy;
+.super LX/02zD;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function0;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LX/02zD;",
+        "Lkotlin/jvm/functions/Function0<",
+        "Ljava/lang/String;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic LL:Ljava/lang/String;
+
+.field public final synthetic LLJJIJI:LX/0DGu;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;LX/0DGu;)V
+    .locals 1
+
+    iput-object p1, p0, LX/0DKy;->LL:Ljava/lang/String;
+
+    iput-object p2, p0, LX/0DKy;->LLJJIJI:LX/0DGu;
+
+    const/4 v0, 0x0
+
+    invoke-direct {p0, v0}, LX/02zD;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .locals 5
+
+    iget-object v4, p0, LX/0DKy;->LL:Ljava/lang/String;
+
+    iget-object v0, p0, LX/0DKy;->LLJJIJI:LX/0DGu;
+
+    iget-object v3, v0, LX/0DGu;->LIZ:Ljava/lang/String;
+
+    iget-object v2, v0, LX/0DGu;->LIZJ:LX/0DFx;
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v0, "registered schema triggerBiz=\'"
+
+    invoke-direct {v1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v0, "\' field=\'"
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v0, "\' path="
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

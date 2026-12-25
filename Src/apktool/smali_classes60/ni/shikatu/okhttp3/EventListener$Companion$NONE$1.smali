@@ -1,0 +1,43 @@
+.class public final Lni/shikatu/okhttp3/EventListener$Companion$NONE$1;
+.super Lni/shikatu/okhttp3/EventListener;
+.source "EventListener.kt"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lni/shikatu/okhttp3/EventListener;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation runtime Lni/shikatu/kotlin/Metadata;
+    d1 = {
+        "\u0000\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000*\u0001\u0000\u0008\n\u0018\u00002\u00020\u0001\u00a8\u0006\u0002"
+    }
+    d2 = {
+        "ni/shikatu/okhttp3/EventListener$Companion$NONE$1",
+        "Lni/shikatu/okhttp3/EventListener;",
+        "okhttp"
+    }
+    k = 0x1
+    mv = {
+        0x2,
+        0x2,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# direct methods
+.method constructor <init>()V
+    .locals 0
+
+    .line 572
+    invoke-direct {p0}, Lni/shikatu/okhttp3/EventListener;-><init>()V
+
+    return-void
+.end method

@@ -1,0 +1,60 @@
+.class public interface abstract annotation Landroidx/annotation/DimenRes;
+.super Ljava/lang/Object;
+.source "DimenRes.jvm.kt"
+
+# interfaces
+.implements Ljava/lang/annotation/Annotation;
+
+
+# annotations
+.annotation runtime Ljava/lang/annotation/Documented;
+.end annotation
+
+.annotation runtime Ljava/lang/annotation/Retention;
+    value = .enum Ljava/lang/annotation/RetentionPolicy;->CLASS:Ljava/lang/annotation/RetentionPolicy;
+.end annotation
+
+.annotation runtime Ljava/lang/annotation/Target;
+    value = {
+        .enum Ljava/lang/annotation/ElementType;->FIELD:Ljava/lang/annotation/ElementType;,
+        .enum Ljava/lang/annotation/ElementType;->METHOD:Ljava/lang/annotation/ElementType;,
+        .enum Ljava/lang/annotation/ElementType;->PARAMETER:Ljava/lang/annotation/ElementType;,
+        .enum Ljava/lang/annotation/ElementType;->LOCAL_VARIABLE:Ljava/lang/annotation/ElementType;
+    }
+.end annotation
+
+.annotation runtime Lni/shikatu/kotlin/Metadata;
+    d1 = {
+        "\u0000\n\n\u0002\u0018\u0002\n\u0002\u0010\u001b\n\u0000\u0008\u0087\u0002\u0018\u00002\u00020\u0001B\u0000\u00a8\u0006\u0002"
+    }
+    d2 = {
+        "Landroidx/annotation/DimenRes;",
+        "",
+        "annotation"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x9,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+.annotation runtime Lni/shikatu/kotlin/annotation/MustBeDocumented;
+.end annotation
+
+.annotation runtime Lni/shikatu/kotlin/annotation/Retention;
+    value = .enum Lni/shikatu/kotlin/annotation/AnnotationRetention;->BINARY:Lni/shikatu/kotlin/annotation/AnnotationRetention;
+.end annotation
+
+.annotation runtime Lni/shikatu/kotlin/annotation/Target;
+    allowedTargets = {
+        .enum Lni/shikatu/kotlin/annotation/AnnotationTarget;->FUNCTION:Lni/shikatu/kotlin/annotation/AnnotationTarget;,
+        .enum Lni/shikatu/kotlin/annotation/AnnotationTarget;->PROPERTY_GETTER:Lni/shikatu/kotlin/annotation/AnnotationTarget;,
+        .enum Lni/shikatu/kotlin/annotation/AnnotationTarget;->PROPERTY_SETTER:Lni/shikatu/kotlin/annotation/AnnotationTarget;,
+        .enum Lni/shikatu/kotlin/annotation/AnnotationTarget;->VALUE_PARAMETER:Lni/shikatu/kotlin/annotation/AnnotationTarget;,
+        .enum Lni/shikatu/kotlin/annotation/AnnotationTarget;->FIELD:Lni/shikatu/kotlin/annotation/AnnotationTarget;,
+        .enum Lni/shikatu/kotlin/annotation/AnnotationTarget;->LOCAL_VARIABLE:Lni/shikatu/kotlin/annotation/AnnotationTarget;
+    }
+.end annotation

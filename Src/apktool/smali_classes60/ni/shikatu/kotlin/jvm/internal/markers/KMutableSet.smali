@@ -1,0 +1,26 @@
+.class public interface abstract Lni/shikatu/kotlin/jvm/internal/markers/KMutableSet;
+.super Ljava/lang/Object;
+.source "KMarkers.kt"
+
+# interfaces
+.implements Lni/shikatu/kotlin/jvm/internal/markers/KMutableCollection;
+
+
+# annotations
+.annotation runtime Lni/shikatu/kotlin/Metadata;
+    d1 = {
+        "\u0000\n\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\u0008f\u0018\u00002\u00020\u0001\u00a8\u0006\u0002"
+    }
+    d2 = {
+        "Lni/shikatu/kotlin/jvm/internal/markers/KMutableSet;",
+        "Lni/shikatu/kotlin/jvm/internal/markers/KMutableCollection;",
+        "ni.shikatu.kotlin-stdlib"
+    }
+    k = 0x1
+    mv = {
+        0x2,
+        0x4,
+        0x0
+    }
+    xi = 0x30
+.end annotation

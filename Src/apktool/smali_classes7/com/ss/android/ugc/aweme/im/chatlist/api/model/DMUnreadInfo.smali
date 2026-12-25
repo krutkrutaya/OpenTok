@@ -1,0 +1,433 @@
+.class public final Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field public final transient LIZ:Z
+
+.field public final archiveEntranceInfo:Lcom/ss/android/ugc/aweme/inbox/model/ArchiveEntranceUnReadInfo;
+    .annotation runtime LX/03EW;
+        value = "archive_entrance_info"
+    .end annotation
+.end field
+
+.field public final hostTabUnreadMsgCount:I
+    .annotation runtime LX/03EW;
+        value = "host_tab_unread_msg_count"
+    .end annotation
+.end field
+
+.field public final needUnreadDot:Z
+    .annotation runtime LX/03EW;
+        value = "need_unread_dot"
+    .end annotation
+.end field
+
+.field public final primaryTabAllUnreadConvNumWithoutBB:I
+    .annotation runtime LX/03EW;
+        value = "primary_tab_all_unread_conv_num_without_bb"
+    .end annotation
+.end field
+
+.field public final totalUnreadCellCount:I
+    .annotation runtime LX/03EW;
+        value = "total_unread_cell_count"
+    .end annotation
+.end field
+
+.field public final totalUnreadMsgCount:I
+    .annotation runtime LX/03EW;
+        value = "total_unread_msg_count"
+    .end annotation
+.end field
+
+.field public final uid:Ljava/lang/String;
+    .annotation runtime LX/03EW;
+        value = "uid"
+    .end annotation
+.end field
+
+.field public final unreadCountOfEachTab:Ljava/util/Map;
+    .annotation runtime LX/03EW;
+        value = "unread_count_of_each_tab"
+    .end annotation
+
+    .annotation runtime LX/03FA;
+        value = Lcom/ss/android/ugc/aweme/im/chatlist/api/extension/FilterTabTypeMapAdapter;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/Map<",
+            "Lcom/ss/android/ugc/aweme/inbox/filter/FilterTabType;",
+            "Ljava/lang/Integer;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public final unreadDot:I
+    .annotation runtime LX/03EW;
+        value = "unread_dot"
+    .end annotation
+.end field
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 11
+
+    const/4 v1, 0x0
+
+    invoke-static {}, LX/02y9;->LJII()Ljava/util/Map;
+
+    move-result-object v5
+
+    const/4 v2, 0x0
+
+    const/4 v10, -0x1
+
+    move-object v0, p0
+
+    move v3, v2
+
+    move v4, v2
+
+    move v6, v2
+
+    move-object v7, v1
+
+    move v8, v2
+
+    move v9, v2
+
+    invoke-direct/range {v0 .. v10}, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;-><init>(Ljava/lang/String;ZIILjava/util/Map;ILcom/ss/android/ugc/aweme/inbox/model/ArchiveEntranceUnReadInfo;IZI)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;ZIILjava/util/Map;ILcom/ss/android/ugc/aweme/inbox/model/ArchiveEntranceUnReadInfo;IZI)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "ZII",
+            "Ljava/util/Map<",
+            "Lcom/ss/android/ugc/aweme/inbox/filter/FilterTabType;",
+            "Ljava/lang/Integer;",
+            ">;I",
+            "Lcom/ss/android/ugc/aweme/inbox/model/ArchiveEntranceUnReadInfo;",
+            "IZI)V"
+        }
+    .end annotation
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->uid:Ljava/lang/String;
+
+    iput-boolean p2, p0, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->LIZ:Z
+
+    iput p3, p0, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->totalUnreadMsgCount:I
+
+    iput p4, p0, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->totalUnreadCellCount:I
+
+    iput-object p5, p0, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->unreadCountOfEachTab:Ljava/util/Map;
+
+    iput p6, p0, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->hostTabUnreadMsgCount:I
+
+    iput-object p7, p0, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->archiveEntranceInfo:Lcom/ss/android/ugc/aweme/inbox/model/ArchiveEntranceUnReadInfo;
+
+    iput p8, p0, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->primaryTabAllUnreadConvNumWithoutBB:I
+
+    iput-boolean p9, p0, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->needUnreadDot:Z
+
+    iput p10, p0, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->unreadDot:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final LIZ()Z
+    .locals 3
+
+    iget-object v1, p0, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->unreadCountOfEachTab:Ljava/util/Map;
+
+    invoke-interface {v1}, Ljava/util/Map;->isEmpty()Z
+
+    move-result v0
+
+    const/4 v2, 0x1
+
+    if-nez v0, :cond_1
+
+    invoke-interface {v1}, Ljava/util/Map;->entrySet()Ljava/util/Set;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
+    move-result-object v1
+
+    :cond_0
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/util/Map$Entry;
+
+    invoke-interface {v0}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/Number;
+
+    invoke-virtual {v0}, Ljava/lang/Number;->intValue()I
+
+    move-result v0
+
+    if-gez v0, :cond_0
+
+    const/4 v2, 0x0
+
+    :cond_1
+    return v2
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
+
+    const/4 v3, 0x1
+
+    if-ne p0, p1, :cond_0
+
+    return v3
+
+    :cond_0
+    instance-of v0, p1, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;
+
+    const/4 v2, 0x0
+
+    if-nez v0, :cond_1
+
+    return v2
+
+    :cond_1
+    check-cast p1, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;
+
+    iget-object v1, p0, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->uid:Ljava/lang/String;
+
+    iget-object v0, p1, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->uid:Ljava/lang/String;
+
+    invoke-static {v1, v0}, Lkotlin/jvm/internal/Intrinsics;->LJI(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_2
+
+    return v2
+
+    :cond_2
+    iget-boolean v1, p0, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->LIZ:Z
+
+    iget-boolean v0, p1, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->LIZ:Z
+
+    if-eq v1, v0, :cond_3
+
+    return v2
+
+    :cond_3
+    iget v1, p0, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->totalUnreadMsgCount:I
+
+    iget v0, p1, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->totalUnreadMsgCount:I
+
+    if-eq v1, v0, :cond_4
+
+    return v2
+
+    :cond_4
+    iget v1, p0, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->totalUnreadCellCount:I
+
+    iget v0, p1, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->totalUnreadCellCount:I
+
+    if-eq v1, v0, :cond_5
+
+    return v2
+
+    :cond_5
+    iget-object v1, p0, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->unreadCountOfEachTab:Ljava/util/Map;
+
+    iget-object v0, p1, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->unreadCountOfEachTab:Ljava/util/Map;
+
+    invoke-static {v1, v0}, Lkotlin/jvm/internal/Intrinsics;->LJI(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_6
+
+    return v2
+
+    :cond_6
+    iget v1, p0, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->hostTabUnreadMsgCount:I
+
+    iget v0, p1, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->hostTabUnreadMsgCount:I
+
+    if-eq v1, v0, :cond_7
+
+    return v2
+
+    :cond_7
+    iget-object v1, p0, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->archiveEntranceInfo:Lcom/ss/android/ugc/aweme/inbox/model/ArchiveEntranceUnReadInfo;
+
+    iget-object v0, p1, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->archiveEntranceInfo:Lcom/ss/android/ugc/aweme/inbox/model/ArchiveEntranceUnReadInfo;
+
+    invoke-static {v1, v0}, Lkotlin/jvm/internal/Intrinsics;->LJI(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_8
+
+    return v2
+
+    :cond_8
+    iget v1, p0, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->primaryTabAllUnreadConvNumWithoutBB:I
+
+    iget v0, p1, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->primaryTabAllUnreadConvNumWithoutBB:I
+
+    if-eq v1, v0, :cond_9
+
+    return v2
+
+    :cond_9
+    iget-boolean v1, p0, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->needUnreadDot:Z
+
+    iget-boolean v0, p1, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->needUnreadDot:Z
+
+    if-eq v1, v0, :cond_a
+
+    return v2
+
+    :cond_a
+    iget v1, p0, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->unreadDot:I
+
+    iget v0, p1, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->unreadDot:I
+
+    if-eq v1, v0, :cond_b
+
+    return v2
+
+    :cond_b
+    return v3
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    invoke-static {}, LX/02y4;->LIZ()Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    const-string v0, "DMUnreadInfo(uid="
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v0, p0, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->uid:Ljava/lang/String;
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v0, ", isFromCache="
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-boolean v0, p0, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->LIZ:Z
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v0, ", totalUnreadMsgCount="
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v0, p0, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->totalUnreadMsgCount:I
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v0, ", totalUnreadCellCount="
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v0, p0, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->totalUnreadCellCount:I
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v0, ", unreadCountOfEachTab="
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v0, p0, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->unreadCountOfEachTab:Ljava/util/Map;
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v0, ", hostTabUnreadMsgCount="
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v0, p0, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->hostTabUnreadMsgCount:I
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v0, ", archiveEntranceInfo="
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v0, p0, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->archiveEntranceInfo:Lcom/ss/android/ugc/aweme/inbox/model/ArchiveEntranceUnReadInfo;
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v0, ", primaryTabAllUnreadConvNumWithoutBB="
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v0, p0, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->primaryTabAllUnreadConvNumWithoutBB:I
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v0, ", needUnreadDot="
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-boolean v0, p0, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->needUnreadDot:Z
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v0, ", unreadDot="
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v0, p0, Lcom/ss/android/ugc/aweme/im/chatlist/api/model/DMUnreadInfo;->unreadDot:I
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const/16 v0, 0x29
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-static {v1}, LX/02y4;->LIZIZ(Ljava/lang/StringBuilder;)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
