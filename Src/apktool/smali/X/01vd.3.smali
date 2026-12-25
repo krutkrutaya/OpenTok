@@ -1,0 +1,17 @@
+.class public interface abstract LX/01vd;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LX/01C2;
+
+
+# virtual methods
+.method public abstract LLJJL()Ljava/lang/Object;
+.end method
+
+.method public abstract Ll()Ljava/lang/String;
+.end method
+
+.method public abstract synthetic getBtmPageCode()Ljava/lang/String;
+.end method

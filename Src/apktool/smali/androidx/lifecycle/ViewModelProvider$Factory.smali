@@ -1,0 +1,72 @@
+.class public interface abstract Landroidx/lifecycle/ViewModelProvider$Factory;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Landroidx/lifecycle/ViewModelProvider;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "Factory"
+.end annotation
+
+
+# static fields
+.field public static final Companion:Landroidx/lifecycle/ViewModelProvider$Factory$Companion;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    sget-object v0, Landroidx/lifecycle/ViewModelProvider$Factory$Companion;->$$INSTANCE:Landroidx/lifecycle/ViewModelProvider$Factory$Companion;
+
+    sput-object v0, Landroidx/lifecycle/ViewModelProvider$Factory;->Companion:Landroidx/lifecycle/ViewModelProvider$Factory$Companion;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public abstract create(LX/039i;LX/017t;)Landroidx/lifecycle/ViewModel;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Landroidx/lifecycle/ViewModel;",
+            ">(",
+            "LX/039i<",
+            "TT;>;",
+            "LX/017t;",
+            ")TT;"
+        }
+    .end annotation
+.end method
+
+.method public abstract create(Ljava/lang/Class;)Landroidx/lifecycle/ViewModel;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Landroidx/lifecycle/ViewModel;",
+            ">(",
+            "Ljava/lang/Class<",
+            "TT;>;)TT;"
+        }
+    .end annotation
+.end method
+
+.method public abstract create(Ljava/lang/Class;LX/017t;)Landroidx/lifecycle/ViewModel;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Landroidx/lifecycle/ViewModel;",
+            ">(",
+            "Ljava/lang/Class<",
+            "TT;>;",
+            "LX/017t;",
+            ")TT;"
+        }
+    .end annotation
+.end method

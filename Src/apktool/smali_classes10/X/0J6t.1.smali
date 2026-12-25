@@ -1,0 +1,126 @@
+.class public final LX/0J6t;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LX/0J6k;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final LIZ()Ljava/lang/String;
+    .locals 1
+
+    const-string v0, "PromoteLiveSlotProvider"
+
+    return-object v0
+.end method
+
+.method public final LIZIZ()Ljava/util/List;
+    .locals 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "LX/0J6o;",
+            ">;"
+        }
+    .end annotation
+
+    const/4 v0, 0x1
+
+    new-array v2, v0, [LX/0J6o;
+
+    const/4 v1, 0x0
+
+    sget-object v0, LX/0J6o;->SLOT_BROADCAST_PREVIEW_PROMOTE:LX/0J6o;
+
+    aput-object v0, v2, v1
+
+    invoke-static {v2}, LX/0304;->LJIILJJIL([Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final LIZJ(Landroid/content/Context;LX/0J6o;)LX/0NRm;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Landroid/content/Context;",
+            "LX/0J6o;",
+            ")",
+            "LX/0NRm<",
+            "Lcom/bytedance/android/live/slot/IIconSlot;",
+            "Lcom/bytedance/android/live/slot/IIconSlot$SlotViewModel;",
+            "LX/0J6o;",
+            ">;"
+        }
+    .end annotation
+
+    new-instance v0, LX/1ECv;
+
+    invoke-direct {v0, p1}, LX/1ECv;-><init>(Landroid/content/Context;)V
+
+    return-object v0
+.end method
+
+.method public final LIZLLL(Landroid/content/Context;LX/0J6q;)LX/0NRm;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Landroid/content/Context;",
+            "LX/0J6q;",
+            ")",
+            "LX/0NRm<",
+            "Lcom/bytedance/android/live/slot/IFrameSlot;",
+            "Lcom/bytedance/android/live/slot/IFrameSlot$SlotViewModel;",
+            "LX/0J6q;",
+            ">;"
+        }
+    .end annotation
+
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public final LJ()Ljava/util/List;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "LX/0J6q;",
+            ">;"
+        }
+    .end annotation
+
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public final LJFF()V
+    .locals 0
+
+    return-void
+.end method

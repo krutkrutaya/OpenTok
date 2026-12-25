@@ -1,0 +1,29 @@
+.class public interface abstract LX/009s;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# virtual methods
+.method public abstract LIZ()Z
+.end method
+
+.method public abstract LIZIZ(Lkotlin/jvm/functions/Function2;)V
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lkotlin/jvm/functions/Function2<",
+            "-",
+            "LX/009b;",
+            "-",
+            "Ljava/lang/Integer;",
+            "Lkotlin/Unit;",
+            ">;)V"
+        }
+    .end annotation
+.end method
+
+.method public abstract dispose()V
+.end method
+
+.method public abstract isDisposed()Z
+.end method
