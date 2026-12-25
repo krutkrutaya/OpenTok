@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="?a0t" n1:padding="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/ex6" n1:paddingLeft="12.0dip" n1:paddingTop="8.0dip" n1:paddingRight="12.0dip" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="12.0dip" n1:paddingVertical="8.0dip" c62="sac" c66="sac">
+        <X.0311 n1:id="@id/ex4" n1:layout_width="0.0dip" n1:layout_height="28.0dip" n1:layout_marginLeft="8.0dip" n1:layout_marginRight="8.0dip" n1:layout_weight="1.0" n1:layout_marginHorizontal="8.0dip" gcz="bjq" />
+        <X.031L n1:id="@id/ex5" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gc6="true" gc9="ydc" gca="ufs" />
+    </LinearLayout>
+    <View n1:id="@id/ex7" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c62="sac" c65="@id/ex6" />
+</androidx.constraintlayout.widget.ConstraintLayout>

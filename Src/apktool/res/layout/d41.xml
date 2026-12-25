@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:orientation="vertical" n1:id="@id/oen" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <androidx.recyclerview.widget.RecyclerView n1:id="@id/vet" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginTop="8.0dip" n1:layout_weight="1.0" />
-    <View n1:background="?a1e" n1:layout_width="fill_parent" n1:layout_height="1.0px" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="8.0dip" n1:text="@null" n1:textAlignment="center" gcz="bkc" />
-    <androidx.recyclerview.widget.RecyclerView n1:layout_gravity="center" n1:orientation="horizontal" n1:id="@id/j1k" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:layout_marginBottom="4.0dip" />
-</LinearLayout>

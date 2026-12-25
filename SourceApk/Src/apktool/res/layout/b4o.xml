@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:background="@drawable/b7c" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ListView n1:id="@id/q1i" n1:paddingTop="8.0dip" n1:paddingBottom="8.0dip" n1:scrollbars="none" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:divider="?od" n1:dividerHeight="0.5dip" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" />
+</LinearLayout>

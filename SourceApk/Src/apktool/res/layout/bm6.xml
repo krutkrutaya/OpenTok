@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:id="@id/inx" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0Azt n1:id="@id/waf" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <X.0Axc n1:id="@id/onf" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/le9" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="138.0dip" n1:baselineAligned="true" n1:layout_centerHorizontal="true">
+        <X.08X6 n1:layout_gravity="center_vertical" n1:id="@id/le8" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/le0" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:importantForAccessibility="no" n1:layout_marginStart="2.0dip" gdn="@raw/icon_play_fill" gdq="12.0dip" ge3="8.0dip" ggv="?a0p" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/lcz" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:importantForAccessibility="no" gdn="@raw/icon_play_fill" gdq="12.0dip" ge3="8.0dip" ggv="?a0p" />
+    </LinearLayout>
+</RelativeLayout>

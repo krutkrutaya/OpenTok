@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:orientation="vertical" n1:id="@id/ofa" n1:paddingLeft="@dimen/a0j" n1:paddingRight="@dimen/a0j" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.032j n1:layout_gravity="center_horizontal" n1:id="@id/tv_desc" style="@style/adk" />
-</LinearLayout>

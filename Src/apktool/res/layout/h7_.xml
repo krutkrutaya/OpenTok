@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:background="@drawable/epl" n1:layout_width="wrap_content" n1:layout_height="36.0dip" n1:layout_margin="@dimen/wb" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.030j n1:textSize="13.0sp" n1:textColor="?f_u" n1:ellipsize="end" n1:gravity="center" n1:id="@id/tv_send_for" n1:layout_width="wrap_content" n1:layout_height="30.0dip" n1:text="@null" n1:lines="1" n1:textAlignment="center" n1:layout_marginStart="12.0dip" c5_="true" c5d="sac" c62="sac" c66="sac" c6a="140.0dip" c6b="50.0dip" />
-    <FrameLayout n1:id="@id/eme" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:paddingStart="6.0dip" n1:paddingEnd="10.0dip" c5j="sac" c61="@id/tv_send_for" c66="sac">
-        <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center" n1:id="@id/m4g" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:mirrorForRtl="true" bzt="@raw/icon_chevron_right_ltr" c0a="?f_m" />
-    </FrameLayout>
-</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="54.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.widget.RadiusLayout n1:layout_gravity="bottom" n1:layout_width="fill_parent" n1:layout_height="45.0dip" bpb="@dimen/cz">
+        <FrameLayout n1:background="?to" n1:layout_width="fill_parent" n1:layout_height="45.0dip">
+            <com.bytedance.lighten.loader.SmartImageView n1:id="@id/j9h" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:importantForAccessibility="no" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:layout_gravity="start|center" n1:id="@id/j9s" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:layout_marginStart="90.0dip" gcz="bjs" />
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|center" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="15.0dip" gdn="@raw/icon_chevron_right_ltr" ggv="?f6" />
+        </FrameLayout>
+    </com.bytedance.tux.widget.RadiusLayout>
+    <com.bytedance.lighten.loader.SmartImageView n1:layout_gravity="start|bottom" n1:id="@id/j9r" n1:layout_width="70.0dip" n1:layout_height="54.0dip" n1:layout_marginBottom="0.0dip" n1:contentDescription="social avatar entrance image" n1:layout_marginStart="10.0dip" />
+</FrameLayout>

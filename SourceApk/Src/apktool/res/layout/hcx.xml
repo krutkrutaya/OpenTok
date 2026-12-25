@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0365 n1:layout_width="fill_parent" n1:layout_height="64.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:gravity="center" n1:layout_width="@dimen/b82" n1:layout_height="wrap_content" c5d="sac" c62="sac" c66="sac">
+        <X.030i n1:textColor="?fan" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/vc5" n1:layout_width="wrap_content" n1:layout_height="wrap_content" style="@style/a_w" />
+    </FrameLayout>
+    <FrameLayout n1:id="@id/kjf" n1:layout_width="@dimen/b7y" n1:layout_height="@dimen/b7y" n1:layout_marginStart="@dimen/b80" c5d="sac" c62="sac" c66="sac">
+        <ImageView n1:layout_gravity="center" n1:id="@id/user_avatar" n1:padding="3.0dip" n1:layout_width="@dimen/b7z" n1:layout_height="@dimen/b7z" n1:src="@drawable/f61" n1:scaleType="fitXY" />
+        <FrameLayout n1:layout_gravity="center" n1:id="@id/na8" n1:layout_width="@dimen/b7y" n1:layout_height="@dimen/b7y">
+            <X.0353 n1:id="@id/na7" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            <X.0353 n1:layout_gravity="end|bottom" n1:id="@id/nrp" n1:background="@drawable/eaw" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:scaleType="centerCrop" />
+        </FrameLayout>
+    </FrameLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_centerVertical="true" n1:layout_marginStart="@dimen/b88" n1:layout_marginEnd="64.0dip" c5d="sac" c5j="sac" c61="@id/kjf" c66="sac">
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/user_name_container" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5e="@id/pqu" c62="sac" c66="sac">
+            <X.030i n1:textColor="?fan" n1:ellipsize="end" n1:id="@id/user_name" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_weight="1.0" n1:textAlignment="viewStart" c5p="@dimen/b8g" style="@style/a_x" />
+            <include layout="@layout/i5i" />
+        </LinearLayout>
+        <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/pqu" n1:background="@drawable/eak" n1:layout_width="wrap_content" n1:layout_height="24.0dip" n1:layout_marginTop="6.0dip" n1:paddingEnd="4.0dip" c5d="sac" c62="@id/user_name_container" c65="@id/user_name_container">
+            <X.0353 n1:id="@id/na5" n1:layout_width="@dimen/b7w" n1:layout_height="@dimen/b7w" n1:scaleType="fitXY" />
+            <X.030i n1:textColor="?faq" n1:ellipsize="end" n1:gravity="start|center" n1:id="@id/tv_user_description" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="24.0dip" n1:maxLines="1" n1:textAlignment="viewStart" n1:layout_marginStart="2.0dip" c5p="@dimen/b8f" style="@style/aa1" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.030i n1:textColor="?fan" n1:id="@id/ticket_count" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="24.0dip" n1:layout_marginEnd="16.0dip" c5d="sac" c5j="sac" c66="sac" style="@style/a_z" />
+</X.0365>

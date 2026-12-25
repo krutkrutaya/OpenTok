@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:background="?f9e" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:layout_width="fill_parent" n1:layout_height="52.0dip">
+        <FrameLayout n1:layout_gravity="start" n1:id="@id/hfh" n1:layout_width="48.0dip" n1:layout_height="fill_parent">
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center" n1:layout_width="24.0dip" n1:layout_height="24.0dip" bzt="?d82" c0a="?f8i" />
+        </FrameLayout>
+        <X.030i n1:textColor="?fan" n1:layout_gravity="center" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" style="@style/a_h" />
+        <FrameLayout n1:layout_gravity="end" n1:id="@id/hfg" n1:layout_width="48.0dip" n1:layout_height="fill_parent">
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center" n1:layout_width="24.0dip" n1:layout_height="24.0dip" bzt="?ej0" c0a="?f8i" />
+        </FrameLayout>
+    </FrameLayout>
+    <FrameLayout n1:id="@id/hfi" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+</LinearLayout>

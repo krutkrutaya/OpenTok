@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/rnd" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <X.08dJ n1:id="@id/rn_" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c66="sac">
+            <X.032S n1:id="@id/rne" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        </X.08dJ>
+        <X.05hh n1:id="@id/rnf" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" gec="luy" />
+    </FrameLayout>
+    <FrameLayout n1:layout_gravity="center|bottom" n1:id="@id/kds" n1:background="@drawable/amd" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginBottom="32.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:paddingLeft="@dimen/vi" n1:paddingRight="@dimen/vi" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:backgroundTint="?a0x" n1:paddingHorizontal="@dimen/vi">
+            <FrameLayout n1:id="@id/db_" n1:clipChildren="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5t="s6t" c62="sac" c66="sac">
+                <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end" n1:id="@id/d_x" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5t="s6t" c62="sac" c66="sac" />
+            </FrameLayout>
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:layout_gravity="center" n1:id="@id/eod" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxWidth="306.0dip" n1:maxLines="1" n1:layout_marginStart="@dimen/w5" c5d="sac" c5k="@id/lyr" c61="@id/db_" c66="sac" c6_="wrap" gcz="bka" />
+            <FrameLayout n1:id="@id/lyr" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/wb" n1:layout_marginBottom="@dimen/wb" n1:layout_marginStart="@dimen/vx" c5d="sac" c5j="sac" c66="sac">
+                <X.01de n1:layout_gravity="center" n1:id="@id/eo7" n1:layout_width="@dimen/vr" n1:layout_height="@dimen/vr" />
+                <com.bytedance.tux.status.loading.TuxSpinner n1:layout_gravity="center" n1:id="@id/eok" n1:visibility="gone" n1:layout_width="@dimen/vr" n1:layout_height="@dimen/vr" gdn="@raw/icon_spinner_normal" ggv="?a30" />
+            </FrameLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </FrameLayout>
+</FrameLayout>

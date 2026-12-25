@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:orientation="vertical" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?ie" n1:ellipsize="end" n1:gravity="left|center" n1:id="@id/trending_follow_subtitle" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="2" n1:layout_marginStart="@dimen/vl" n1:layout_marginEnd="@dimen/vl" gcz="bk_" />
-    <androidx.recyclerview.widget.RecyclerView n1:id="@id/trending_follow_recycler" n1:paddingTop="8.0dip" n1:paddingBottom="16.0dip" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="109.0dip" n1:overScrollMode="never" n1:paddingStart="@dimen/vl" n1:paddingEnd="@dimen/vl" />
-</LinearLayout>

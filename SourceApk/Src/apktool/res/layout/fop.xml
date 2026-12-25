@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="horizontal" n1:paddingLeft="@dimen/vl" n1:paddingTop="@dimen/vi" n1:paddingRight="@dimen/vl" n1:paddingBottom="@dimen/vi" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="@dimen/vl" n1:paddingVertical="@dimen/vi" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.widget.RadiusLayout n1:layout_width="wrap_content" n1:layout_height="wrap_content" bpb="@dimen/db">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/lyr" n1:layout_width="27.0dip" n1:layout_height="26.0dip" n1:button="@null" n1:scaleType="fitCenter" n1:contentDescription="@null" frc="true" gdn="@raw/icon_block" gdq="26.0dip" ge3="26.0dip" ggv="?a33" />
+    </com.bytedance.tux.widget.RadiusLayout>
+    <LinearLayout n1:orientation="vertical" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:layout_marginStart="10.0dip" n1:layout_marginEnd="16.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?vd" n1:gravity="start" n1:id="@id/title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:labelFor="@id/fjq" gcz="bjo" />
+    </LinearLayout>
+    <X.0326 n1:layout_gravity="bottom" n1:id="@id/fjq" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+</LinearLayout>

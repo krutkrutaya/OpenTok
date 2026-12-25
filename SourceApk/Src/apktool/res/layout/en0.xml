@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/dq4" n1:background="?a2m" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:alpha="0.0" />
+    <X.02Kn n1:layout_gravity="bottom" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="150.0dip">
+        <com.bytedance.tux.widget.RadiusLayout n1:id="@id/lfw" n1:layout_width="fill_parent" n1:layout_height="wrap_content" bfn="true" bfq="0.0dip" bpd="@dimen/d0" bpf="@dimen/d0" by_="true" c53="@null">
+            <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/lfx" n1:layout_width="fill_parent" n1:layout_height="52.0dip" />
+                <X.02Ko n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                    <LinearLayout n1:orientation="vertical" n1:id="@id/lfl" n1:background="?a2s" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+                </X.02Ko>
+            </LinearLayout>
+        </com.bytedance.tux.widget.RadiusLayout>
+    </X.02Kn>
+</FrameLayout>

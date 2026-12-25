@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<merge xmlns="">
-    <View n1:id="@id/hyn" n1:background="@color/bv" n1:layout_width="fill_parent" n1:layout_height="1.0px"
-      xmlns:n1="http://schemas.android.com/apk/res/android" />
-    <com.bytedance.tux.input.TuxTextView n2:textColor="@color/cy" n2:gravity="center" n2:id="@id/vg8" n2:layout_width="wrap_content" n2:layout_height="48.0dip" gcz="bjs"
-      xmlns:n2="http://schemas.android.com/apk/res/android" />
-</merge>

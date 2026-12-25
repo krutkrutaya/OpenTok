@@ -1,0 +1,19 @@
+.class public final LX/1PPm;
+.super LX/1PPa;
+.source "SourceFile"
+
+
+# instance fields
+.field public final synthetic LL:LX/0BjF;
+
+
+# direct methods
+.method public constructor <init>(LX/0BjF;)V
+    .locals 0
+
+    iput-object p1, p0, LX/1PPm;->LL:LX/0BjF;
+
+    invoke-direct {p0}, LX/1PPa;-><init>()V
+
+    return-void
+.end method

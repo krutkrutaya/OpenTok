@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.09xK n1:layout_gravity="center" n1:id="@id/r1q" n1:focusable="false" n1:focusableInTouchMode="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <X.09xK n1:layout_gravity="center" n1:id="@id/r1r" n1:focusable="false" n1:focusableInTouchMode="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <X.09xK n1:layout_gravity="center" n1:id="@id/r1s" n1:focusable="false" n1:focusableInTouchMode="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <X.09xK n1:layout_gravity="center" n1:id="@id/r1t" n1:focusable="false" n1:focusableInTouchMode="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</merge>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:layout_alignParentEnd="true" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1axb n1:gravity="center" n1:layout_gravity="end|center" n1:id="@id/text_to_image_album_entrance" n1:layout_width="wrap_content" n1:layout_height="36.0dip" ghr="kp5" />
+</FrameLayout>

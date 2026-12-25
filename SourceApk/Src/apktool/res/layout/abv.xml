@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/wc7" n1:background="@color/zm" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0xoE n1:id="@id/k5b" n1:background="@color/ec" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="@dimen/iw" c5d="sac" g8p="@dimen/j0" g8z="true">
+        <include layout="@layout/abw" />
+    </X.0xoE>
+    <LinearLayout n1:orientation="vertical" n1:id="@id/wc8" n1:paddingBottom="16.0dip" n1:visibility="gone" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_above="@id/k5b" c5e="@id/k5b">
+        <include layout="@layout/abx" />
+    </LinearLayout>
+    <View n1:id="@id/v_com_beauty_list_touch_outside" n1:background="@color/zm" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:soundEffectsEnabled="false" n1:importantForAccessibility="no" c5e="@id/wc8" />
+</androidx.constraintlayout.widget.ConstraintLayout>

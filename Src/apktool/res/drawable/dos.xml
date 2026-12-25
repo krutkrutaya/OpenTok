@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<vector android:height="8.0dip" android:width="20.0dip" android:viewportWidth="20.0" android:viewportHeight="8.0"
-  xmlns:android="http://schemas.android.com/apk/res/android">
-    <path android:name="upward_bezier_curve" android:fillColor="#66333333" android:pathData="             M 0,8             C 3.3331,8 5.338,5.1537 6.9559,2.8566             C 8.0505,1.3026 8.9681,0 10,0             C 11.0319,0 11.9495,1.3026 13.0441,2.8566             C 14.662,5.1537 16.6669,8 20,8" android:strokeWidth="0.0" android:strokeLineCap="round" />
-</vector>

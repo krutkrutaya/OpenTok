@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:background="@drawable/dbu" n1:layout_width="96.0dip" n1:layout_height="128.0dip" n1:clipToOutline="true" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/yl4" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" />
-    <X.03GZ n1:id="@id/yl5" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
-</FrameLayout>

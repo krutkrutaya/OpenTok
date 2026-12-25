@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/hwo" n1:background="@color/a0z" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:layout_gravity="center" n1:orientation="vertical" n1:id="@id/jpz" n1:background="@drawable/dwt" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginHorizontal="32.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="end" n1:id="@id/ndk" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_margin="8.0dip" bzt="?eza" g6b="?f8i" />
+        <X.01de n1:id="@id/q1j" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="120.0dip" n1:scaleType="fitCenter" />
+        <X.0353 n1:layout_gravity="center" n1:id="@id/jq5" n1:layout_width="56.0dip" n1:layout_height="56.0dip" n1:layout_marginTop="16.0dip" />
+        <X.030i n1:textColor="@color/cy" n1:gravity="center" n1:id="@id/jq6" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" style="@style/a_d" />
+        <X.030i n1:textColor="@color/a7a" n1:gravity="center" n1:id="@id/tvPrompt" n1:scrollbars="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="20.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginRight="20.0dip" n1:maxHeight="80.0dip" n1:text="@null" n1:layout_marginHorizontal="20.0dip" style="@style/a_j" />
+        <X.030i n1:textColor="@color/a7c" n1:gravity="center" n1:id="@id/tvRedirect" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" style="@style/a_k" />
+        <FrameLayout n1:id="@id/kv3" n1:background="@drawable/dws" n1:layout_width="fill_parent" n1:layout_height="44.0dip" n1:layout_marginLeft="20.0dip" n1:layout_marginTop="22.0dip" n1:layout_marginRight="20.0dip" n1:layout_marginHorizontal="20.0dip" c5e="@id/tvReminder">
+            <X.030i n1:textColor="@color/bd" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/kzf" n1:layout_width="wrap_content" n1:layout_height="fill_parent" style="@style/a_l" />
+        </FrameLayout>
+        <X.030i n1:textColor="#88161823" n1:gravity="center" n1:layout_gravity="center" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="20.0dip" n1:layout_marginTop="10.0dip" n1:layout_marginRight="20.0dip" n1:layout_marginBottom="12.0dip" n1:text="@null" n1:layout_marginHorizontal="20.0dip" style="@style/a_y" />
+    </LinearLayout>
+</FrameLayout>

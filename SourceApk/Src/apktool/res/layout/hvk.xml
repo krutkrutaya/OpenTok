@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.033V n1:id="@id/wfj" n1:background="?c9l" n1:layout_width="fill_parent" n1:layout_height="fill_parent" gaf="16.0dip" gax="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:layout_gravity="center" n1:id="@id/ttlive_invite_friends_selector_container" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <X.05hh n1:layout_gravity="center" n1:id="@id/z0u" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" gec="k2n" />
+</X.033V>

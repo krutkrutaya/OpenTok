@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center" n1:orientation="vertical" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/k6h" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <RelativeLayout n1:layout_width="60.0dip" n1:layout_height="60.0dip">
+            <ImageView n1:id="@id/nht" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginRight="5.0dip" n1:layout_marginBottom="5.0dip" n1:src="@drawable/af6" n1:scaleType="fitXY" n1:layout_alignParentRight="true" n1:layout_alignParentBottom="true" n1:layout_alignParentEnd="true" />
+        </RelativeLayout>
+    </FrameLayout>
+</LinearLayout>

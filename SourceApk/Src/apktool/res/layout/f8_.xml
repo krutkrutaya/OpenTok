@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:layout_gravity="center|bottom" n1:orientation="horizontal" n1:background="@drawable/ada" n1:layout_width="wrap_content" n1:layout_height="40.0dip" n1:layout_marginBottom="81.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="@drawable/agd" n1:gravity="center" n1:id="@id/smq" n1:background="@drawable/ad9" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:minWidth="74.5dip" n1:text="@null" n1:paddingStart="12.5dip" n1:paddingEnd="10.0dip" gcz="bka" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="@drawable/agd" n1:gravity="center" n1:id="@id/video_mode_btn" n1:background="@drawable/ae2" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:minWidth="74.5dip" n1:text="@null" n1:paddingStart="10.0dip" n1:paddingEnd="12.5dip" gcz="bka" />
+</LinearLayout>

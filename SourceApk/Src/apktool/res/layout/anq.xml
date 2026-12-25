@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0Aev n1:layout_width="fill_parent" n1:layout_height="72.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.ss.android.ugc.aweme.base.ui.SmartAvatarImageView n1:id="@id/ese" n1:layout_width="56.0dip" n1:layout_height="56.0dip" c56="50%" c76="16dp" />
+    <com.bytedance.tux.input.TuxTextView n1:id="@id/esg" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c56="50%" c7f="100%-16dp" gcz="bjg" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/esk" n1:layout_height="wrap_content" c56="50%" c76="ese.right+8dp" c7f="esg.left-8dp">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/esj" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/esi" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="2" n1:textDirection="locale" c5_="true" c5d="sac" c5k="@id/esh" c5s="0.0" c5t="s6t" c62="sac" c66="sac" gcz="bjw" />
+            <FrameLayout n1:id="@id/esh" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="14.0dip" n1:layout_marginStart="4.0dip" c5d="@id/esi" c5j="sac" c61="@id/esi" c66="@id/esi" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/esf" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vx" n1:text="@null" n1:textDirection="locale" gcz="bka" />
+    </LinearLayout>
+</X.0Aev>

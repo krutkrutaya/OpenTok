@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:background="@drawable/b9a" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/qd6" n1:layout_width="@dimen/vd" n1:layout_height="wrap_content" n1:maxLines="2" c5k="@id/trail_btn" c62="sac" c66="sac" gcz="bjo" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/qd5" n1:layout_width="@dimen/vd" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" n1:maxLines="3" c5d="sac" c5k="@id/trail_btn" c62="@id/qd6" c65="@id/qd6" gcz="bk_" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a21" n1:layout_gravity="end" n1:id="@id/trail_btn" n1:background="@drawable/b9b" n1:paddingLeft="8.0dip" n1:paddingTop="7.0dip" n1:paddingRight="8.0dip" n1:paddingBottom="7.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="@dimen/wb" n1:paddingHorizontal="8.0dip" n1:paddingVertical="7.0dip" c5d="sac" c5j="sac" c66="@id/qd6" gcz="bke" />
-</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,106 @@
+.class public final LX/1PiN;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# direct methods
+.method public static LIZ(Ljava/lang/Object;Ljava/util/Set;)Z
+    .locals 4
+
+    const/4 v3, 0x1
+
+    if-ne p1, p0, :cond_0
+
+    return v3
+
+    :cond_0
+    instance-of v0, p0, Ljava/util/Set;
+
+    const/4 v2, 0x0
+
+    if-eqz v0, :cond_2
+
+    check-cast p0, Ljava/util/Set;
+
+    :try_start_0
+    invoke-interface {p1}, Ljava/util/Set;->size()I
+
+    move-result v1
+
+    invoke-interface {p0}, Ljava/util/Set;->size()I
+
+    move-result v0
+
+    if-ne v1, v0, :cond_1
+
+    invoke-interface {p1, p0}, Ljava/util/Set;->containsAll(Ljava/util/Collection;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    return v3
+
+    :cond_1
+    const/4 v3, 0x0
+
+    return v3
+    :try_end_0
+    .catch Ljava/lang/NullPointerException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/ClassCastException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    :cond_2
+    return v2
+.end method
+
+.method public static LIZIZ(Ljava/util/Set;)I
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/Set<",
+            "*>;)I"
+        }
+    .end annotation
+
+    invoke-interface {p0}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    const/4 v1, 0x0
+
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
+
+    move-result v0
+
+    :goto_1
+    add-int/2addr v1, v0
+
+    not-int v0, v1
+
+    not-int v1, v0
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    goto :goto_1
+
+    :cond_1
+    return v1
+.end method

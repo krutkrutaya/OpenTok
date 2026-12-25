@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0PXk n1:orientation="horizontal" n1:background="?c3" n1:layout_width="fill_parent" n1:layout_height="49.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip" g_f="8.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textSize="13.0sp" n1:textColor="?a33" n1:gravity="center" n1:layout_gravity="center_vertical" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:singleLine="true" n1:includeFontPadding="false" n1:layout_marginStart="8.0dip" style="@style/aa0" />
+    <X.038L n1:layout_gravity="center_vertical" n1:id="@id/ticket_icon" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:src="@drawable/et6" n1:scaleType="fitXY" n1:layout_marginStart="2.0dip" n1:layout_marginEnd="2.0dip" />
+    <X.030i n1:textSize="17.0sp" n1:textColor="?a32" n1:gravity="center" n1:layout_gravity="center_vertical" n1:id="@id/total_points_num" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:singleLine="true" n1:includeFontPadding="false" style="@style/a_i" />
+    <LinearLayout n1:gravity="end" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <X.0385 n1:layout_gravity="end|bottom" n1:id="@id/ticket_icon_bg" n1:layout_width="76.0dip" n1:layout_height="49.0dip" n1:src="@drawable/fbi" n1:scaleType="fitXY" n1:layout_marginEnd="0.0dip" />
+    </LinearLayout>
+</X.0PXk>

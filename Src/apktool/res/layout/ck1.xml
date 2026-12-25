@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.0323 n1:textSize="13.0dip" n1:gravity="center" n1:id="@id/tv_es_panel_title" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:text="@null" c5j="sac" c62="sac" c66="sac" g8t="?a30" />
-    <com.ss.android.ugc.tools.view.style.StyleRecyclerView n1:id="@id/wiv" n1:background="?a0t" n1:layout_width="fill_parent" n1:layout_height="106.0dip" c5j="sac" c62="sac" c65="@id/tv_es_panel_title" g8f="16.0dip" g8j="16.0dip" g8l="16.0dip" />
-    <X.07ZM n1:layout_gravity="center" n1:id="@id/ib0" n1:visibility="gone" n1:layout_width="48.0dip" n1:layout_height="106.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/tv_es_panel_title" />
-</androidx.constraintlayout.widget.ConstraintLayout>

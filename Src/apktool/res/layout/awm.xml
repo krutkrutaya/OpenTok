@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/user_panel_layout" n1:layout_width="276.0dip" n1:layout_height="72.0dip" n1:layout_marginTop="23.0dip" c5j="@id/dqj" c62="@id/dqj" c66="@id/dqj" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <View n1:id="@id/rw2" n1:background="@drawable/b2u" n1:visibility="gone" n1:layout_width="58.0dip" n1:layout_height="58.0dip" n1:layout_marginTop="7.0dip" n1:layout_marginStart="7.0dip" c62="sac" c66="sac" />
-    <X.0338 n1:id="@id/lj2" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginStart="12.0dip" c62="sac" c66="sac" fn6="@drawable/c8i" fn7="ff9" />
-    <com.bytedance.tux.icon.TuxIconView n1:id="@id/liz" n1:background="@drawable/b2o" n1:padding="7.0dip" n1:visibility="gone" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:layout_marginTop="12.0dip" n1:contentDescription="head_tt_icon" n1:layout_marginStart="12.0dip" c62="sac" c66="sac" gdn="@raw/icon_color_tiktok_logo_light" gdq="34.0dip" ge3="34.0dip" />
-    <com.bytedance.tux.icon.TuxIconView n1:id="@id/lj0" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:layout_marginTop="42.0dip" n1:contentDescription="head_tt_icon_small" n1:layout_marginStart="42.0dip" c62="sac" c66="sac" gdn="@raw/icon_color_tiktok_dark_squircle" />
-    <com.bytedance.tux.icon.TuxIconView n1:id="@id/user_gender" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:layout_marginTop="20.0dip" n1:contentDescription="user_gender" n1:layout_marginEnd="12.0dip" c5j="sac" c66="sac" gdn="@raw/icon_color_paperplane_circle" />
-</androidx.constraintlayout.widget.ConstraintLayout>

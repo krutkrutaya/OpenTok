@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:padding="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/us_order_submit_order_summary_module_name" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" c62="sac" c66="sac" gcz="bjl" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/gl6" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" c62="sac" c65="@id/us_order_submit_order_summary_module_name">
+        <ViewStub n1:id="@id/us_order_submit_order_summary_member" n1:layout="@layout/bi5" n1:inflatedId="@id/us_order_submit_order_summary_member" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        <X.0jof n1:id="@id/us_order_submit_order_summary_membership_new_style" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="16.0dip" />
+        <LinearLayout n1:orientation="vertical" n1:id="@id/hcr" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <include n1:id="@id/us_order_submit_order_summary_module_promotions" layout="@layout/bi6" />
+            <X.0348 n1:id="@id/us_deals_discount_labels_layout" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" bwt="olu" bwv="2" />
+        </LinearLayout>
+        <View n1:id="@id/us_deals_discount_labels_placeholder" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="8.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/us_order_submit_order_summary_promotion_tips" n1:padding="12.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="8.0dip" gcz="bkh" />
+        <View n1:id="@id/us_order_submit_order_summary_module_line_separator" n1:background="?od" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="16.0dip" />
+        <androidx.recyclerview.widget.RecyclerView n1:id="@id/us_order_submit_order_summary_items" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        <X.0jn7 n1:id="@id/us_order_submit_order_summary_tax_desc" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        <ViewStub n1:id="@id/us_order_submit_order_summary_donation" n1:layout="@layout/bi4" n1:inflatedId="@id/us_order_submit_order_summary_donation" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        <View n1:background="?od" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+        <androidx.constraintlayout.widget.ConstraintLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/us_order_submit_order_summary_total_price_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginEnd="4.0dip" c5_="true" c5b="@id/us_order_submit_order_summary_total_price_text" c5k="@id/us_order_submit_order_summary_total_price_icon" c5s="0.0" c5t="s6t" c62="sac" c6s="16.0dip" gcz="bjs" />
+            <ViewStub n1:id="@id/us_order_submit_order_summary_total_price_icon" n1:layout="@layout/bi8" n1:inflatedId="@id/us_order_submit_order_summary_total_price_icon" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="16.0dip" c5d="@id/us_order_submit_order_summary_total_price_text" c5k="@id/us_order_submit_order_summary_total_price_text" c5s="0.0" c61="@id/us_order_submit_order_summary_total_price_title" c66="@id/us_order_submit_order_summary_total_price_text" gdn="@raw/icon_info_circle" ggv="?a30" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/us_order_submit_order_summary_total_price_text" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5j="sac" gcz="bjs" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/us_order_submit_order_summary_s_points_container" n1:paddingLeft="@dimen/wb" n1:paddingTop="@dimen/vi" n1:paddingRight="@dimen/wb" n1:paddingBottom="@dimen/vi" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vl" n1:paddingHorizontal="@dimen/wb" n1:paddingVertical="@dimen/vi">
+            <com.bytedance.tux.input.TuxTextView n1:ellipsize="end" n1:id="@id/us_order_submit_order_summary_s_points_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="2" c5k="@id/us_order_submit_order_summary_s_points_text" c62="sac" c66="sac" />
+            <com.bytedance.tux.input.TuxTextView n1:id="@id/us_order_submit_order_summary_s_points_text" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="@dimen/vl" c5j="sac" c61="@id/us_order_submit_order_summary_s_points_title" c66="sac" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+    <include n1:id="@id/us_order_submit_order_summary_skeleton" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" c62="sac" c65="@id/us_order_submit_order_summary_module_name" c69="1.0" layout="@layout/bi7" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns="">
+    <item n1:bottom="152.0dip"
+      xmlns:n1="http://schemas.android.com/apk/res/android">
+        <shape n1:shape="rectangle">
+            <gradient n1:startColor="#0d41c6ff" n1:endColor="#0d7a76ff" n1:angle="0.0" n1:centerColor="#0d3797ff" />
+        </shape>
+    </item>
+    <item n2:top="48.0dip" n2:bottom="64.0dip"
+      xmlns:n2="http://schemas.android.com/apk/res/android">
+        <shape n2:shape="rectangle">
+            <gradient n2:startColor="#1141c6ff" n2:endColor="#117a76ff" n2:angle="0.0" n2:centerColor="#113797ff" />
+        </shape>
+    </item>
+    <item n3:top="136.0dip"
+      xmlns:n3="http://schemas.android.com/apk/res/android">
+        <shape n3:shape="rectangle">
+            <gradient n3:startColor="#11519cff" n3:endColor="#00519cff" n3:angle="270.0" />
+        </shape>
+    </item>
+    <item>
+        <shape n4:shape="rectangle"
+          xmlns:n4="http://schemas.android.com/apk/res/android">
+            <gradient n4:startColor="#59ffffff" n4:endColor="#00ffd5f0" n4:angle="0.0" n4:type="radial" n4:centerX="0.75" n4:centerY="0.4" n4:gradientRadius="170.0dip" n4:centerColor="#2bffeaf8" />
+        </shape>
+    </item>
+</layer-list>

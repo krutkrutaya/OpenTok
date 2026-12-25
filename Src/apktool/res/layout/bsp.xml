@@ -1,3 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<X.068G n1:textSize="16.0sp" n1:textColor="@color/sh" n1:id="@id/tv_restrict" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="100.0dip" n1:shadowColor="@color/au" n1:shadowDy="1.0" n1:shadowRadius="1.0" n1:layout_marginStart="15.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android" />

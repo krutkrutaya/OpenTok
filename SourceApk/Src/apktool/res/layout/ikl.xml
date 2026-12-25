@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/l0k" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="48.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ViewStub n1:id="@id/zv5" n1:layout="@layout/ila" n1:inflatedId="@id/zv4" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ViewStub n1:id="@id/rjz" n1:layout="@layout/il7" n1:inflatedId="@id/rjy" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ViewStub n1:id="@id/rk1" n1:layout="@layout/il6" n1:inflatedId="@id/rk0" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ViewStub n1:id="@id/dfs" n1:layout="@layout/iko" n1:inflatedId="@id/dfr" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ViewStub n1:id="@id/vac" n1:layout="@layout/il8" n1:inflatedId="@id/vab" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ViewStub n1:id="@id/op5" n1:layout="@layout/il2" n1:inflatedId="@id/op4" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ViewStub n1:id="@id/ug_points_gift_banner_stub" n1:layout="@layout/ilb" n1:inflatedId="@id/ug_points_gift_banner" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ViewStub n1:id="@id/r3o" n1:layout="@layout/il5" n1:inflatedId="@id/r3i" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ViewStub n1:id="@id/hgv" n1:layout="@layout/ikv" n1:inflatedId="@id/hgu" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <X.034S n1:id="@id/user_level_banner_container" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <ViewStub n1:id="@id/user_level_banner_stub" n1:layout="@layout/ild" n1:inflatedId="@id/user_level_banner_top" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    </X.034S>
+    <ViewStub n1:id="@id/k0o" n1:layout="@layout/ikx" n1:inflatedId="@id/k0n" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ViewStub n1:id="@id/kyy" n1:layout="@layout/il_" n1:inflatedId="@id/kyw" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ViewStub n1:id="@id/kvo" n1:layout="@layout/iku" n1:inflatedId="@id/kv2" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ViewStub n1:id="@id/f4n" n1:layout="@layout/iks" n1:inflatedId="@id/f43" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ViewStub n1:id="@id/f4w" n1:layout="@layout/ikt" n1:inflatedId="@id/f44" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ViewStub n1:id="@id/lgj" n1:layout="@layout/ikz" n1:inflatedId="@id/lgi" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ViewStub n1:id="@id/r3e" n1:layout="@layout/il4" n1:inflatedId="@id/r3d" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ViewStub n1:id="@id/dkq" n1:layout="@layout/ikp" n1:inflatedId="@id/dkp" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ViewStub n1:id="@id/lo5" n1:layout="@layout/il0" n1:inflatedId="@id/lo4" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <View n1:layout_gravity="bottom" n1:id="@id/e61" n1:background="?g9j" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+</FrameLayout>

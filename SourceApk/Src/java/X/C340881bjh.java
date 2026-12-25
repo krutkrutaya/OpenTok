@@ -1,0 +1,22 @@
+package X;
+
+import com.bytedance.android.livesdk.comp.linkcore.link_mic_sdk_android.LinkMicCrossLinker;
+import kotlin.jvm.functions.Function1;
+
+/* renamed from: X.1bjh, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes46.dex */
+public final class C340881bjh extends 02zD implements Function1<LinkMicCrossLinker, Integer> {
+    public final /* synthetic */ C340951bjo LL;
+    public final /* synthetic */ String LLJJIJI;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C340881bjh(C340951bjo c340951bjo, String str) {
+        super(1);
+        this.LL = c340951bjo;
+        this.LLJJIJI = str;
+    }
+
+    public final Object invoke(Object obj) {
+        return Integer.valueOf((int) this.LL.LIZ.LLLII(this.LLJJIJI));
+    }
+}

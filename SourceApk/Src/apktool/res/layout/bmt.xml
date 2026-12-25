@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ss.android.ugc.aweme.feed.widget.FeedSwipeRefreshLayout n1:id="@id/vpj" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:keepScreenOn="true" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.05oW n1:id="@id/puu" n1:background="?es" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <FrameLayout n1:layout_gravity="center_horizontal" n1:id="@id/jm8" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <LinearLayout n1:orientation="vertical" n1:id="@id/viewpager_container" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <View n1:id="@id/top_space" n1:background="?es" n1:layout_width="fill_parent" n1:layout_height="0.0dip" />
+            <FrameLayout n1:layout_gravity="top" n1:id="@id/view_pager_layout_wrapper" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0">
+                <FrameLayout n1:id="@id/y4v" n1:tag="single_surface_view_container_object_tag" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+                <com.ss.android.ugc.aweme.common.widget.VerticalViewPager n1:layout_gravity="top" n1:id="@id/viewpager" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            </FrameLayout>
+            <ViewStub n1:id="@id/rfo" n1:layout="@layout/bmy" n1:inflatedId="@id/rfn" n1:layout_width="fill_parent" n1:layout_height="54.0dip" n1:layout_marginTop="-54.0dip" />
+            <View n1:id="@id/e8j" n1:background="?es" n1:layout_width="fill_parent" n1:layout_height="0.0dip" />
+        </LinearLayout>
+        <ViewStub n1:layout_gravity="end|bottom" n1:id="@id/vs_tako_entrance_fixed" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="47.0dip" />
+        <ViewStub n1:id="@id/i3l" n1:layout="@layout/bmw" n1:inflatedId="@id/i3k" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        <ViewStub n1:id="@id/i40" n1:layout="@layout/bmx" n1:inflatedId="@id/i3z" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        <ViewStub n1:layout_gravity="center_horizontal" n1:id="@id/bnw" n1:layout="@layout/bkh" n1:inflatedId="@id/bnv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/e_" n1:elevation="@dimen/w5" />
+        <include layout="@layout/bmu" />
+        <X.05td n1:id="@id/ht9" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_centerInParent="true" />
+        <X.05hh n1:theme="@style/yy" n1:id="@id/tux_status_view" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="112.0dip" n1:layout_marginBottom="115.0dip" gec="k2n" />
+        <FrameLayout n1:id="@id/zzv" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    </X.05oW>
+</com.ss.android.ugc.aweme.feed.widget.FeedSwipeRefreshLayout>

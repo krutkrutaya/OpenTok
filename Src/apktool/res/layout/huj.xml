@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<merge n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.10kz n1:id="@id/tv_number_1" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:includeFontPadding="false" n1:paddingStart="1.0dip" n1:paddingEnd="1.0dip" />
-    <X.10kz n1:id="@id/tv_number_2" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:includeFontPadding="false" n1:paddingStart="1.0dip" n1:paddingEnd="1.0dip" />
-</merge>

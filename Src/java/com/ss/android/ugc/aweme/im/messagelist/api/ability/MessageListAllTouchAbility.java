@@ -1,5 +1,0 @@
-package com.ss.android.ugc.aweme.im.messagelist.api.ability;
-
-/* loaded from: D:\OpenTok\work\dex\classes11.dex */
-public interface MessageListAllTouchAbility extends MessageListAwemeCardClickAbility, MessageListStickerClickAbility, MessageListGifClickAbility, MessageListPhotoClickAbility, MessageListVideoClickAbility, MessageListCommentClickAbility, MessageListShareLiveEventClickAbility, MessageListAvatarClickAbility, MessageListGroupInviteCardClickAbility, MessageListShareProductClickAbility, MessageListPortraitCardClickAbility, MessageListContentFollowClickAbility, MessageListShareUserClickAbility, MessageListMultiShareClickAbility, MessageListQuotedMessageClickAbility, MessageListShareWebClickAbility, MessageListResendMessageAbility, MessageListForwardShareMessageAbility, MessageListRecentActivityAbility, MessageListRepostClickAbility, MessageListTextBigEmojiClickAbility, MessageListTextClickAbility {
-}

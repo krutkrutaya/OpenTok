@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/oep" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:layout_gravity="center" n1:id="@id/mq8" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <X.030X n1:textColor="?a33" n1:gravity="center" n1:id="@id/vgk" n1:paddingLeft="12.0dip" n1:paddingRight="12.0dip" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:paddingHorizontal="12.0dip" gcz="bkg" />
+    </FrameLayout>
+    <X.030X n1:textColor="?a33" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/k1u" n1:paddingLeft="12.0dip" n1:paddingRight="12.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="50.0dip" n1:layout_marginRight="50.0dip" n1:text="@null" n1:paddingHorizontal="12.0dip" gcz="bkg" />
+</LinearLayout>

@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<com.ss.android.ugc.aweme.base.widget.FixedRatioFrameLayout n1:layout_width="fill_parent" n1:layout_height="0.0dip" bxz="k2u" gjp="0.75" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/js1" n1:layout_width="fill_parent" n1:layout_height="fill_parent" bc0="ff9" fn6="?c_" fn7="ffb" />
-    <View n1:id="@id/js4" n1:background="?ch" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:alpha="0.6" />
-    <X.039z n1:layout_gravity="end" n1:id="@id/js_" n1:clickable="false" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_margin="@dimen/km" n1:checked="false" gcc="?a1g" gcg="?f6" />
-</com.ss.android.ugc.aweme.base.widget.FixedRatioFrameLayout>

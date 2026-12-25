@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/ogh" n1:background="@null" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.03A1 n1:id="@id/top_banner_lynx" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="88.0dip" />
+    <X.1KzO n1:id="@id/top_banner" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="60.0dip" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/gqe" n1:background="@null" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/title_container" n1:background="@drawable/e07" n1:layout_width="fill_parent" n1:layout_height="52.0dip">
+            <X.030i n1:textSize="17.0sp" n1:textColor="?fan" n1:ellipsize="end" n1:gravity="start" n1:id="@id/tv_title_container_title" n1:visibility="gone" n1:layout_width="@dimen/vd" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:lineSpacingExtra="3.0sp" n1:layout_marginStart="@dimen/vl" bdf="20.0sp" bdg="13.0sp" bdi="4.0sp" bdj="uniform" bxt="e04" c5d="sac" c5k="@id/lte" c5t="yuw" c62="sac" c66="sac" />
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/lte" n1:visibility="gone" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="16.0dip" bzt="@raw/icon_medal_host" c0a="?f8i" c5d="sac" c5k="@id/ejv" c61="@id/tv_title_container_title" c66="sac" />
+            <View n1:layout_gravity="start|top" n1:id="@id/ltd" n1:background="@drawable/exz" n1:visibility="gone" n1:layout_width="8.0dip" n1:layout_height="8.0dip" n1:layout_marginBottom="20.0dip" n1:layout_marginStart="20.0dip" c5d="@id/lte" c62="@id/lte" />
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/ejv" n1:visibility="gone" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginEnd="16.0dip" bzt="?dqu" c0a="?fan" c5d="sac" c5k="@id/ei3" c61="@id/lte" c66="sac" />
+            <View n1:layout_gravity="start|top" n1:id="@id/sxk" n1:background="@drawable/exz" n1:visibility="gone" n1:layout_width="8.0dip" n1:layout_height="8.0dip" n1:layout_marginBottom="20.0dip" n1:layout_marginStart="20.0dip" c5d="@id/ejv" c62="@id/ejv" />
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/ei3" n1:visibility="gone" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginEnd="16.0dip" bzt="?e_0" c0a="?fan" c5d="sac" c5k="@id/efx" c61="@id/ejv" c66="sac" />
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/efx" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginEnd="16.0dip" bzt="?eyf" c0a="?fan" c5d="sac" c5k="@id/ei4" c61="@id/ei3" c66="sac" />
+            <View n1:layout_gravity="start|top" n1:id="@id/hei" n1:background="@drawable/exz" n1:visibility="gone" n1:layout_width="8.0dip" n1:layout_height="8.0dip" n1:layout_marginBottom="20.0dip" n1:layout_marginStart="20.0dip" c5d="@id/efx" c62="@id/efx" />
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/ei4" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginEnd="16.0dip" bzt="?e1w" c0a="?fan" c5d="sac" c5j="sac" c66="sac" />
+            <View n1:layout_gravity="start|top" n1:id="@id/xlz" n1:background="@drawable/exz" n1:visibility="gone" n1:layout_width="8.0dip" n1:layout_height="8.0dip" n1:layout_marginBottom="20.0dip" n1:layout_marginStart="20.0dip" c5d="@id/ei4" c62="@id/ei4" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <FrameLayout n1:id="@id/ov8" n1:background="?c9o" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <X.030i n1:textSize="15.0sp" n1:textColor="?fap" n1:id="@id/dhn" n1:background="?c9r" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" />
+        </FrameLayout>
+        <X.034a n1:layout_gravity="center" n1:id="@id/prt" n1:background="?c9l" n1:padding="6.0dip" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+        <X.1M4l n1:id="@id/qib" n1:background="?cb_" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" ffp="rwl" ffq="vpg">
+            <ViewStub n1:id="@id/vo9" n1:layout="@layout/hvo" n1:inflatedId="@id/vo3" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        </X.1M4l>
+        <X.0rdJ n1:id="@id/cnr" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginStart="-16.0dip" n1:layout_marginEnd="-16.0dip" />
+    </LinearLayout>
+</LinearLayout>

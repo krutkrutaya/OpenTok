@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:paddingLeft="16.0dip" n1:paddingTop="8.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="64.0dip" n1:paddingHorizontal="16.0dip" n1:paddingVertical="8.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.ss.android.ugc.aweme.base.ui.SmartAvatarImageView n1:id="@id/d8s" n1:layout_width="48.0dip" n1:layout_height="48.0dip" c5d="sac" c62="sac" c66="sac" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/userTv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="12.0dip" c5_="true" c5e="@id/hko" c5k="@id/vro" c5s="0.0" c5t="s6t" c61="@id/d8s" c66="@id/d8s" c68="s6t" gcz="bjs" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/vro" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="16.0dip" c5d="@id/userTv" c5k="@id/vrm" c61="@id/userTv" c66="@id/userTv" c6s="104.0dip" gcz="bke" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/hko" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:maxLines="1" n1:layout_marginEnd="16.0dip" c5_="true" c5d="@id/dd7" c5k="@id/vrm" c5s="0.0" c62="@id/userTv" c65="@id/userTv" gcz="bkc" />
+    <com.bytedance.tux.tag.TuxTag n1:ellipsize="end" n1:id="@id/dd7" n1:paddingBottom="2.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:text="@null" n1:maxLines="1" n1:layout_marginEnd="16.0dip" c5d="@id/d8s" c62="@id/hko" c65="@id/hko" gbr="?c7" ggi="ydc" ggj="?a33" />
+    <com.ss.android.ugc.aweme.relation.follow.ui.RelationButton n1:id="@id/vrm" n1:layout_width="88.0dip" n1:layout_height="28.0dip" c5d="sac" c5j="sac" c66="sac" />
+    <X.031L n1:id="@id/vto" n1:visibility="gone" n1:layout_width="88.0dip" n1:layout_height="28.0dip" n1:text="@null" c5d="sac" c5j="sac" c66="sac" gc5="true" gc9="ydc" gca="x7g" />
+</androidx.constraintlayout.widget.ConstraintLayout>

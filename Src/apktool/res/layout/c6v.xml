@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<merge n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/tg_container" n1:background="@drawable/bmy" n1:paddingTop="2.0dip" n1:paddingRight="3.0dip" n1:paddingBottom="2.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.lighten.loader.SmartImageView n1:layout_gravity="center_vertical" n1:id="@id/tag_ic" n1:layout_width="12.0dip" n1:layout_height="12.0dip" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:gravity="start" n1:layout_gravity="center_vertical" n1:id="@id/tag_text" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="1.0dip" n1:maxLines="1" n1:textAlignment="viewStart" gcz="bkv" />
-</merge>

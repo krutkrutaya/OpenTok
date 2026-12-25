@@ -1,0 +1,67 @@
+.class public final LX/162E;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = LX/162D;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "a"
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static LIZ(Ljava/lang/Integer;)Z
+    .locals 2
+
+    sget-object v0, LX/162D;->RECHARGE_V3_VERSION_PHASE_2_2_V1:LX/162D;
+
+    invoke-virtual {v0}, LX/162D;->getVersion()I
+
+    move-result v1
+
+    if-eqz p0, :cond_0
+
+    invoke-virtual {p0}, Ljava/lang/Integer;->intValue()I
+
+    move-result v0
+
+    if-eq v0, v1, :cond_1
+
+    :cond_0
+    sget-object v0, LX/162D;->RECHARGE_V3_VERSION_PHASE_2_2_V2:LX/162D;
+
+    invoke-virtual {v0}, LX/162D;->getVersion()I
+
+    move-result v1
+
+    if-eqz p0, :cond_2
+
+    invoke-virtual {p0}, Ljava/lang/Integer;->intValue()I
+
+    move-result v0
+
+    if-ne v0, v1, :cond_2
+
+    :cond_1
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_2
+    const/4 v0, 0x0
+
+    return v0
+.end method

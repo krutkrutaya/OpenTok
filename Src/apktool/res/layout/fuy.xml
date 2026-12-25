@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/fra" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.05jq n1:id="@id/long_press_layout" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
-    <FrameLayout n1:id="@id/k92" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
-    <FrameLayout n1:id="@id/video_visible_area_container" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
-    <X.061C n1:id="@id/k7h" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
-    <FrameLayout n1:id="@id/kav" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
-</androidx.constraintlayout.widget.ConstraintLayout>

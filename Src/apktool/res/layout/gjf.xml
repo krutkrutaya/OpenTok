@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.15zM n1:textColor="?fax" n1:ellipsize="end" n1:gravity="center" n1:layout_gravity="end|top" n1:id="@id/tv_recharge_package_badge" n1:paddingLeft="5.0dip" n1:paddingRight="5.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="16.0dip" n1:maxWidth="120.0dip" n1:maxLines="1" n1:includeFontPadding="false" n1:paddingHorizontal="5.0dip" gcz="bkv" />
-</FrameLayout>

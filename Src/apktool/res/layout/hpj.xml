@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/wge" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <View n1:id="@id/top_overlay" n1:background="@color/a6j" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="130.0dip" c5e="@id/ku8" c5j="sac" c62="sac" c66="sac" />
-    <View n1:id="@id/top_high_light" n1:background="@color/a6g" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="1.0dip" c5e="@id/ku8" c5j="sac" c62="sac" />
-    <View n1:id="@id/ku8" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5e="@id/e6z" c5j="sac" c62="sac" c65="@id/top_overlay" />
-    <View n1:id="@id/e6z" n1:background="@color/a6j" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/ku8" />
-    <View n1:id="@id/e5b" n1:background="@color/a6g" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="1.0dip" c5j="sac" c62="sac" c65="@id/ku8" />
-</androidx.constraintlayout.widget.ConstraintLayout>

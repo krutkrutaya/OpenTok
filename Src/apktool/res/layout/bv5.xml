@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:orientation="vertical" n1:id="@id/gl6" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/title_layout" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
-    <X.035H n1:id="@id/jyg" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" gg8="@null" gh0="@null" />
-    <include layout="@layout/bvc" />
-</LinearLayout>

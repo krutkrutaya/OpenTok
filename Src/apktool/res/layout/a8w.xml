@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:background="?a1f" n1:paddingTop="11.0dip" n1:paddingBottom="11.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:paddingVertical="11.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.039s n1:id="@id/d8j" n1:visibility="gone" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="12.0dip" bw5="?c_" c5d="sac" c62="sac" c66="sac" fn6="?c_" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/grb" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="View More" n1:maxLines="1" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="12.0dip" c5d="sac" c5k="@id/cy4" c5s="0.0" c61="@id/d8j" c66="sac" gcz="bjq" />
-    <com.bytedance.tux.icon.TuxIconView n1:id="@id/cy4" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="12.0dip" c5d="sac" c5j="sac" c66="sac" gdn="@raw/icon_chevron_right_fill_ltr" gdw="true" ggv="?a31" />
-</androidx.constraintlayout.widget.ConstraintLayout>

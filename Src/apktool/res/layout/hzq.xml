@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<merge n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.0354 n1:id="@id/m6f" n1:layout_width="44.0dip" n1:layout_height="44.0dip" n1:scaleType="centerCrop" frv="6.0dip" />
-    <X.030i n1:textSize="@dimen/vj" n1:textColor="?fan" n1:id="@id/title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:layout_marginStart="16.0dip" />
-    <X.0367 n1:id="@id/use_btn" n1:layout_width="wrap_content" n1:layout_height="@dimen/vt" bd8="true" style="@style/a9a" />
-</merge>

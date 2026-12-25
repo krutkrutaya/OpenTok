@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.02Ko n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/v2_container" n1:paddingBottom="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <FrameLayout n1:id="@id/v2_close_button" n1:background="@drawable/fde" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginEnd="16.0dip" c5j="sac" c66="sac">
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center" n1:id="@id/v2_close_icon" n1:layout_width="20.0dip" n1:layout_height="20.0dip" bzt="@raw/icon_question_mark_circle_ltr" c0a="?fap" />
+        </FrameLayout>
+        <FrameLayout n1:id="@id/v2_avatar_medal_container" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="138.0dip" n1:layout_height="80.0dip" n1:layout_marginTop="36.0dip" c5j="sac" c62="sac" c66="sac">
+            <FrameLayout n1:layout_gravity="end|center" n1:id="@id/v2_medal_disc" n1:background="@drawable/fdf" n1:layout_width="72.0dip" n1:layout_height="72.0dip" n1:importantForAccessibility="no">
+                <ImageView n1:layout_gravity="center" n1:id="@id/v2_medal_icon" n1:layout_width="42.0dip" n1:layout_height="42.0dip" n1:importantForAccessibility="no" />
+            </FrameLayout>
+            <X.0353 n1:layout_gravity="start|center" n1:id="@id/v2_profile_image" n1:background="@drawable/fdd" n1:padding="4.0dip" n1:layout_width="80.0dip" n1:layout_height="80.0dip" frc="true" />
+        </FrameLayout>
+        <X.030i n1:textSize="20.0sp" n1:textColor="?fan" n1:gravity="center" n1:id="@id/v2_nickname" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="24.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginRight="24.0dip" n1:layout_marginHorizontal="24.0dip" c5j="sac" c62="sac" c65="@id/v2_avatar_medal_container" style="@style/a_n" />
+        <LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/v2_credential_container" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="24.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginRight="24.0dip" n1:layout_marginHorizontal="24.0dip" c5j="sac" c62="sac" c65="@id/v2_nickname" />
+        <X.030i n1:textColor="?faq" n1:gravity="center" n1:id="@id/v2_disclaimer" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="24.0dip" n1:layout_marginTop="24.0dip" n1:layout_marginRight="24.0dip" n1:text="@null" n1:layout_marginHorizontal="24.0dip" c5j="sac" c62="sac" c65="@id/v2_credential_container" style="@style/aa1" />
+        <X.031L n1:textColor="?f_n" n1:id="@id/v2_got_it_button" n1:layout_width="0.0dip" n1:layout_height="48.0dip" n1:layout_marginLeft="20.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginRight="20.0dip" n1:text="@null" n1:layout_marginHorizontal="20.0dip" c5j="sac" c62="sac" c65="@id/v2_disclaimer" gc9="o7y" gca="rjb" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</X.02Ko>

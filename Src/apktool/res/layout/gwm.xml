@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:gravity="center" n1:layout_gravity="center" n1:orientation="vertical" n1:id="@id/i_i" n1:layout_width="72.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="8.0dip" n1:layout_marginStart="6.0dip" n1:layout_marginEnd="6.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <FrameLayout n1:layout_gravity="center" n1:layout_width="66.0dip" n1:layout_height="66.0dip">
-        <View n1:layout_gravity="center" n1:background="@drawable/eg8" n1:layout_width="56.0dip" n1:layout_height="56.0dip" />
-        <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center" n1:layout_width="28.0dip" n1:layout_height="28.0dip" bzt="?e_s" c0a="?fap" />
-    </FrameLayout>
-    <X.030i n1:textSize="12.0dip" n1:textColor="?ccf" n1:ellipsize="end" n1:gravity="center" n1:layout_gravity="center" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:maxWidth="72.0dip" n1:text="@null" n1:maxLines="1" n1:fallbackLineSpacing="false" style="@style/aa3" />
-</LinearLayout>

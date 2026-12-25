@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:gravity="center" n1:orientation="vertical" n1:background="?ca" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.icon.TuxIconView n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_plus" gdq="24.0dip" ge3="24.0dip" ggv="?a33" />
-</LinearLayout>

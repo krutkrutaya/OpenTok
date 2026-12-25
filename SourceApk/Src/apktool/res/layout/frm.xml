@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:orientation="vertical" n1:background="?a2o" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end" n1:id="@id/fvd" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="14.0dip" n1:contentDescription="@null" n1:layout_marginEnd="16.0dip" gdn="@raw/icon_x_mark_small" ggv="?a30" />
+    <LinearLayout n1:orientation="vertical" n1:paddingTop="40.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.lighten.loader.SmartImageView n1:layout_gravity="center_horizontal" n1:id="@id/mh_" n1:layout_width="140.0dip" n1:layout_height="140.0dip" n1:adjustViewBounds="true" n1:contentDescription="@null" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a31" n1:gravity="center" n1:layout_gravity="center_horizontal" n1:id="@id/title_tv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="24.0dip" n1:layout_marginTop="20.0dip" n1:layout_marginRight="24.0dip" n1:layout_marginHorizontal="24.0dip" gcz="bjh" />
+        <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="12.0dip" n1:layout_marginTop="32.0dip" n1:layout_marginRight="12.0dip" n1:layout_marginBottom="12.0dip" n1:layout_marginHorizontal="12.0dip">
+            <X.031L n1:id="@id/x7i" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:layout_marginLeft="4.0dip" n1:layout_marginRight="4.0dip" n1:layout_weight="1.0" n1:layout_marginHorizontal="4.0dip" gca="x7g" />
+            <X.031L n1:id="@id/ufv" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:layout_marginLeft="4.0dip" n1:layout_marginRight="4.0dip" n1:layout_weight="1.0" n1:layout_marginHorizontal="4.0dip" gca="ufs" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

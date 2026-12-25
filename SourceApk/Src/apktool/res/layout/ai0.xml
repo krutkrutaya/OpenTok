@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:gravity="center" n1:layout_gravity="center_horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/k1v" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bjp" />
+    <X.0NNg n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" bhl="@null" bhm="?a32" bhn="@integer/q" />
+    <X.0NNg n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" bhl="@null" bhm="?a32" bhn="@integer/q" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/x74" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:text="@null" gcz="bjp" />
+    <X.0NNg n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" bhl="@null" bhm="?a32" bhn="@integer/q" />
+    <X.0NNg n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" bhl="@null" bhm="?a32" bhn="@integer/q" />
+    <X.0NNg n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" bhl="@null" bhm="?a32" bhn="@integer/q" />
+</merge>

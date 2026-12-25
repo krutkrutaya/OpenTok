@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="@drawable/e0l" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:id="@id/nnv" n1:visibility="visible" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_marginTop="48.0dip" n1:scaleType="fitXY" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <X.038L n1:layout_gravity="center_vertical" n1:id="@id/nnw" n1:visibility="visible" n1:layout_width="0.0dip" n1:layout_height="220.0dip" c5j="sac" c62="sac" c66="sac" />
+    <X.030i n1:textColor="@color/a_5" n1:gravity="center" n1:id="@id/tv_invitation_info" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="228.0dip" n1:layout_marginRight="32.0dip" n1:text="@null" n1:layout_marginHorizontal="32.0dip" c5j="sac" c62="sac" c66="sac" style="@style/ru" />
+    <X.030i n1:textColor="@color/a_5" n1:id="@id/tv_inviter_name" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="" c5d="@id/pro" c5j="sac" c62="sac" c66="@id/pro" style="@style/sb" />
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/pro" n1:layout_width="wrap_content" n1:layout_height="33.0dip" n1:layout_marginTop="7.0dip" n1:layout_marginEnd="10.0dip" c5k="@id/tv_inviter_name" c65="@id/tv_invitation_info" />
+    <FrameLayout n1:id="@id/rx1" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5j="sac" c62="sac" c65="@id/pro">
+        <X.0367 n1:textColor="@color/a52" n1:id="@id/ejk" n1:background="@drawable/e0m" n1:layout_width="fill_parent" n1:layout_height="44.0dip" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="27.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginBottom="46.0dip" n1:text="@null" n1:layout_marginHorizontal="32.0dip" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

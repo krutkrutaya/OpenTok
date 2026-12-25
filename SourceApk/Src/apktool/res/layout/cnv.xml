@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:background="?a2o" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/r9c" n1:layout_width="fill_parent" n1:layout_height="52.0dip" b5q="?a2o" b5r="?a2o" />
+    <LinearLayout n1:orientation="vertical" n1:padding="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a1g" n1:id="@id/kto" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="6.0dip" n1:text="@null" gcz="bjo" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/ktq" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bkg" />
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView n1:id="@id/ku4" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" />
+</LinearLayout>

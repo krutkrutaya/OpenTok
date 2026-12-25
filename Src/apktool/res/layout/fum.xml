@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:layout_width="34.5dip" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <View n1:layout_gravity="center" n1:background="?a1e" n1:layout_width="1.5dip" n1:layout_height="32.0dip" />
-</FrameLayout>

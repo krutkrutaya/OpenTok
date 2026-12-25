@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="@dimen/b7g" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.0353 n1:id="@id/ng4" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" c5j="sac" c62="sac" c66="sac" fre="false" frf="false" frk="true" frl="true" frv="@dimen/atl" />
-    <ViewStub n1:id="@id/f47" n1:layout="@layout/hgn" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="@dimen/b7m" c5d="@id/ng5" c5k="@id/ng5" c62="sac" c66="@id/ng5" />
-    <X.030i n1:textColor="?f5r" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/ng6" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="@dimen/b7m" n1:layout_marginEnd="@dimen/b7l" c5_="true" c5d="@id/ng5" c5k="@id/ng3" c5s="0.0" c5t="s6t" c62="sac" c66="@id/ng5" style="@style/a_x" />
-    <X.0353 n1:layout_gravity="center_vertical" n1:id="@id/ng3" n1:layout_width="@dimen/b7f" n1:layout_height="@dimen/b7e" n1:layout_marginTop="16.0dip" n1:scaleType="fitXY" c5k="@id/ng5" c61="@id/ng6" c66="sac" />
-    <X.0353 n1:id="@id/ng5" n1:layout_width="@dimen/b7o" n1:layout_height="@dimen/b7j" n1:scaleType="fitCenter" c5j="sac" c66="sac" fre="false" frf="false" frk="false" frl="true" frv="@dimen/atl" />
-</androidx.constraintlayout.widget.ConstraintLayout>

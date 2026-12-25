@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:orientation="vertical" n1:background="@drawable/e9g" n1:paddingLeft="@dimen/vl" n1:paddingTop="@dimen/w5" n1:paddingRight="@dimen/vl" n1:paddingBottom="@dimen/w5" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:minHeight="60.0dip" n1:paddingHorizontal="@dimen/vl" n1:paddingVertical="@dimen/w5" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <ViewStub n1:id="@id/n3r" n1:layout="@layout/i1m" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
-    <View n1:id="@id/hy2" n1:background="?g9s" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="1.0px" />
-    <ViewStub n1:id="@id/n57" n1:layout="@layout/i1m" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
-    <View n1:id="@id/hyf" n1:background="?g9s" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="1.0px" />
-    <ViewStub n1:id="@id/n5u" n1:layout="@layout/i1m" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
-</LinearLayout>

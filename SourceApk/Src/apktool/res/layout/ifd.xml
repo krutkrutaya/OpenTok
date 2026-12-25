@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:theme="@style/a07" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.08X6 n1:textColor="?fan" n1:id="@id/topic_tips" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:textDirection="locale" n1:textAlignment="viewStart" n1:layout_marginEnd="12.0dip" c6s="0.0dip" gcz="bke" />
+    <View n1:id="@id/hym" n1:background="?fav" n1:layout_width="1.0dip" n1:layout_height="16.0dip" n1:layout_marginEnd="12.0dip" c5d="sac" c5k="@id/bsf" c66="sac" c6s="0.0dip" />
+    <X.030i n1:textColor="?fan" n1:gravity="center" n1:id="@id/bsf" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:includeFontPadding="false" c5d="sac" c5j="sac" c66="sac" style="@style/aa0" />
+</merge>

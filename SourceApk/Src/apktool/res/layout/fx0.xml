@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/wfr" n1:background="?es" n1:fitsSystemWindows="true" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1IPi n1:id="@id/z96" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginBottom="72.0dip" frx="12.0dip" />
+    <FrameLayout n1:id="@id/gq4" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <ScrollView n1:id="@id/wqx" n1:scrollbars="none" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:fillViewport="true">
+            <LinearLayout n1:orientation="vertical" n1:id="@id/ffo" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                <Space n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+                <X.034c n1:layout_gravity="center_horizontal" n1:id="@id/z97" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="2.0dip" />
+                <androidx.viewpager2.widget.ViewPager2 n1:orientation="horizontal" n1:id="@id/db7" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:overScrollMode="never" />
+                <X.0Aj1 n1:layout_gravity="center_horizontal" n1:id="@id/dax" n1:layout_width="36.0dip" n1:layout_height="6.0dip" n1:layout_marginTop="@dimen/vl" g0z="@drawable/ddk" g14="jxf" g17="@null" g1i="k2f" g1o="@null" />
+                <Space n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+            </LinearLayout>
+        </ScrollView>
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/top_frame" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/fu7" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="56.0dip" n1:layout_height="52.0dip" n1:contentDescription="@null" n1:paddingStart="14.0dip" n1:paddingEnd="14.0dip" gdn="@raw/icon_x_mark" gdw="true" ggv="?a0p" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a0s" n1:gravity="center_horizontal" n1:id="@id/lko" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="11.0dip" n1:text="@null" n1:layout_weight="1.0" gcz="bkc" />
+            <LinearLayout n1:orientation="vertical" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+                <com.bytedance.tux.icon.TuxIconView n1:id="@id/ug2" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="56.0dip" n1:layout_height="52.0dip" n1:contentDescription="@null" n1:paddingStart="14.0dip" n1:paddingEnd="14.0dip" gdn="@raw/icon_gear" gdw="true" ggv="?a0p" />
+                <FrameLayout n1:layout_width="56.0dip" n1:layout_height="52.0dip">
+                    <X.0350 n1:id="@id/dep" n1:paddingTop="15.0dip" n1:paddingBottom="15.0dip" n1:layout_width="56.0dip" n1:layout_height="52.0dip" n1:paddingStart="17.0dip" n1:paddingEnd="17.0dip" />
+                    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/ld8" n1:visibility="gone" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:layout_marginTop="10.0dip" n1:layout_marginBottom="10.0dip" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" />
+                </FrameLayout>
+                <FrameLayout n1:id="@id/i4x" n1:layout_width="56.0dip" n1:layout_height="56.0dip">
+                    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/i5g" n1:padding="6.0dip" n1:layout_width="56.0dip" n1:layout_height="56.0dip" n1:contentDescription="@null" />
+                    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/i6w" n1:visibility="gone" n1:layout_width="30.0dip" n1:layout_height="30.0dip" n1:contentDescription="@null" gdn="@raw/icon_draft" gdw="true" ggv="?a0p" />
+                    <com.bytedance.lighten.loader.SmartImageView n1:layout_gravity="center" n1:id="@id/i4i" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:contentDescription="@null" frc="true" />
+                    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|top" n1:id="@id/i4w" n1:background="@drawable/de0" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="6.0dip" n1:contentDescription="@null" n1:layout_marginEnd="12.0dip" gdn="@raw/icon_tick_tiny_fill" ggv="@android:color/black" />
+                </FrameLayout>
+                <com.bytedance.lighten.loader.SmartImageView n1:id="@id/d_e" n1:paddingLeft="6.0dip" n1:paddingTop="4.0dip" n1:paddingRight="6.0dip" n1:paddingBottom="4.0dip" n1:visibility="gone" n1:layout_width="56.0dip" n1:layout_height="56.0dip" n1:contentDescription="@null" n1:paddingHorizontal="6.0dip" n1:paddingVertical="4.0dip" />
+            </LinearLayout>
+        </LinearLayout>
+        <FrameLayout n1:layout_gravity="bottom" n1:id="@id/z9_" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <X.05ms n1:id="@id/qej" n1:layout_width="fill_parent" n1:layout_height="fill_parent" gc4="0.0" gcv="0.5" gfs="?a0g" gft="ids" />
+        </FrameLayout>
+        <LinearLayout n1:layout_gravity="bottom" n1:orientation="horizontal" n1:id="@id/pi2" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="12.0dip">
+            <X.031L n1:textSize="@dimen/vl" n1:textColor="?a0p" n1:id="@id/ksk" n1:layout_width="0.0dip" n1:layout_height="48.0dip" n1:text="@null" n1:layout_weight="1.0" n1:layout_marginStart="10.0dip" n1:layout_marginEnd="5.0dip" n1:backgroundTint="?a0g" gdq="@dimen/vr" ge1="@raw/icon_ai_library" ge3="@dimen/vr" ggv="?a0p" />
+            <X.031L n1:textSize="16.0sp" n1:id="@id/your_story_button" n1:layout_width="0.0dip" n1:layout_height="48.0dip" n1:text="@null" n1:layout_weight="1.0" n1:layout_marginStart="10.0dip" n1:layout_marginEnd="10.0dip" gdq="20.0dip" ge1="@raw/icon_arrow_up_circle_fill" ge3="20.0dip" />
+        </LinearLayout>
+    </FrameLayout>
+</FrameLayout>

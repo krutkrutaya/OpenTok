@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView n1:id="@id/xjg" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginBottom="@dimen/b41" bj2="?a0z" bj3="@dimen/b44" bj4="0.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/xjl" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/xjm" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <FrameLayout n1:id="@id/xjq" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5j="sac" c62="sac" c66="sac" />
+        <FrameLayout n1:id="@id/xji" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c59="true" c5j="sac" c62="sac" c65="@id/xjq" />
+        <FrameLayout n1:id="@id/xnn" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c59="true" c5j="sac" c62="sac" c65="@id/xjq" />
+        <LinearLayout n1:orientation="vertical" n1:id="@id/xjr" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c59="true" c5d="sac" c5j="sac" c62="sac" c65="@id/xjq">
+            <FrameLayout n1:id="@id/xno" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        </LinearLayout>
+        <FrameLayout n1:id="@id/xjs" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c59="true" c5d="sac" c5j="sac" c62="sac" c65="@id/xjq" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <include n1:id="@id/qm7" n1:visibility="gone" layout="@layout/hm4" />
+    <View n1:id="@id/xje" n1:background="@android:color/transparent" n1:focusable="true" n1:visibility="gone" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</androidx.cardview.widget.CardView>

@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.030i n1:textColor="@color/a1x" n1:layout_gravity="start" n1:id="@id/tv_poll_downtime" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="1.0px" n1:textDirection="locale" n1:textAlignment="viewStart" style="@style/aa3" />
-    <X.1Wjt n1:layout_gravity="start" n1:id="@id/p7j" n1:paddingLeft="8.0dip" n1:paddingRight="8.0dip" n1:focusable="true" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="28.0dip" bg9="6.0dip" bi3="14.0dip" bix="2.0dip" bkn="@drawable/feo" bko="1" bkq="@drawable/feo" bkr="2" c7s="0" c7t="@color/a7x" c7z="@color/a7y" c80="x 0" fqk="0" fql="@color/a7z" fqp="@color/a80" fqq="x 0" gka="30.0dip" />
-</LinearLayout>

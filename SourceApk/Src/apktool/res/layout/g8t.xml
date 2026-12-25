@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:gravity="center" n1:layout_gravity="center" n1:id="@id/mfo" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:id="@id/tako_image_static_stub_view" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" />
+    <LinearLayout n1:layout_gravity="center" n1:orientation="vertical" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <X.01de n1:layout_gravity="center" n1:id="@id/mfq" n1:layout_width="42.0dip" n1:layout_height="30.0dip" n1:layout_marginBottom="1.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:layout_gravity="center" n1:id="@id/mfr" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="1.0dip" gcz="bjw" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/mfp" n1:visibility="gone" n1:layout_width="42.0dip" n1:layout_height="42.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_image_slash_fill" gdq="42.0dip" ge3="42.0dip" ggv="?f6" />
+    </LinearLayout>
+</FrameLayout>

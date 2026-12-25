@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/wge" n1:background="@drawable/ef8" n1:layout_width="fill_parent" n1:layout_height="72.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginBottom="4.0dip" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.037g n1:textSize="16.0sp" n1:textColor="@android:color/white" n1:ellipsize="end" n1:gravity="center" n1:id="@id/text_header_item_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="2" n1:layout_marginStart="48.0dip" n1:layout_marginEnd="48.0dip" n1:breakStrategy="balanced" c5d="sac" c5j="sac" c62="sac" c66="sac" />
-    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/text_header_item_un_passed_ic" n1:layout_width="11.0dip" n1:layout_height="11.0dip" n1:layout_marginTop="11.0dip" n1:layout_marginStart="10.0dip" bzt="?dtu" c62="sac" c66="sac" g6b="?faq" />
-    <X.0329 n1:textSize="12.0sp" n1:textColor="?faq" n1:id="@id/text_header_item_un_passed_tv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="2.0dip" c5d="@id/text_header_item_un_passed_ic" c61="@id/text_header_item_un_passed_ic" c66="@id/text_header_item_un_passed_ic" style="@style/aa3" />
-    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/text_header_item_more_ic" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginEnd="12.0dip" bzt="?dsw" c5j="sac" c66="sac" g6b="?faq" />
-</androidx.constraintlayout.widget.ConstraintLayout>

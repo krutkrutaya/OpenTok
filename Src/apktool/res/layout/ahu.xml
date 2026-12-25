@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:id="@id/wge" n1:background="?es" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.lighten.loader.SmartImageView n1:layout_gravity="center" n1:id="@id/g5j" n1:layout_width="fill_parent" n1:layout_height="fill_parent" bw3="0" />
-    <X.05hh n1:theme="@style/a07" n1:id="@id/z0u" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
-    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="start|top" n1:id="@id/ddr" n1:padding="14.0dip" n1:layout_width="52.0dip" n1:layout_height="52.0dip" n1:layout_marginStart="4.0dip" gdn="@raw/icon_arrow_left_ltr" ggv="?cb" />
-</FrameLayout>

@@ -1,3 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center" n1:id="@id/tv_form_title" n1:background="@drawable/ec3" n1:paddingLeft="20.0dip" n1:paddingRight="20.0dip" n1:layout_width="fill_parent" n1:layout_height="61.0dip" n1:layout_marginLeft="12.0dip" n1:layout_marginRight="12.0dip" n1:layout_marginBottom="14.0dip" n1:maxLines="1" n1:textAlignment="center" n1:layout_marginHorizontal="12.0dip" n1:paddingHorizontal="20.0dip" c6r="@dimen/vj" gcz="bjw" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android" />

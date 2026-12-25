@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:id="@id/uyr" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginStart="24.0dip" n1:layout_marginEnd="24.0dip" c66="sac" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/uz4" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c65="@id/uyr" gcz="bjh" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/uxy" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c65="@id/uz4" gcz="bkc" />
+    <X.035H n1:id="@id/uxv" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginStart="5.0dip" n1:layout_marginEnd="5.0dip" c65="@id/uxy" gcb="v_q" />
+    <X.035H n1:id="@id/uyv" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginStart="5.0dip" n1:layout_marginEnd="5.0dip" c65="@id/uxv" gcb="v_q" />
+    <X.035H n1:id="@id/uxu" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginStart="5.0dip" n1:layout_marginEnd="5.0dip" c65="@id/uyv" gcb="ezg" />
+    <X.035H n1:id="@id/uyu" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginStart="5.0dip" n1:layout_marginEnd="5.0dip" c65="@id/uxu" gcb="ezg" />
+    <X.031L n1:enabled="false" n1:id="@id/uyx" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5d="sac" c65="@id/uyu" gc9="o7y" gca="ufs" />
+</androidx.constraintlayout.widget.ConstraintLayout>

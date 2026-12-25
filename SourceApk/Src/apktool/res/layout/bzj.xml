@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/gds" n1:background="@color/cn" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0jt1 n1:orientation="vertical" n1:scrollbars="none" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:requiresFadingEdge="vertical" c5j="sac" c62="sac" c66="sac" fsu="300.0dip">
+        <androidx.recyclerview.widget.RecyclerView n1:id="@id/o3o" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c59="true" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    </X.0jt1>
+    <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <Button n1:textSize="12.0sp" n1:gravity="center" n1:id="@id/clm" n1:background="?bq" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="first allow" n1:layout_weight="1.0" />
+        <Button n1:textSize="12.0sp" n1:gravity="center" n1:id="@id/whq" n1:background="?bq" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="rule" n1:layout_weight="1.0" />
+        <Button n1:textSize="12.0sp" n1:gravity="center" n1:id="@id/fsx" n1:background="?bq" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="Clear" n1:layout_weight="1.0" />
+        <Button n1:textSize="12.0sp" n1:gravity="center" n1:id="@id/fuk" n1:background="?bq" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="Close" n1:layout_weight="1.0" />
+    </LinearLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="@color/bd" n1:id="@id/grx" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="The first jump needs to follow the jump rules, the second jump has no restrictions" gcz="bkg" />
+</LinearLayout>

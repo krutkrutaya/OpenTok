@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/lga" n1:background="@drawable/bpv" n1:layout_width="117.0dip" n1:layout_height="wrap_content" n1:clipToOutline="true" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a22" n1:ellipsize="end" n1:gravity="center" n1:id="@id/lge" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="8.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginRight="8.0dip" n1:minHeight="14.0dip" n1:maxLines="2" n1:layout_marginHorizontal="8.0dip" c5j="sac" c62="sac" c66="sac" gcz="bks" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/lg8" n1:background="?a0q" n1:layout_width="0.0dip" n1:layout_height="0.5dip" n1:layout_marginTop="8.0dip" c5j="@id/lge" c62="@id/lge" c65="@id/lge" />
+    <X.0bwY n1:id="@id/lgf" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginBottom="10.0dip" c59="true" c5e="@id/mnf" c5j="@id/lge" c5p="120.0dip" c62="@id/lge" c65="@id/lge" c67="0.0" c6r="8.0dip">
+        <X.02Ko n1:id="@id/lgc" n1:scrollbars="none" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:overScrollMode="never">
+            <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/lgb" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        </X.02Ko>
+    </X.0bwY>
+    <FrameLayout n1:id="@id/mnf" n1:visibility="gone" n1:layout_width="20.0dip" n1:layout_height="2.0dip" n1:layout_marginBottom="10.0dip" c5d="sac" c5j="sac" c62="sac">
+        <FrameLayout n1:id="@id/mnd" n1:layout_width="wrap_content" n1:layout_height="2.0dip" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,133 @@
+package X;
+
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.Path;
+
+/* renamed from: X.0X3a, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes16.dex */
+public final class C83240X3a extends 05mx {
+    public final Paint LJ;
+    public final 05nN LJFF;
+    public final Paint LJI;
+    public final 05nN LJII;
+
+    public C83240X3a() {
+        ((05mx) this).LIZJ.LJIIZILJ(5.0f, 6.0f);
+        05rh.w4(((05mx) this).LIZJ);
+        ((05mx) this).LIZJ.LJJIIJ(34.0f);
+        05rh.Do(((05mx) this).LIZJ);
+        ((05mx) this).LIZJ.LJJIJIIJI(2.5f);
+        ((05mx) this).LIZJ.LJJ(2.0f, -2.0f, 2.0f);
+        ((05mx) this).LIZJ.LJIILIIL(7.0f);
+        05rh.Dq(((05mx) this).LIZJ);
+        ((05mx) this).LIZJ.LJJIJLIJ(6.0f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(1.35f, 19.56f);
+        ((05mx) this).LIZJ.LIZIZ(7.0f, 8.33f, 12.0f);
+        ((05mx) this).LIZJ.LJJIIJ(31.34f);
+        ((05mx) this).LIZJ.LJJ(7.0f, 6.97f, 7.56f);
+        ((05mx) this).LIZJ.LJIJJ(-1.36f, 17.0f);
+        ((05mx) this).LIZJ.LIZIZ(7.0f, 38.31f, 43.0f);
+        ((05mx) this).LIZJ.LJIILIIL(9.69f);
+        ((05mx) this).LIZJ.LJJ(7.0f, -6.98f, -6.44f);
+        ((05mx) this).LIZJ.LJIJJ(-1.36f, -17.0f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(8.33f, 18.0f);
+        ((05mx) this).LIZJ.LJIL(1.0f, -1.0f, 1.08f);
+        ((05mx) this).LIZJ.LJIJJ(1.37f, 17.0f);
+        ((05mx) this).LIZJ.LJIL(1.0f, 1.0f, 0.92f);
+        ((05mx) this).LIZJ.LJJIIJ(28.6f);
+        ((05mx) this).LIZJ.LJIL(1.0f, 1.0f, -0.92f);
+        ((05mx) this).LIZJ.LJIJJ(1.36f, -17.0f);
+        ((05mx) this).LIZJ.LJIL(1.0f, -1.0f, -1.08f);
+        ((05mx) this).LIZJ.LJIILIIL(8.34f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(6.0f, 6.0f);
+        05rh.Fb(((05mx) this).LIZJ);
+        ((05mx) this).LIZJ.LJJIIJ(34.0f);
+        05rh.Tc(((05mx) this).LIZJ);
+        ((05mx) this).LIZJ.LJJIJIIJI(2.5f);
+        05rh.Sg(((05mx) this).LIZJ);
+        ((05mx) this).LIZJ.LJIILIIL(7.0f);
+        05rh.ke(((05mx) this).LIZJ);
+        ((05mx) this).LIZJ.LJJIJLIJ(6.0f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(2.35f, 19.48f);
+        ((05mx) this).LIZJ.LIZIZ(6.0f, 8.33f, 13.0f);
+        ((05mx) this).LIZJ.LJJIIJ(31.34f);
+        ((05mx) this).LIZJ.LJJ(6.0f, 5.98f, 6.48f);
+        ((05mx) this).LIZJ.LJIJJ(-1.36f, 17.0f);
+        ((05mx) this).LIZJ.LIZIZ(6.0f, 38.3f, 42.0f);
+        ((05mx) this).LIZJ.LJIILIIL(9.69f);
+        ((05mx) this).LIZJ.LJJ(6.0f, -5.98f, -5.52f);
+        ((05mx) this).LIZJ.LJIJJ(-1.36f, -17.0f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(8.33f, 17.0f);
+        ((05mx) this).LIZJ.LJIL(2.0f, -2.0f, 2.16f);
+        ((05mx) this).LIZJ.LJIJJ(1.37f, 17.0f);
+        ((05mx) this).LIZJ.LJIL(2.0f, 2.0f, 1.84f);
+        ((05mx) this).LIZJ.LJJIIJ(28.6f);
+        ((05mx) this).LIZJ.LJIL(2.0f, 2.0f, -1.84f);
+        ((05mx) this).LIZJ.LJIJJ(1.36f, -17.0f);
+        ((05mx) this).LIZJ.LJIL(2.0f, -2.0f, -2.16f);
+        ((05mx) this).LIZJ.LJIILIIL(8.34f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJJIJIL(Path.FillType.EVEN_ODD);
+        ((05mx) this).LIZIZ.setStyle(Paint.Style.FILL);
+        ((05mx) this).LIZIZ.setColor(-16777216);
+        ((05mx) this).LIZIZ.setAlpha(30);
+        ((05mx) this).LIZ.add(((05mx) this).LIZIZ);
+        Paint paint = new Paint();
+        this.LJ = paint;
+        05nN r1 = new 05nN();
+        this.LJFF = r1;
+        r1.LJIIZILJ(7.0f, 5.0f);
+        05rh.Te(r1);
+        r1.LJJIJIIJI(2.5f);
+        05rh.vh(r1);
+        r1.LJJIIJ(34.0f);
+        05rh.jg(r1);
+        05rh.y6(r1);
+        05rh.Wp(r1);
+        r1.LJJIJIL(Path.FillType.WINDING);
+        paint.setStyle(Paint.Style.FILL);
+        paint.setColor(-1);
+        ((05mx) this).LIZ.add(paint);
+        Paint paint2 = new Paint();
+        this.LJI = paint2;
+        05nN r2 = new 05nN();
+        this.LJII = r2;
+        r2.LJIIZILJ(8.33f, 13.0f);
+        r2.LJIL(6.0f, -5.98f, 6.48f);
+        r2.LJIJJ(1.36f, 17.0f);
+        r2.LIZ(6.0f, 9.7f, 42.0f);
+        r2.LJJIIJ(28.62f);
+        r2.LJIL(6.0f, 5.98f, -5.52f);
+        r2.LJIJJ(1.36f, -17.0f);
+        r2.LIZ(6.0f, 39.67f, 13.0f);
+        r2.LJIILIIL(8.33f);
+        r2.LJIIIZ();
+        r2.LJJIIZ(-2.0f, 6.16f);
+        r2.LJJ(2.0f, 2.0f, -2.16f);
+        r2.LJJIIJ(31.34f);
+        r2.LJJ(2.0f, 1.99f, 2.16f);
+        r2.LJIJJ(-1.36f, 17.0f);
+        r2.LJJ(2.0f, -2.0f, 1.84f);
+        r2.LJIILIIL(9.7f);
+        r2.LJJ(2.0f, -2.0f, -1.84f);
+        r2.LJIJJ(-1.36f, -17.0f);
+        r2.LJIIIZ();
+        r2.LJJIJIL(Path.FillType.EVEN_ODD);
+        paint2.setStyle(Paint.Style.FILL);
+        paint2.setColor(-1);
+        ((05mx) this).LIZ.add(paint2);
+    }
+
+    public final void LIZ(Canvas canvas) {
+        LIZIZ(48.0f, 48.0f, canvas);
+        canvas.drawPath(((05mx) this).LIZJ.LIZ, ((05mx) this).LIZIZ);
+        canvas.drawPath(this.LJFF.LIZ, this.LJ);
+        canvas.drawPath(this.LJII.LIZ, this.LJI);
+    }
+}

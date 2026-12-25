@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/wzf" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/ka0" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0">
+        <X.02Kn n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <X.033v n1:id="@id/wvc" n1:background="@null" n1:visibility="gone" n1:fadingEdge="none" n1:layout_width="fill_parent" n1:layout_height="wrap_content" bu3="0.0dip">
+                <LinearLayout n1:orientation="vertical" n1:id="@id/k2s" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c7g="wpw|j8t|yeu" />
+            </X.033v>
+            <X.0REz n1:id="@id/vpj" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c53="@null">
+                <FrameLayout n1:id="@id/vo4" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                    <X.07ZM n1:layout_gravity="center" n1:id="@id/wwh" n1:layout_width="32.0dip" n1:layout_height="32.0dip" />
+                    <X.0RF7 n1:id="@id/ovp" n1:paddingTop="8.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+                    <X.0RFB n1:id="@id/rp7" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+                    <LinearLayout n1:orientation="vertical" n1:id="@id/id3" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+                    <include layout="@layout/fjg" />
+                    <X.0RFM n1:id="@id/id4" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+                    <FrameLayout n1:id="@id/x2k" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+                </FrameLayout>
+            </X.0REz>
+            <X.0RFN n1:id="@id/ka9" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+            <FrameLayout n1:id="@id/k_y" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+            <FrameLayout n1:id="@id/k9_" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+            <X.0RFN n1:id="@id/ka5" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <FrameLayout n1:id="@id/k6p" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+            </X.0RFN>
+            <FrameLayout n1:id="@id/video_autoplay_guide_line_container" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                <View n1:id="@id/v_line_start" n1:background="@android:color/holo_orange_dark" n1:layout_width="fill_parent" n1:layout_height="2.0dip" n1:layout_marginStart="16.0dip" />
+                <View n1:id="@id/v_line_end" n1:background="@android:color/holo_orange_dark" n1:layout_width="fill_parent" n1:layout_height="2.0dip" n1:layout_marginEnd="16.0dip" />
+            </FrameLayout>
+        </X.02Kn>
+        <ViewStub n1:layout_gravity="center" n1:id="@id/i2v" n1:layout="@layout/fka" n1:layout_width="55.0dip" n1:layout_height="55.0dip" />
+        <ViewStub n1:layout_gravity="end|bottom" n1:id="@id/x2h" n1:layout="@layout/fhw" n1:layout_width="wrap_content" n1:layout_height="44.0dip" n1:layout_marginBottom="58.0dip" n1:layout_marginEnd="16.0dip" />
+    </FrameLayout>
+</LinearLayout>

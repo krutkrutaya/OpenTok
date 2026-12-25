@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:id="@id/gl6" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.02Kn n1:id="@id/gsf" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
-        <View n1:id="@id/touch_outside" n1:focusable="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:soundEffectsEnabled="false" n1:importantForAccessibility="no" />
-        <X.0356 n1:layout_gravity="end" n1:id="@id/hnu" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="wrap_content" bgr="@dimen/a9n" c53="com.bytedance.android.live.design.view.sheet.LiveBottomSheetBehavior" g7m="@dimen/a9n" style="?c_c" />
-    </X.02Kn>
-</FrameLayout>

@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<X.0wCt n1:id="@id/typing_bubble" n1:paddingTop="14.0dip" n1:paddingBottom="14.0dip" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:paddingStart="14.0dip" n1:paddingEnd="12.0dip" n1:paddingVertical="14.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <View n1:id="@id/typing_period_one" n1:background="@drawable/cdd" n1:layout_width="7.0dip" n1:layout_height="7.0dip" />
-    <View n1:id="@id/typing_period_two" n1:background="@drawable/cdd" n1:layout_width="7.0dip" n1:layout_height="7.0dip" n1:layout_marginLeft="5.0dip" n1:layout_marginRight="5.0dip" n1:layout_marginHorizontal="5.0dip" />
-    <View n1:id="@id/typing_period_three" n1:background="@drawable/cdd" n1:layout_width="7.0dip" n1:layout_height="7.0dip" />
-</X.0wCt>

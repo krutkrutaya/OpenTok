@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/w2c" n1:layout_width="fill_parent" n1:layout_height="2.0dip" />
+    <LinearLayout n1:gravity="start|center" n1:id="@id/w2a" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:accessibilityLiveRegion="polite">
+        <ImageView n1:id="@id/w2b" n1:layout_width="15.0dip" n1:layout_height="15.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:id="@id/w2d" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="6.0dip" n1:layout_weight="1.0" n1:layout_marginStart="6.0dip" gcz="bk_" />
+    </LinearLayout>
+</merge>

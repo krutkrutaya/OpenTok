@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:padding="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/gx_" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginEnd="12.0dip" c5d="sac" c5k="@id/gx4" c62="sac" c66="sac">
+        <com.bytedance.tux.input.TuxTextView n1:ellipsize="end" n1:id="@id/gyg" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="40 % off from TikTok Shop" n1:maxLines="1" c5e="@id/gxk" c62="sac" c66="sac" gcz="bjp" />
+        <X.1NrN n1:id="@id/gxk" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" c5d="sac" c62="sac" c65="@id/gyg" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.031L n1:id="@id/gx4" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Claim" c5d="sac" c5h="4.0dip" c5j="sac" c66="sac" gc5="true" gc9="tiny" gca="ufs" />
+</androidx.constraintlayout.widget.ConstraintLayout>

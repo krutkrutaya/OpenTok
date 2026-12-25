@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:theme="@style/yz" n1:id="@id/wfw" n1:background="?a0n" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="start|top" n1:id="@id/m2p" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="12.0dip" n1:contentDescription="icon" n1:layout_marginStart="16.0dip" gdn="@raw/icon_bitmap_live_daily_ranking_fire" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:layout_gravity="center_vertical" n1:id="@id/title_tv" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="12.0dip" n1:paddingStart="40.0dip" n1:paddingEnd="32.0dip" gcz="bk_" />
-    <FrameLayout n1:layout_gravity="end" n1:id="@id/fve" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
-        <com.bytedance.tux.icon.TuxIconView n1:id="@id/fv9" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:contentDescription="close icon" gdn="@raw/icon_x_mark" gdq="16.0dip" ge3="16.0dip" ggv="?a33" />
-    </FrameLayout>
-</FrameLayout>

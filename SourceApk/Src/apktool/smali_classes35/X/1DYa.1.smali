@@ -1,0 +1,49 @@
+.class public final LX/1DYa;
+.super LX/1DYV;
+.source "SourceFile"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, LX/1DYV;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final handle(Lcom/bytedance/sdk/xbridge/registry/core/model/idl/XBaseParamModel;Lcom/bytedance/sdk/xbridge/registry/core/model/idl/CompletionBlock;LX/0B8O;)V
+    .locals 5
+
+    sget-object v4, LX/1DYb;->LIZ:Lcom/ss/android/ugc/aweme/feed/model/Aweme;
+
+    new-instance v3, LX/07Yr;
+
+    const-string v2, "homepage_hot"
+
+    const-string v1, "FUNCTION_FROM_NOT_INTERESTED"
+
+    const-string v0, "lynx_dislike_panel"
+
+    invoke-direct {v3, v2, v1, v0, v4}, LX/07Yr;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/ss/android/ugc/aweme/feed/model/Aweme;)V
+
+    invoke-static {v3}, LX/07Az;->LIZ(Lcom/ss/android/ugc/governance/eventbus/IEvent;)Lcom/ss/android/ugc/governance/eventbus/IEvent;
+
+    const-class v1, LX/1DYX;
+
+    const/4 v0, 0x0
+
+    invoke-static {v1, v0}, LX/0GAw;->LIZJ(Ljava/lang/Class;Ljava/lang/String;)Lcom/bytedance/sdk/xbridge/registry/core/model/idl/XBaseModel;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/bytedance/sdk/xbridge/registry/core/model/idl/XBaseResultModel;
+
+    const-string v0, ""
+
+    invoke-interface {p2, v1, v0}, Lcom/bytedance/sdk/xbridge/registry/core/model/idl/CompletionBlock;->onSuccess(Lcom/bytedance/sdk/xbridge/registry/core/model/idl/XBaseResultModel;Ljava/lang/String;)V
+
+    return-void
+.end method

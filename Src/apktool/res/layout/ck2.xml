@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout n1:id="@id/gl6" n1:layout_width="wrap_content" n1:layout_height="52.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <FrameLayout n1:id="@id/txt_bg" n1:paddingLeft="8.0dip" n1:paddingRight="8.0dip" n1:clipChildren="false" n1:layout_width="wrap_content" n1:layout_height="32.0dip" n1:layout_marginRight="12.0dip" n1:layout_centerVertical="true" n1:paddingStart="8.0dip" n1:paddingEnd="8.0dip" n1:layout_marginEnd="12.0dip">
-        <X.0cIR n1:textSize="14.0dip" n1:textColor="?f6" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/title_txt" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" />
-        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/khx" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
-    </FrameLayout>
-    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|bottom" n1:id="@id/yzx" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:layout_marginRight="-5.0dip" n1:layout_marginBottom="-5.0dip" n1:src="@drawable/c_9" n1:layout_alignRight="@id/txt_bg" n1:layout_alignBottom="@id/txt_bg" n1:layout_marginEnd="-5.0dip" n1:layout_alignEnd="@id/txt_bg" />
-</RelativeLayout>

@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:orientation="horizontal" n1:id="@id/bv1" n1:background="?ph" n1:layout_width="fill_parent" n1:layout_height="45.0dip" n1:layout_marginBottom="-46.0dip" n1:layout_alignParentBottom="true" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <ImageView n1:layout_gravity="center" n1:id="@id/buz" n1:padding="15.5dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:src="@drawable/d3x" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?f7" n1:ellipsize="end" n1:gravity="center_vertical" n1:layout_gravity="center" n1:id="@id/txt_ad_bottom_des" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:text="@null" n1:maxLines="1" n1:layout_weight="1.0" gcz="bkc" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?f7" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/bv2" n1:background="@drawable/d2b" n1:paddingTop="6.5dip" n1:paddingBottom="6.5dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginRight="15.0dip" n1:text="@string/cnq" n1:paddingStart="14.0dip" n1:paddingEnd="14.0dip" n1:layout_marginEnd="15.0dip" gcz="bkc" />
-</LinearLayout>

@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<X.034S n1:layout_width="fill_parent" n1:layout_height="58.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <FrameLayout n1:layout_gravity="center|top" n1:id="@id/obp" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
-        <androidx.constraintlayout.widget.ConstraintLayout n1:layout_gravity="center_horizontal" n1:id="@id/odz" n1:background="@drawable/e0d" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
-            <X.0353 n1:id="@id/nmv" n1:visibility="gone" n1:layout_width="14.0dip" n1:layout_height="15.0dip" n1:layout_marginTop="2.0dip" n1:layout_marginBottom="3.0dip" n1:layout_marginStart="13.0dip" n1:layout_marginEnd="13.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
-        </androidx.constraintlayout.widget.ConstraintLayout>
-    </FrameLayout>
-</X.034S>

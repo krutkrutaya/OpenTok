@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:paddingLeft="9.0dip" n1:paddingTop="6.0dip" n1:paddingRight="9.0dip" n1:paddingBottom="6.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:paddingHorizontal="9.0dip" n1:paddingVertical="6.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <FrameLayout n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0">
-        <androidx.recyclerview.widget.RecyclerView n1:id="@id/dkr" n1:layout_width="wrap_content" n1:layout_height="fill_parent" />
-    </FrameLayout>
-    <X.0385 n1:id="@id/m4g" n1:visibility="visible" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="12.0dip" n1:mirrorForRtl="true" g6b="?f6" gdn="?ekd" />
-</LinearLayout>

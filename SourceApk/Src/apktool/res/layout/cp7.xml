@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_gravity="center" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/kc_" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginBottom="179.0dip">
+        <X.0ptE n1:layout_gravity="center" n1:id="@id/texture_video" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <ImageView n1:layout_gravity="center" n1:id="@id/swj" n1:visibility="gone" n1:layout_width="45.0dip" n1:layout_height="45.0dip" n1:src="@drawable/afp" n1:scaleType="centerInside" />
+    </FrameLayout>
+    <LinearLayout n1:layout_gravity="bottom" n1:orientation="vertical" n1:background="@drawable/azv" n1:layout_width="fill_parent" n1:layout_height="163.0dip">
+        <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="18.0dip" n1:layout_marginRight="20.0dip" n1:layout_marginBottom="23.5dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="20.0dip">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/tv_time" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginRight="5.0dip" n1:maxLines="1" n1:shadowColor="?pz" n1:shadowRadius="2.0" n1:layout_weight="1.0" n1:layout_marginEnd="5.0dip" gcz="bkc" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/n9h" n1:visibility="gone" n1:layout_width="28.0dip" n1:layout_height="28.0dip" gdn="@raw/icon_text_latin" ggv="?a30" />
+            <Space n1:layout_width="20.0dip" n1:layout_height="0.0dip" />
+            <X.0c2B n1:id="@id/nvv" n1:visibility="gone" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:src="@drawable/c0n" />
+        </LinearLayout>
+        <X.1T6K n1:id="@id/video_edit_view" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginBottom="30.0dip" bqp="72.0dip" bqq="4.0dip" by3="60.0dip" by5="31.0dip" c7w="36.0dip" />
+    </LinearLayout>
+</FrameLayout>

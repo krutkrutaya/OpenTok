@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="48.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/ka6" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <View n1:layout_gravity="center_vertical" n1:id="@id/view_search_icon_bg" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:layout_marginStart="20.0dip" n1:layout_marginEnd="16.0dip" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/nl_" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="20.0dip" n1:layout_marginEnd="8.0dip" gdn="@raw/icon_clock" ggv="?a30" />
+        <include layout="@layout/c9g" />
+    </FrameLayout>
+    <FrameLayout n1:id="@id/k43" n1:visibility="gone" n1:clipChildren="false" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="8.0dip">
+        <X.08pl n1:layout_gravity="center" n1:id="@id/na0" n1:layout_width="40.0dip" n1:layout_height="40.0dip" />
+        <X.08pU n1:layout_gravity="center" n1:id="@id/n4d" n1:padding="3.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" fbk="2.0dip" />
+    </FrameLayout>
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="vertical" n1:id="@id/wmf" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0" n1:layout_marginEnd="6.0dip">
+        <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/gp2" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/tv_content" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:textDirection="locale" n1:textAlignment="gravity" gcz="bjq" />
+            <ImageView n1:id="@id/nlr" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:src="@drawable/bp1" n1:layout_marginStart="2.0dip" c5d="sac" c5j="sac" c66="sac" />
+        </LinearLayout>
+        <X.17zQ n1:gravity="center_vertical" n1:id="@id/tv_nickname" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    </LinearLayout>
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/nfr" n1:padding="10.0dip" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="10.0dip" n1:layout_marginEnd="6.0dip" gdn="@raw/icon_x_mark" ggv="?a30" />
+    <X.033a n1:id="@id/nyh" n1:padding="10.0dip" n1:visibility="gone" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="10.0dip" n1:layout_marginEnd="6.0dip" gdn="@raw/icon_arrow_up_left_ltr" ggv="?a32" />
+</LinearLayout>

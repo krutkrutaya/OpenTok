@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.032S n1:id="@id/video_list" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5e="@id/view_more" c5w="sac" c60="sac" c66="sac" />
-    <LinearLayout n1:gravity="center" n1:orientation="horizontal" n1:id="@id/view_more" n1:background="@drawable/dic" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="40.0dip" n1:layout_marginTop="16.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/video_list">
-        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:drawablePadding="4.0dip" gcz="bka" />
-        <com.bytedance.tux.icon.TuxIconView n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="4.0dip" gdn="@raw/icon_chevron_right_ltr" ggv="?a30" />
-    </LinearLayout>
-</androidx.constraintlayout.widget.ConstraintLayout>

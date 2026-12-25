@@ -1,0 +1,58 @@
+.class public final LX/12Qv;
+.super LX/02zD;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function1;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LX/02zD;",
+        "Lkotlin/jvm/functions/Function1<",
+        "Ljava/lang/String;",
+        "Lkotlin/Unit;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic LL:LX/12Qy;
+
+.field public final synthetic LLJJIJI:Lcom/bytedance/i18n/location/api/internal/DefaultLocationClient;
+
+
+# direct methods
+.method public constructor <init>(LX/12Qp;Lcom/bytedance/i18n/location/api/internal/DefaultLocationClient;)V
+    .locals 1
+
+    iput-object p1, p0, LX/12Qv;->LL:LX/12Qy;
+
+    iput-object p2, p0, LX/12Qv;->LLJJIJI:Lcom/bytedance/i18n/location/api/internal/DefaultLocationClient;
+
+    const/4 v0, 0x1
+
+    invoke-direct {p0, v0}, LX/02zD;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
+
+    iget-object v1, p0, LX/12Qv;->LL:LX/12Qy;
+
+    iget-object v0, p0, LX/12Qv;->LLJJIJI:Lcom/bytedance/i18n/location/api/internal/DefaultLocationClient;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-interface {v1}, LX/12Qy;->onStopped()V
+
+    sget-object v0, Lkotlin/Unit;->LIZ:Lkotlin/Unit;
+
+    return-object v0
+.end method

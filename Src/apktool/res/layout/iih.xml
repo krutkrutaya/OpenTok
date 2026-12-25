@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:gravity="center" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="68.0dip" n1:layout_marginLeft="4.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginRight="4.0dip" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="4.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <LinearLayout n1:gravity="center" n1:layout_gravity="bottom" n1:orientation="vertical" n1:background="@drawable/ei8" n1:paddingLeft="4.0dip" n1:paddingTop="4.0dip" n1:paddingRight="4.0dip" n1:paddingBottom="4.0dip" n1:layout_width="fill_parent" n1:layout_height="64.0dip" n1:importantForAccessibility="no" n1:paddingStart="4.0dip" n1:paddingEnd="4.0dip">
-        <X.030i n1:textColor="?f8i" n1:id="@id/h96" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" fq3="true" style="@style/a_i" />
-        <X.030i n1:textColor="?f8r" n1:ellipsize="end" n1:gravity="center_horizontal" n1:id="@id/h9g" n1:layout_width="fill_parent" n1:layout_height="36.0dip" n1:text="@null" n1:maxLines="3" n1:importantForAccessibility="no" bdf="@dimen/bbc" bdg="@dimen/bbe" bdi="1.0dip" bdj="uniform" fq3="true" style="@style/aa1" />
-    </LinearLayout>
-</FrameLayout>

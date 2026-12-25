@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/e5n" />
+    <View n1:background="?bmc" n1:layout_width="fill_parent" n1:layout_height="1.0dip" />
+    <include layout="@layout/e5s" />
+</LinearLayout>

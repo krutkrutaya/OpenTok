@@ -1,0 +1,63 @@
+.class public final LX/0Kio;
+.super LX/02zD;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function0;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LX/02zD;",
+        "Lkotlin/jvm/functions/Function0<",
+        "Landroidx/lifecycle/LifecycleRegistry;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic LL:Lcom/ss/android/ugc/profile/platform/standard/protocol/ProfilePlatformProtocol;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lcom/ss/android/ugc/profile/platform/standard/protocol/ProfilePlatformProtocol<",
+            "TT;>;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Lcom/ss/android/ugc/profile/platform/standard/protocol/ProfilePlatformProtocol;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/ss/android/ugc/profile/platform/standard/protocol/ProfilePlatformProtocol<",
+            "TT;>;)V"
+        }
+    .end annotation
+
+    iput-object p1, p0, LX/0Kio;->LL:Lcom/ss/android/ugc/profile/platform/standard/protocol/ProfilePlatformProtocol;
+
+    const/4 v0, 0x0
+
+    invoke-direct {p0, v0}, LX/02zD;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .locals 2
+
+    new-instance v1, Landroidx/lifecycle/LifecycleRegistry;
+
+    iget-object v0, p0, LX/0Kio;->LL:Lcom/ss/android/ugc/profile/platform/standard/protocol/ProfilePlatformProtocol;
+
+    invoke-direct {v1, v0}, Landroidx/lifecycle/LifecycleRegistry;-><init>(Landroidx/lifecycle/LifecycleOwner;)V
+
+    return-object v1
+.end method

@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:background="@drawable/edx" n1:focusable="true" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <androidx.recyclerview.widget.RecyclerView n1:id="@id/topics_list" n1:paddingBottom="10.0dip" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5e="@id/u5l" c5j="sac" c62="sac" c66="sac" />
-    <RelativeLayout n1:id="@id/u5l" n1:background="?c9o" n1:layout_width="fill_parent" n1:layout_height="66.0dip" c5d="sac" c5j="sac" c62="sac">
-        <X.0367 n1:id="@id/tv_item_sub_only_space_post_topic" n1:layout_width="fill_parent" n1:layout_height="44.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="12.0dip" n1:text="@null" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" style="@style/a8s" />
-    </RelativeLayout>
-    <FrameLayout n1:layout_gravity="center" n1:id="@id/pst" n1:background="@drawable/edx" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5d="sac" c5j="sac" c62="sac" c66="sac" />
-</androidx.constraintlayout.widget.ConstraintLayout>

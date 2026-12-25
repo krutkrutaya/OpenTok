@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/unified_group_creation_root" n1:background="?a0t" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/unified_group_creation_nav_bar_container" n1:background="?a0t" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5j="sac" c62="sac" c66="sac">
+        <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/unified_group_creation_nav_bar" n1:layout_width="fill_parent" n1:layout_height="44.0dip" />
+    </FrameLayout>
+    <X.02Kn n1:id="@id/uh_" n1:visibility="gone" n1:clipChildren="true" n1:clipToPadding="true" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5e="@id/unified_bottom_container" c5j="sac" c62="sac" c65="@id/unified_group_creation_nav_bar_container">
+        <X.1WCm n1:id="@id/unified_app_bar_layout" n1:background="@android:color/transparent" n1:layout_width="fill_parent" n1:layout_height="wrap_content" bu3="0.0dip" c53="com.ss.android.ugc.aweme.groupcreation.widget.UnifiedAppBarNoScrollBehavior">
+            <FrameLayout n1:id="@id/uh4" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c7g="wpw" />
+            <include n1:id="@id/unified_private_search_bar" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" layout="@layout/cup" />
+        </X.1WCm>
+        <include n1:id="@id/uh2" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c53="com.ss.android.ugc.aweme.im.common.widget.appbar.IMAppBarLayout$ScrollingViewBehavior" layout="@layout/cvp" />
+    </X.02Kn>
+    <X.02Ko n1:id="@id/v1n" n1:visibility="invisible" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5e="@id/unified_bottom_container" c5j="sac" c62="sac" c65="@id/unified_group_creation_nav_bar_container" c67="0.0">
+        <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <FrameLayout n1:id="@id/v1p" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+            <FrameLayout n1:id="@id/v0l" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        </LinearLayout>
+    </X.02Ko>
+    <LinearLayout n1:orientation="vertical" n1:id="@id/unified_bottom_container" n1:background="?a0t" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac">
+        <LinearLayout n1:orientation="vertical" n1:id="@id/unified_private_bottom_container" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <View n1:id="@id/unified_private_bottom_separator" n1:background="?od" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+            <FrameLayout n1:id="@id/unified_private_selected_list_slot" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="16.0dip" />
+            <include n1:id="@id/unified_private_confirm_widget" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" layout="@layout/cun" />
+        </LinearLayout>
+        <FrameLayout n1:id="@id/unified_public_group_confirm_widget" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

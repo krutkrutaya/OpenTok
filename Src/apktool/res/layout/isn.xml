@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:paddingTop="16.0dip" n1:paddingBottom="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="72.0dip" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/ucp_error_message" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_weight="1.0" style="@style/a0n" />
-    <X.031L n1:id="@id/ucp_error_retry" n1:focusable="true" n1:clickable="true" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="12.0dip" gc9="ydc" gca="ufs" />
-</LinearLayout>

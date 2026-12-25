@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:theme="@style/a07" n1:paddingLeft="@dimen/vl" n1:paddingRight="@dimen/vl" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vj" n1:paddingHorizontal="@dimen/vl" feu="@style/vy" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/pqe" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5j="sac" c62="sac" c66="sac">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/tv_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_weight="1.0" gcz="bka" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/ndc" n1:visibility="gone" n1:layout_width="@dimen/vl" n1:layout_height="@dimen/vl" n1:contentDescription="@null" gdn="@raw/icon_trash_bin" ggv="?a33" />
+    </LinearLayout>
+    <X.12gi n1:id="@id/wwj" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vf" c5j="sac" c62="sac" c65="@id/pqe" />
+</androidx.constraintlayout.widget.ConstraintLayout>

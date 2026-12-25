@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/fhv" n1:paddingTop="3.0dip" n1:paddingBottom="3.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:paddingStart="4.0dip" n1:paddingEnd="4.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/fhr" n1:layout_width="7.0dip" n1:layout_height="14.0dip" n1:importantForAccessibility="no" c5d="sac" c5k="@id/fht" c62="sac" c66="sac" gdn="@raw/icon_laurel_leading_ltr" ggv="?oq" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?oq" n1:ellipsize="end" n1:gravity="start" n1:id="@id/fht" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:lines="1" n1:layout_marginStart="2.0dip" n1:layout_marginEnd="2.0dip" c5d="sac" c5k="@id/fhs" c61="@id/fhr" c66="sac" c6_="wrap" gcz="bks" />
-    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/fhs" n1:layout_width="7.0dip" n1:layout_height="14.0dip" n1:importantForAccessibility="no" c5d="sac" c5k="@id/fhq" c61="@id/fht" c66="sac" c6s="4.0dip" gdn="@raw/icon_laurel_trailing_ltr" ggv="?oq" />
-    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/fhq" n1:visibility="gone" n1:layout_width="7.0dip" n1:layout_height="14.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="4.0dip" c5d="sac" c5j="sac" c61="@id/fhs" c66="sac" gdn="@raw/icon_chevron_right_slim_thin_ltr" ggv="?oq" />
-</androidx.constraintlayout.widget.ConstraintLayout>

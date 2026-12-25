@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/x48" n1:background="?cb" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0Glk n1:id="@id/mz8" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac">
+        <LinearLayout n1:orientation="vertical" n1:id="@id/piz" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <androidx.recyclerview.widget.RecyclerView n1:id="@id/lr2" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+            <FrameLayout n1:id="@id/znk" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        </LinearLayout>
+    </X.0Glk>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a1g" n1:id="@id/hdd" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Refactor middle" c62="sac" c66="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/p00" n1:background="@color/da" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <RelativeLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <FrameLayout n1:id="@id/oyt" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/tv_layout_live_cd_sticker_cancel" n1:padding="16.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="42.0dip" n1:text="@string/fs2" n1:layout_alignParentLeft="true" n1:layout_alignParentStart="true" gcz="bjq" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/tv_layout_live_cd_sticker_complete" n1:padding="16.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="42.0dip" n1:text="@null" n1:layout_alignParentRight="true" n1:layout_alignParentEnd="true" gcz="bjq" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center_horizontal" n1:layout_gravity="center_horizontal" n1:id="@id/oyu" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="19.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginRight="19.0dip" n1:text="@null" gcz="bkc" />
+    </RelativeLayout>
+</FrameLayout>

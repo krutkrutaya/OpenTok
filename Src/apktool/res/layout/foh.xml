@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <RelativeLayout n1:layout_gravity="center" n1:paddingTop="32.0dip" n1:paddingBottom="24.0dip" n1:layout_width="120.0dip" n1:layout_height="176.0dip">
-        <X.039s n1:id="@id/ure" n1:layout_width="120.0dip" n1:layout_height="120.0dip" bw6="ke9" fn6="@raw/icon_color_default_avatar" fn7="ke9" fry="?c_" fs0="1.0dip" />
-        <ImageView n1:id="@id/urg" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:layout_alignParentBottom="true" n1:layout_alignParentEnd="true" />
-    </RelativeLayout>
-</LinearLayout>

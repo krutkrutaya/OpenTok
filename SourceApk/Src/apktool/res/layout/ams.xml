@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/q76" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="28.0dip" n1:layout_marginTop="24.0dip" n1:layout_marginRight="28.0dip" n1:layout_marginBottom="24.0dip" n1:text="@null" n1:layout_marginHorizontal="28.0dip" n1:layout_marginVertical="24.0dip" gcz="bje" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/zth" n1:paddingLeft="12.0dip" n1:paddingRight="12.0dip" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" n1:paddingHorizontal="12.0dip" />
+    <X.031L n1:id="@id/q77" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="18.0dip" n1:text="@null" n1:layout_marginHorizontal="16.0dip" gc9="o7y" gca="ufs" />
+</LinearLayout>

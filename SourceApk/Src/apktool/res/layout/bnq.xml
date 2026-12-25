@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center" n1:orientation="vertical" n1:id="@id/jt3" n1:background="?ph" n1:paddingLeft="40.0dip" n1:paddingRight="40.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.032Z n1:id="@id/bwo" n1:layout_width="64.0dip" n1:layout_height="64.0dip" n1:layout_marginBottom="16.0dip" frv="9.0dip" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f7" n1:gravity="center" n1:id="@id/by0" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="12.0dip" gcz="bji" />
+    <X.032Z n1:id="@id/bwq" n1:background="@drawable/bc5" n1:layout_width="120.0dip" n1:layout_height="120.0dip" n1:layout_marginBottom="16.0dip" />
+    <X.032Z n1:id="@id/c0d" n1:background="@drawable/bcj" n1:visibility="gone" n1:layout_width="220.0dip" n1:layout_height="220.0dip" frv="2.0dip" />
+    <LinearLayout n1:gravity="center" n1:id="@id/bzz" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="8.5dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="@color/cy" n1:gravity="center" n1:id="@id/bx0" n1:background="@drawable/bc6" n1:paddingLeft="4.0dip" n1:paddingRight="4.0dip" n1:paddingBottom="1.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" gcz="bkg" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="@color/cy" n1:ellipsize="end" n1:id="@id/bzy" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="8.0dip" n1:maxLines="1" n1:layout_marginStart="8.0dip" gcz="bjq" />
+    </LinearLayout>
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/bxh" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <X.0FFK n1:id="@id/bzb" n1:layout_width="wrap_content" n1:layout_height="wrap_content" fpk="3.0dip" fpl="@drawable/dd4" fpp="5" fps="@drawable/bez" />
+        <View n1:id="@id/bxg" n1:background="?a0q" n1:layout_width="0.5dip" n1:layout_height="10.0dip" n1:layout_marginLeft="8.0dip" n1:layout_marginRight="10.5dip" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="10.5dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f9" n1:id="@id/bul" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="0.5dip" gcz="bkg" />
+    </LinearLayout>
+    <X.03Fe n1:textSize="14.0sp" n1:textColor="?f9" n1:gravity="center_horizontal" n1:id="@id/bv_" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:maxLines="3" />
+    <LinearLayout n1:gravity="center" n1:id="@id/byy" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.5dip" n1:layout_marginBottom="8.5dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="@color/cy" n1:gravity="center" n1:layout_gravity="bottom" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="0.5dip" n1:text="@null" gcz="bkr" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="@color/cy" n1:gravity="center" n1:id="@id/byx" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bjq" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f9" n1:ellipsize="end" n1:id="@id/bzf" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="8.0dip" n1:maxLines="1" n1:layout_marginStart="8.0dip" gcz="bkg" />
+    </LinearLayout>
+    <X.0FFS n1:id="@id/bzw" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" />
+    <Space n1:layout_width="0.0dip" n1:layout_height="28.0dip" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/jt1" n1:background="@drawable/cie" n1:paddingTop="9.5dip" n1:paddingBottom="9.5dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" gcz="bjq" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/jt7" n1:paddingTop="9.5dip" n1:paddingBottom="9.5dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="22.5dip" n1:text="@null" gcz="bjq" />
+</LinearLayout>

@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:theme="@style/a07" n1:id="@id/frq" n1:background="@drawable/e1_" n1:padding="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="8.0dip" n1:layout_marginStart="50.0dip" n1:layout_marginEnd="12.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/o6o" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5d="sac" c5k="@id/ezg" c62="sac" c66="sac">
-        <X.030i n1:theme="@style/a07" n1:textSize="13.0dip" n1:textColor="?faq" n1:ellipsize="marquee" n1:id="@id/o6f" n1:focusable="true" n1:focusableInTouchMode="true" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:singleLine="true" n1:marqueeRepeatLimit="marquee_forever" n1:requiresFadingEdge="horizontal" c62="sac" c66="sac" style="@style/a_l" />
-        <X.030i n1:theme="@style/a07" n1:textSize="14.0dip" n1:textColor="?fap" n1:id="@id/topic_tips" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" c62="sac" c65="@id/o6f" c6w="0.0dip" style="@style/a_h" />
-    </androidx.constraintlayout.widget.ConstraintLayout>
-    <X.0367 n1:id="@id/ezg" n1:layout_width="wrap_content" n1:layout_height="28.0dip" n1:minWidth="64.0dip" bky="true" c5d="sac" c5j="sac" c61="@id/o6o" c66="sac" style="@style/a95" />
-</androidx.constraintlayout.widget.ConstraintLayout>

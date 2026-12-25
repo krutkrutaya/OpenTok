@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/ra1" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c66="sac" />
+    <X.02Ko n1:id="@id/wr0" n1:paddingLeft="16.0dip" n1:paddingTop="8.0dip" n1:paddingRight="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:overScrollMode="never" n1:paddingHorizontal="16.0dip" c59="true" c5e="@id/e2w" c65="@id/ra1" c67="0.0">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <FrameLayout n1:id="@id/gyu" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c66="sac" />
+            <FrameLayout n1:id="@id/ufk" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" c65="@id/gyu" />
+            <FrameLayout n1:id="@id/video_list_assem" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" c65="@id/ufk" />
+            <FrameLayout n1:id="@id/srk" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginBottom="16.0dip" c5d="sac" c65="@id/video_list_assem" c67="0.0" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </X.02Ko>
+    <FrameLayout n1:id="@id/e2w" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

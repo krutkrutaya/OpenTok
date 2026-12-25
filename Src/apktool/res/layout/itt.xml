@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:gravity="center" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <View n1:layout_width="fill_parent" n1:layout_height="1.0px" />
-    <X.0mQc n1:id="@id/vxn" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="32.0dip" />
-</FrameLayout>

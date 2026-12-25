@@ -1,0 +1,23 @@
+package X;
+
+import kotlin.jvm.functions.Function0;
+
+/* renamed from: X.1TXZ, reason: invalid class name */
+/* loaded from: D:\OpenTok\work\dex\classes43.dex */
+public final class C1TXZ extends 02zD implements Function0<Object> {
+    public final /* synthetic */ InterfaceC366909cn LL;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C1TXZ(InterfaceC366909cn interfaceC366909cn) {
+        super(0);
+        this.LL = interfaceC366909cn;
+    }
+
+    public final Object invoke() {
+        StringBuilder sbLIZ = 02y4.LIZ();
+        sbLIZ.append("[matchStrategy] downgradeOperator.enableSmartCrop ");
+        InterfaceC366909cn interfaceC366909cn = this.LL;
+        sbLIZ.append(interfaceC366909cn != null ? Boolean.valueOf(interfaceC366909cn.getEnableSmartCrop()) : null);
+        return 02y4.LIZIZ(sbLIZ);
+    }
+}

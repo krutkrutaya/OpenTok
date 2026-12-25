@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/go7" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="68.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.ss.android.ugc.aweme.base.ui.SmartAvatarImageView n1:id="@id/d_s" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:layout_centerVertical="true" n1:layout_marginStart="16.0dip" c5d="sac" c62="sac" c66="sac" fn6="@drawable/c2o" fry="?od" fs0="0.5dip" />
+    <X.0Qwj n1:id="@id/bt_" n1:clipChildren="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:translationX="3.0dip" n1:translationY="3.0dip" bsm="?cb" bsn="2.5dip" c5d="@id/d_s" c5j="@id/d_s" fv6="false" g57="@integer/ad" g59="3.0dip" g5_="4.0dip" g5k="?cb" g5l="2.5dip" g5n="0.0dip" giy="12.0dip" />
+    <X.0bRs n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/r8w" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginStart="12.0dip" c59="true" c5e="@id/hqa" c5j="sac" c61="@id/d_s" c66="sac">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="none" n1:id="@id/r94" n1:tag="manual_ellipsize" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:singleLine="true" gcz="bka" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/verify_iv" n1:visibility="gone" n1:layout_width="10.0dip" n1:layout_height="10.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="4.0dip" gdn="@raw/icon_color_verified_badge" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/kme" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="4.0dip" gcz="bke" />
+    </X.0bRs>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/hqa" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginBottom="16.0dip" n1:maxWidth="247.0dip" n1:maxHeight="17.0dip" n1:maxLines="1" n1:singleLine="true" n1:textAlignment="viewStart" n1:layout_marginStart="12.0dip" c5d="sac" c61="@id/d_s" c65="@id/r8w" gcz="bk_" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.tux.widget.RadiusLayout n1:id="@id/s3s" n1:background="?a2w" n1:focusable="true" n1:focusableInTouchMode="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" bpd="@dimen/d2" bpf="@dimen/d2" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/wso" n1:layout_width="fill_parent" n1:layout_height="44.0dip" c62="sac" c66="sac" gcz="bjl" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/wsn" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:contentDescription="close_button" n1:layout_marginEnd="12.0dip" c5d="@id/wso" c5j="sac" c66="@id/wso" gdn="@raw/icon_x_mark_small" ggv="?a32" />
+        <X.032S n1:id="@id/u97" n1:background="?a2w" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:overScrollMode="never" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="4.0dip" c5d="sac" c62="sac" c65="@id/wso" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.bytedance.tux.widget.RadiusLayout>

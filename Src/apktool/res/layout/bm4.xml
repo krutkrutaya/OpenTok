@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/ju5" n1:background="?c8" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.icon.TuxIconView n1:id="@id/ju6" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginStart="12.0dip" c5d="sac" c62="sac" c66="sac" gdn="@raw/icon_bag_fill" ggv="?f6" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:id="@id/ju7" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:layout_marginBottom="10.0dip" n1:maxLines="1" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="8.0dip" c5_="true" c5d="sac" c5k="@id/ju4" c5s="0.0" c61="@id/ju6" c66="sac" gcz="bke" />
-    <com.bytedance.tux.icon.TuxIconView n1:id="@id/ju4" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginEnd="12.0dip" c5d="sac" c5j="sac" c66="sac" gdn="@raw/icon_chevron_right_offset_ltr" gdq="16.0dip" ge3="16.0dip" ggv="?f6" />
-</androidx.constraintlayout.widget.ConstraintLayout>

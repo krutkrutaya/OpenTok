@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:gravity="center" n1:id="@id/jw8" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginStart="24.0dip" n1:layout_marginEnd="24.0dip" c66="sac" gcz="bkc" />
-    <X.035H n1:id="@id/jwt" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c65="@id/jw8" gcb="v_q" />
-    <X.035H n1:id="@id/jwu" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c65="@id/jwt" gcb="v_q" />
-    <X.030r n1:id="@id/jwv" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c65="@id/jwu" />
-    <X.031L n1:enabled="false" n1:id="@id/jwx" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="30.0dip" n1:layout_marginBottom="30.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5d="sac" c65="@id/jwv" gc9="o7y" gca="ufs" />
-</androidx.constraintlayout.widget.ConstraintLayout>

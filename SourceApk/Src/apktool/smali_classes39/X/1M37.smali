@@ -1,0 +1,18 @@
+.class public abstract LX/1M37;
+.super Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
+.source "SourceFile"
+
+
+# direct methods
+.method public constructor <init>(LX/1WNH;)V
+    .locals 0
+
+    invoke-direct {p0, p1}, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;-><init>(Landroid/view/View;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public abstract g6(I)V
+.end method

@@ -1,0 +1,121 @@
+.class public final LX/0LSN;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LX/0Kkb;
+
+
+# instance fields
+.field public final LIZ:I
+
+.field public final LIZIZ:I
+
+.field public final LIZJ:I
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/4 v0, 0x1
+
+    iput v0, p0, LX/0LSN;->LIZ:I
+
+    iput v0, p0, LX/0LSN;->LIZIZ:I
+
+    const/4 v0, 0x3
+
+    iput v0, p0, LX/0LSN;->LIZJ:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final LIZ()I
+    .locals 1
+
+    iget v0, p0, LX/0LSN;->LIZ:I
+
+    return v0
+.end method
+
+.method public final LIZIZ()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final LIZJ()Ljava/util/Set;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/Set<",
+            "Ljava/lang/Integer;",
+            ">;"
+        }
+    .end annotation
+
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public final LIZLLL()I
+    .locals 1
+
+    iget v0, p0, LX/0LSN;->LIZJ:I
+
+    return v0
+.end method
+
+.method public final LJ()I
+    .locals 1
+
+    iget v0, p0, LX/0LSN;->LIZIZ:I
+
+    return v0
+.end method
+
+.method public final LJFF(LX/0M7O;)Lcom/ss/android/ugc/aweme/im/message/content/FakeMsgContent;
+    .locals 3
+
+    iget-object v2, p1, LX/0M7O;->LJFF:Ljava/lang/Object;
+
+    instance-of v1, v2, Lcom/ss/android/ugc/aweme/im/b2c/landing/BusinessAutoMessage;
+
+    const/4 v0, 0x0
+
+    if-eqz v1, :cond_0
+
+    check-cast v2, Lcom/ss/android/ugc/aweme/im/b2c/landing/BusinessAutoMessage;
+
+    if-eqz v2, :cond_0
+
+    new-instance v0, LX/0Y4P;
+
+    invoke-direct {v0, v2}, LX/0Y4P;-><init>(Lcom/ss/android/ugc/aweme/im/b2c/landing/BusinessAutoMessage;)V
+
+    return-object v0
+
+    :cond_0
+    return-object v0
+.end method
+
+.method public final LJI(LX/0M7O;LX/0Eoa;)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final LJII(LX/0M7O;)Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method

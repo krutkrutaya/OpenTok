@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<X.1bmO n1:gravity="center_vertical" n1:orientation="horizontal" n1:background="?fad" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:layout_width="fill_parent" n1:layout_height="50.0dip" n1:paddingHorizontal="16.0dip" fp5="16.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_width="18.0dip" n1:layout_height="18.0dip" bzt="?cpz" c0a="?fan" />
-    <X.030i n1:textColor="?fan" n1:ellipsize="end" n1:id="@id/hdx" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:includeFontPadding="false" n1:layout_weight="1.0" n1:layout_marginStart="8.0dip" style="@style/a_x" />
-    <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_width="18.0dip" n1:layout_height="18.0dip" bzt="?d8e" c0a="?faq" />
-</X.1bmO>

@@ -1,0 +1,92 @@
+.class public final LX/1Fc9;
+.super LX/03z6;
+.source "SourceFile"
+
+
+# annotations
+.annotation runtime LX/09Vr;
+    c = "com.ss.android.ugc.aweme.aigc.graph.nodes.node.AIGCWorkflowDownloadNode"
+    f = "AIGCWorkflowDownloadNode.kt"
+    l = {
+        0x113
+    }
+    m = "downloadThumbnail"
+.end annotation
+
+
+# instance fields
+.field public synthetic LL:Ljava/lang/Object;
+
+.field public final synthetic LLJJIJI:LX/1Fc0;
+
+.field public LLJJIJIIJIL:I
+
+
+# direct methods
+.method public constructor <init>(LX/1Fc0;LX/03z4;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "LX/1Fc0;",
+            "LX/03z4<",
+            "-",
+            "LX/1Fc9;",
+            ">;)V"
+        }
+    .end annotation
+
+    iput-object p1, p0, LX/1Fc9;->LLJJIJI:LX/1Fc0;
+
+    invoke-direct {p0, p2}, LX/03z6;-><init>(LX/03z4;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 14
+
+    const-string v2, "AIGCWorkflowDownloadNode@bb4b.downloadThumbnail$1"
+
+    invoke-static {v2}, LX/02xm;->LIZ(Ljava/lang/String;)V
+
+    iput-object p1, p0, LX/1Fc9;->LL:Ljava/lang/Object;
+
+    iget v1, p0, LX/1Fc9;->LLJJIJIIJIL:I
+
+    const/high16 v0, -0x80000000
+
+    or-int/2addr v1, v0
+
+    iput v1, p0, LX/1Fc9;->LLJJIJIIJIL:I
+
+    iget-object v3, p0, LX/1Fc9;->LLJJIJI:LX/1Fc0;
+
+    const/4 v4, 0x0
+
+    const-wide/16 v7, 0x0
+
+    const/4 v9, 0x0
+
+    move-object v5, v4
+
+    move-object v6, v4
+
+    move v10, v9
+
+    move-object v11, v4
+
+    move-object v12, v4
+
+    move-object v13, v4
+
+    invoke-virtual/range {v3 .. v14}, LX/1Fc0;->LJII(LX/1FYS;Ljava/lang/String;Ljava/lang/String;JIILcom/ss/android/ugc/aweme/aigc/graph/nodes/node/AIGCWorkflowDownloadRetryPolicy;Lcom/ss/android/ugc/aweme/aigc/graph/nodes/node/AIGCWorkflowDownloadTimeoutPolicy;LX/1FcD;LX/03z4;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-static {v2}, LX/02xm;->LIZIZ(Ljava/lang/String;)V
+
+    return-object v0
+.end method

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="?a11" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.01VJ n1:id="@id/r9_" n1:background="?a11" n1:layout_width="fill_parent" n1:layout_height="@dimen/bdb" n1:layoutDirection="locale" bor="0.0dip" bos="0.0dip" c66="sac">
+        <include n1:id="@id/xwj" layout="@layout/iry" />
+    </X.01VJ>
+    <include n1:id="@id/o_0" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/r9_" layout="@layout/irw" />
+    <FrameLayout n1:id="@id/o96" n1:background="?a11" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c65="@id/r9_">
+        <ProgressBar n1:layout_gravity="center" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:indeterminateTint="?a30" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

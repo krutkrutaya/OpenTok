@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns="">
+    <item>
+        <shape n1:shape="oval"
+          xmlns:n1="http://schemas.android.com/apk/res/android">
+            <solid n1:color="?a2o" />
+        </shape>
+    </item>
+    <item n2:left="3.0dip" n2:top="3.0dip" n2:right="3.0dip" n2:bottom="3.0dip"
+      xmlns:n2="http://schemas.android.com/apk/res/android">
+        <shape n2:shape="oval">
+            <solid n2:color="?a1l" />
+        </shape>
+    </item>
+</layer-list>

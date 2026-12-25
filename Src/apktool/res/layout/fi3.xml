@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:background="?ex" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?cb" n1:id="@id/shd" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c62="sac" gcz="bku" />
-    <LinearLayout n1:orientation="vertical" n1:id="@id/pin" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5e="@id/shd" c5j="@id/shd" c62="@id/shd">
-        <com.bytedance.tux.icon.TuxIconView n1:id="@id/m0u" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:layout_marginTop="2.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="2.0dip" n1:layout_alignParentEnd="true" gdn="@raw/icon_x_mark" gdw="true" ggv="?cb" />
-    </LinearLayout>
-</androidx.constraintlayout.widget.ConstraintLayout>

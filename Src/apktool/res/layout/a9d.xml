@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout n1:layout_width="132.0dip" n1:layout_height="132.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <ImageView n1:id="@id/h01" n1:layout_width="132.0dip" n1:layout_height="132.0dip" n1:src="@drawable/aap" n1:layout_centerInParent="true" />
-    <FrameLayout n1:id="@id/time_layout" n1:background="@drawable/aar" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="60.0dip" n1:layout_alignParentBottom="true" n1:layout_alignParentStart="true">
-        <TextView n1:textSize="12.0dip" n1:textColor="@color/bf" n1:gravity="center_vertical" n1:layout_gravity="start|bottom" n1:id="@id/time_tv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="8.0dip" n1:fontFamily="TikTok-Text-Medium" n1:layout_marginStart="10.0dip" />
-    </FrameLayout>
-</RelativeLayout>

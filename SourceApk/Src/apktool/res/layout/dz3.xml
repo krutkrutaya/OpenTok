@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:theme="@style/yz" n1:paddingTop="0.0dip" n1:paddingBottom="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/f_d" n1:layout_width="fill_parent" n1:layout_height="64.0dip">
+        <X.0353 n1:id="@id/nua" n1:layout_width="0.0dip" n1:layout_height="0.0dip" bc0="ff9" c5d="sac" c5j="sac" c62="sac" c66="sac" fn6="@color/my" frv="26.0dip" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/nub" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="16.0dip" c5d="sac" c62="sac" c66="sac" gdn="@raw/icon_planet_fill" ggv="?a30" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/tv_random_chat_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@string/ttlive_hangoutMulti_randomChat_topicName" n1:maxLines="1" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="4.0dip" c5d="sac" c5k="@id/ekj" c61="@id/nub" c66="sac" gcz="bjs" gey="13.0sp" />
+        <X.00DK n1:orientation="vertical" n1:id="@id/lfu" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5n="0.5" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center" n1:id="@id/ekj" n1:background="@drawable/co1" n1:layout_width="wrap_content" n1:layout_height="28.0dip" n1:text="@string/ttlive_hangoutMulti_join_btn" n1:maxLines="1" n1:paddingStart="20.5dip" n1:paddingEnd="20.5dip" n1:layout_marginEnd="16.0dip" c5_="true" c5d="sac" c5j="sac" c5s="1.0" c62="@id/lfu" c66="sac" gcz="bke" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

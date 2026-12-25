@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/gl6" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:gravity="center_vertical" n1:orientation="vertical" n1:id="@id/wfj" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <FrameLayout n1:id="@id/xvg" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="70.0dip" n1:layout_marginStart="36.0dip" n1:layout_marginEnd="36.0dip" c62="sac" c66="sac">
+            <X.030i n1:textSize="40.0dip" n1:textColor="?cb_" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/title_text" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:alpha="0.0" />
+            <X.030i n1:textSize="40.0dip" n1:textColor="?cb_" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/zh6" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:alpha="0.0" />
+        </FrameLayout>
+        <X.00DK n1:orientation="vertical" n1:id="@id/lcm" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5n="0.5" />
+        <ScrollView n1:id="@id/weak_container_scroll_view" n1:background="@android:color/transparent" n1:scrollbars="none" n1:clipChildren="true" n1:clipToPadding="true" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginTop="32.0dip" n1:layout_marginBottom="@dimen/ve" n1:fillViewport="true" n1:overScrollMode="never" n1:layout_marginStart="36.0dip" n1:layout_marginEnd="36.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/xvg" />
+        <X.01de n1:layout_gravity="center_horizontal" n1:id="@id/q4k" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:scaleType="fitCenter" c5j="sac" c62="sac" c66="sac" fc2="false" />
+        <X.030i n1:textSize="42.0dip" n1:textColor="?f9a" n1:id="@id/q4j" n1:visibility="invisible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="20.0dip" c5d="@id/q4k" c61="@id/lcm" />
+        <X.01de n1:layout_gravity="center_horizontal" n1:id="@id/zf7" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:scaleType="fitCenter" c5j="sac" c62="sac" c66="sac" fc2="false" />
+        <X.01de n1:layout_gravity="center_horizontal" n1:id="@id/three_lottie_view" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:scaleType="fitCenter" c5j="sac" c62="sac" c66="sac" fc2="false" />
+        <X.01de n1:layout_gravity="center_horizontal" n1:id="@id/kjb" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:scaleType="fitCenter" c5j="sac" c62="sac" c66="sac" fc2="false" />
+        <X.17Na n1:id="@id/hgd" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="21.0dip" c5e="@id/lft" c5j="sac" c62="sac" />
+        <View n1:orientation="horizontal" n1:id="@id/lft" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_marginTop="32.0dip" c66="@id/uue" />
+        <LinearLayout n1:orientation="vertical" n1:id="@id/uue" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginBottom="55.0dip" c5d="sac" c5j="sac" c62="sac" />
+        <FrameLayout n1:id="@id/pyw" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="@id/uue" c5j="@id/uue" c62="@id/uue" c66="@id/uue" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

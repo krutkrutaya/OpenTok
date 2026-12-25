@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/s3s" n1:focusable="true" n1:focusableInTouchMode="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/us_half_unavailable_order_fragment_title" n1:layout_width="fill_parent" n1:layout_height="52.0dip" c62="sac" c66="sac" />
+        <X.032S n1:id="@id/u97" n1:background="?a2w" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:overScrollMode="never" c5d="sac" c62="sac" c65="@id/us_half_unavailable_order_fragment_title" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

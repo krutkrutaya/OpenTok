@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:orientation="vertical" n1:id="@id/hsb" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:fillViewport="true" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/title_bar" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
-    <X.034G n1:textSize="16.0dip" n1:textColor="?a30" n1:id="@id/muo" n1:focusable="true" n1:focusableInTouchMode="true" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="@dimen/vl" n1:layout_marginRight="@dimen/vl" ge8="o6c" />
-    <X.031L n1:layout_gravity="center_horizontal" n1:id="@id/ekq" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="@dimen/vl" n1:layout_marginTop="32.0dip" n1:layout_marginRight="@dimen/vl" n1:layout_marginBottom="@dimen/vi" n1:text="Done" gc9="o7y" gca="ufs" />
-</LinearLayout>

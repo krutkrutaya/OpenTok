@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.08Q8 n1:id="@id/gan" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c5i="h,1:1" c5j="sac" c5w="sac" c60="sac" c62="sac" c66="sac" />
-    <androidx.appcompat.widget.AppCompatImageView n1:id="@id/gam" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:scaleType="center" c5d="sac" c5i="h,1:1" c5j="sac" c5w="sac" c60="sac" c62="sac" c66="sac" fx5="@drawable/b8m" />
-</androidx.constraintlayout.widget.ConstraintLayout>

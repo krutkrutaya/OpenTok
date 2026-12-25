@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<shape xmlns="">
-    <corners n1:radius="12.0dip"
-      xmlns:n1="http://schemas.android.com/apk/res/android" />
-    <solid n2:color="#ff22a9f2"
-      xmlns:n2="http://schemas.android.com/apk/res/android" />
-</shape>

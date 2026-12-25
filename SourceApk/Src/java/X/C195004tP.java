@@ -1,0 +1,15 @@
+package X;
+
+import kotlin.jvm.functions.Function0;
+
+/* renamed from: X.04tP, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes3.dex */
+public final class C195004tP extends 02zD implements Function0<0GUX> {
+    public C195004tP() {
+        super(0);
+    }
+
+    public final Object invoke() {
+        return new 0GUX();
+    }
+}

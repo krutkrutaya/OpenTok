@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<X.0nqV n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:paddingStart="10.0dip" n1:paddingEnd="10.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.05ms n1:id="@id/sbt" n1:visibility="gone" n1:layout_width="576.0dip" n1:layout_height="576.0dip" n1:layout_marginTop="-252.0dip" n1:layout_alignParentTop="true" n1:layout_marginEnd="-252.0dip" n1:layout_alignParentEnd="true" gc4="0.4" gcv="0.0" ge_="576.0dip" gea="576.0dip" gfs="#ff000000" gft="ids" gg7="v_p" />
-    <LinearLayout n1:orientation="vertical" n1:id="@id/sbq" n1:layout_width="36.0dip" n1:layout_height="wrap_content" n1:layout_alignParentEnd="true" />
-    <LinearLayout n1:gravity="end" n1:orientation="vertical" n1:id="@id/sbs" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="16.0dip" n1:layout_toStartOf="@id/sbq" />
-    <LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/sbr" n1:layout_width="36.0dip" n1:layout_height="wrap_content" n1:layout_alignParentEnd="true" />
-</X.0nqV>

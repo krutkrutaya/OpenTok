@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="@drawable/br0" n1:paddingTop="11.0dip" n1:paddingBottom="11.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/nyg" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" c5d="sac" c62="sac" c66="sac" ggv="?a0p" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:gravity="center_vertical" n1:id="@id/tv_sub_banner_message" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip" c5d="sac" c5k="@id/nyf" c61="@id/nyg" c66="sac" c67="0.5" gcz="bka" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/nyf" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" c5d="sac" c5j="sac" c66="sac" gdn="@raw/icon_chevron_right_ltr" ggv="?a0p" />
+</androidx.constraintlayout.widget.ConstraintLayout>

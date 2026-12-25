@@ -1,0 +1,28 @@
+.class public final Lcom/bytedance/android/live/liveinteract/multihost/biz/link/layout/CoHostWindowLayoutExtra;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation runtime LX/06mP;
+.end annotation
+
+
+# instance fields
+.field public final contentType:I
+    .annotation runtime LX/03EW;
+        value = "contentType"
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(I)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput p1, p0, Lcom/bytedance/android/live/liveinteract/multihost/biz/link/layout/CoHostWindowLayoutExtra;->contentType:I
+
+    return-void
+.end method

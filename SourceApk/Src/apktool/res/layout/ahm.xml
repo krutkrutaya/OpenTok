@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:layout_gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/sl3" n1:paddingLeft="30.0dip" n1:paddingTop="@dimen/ko" n1:paddingRight="30.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.14Lv n1:id="@id/sl2" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c66="sac" />
+    <include n1:id="@id/ski" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" layout="@layout/ag6" />
+    <X.031L n1:gravity="center" n1:id="@id/sl4" n1:paddingLeft="14.0dip" n1:paddingTop="8.0dip" n1:paddingRight="14.0dip" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:layout_marginTop="24.0dip" n1:paddingHorizontal="14.0dip" n1:paddingVertical="8.0dip" gc9="o7y" gca="ufs" gcz="bjw" />
+    <X.031L n1:gravity="center" n1:id="@id/sl6" n1:paddingLeft="14.0dip" n1:paddingTop="8.0dip" n1:paddingRight="14.0dip" n1:paddingBottom="8.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:paddingHorizontal="14.0dip" n1:paddingVertical="8.0dip" gc9="o7y" gca="x7g" gcz="bjw" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/sl5" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" n1:layout_marginBottom="16.0dip" gcz="bkr" />
+</LinearLayout>

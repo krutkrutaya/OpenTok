@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/mbl" n1:layout_width="0.0dip" n1:layout_height="32.0dip" n1:layout_marginEnd="12.0dip" c5d="sac" c5k="@id/mbk" c62="sac" c66="sac" c6s="0.0dip"
+      xmlns:n1="http://schemas.android.com/apk/res/android">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/mbq" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" c5d="sac" c62="sac" c66="sac" gdn="@raw/icon_pin_fill" gdq="16.0dip" ge3="16.0dip" ggv="?a33" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="start" n1:id="@id/mbs" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minWidth="0.0dip" n1:maxLines="1" n1:importantForAccessibility="no" n1:textDirection="locale" n1:layout_marginStart="8.0dip" c5_="true" c5d="sac" c5k="@id/mbr" c5s="0.0" c5t="s6t" c61="@id/mbq" c66="sac" gcz="bke" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/mbr" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:textDirection="locale" n1:layout_marginEnd="8.0dip" c5b="@id/mbs" c5k="@id/mbo" c61="@id/mbs" c6s="0.0dip" gcz="bke" />
+        <FrameLayout n1:gravity="center_vertical" n1:id="@id/mbo" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="32.0dip" n1:importantForAccessibility="noHideDescendants" c5d="sac" c5j="sac" c61="@id/mbr" c66="sac">
+            <X.0319 n1:layout_gravity="center" n1:id="@id/mbn" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+                <com.bytedance.lighten.loader.SmartImageView n1:id="@id/mbm" n1:layout_width="32.0dip" n1:layout_height="32.0dip" />
+                <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/mbp" n1:visibility="gone" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:importantForAccessibility="no" ggv="?a0p" />
+            </X.0319>
+        </FrameLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.bytedance.tux.icon.TuxIconView n2:id="@id/mbk" n2:background="?fto" n2:visibility="gone" n2:layout_width="24.0dip" n2:layout_height="24.0dip" c5d="sac" c5j="sac" c66="sac" gdq="16.0dip" ge3="16.0dip" ggv="?a33"
+      xmlns:n2="http://schemas.android.com/apk/res/android" />
+    <com.bytedance.tux.status.loading.TuxSpinner n3:id="@id/mbt" n3:padding="4.0dip" n3:visibility="gone" n3:layout_width="24.0dip" n3:layout_height="24.0dip" n3:importantForAccessibility="no" c5d="@id/mbk" c5j="@id/mbk" c62="@id/mbk" c66="@id/mbk" ggv="?a33"
+      xmlns:n3="http://schemas.android.com/apk/res/android" />
+</merge>

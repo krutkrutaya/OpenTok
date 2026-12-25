@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/touch_outside" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1bmO n1:layout_gravity="bottom" n1:orientation="vertical" n1:id="@id/bq9" n1:background="?g9_" n1:layout_width="fill_parent" n1:layout_height="wrap_content" g7f="@dimen/a9n" g7m="@dimen/a9n">
+        <LinearLayout n1:orientation="vertical" n1:id="@id/r97" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:showDividers="middle">
+            <X.034t n1:id="@id/vv4" n1:layout_width="fill_parent" n1:layout_height="wrap_content" style="@style/a3z" />
+            <X.034t n1:id="@id/spx" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" style="@style/a3z" />
+            <X.034t n1:id="@id/d6v" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" style="@style/a3z" />
+            <X.034t n1:id="@id/translate" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="Translate" style="@style/a3z" />
+            <X.034t n1:id="@id/cwb" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" style="@style/a3z" />
+            <X.034t n1:id="@id/r5s" n1:layout_width="fill_parent" n1:layout_height="wrap_content" style="@style/a3z" />
+            <X.034t n1:id="@id/o5p" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" style="@style/a3y" />
+            <X.034t n1:id="@id/vvy" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" style="@style/a3y" />
+        </LinearLayout>
+        <View n1:id="@id/bpr" n1:background="?g9c" n1:layout_width="fill_parent" n1:layout_height="@dimen/aa6" />
+        <X.034t n1:id="@id/f5n" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" style="@style/a3x" />
+    </X.1bmO>
+    <include n1:layout_gravity="bottom" n1:id="@id/pur" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="200.0dip" layout="@layout/ibs" />
+</FrameLayout>

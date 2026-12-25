@@ -1,0 +1,21 @@
+.class public final Lwebcast/api/smb/Misc;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field public kybDmToolsFeatureReleaseTime:J
+    .annotation runtime LX/03EW;
+        value = "kyb_dm_tools_feature_release_time"
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

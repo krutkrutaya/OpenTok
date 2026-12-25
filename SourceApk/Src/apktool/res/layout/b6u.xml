@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:paddingTop="15.0dip" n1:paddingBottom="15.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:textColorHint="?a38" n1:gravity="start" n1:id="@id/textView" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:textAlignment="viewStart" gcz="bjq" />
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="top" n1:id="@id/cxz" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="2.0dip" n1:layout_marginStart="16.0dip" gdn="@raw/icon_chevron_down" ggv="?a33" />
+    <View n1:id="@id/hju" n1:background="?od" n1:layout_width="1.0px" n1:layout_height="10.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/lyr" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="1.0dip" gdn="@raw/icon_info_circle" ggv="?a33" />
+</LinearLayout>

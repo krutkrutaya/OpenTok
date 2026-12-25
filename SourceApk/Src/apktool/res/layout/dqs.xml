@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <X.0Iz9 n1:id="@id/day" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="fill_parent"
+      xmlns:n1="http://schemas.android.com/apk/res/android" />
+    <com.bytedance.tux.tag.TuxTag n2:id="@id/vxp" n2:visibility="gone" n2:layout_width="wrap_content" n2:layout_height="fill_parent" n2:layout_marginStart="@dimen/w9" gdq="@dimen/vj" ge1="@raw/icon_repost_fill" ge3="@dimen/vj" ggi="qcv"
+      xmlns:n2="http://schemas.android.com/apk/res/android" />
+</merge>

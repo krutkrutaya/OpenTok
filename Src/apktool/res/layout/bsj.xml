@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<X.063J n1:id="@id/e9h" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_above="@id/mxd" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <FrameLayout n1:id="@id/oe1" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_alignParentBottom="true" n1:layout_marginStart="12.0dip" n1:layout_alignParentStart="true" />
-    <FrameLayout n1:id="@id/zbh" n1:layout_width="fill_parent" n1:layout_height="256.0dip" n1:layout_alignParentBottom="true" n1:layout_marginStart="15.0dip" n1:layout_marginEnd="72.0dip" />
-    <FrameLayout n1:id="@id/ad_feed_card_container" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="12.0dip" n1:layout_alignParentBottom="true" n1:layout_marginStart="12.0dip" />
-</X.063J>

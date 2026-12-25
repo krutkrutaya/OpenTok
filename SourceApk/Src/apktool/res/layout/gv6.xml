@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:background="@drawable/dq0" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:layout_width="fill_parent" n1:layout_height="52.0dip">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center_vertical" n1:id="@id/ddo" n1:padding="10.0dip" n1:layout_width="44.0dip" n1:layout_height="44.0dip" n1:layout_marginStart="6.0dip" bzt="?d85" c0a="?fan" />
+        <LinearLayout n1:gravity="center" n1:layout_gravity="center_vertical" n1:orientation="vertical" n1:id="@id/title_container" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0">
+            <X.030i n1:textColor="?fan" n1:gravity="center" n1:layout_gravity="center_horizontal" n1:id="@id/title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" style="@style/a_h" />
+            <X.030i n1:textColor="?faq" n1:gravity="center" n1:layout_gravity="center_horizontal" n1:id="@id/tv_rank_sticker_back_style_sub_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:text="@null" style="@style/aa7" />
+        </LinearLayout>
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center_vertical" n1:id="@id/jp8" n1:padding="10.0dip" n1:layout_width="44.0dip" n1:layout_height="44.0dip" n1:layout_marginEnd="6.0dip" bzt="?ekd" c0a="?fan" />
+    </LinearLayout>
+    <ScrollView n1:scrollbars="none" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0">
+        <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <X.030i n1:textColor="?fap" n1:id="@id/desc" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="20.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginRight="20.0dip" n1:text="@null" n1:layout_marginHorizontal="20.0dip" style="@style/a_y" />
+            <X.030i n1:textColor="?fax" n1:id="@id/view_detail_text" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:text="@null" n1:layout_marginStart="20.0dip" style="@style/aa0" />
+            <X.030i n1:textColor="?fan" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" n1:text="@null" n1:layout_marginStart="20.0dip" style="@style/s4" />
+            <LinearLayout n1:orientation="vertical" n1:background="@drawable/eaq" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginHorizontal="16.0dip">
+                <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="215.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginHorizontal="16.0dip">
+                    <X.0385 n1:id="@id/uab" n1:layout_width="@dimen/b8w" n1:layout_height="199.0dip" c5d="sac" c5j="sac" c62="sac" />
+                    <X.0IXz n1:id="@id/vca" n1:layout_width="230.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="102.0dip" n1:layout_marginStart="13.0dip" c62="@id/uab" c66="sac" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+                <X.030i n1:textColor="?faq" n1:gravity="center_horizontal" n1:id="@id/ubd" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="20.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginRight="20.0dip" n1:layout_marginHorizontal="20.0dip" style="@style/a_y" />
+                <View n1:background="?f6h" n1:layout_width="fill_parent" n1:layout_height="1.0dip" n1:layout_marginLeft="20.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginRight="20.0dip" n1:layout_marginHorizontal="20.0dip" />
+                <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="20.0dip" n1:layout_marginTop="18.0dip" n1:layout_marginRight="20.0dip" n1:minHeight="32.0dip" n1:layout_marginHorizontal="20.0dip">
+                    <X.030i n1:textColor="?fan" n1:layout_gravity="center_vertical" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_weight="1.0" style="@style/s4" />
+                    <X.03A0 n1:layout_gravity="center_vertical" n1:id="@id/d6t" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+                </LinearLayout>
+                <X.030i n1:textColor="?faq" n1:id="@id/d6u" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="20.0dip" n1:layout_marginRight="20.0dip" n1:layout_marginBottom="4.0dip" n1:layout_marginHorizontal="20.0dip" style="@style/a_y" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <androidx.cardview.widget.CardView n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="20.0dip" n1:layout_marginHorizontal="16.0dip" bj2="?f8z" bj3="8.0dip" bj4="0.0dip" bj6="0.0dip">
+        <X.030i n1:textColor="?f_n" n1:gravity="center" n1:id="@id/gs8" n1:background="?f_2" n1:layout_width="fill_parent" n1:layout_height="fill_parent" style="@style/s4" />
+    </androidx.cardview.widget.CardView>
+</LinearLayout>

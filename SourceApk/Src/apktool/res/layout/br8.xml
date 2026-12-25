@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:layout_gravity="center_vertical" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="@color/cy" n1:id="@id/yu9" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="With these hashtags" gcz="bjq" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/yu8" n1:layout_width="15.0dip" n1:layout_height="15.0dip" n1:layout_marginStart="5.0dip" gdn="@raw/icon_info_circle" ggv="@color/d0" />
+    </LinearLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="@color/d6" n1:id="@id/yu7" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/wb" n1:text="Select the hashtags you don’t like. You can change this anytime in Settings and privacy > Content preferences > Filter video keywords." gcz="bkc" />
+</LinearLayout>

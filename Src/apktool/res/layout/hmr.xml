@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/tip_to_weekly_rank_layout" n1:background="@color/a_5" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.0353 n1:id="@id/o06" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:scaleType="fitXY" c5d="sac" c5j="sac" c62="sac" c66="sac" />
-    <X.0353 n1:id="@id/o07" n1:layout_width="160.0dip" n1:layout_height="160.0dip" c5e="@id/tv_tip_title" c5j="sac" c62="sac" c66="sac" c67="0.4" c68="s6t" />
-    <X.030i n1:textColor="@color/cy" n1:id="@id/tv_tip_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" c5e="@id/tv_tip_msg" c5j="sac" c62="sac" c65="@id/o07" style="@style/a_d" />
-    <X.030i n1:textColor="@color/d4" n1:gravity="center" n1:id="@id/tv_tip_msg" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" c5e="@id/emv" c5j="sac" c62="sac" c65="@id/tv_tip_title" style="@style/a_v" />
-    <X.0367 n1:id="@id/emv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" n1:text="@null" c5d="sac" c5j="sac" c62="sac" c65="@id/tv_tip_msg" style="@style/a95" />
-</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:theme="@style/i9" n1:layout_gravity="start" n1:id="@id/f83" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:alpha="1.0" n1:scaleX="1.0" n1:scaleY="1.0" n1:layout_marginStart="0.0dip" n1:layout_marginEnd="0.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.0GH8 n1:textColor="?f6" n1:layout_gravity="start" n1:id="@id/f8_" n1:paddingTop="4.0dip" n1:paddingBottom="4.0dip" n1:visibility="visible" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxWidth="300.0dip" n1:paddingStart="6.0dip" n1:paddingEnd="4.0dip" c5d="sac" c5k="@id/translation_source_icon" c62="sac" c66="sac" c6_="wrap" gcz="bka" />
-    <X.08X6 n1:textColor="?f6" n1:layout_gravity="start" n1:id="@id/f8a" n1:padding="6.0dip" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxWidth="300.0dip" c5e="@id/f7a" c5k="@id/translation_source_icon" c62="sac" c66="sac" c6_="wrap" gcz="bka" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?f9" n1:layout_gravity="start" n1:id="@id/f7a" n1:paddingBottom="2.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:paddingStart="6.0dip" c5d="sac" c62="sac" c65="@id/f8a" gcz="bkr" />
-    <ImageView n1:layout_gravity="end|bottom" n1:id="@id/translation_source_icon" n1:padding="2.0dip" n1:visibility="gone" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:src="@drawable/bc2" c5d="sac" c5j="sac" />
-</androidx.constraintlayout.widget.ConstraintLayout>

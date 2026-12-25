@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/ge0" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.031L n1:id="@id/y3v" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="48.0dip" n1:textAllCaps="false" n1:textAlignment="center" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5j="sac" c62="sac" c66="sac" gc5="false" gc9="o7y" gca="ufs" ggv="?f6" />
-    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/f0k" n1:visibility="gone" n1:layout_width="120.0dip" n1:layout_height="48.0dip" bc0="ff9" c5d="@id/y3v" c5j="@id/y3v" c62="@id/y3v" c66="@id/y3v" />
-    <ViewStub n1:id="@id/sue" n1:background="?a0t" n1:layout="@layout/b50" n1:inflatedId="@id/sue" n1:layout_width="0.0dip" n1:layout_height="48.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5j="sac" c62="sac" c66="sac" />
-</androidx.constraintlayout.widget.ConstraintLayout>

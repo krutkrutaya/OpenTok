@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/ew8" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.0Aj1 n1:id="@id/ewe" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginBottom="12.0dip" c5e="@id/ewf" c5j="sac" c62="sac" c66="sac" g0z="@null" g14="ywk" g1e="0.0dip" g1g="10000.0dip" g1i="wqy" g1l="0.0dip" g1m="0.0dip" g1o="@null" />
-    <androidx.viewpager.widget.ViewPager n1:id="@id/ewf" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginBottom="12.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/ewe" />
-    <X.05hh n1:id="@id/ew7" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5d="sac" c5j="sac" c62="sac" c66="sac" />
-</androidx.constraintlayout.widget.ConstraintLayout>

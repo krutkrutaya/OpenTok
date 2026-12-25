@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:background="?ftn" n1:paddingTop="10.0dip" n1:paddingBottom="10.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingVertical="10.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.ss.android.ugc.aweme.avatar.AvatarComponentView n1:id="@id/d9v" n1:visibility="gone" n1:layout_width="60.0dip" n1:layout_height="60.0dip" n1:layout_marginStart="16.0dip" gbo="y5k" />
+    <X.09Tm n1:id="@id/k95" n1:layout_width="58.0dip" n1:layout_height="58.0dip" n1:layout_marginStart="16.0dip">
+        <com.ss.android.ugc.aweme.base.ui.SmartAvatarImageView n1:layout_gravity="center" n1:id="@id/db3" n1:layout_width="56.0dip" n1:layout_height="56.0dip" fry="?c6" fs0="1.0dip" />
+    </X.09Tm>
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="vertical" n1:id="@id/qjp" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:paddingStart="12.0dip" n1:paddingEnd="12.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/rgo" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="2.0dip" n1:maxLines="1" gcz="bjs" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/usernameTextView" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" gcz="bkc" />
+        <FrameLayout n1:layout_gravity="start|center" n1:id="@id/viy" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/vg9" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="4.0dip" n1:maxLines="3" gcz="bkc" />
+            <X.08Vv n1:id="@id/r6u" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        </FrameLayout>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/s43" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bkc" />
+    </LinearLayout>
+    <com.ss.android.ugc.aweme.relation.follow.ui.RelationButton n1:id="@id/vrn" n1:layout_width="88.0dip" n1:layout_height="28.0dip" n1:layout_marginEnd="16.0dip" gc9="ydc" />
+</LinearLayout>

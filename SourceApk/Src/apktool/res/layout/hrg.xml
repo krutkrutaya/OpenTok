@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <FrameLayout n1:layout_gravity="start|bottom" n1:id="@id/eoa" n1:background="@drawable/ei1" n1:paddingTop="14.0dip" n1:paddingBottom="14.0dip" n1:layout_width="60.0dip" n1:layout_height="60.0dip" n1:paddingVertical="14.0dip"
+      xmlns:n1="http://schemas.android.com/apk/res/android">
+        <androidx.recyclerview.widget.RecyclerView n1:id="@id/j1f" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:overScrollMode="never" />
+    </FrameLayout>
+    <X.0cfD n2:id="@id/eof" n2:background="?faj" n2:layout_width="24.0dip" n2:layout_height="24.0dip" n2:layout_marginStart="20.0dip" bhf="-15.0"
+      xmlns:n2="http://schemas.android.com/apk/res/android" />
+</merge>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:paddingStart="32.0dip" n1:paddingEnd="32.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:id="@id/nfl" n1:layout_width="@dimen/att" n1:layout_height="@dimen/atr" n1:src="@drawable/ers" c5e="@id/tv_daily_rank_hall_of_fame_first_day_title" c5j="sac" c62="sac" c66="sac" c67="@dimen/atw" c68="s6t" />
+    <X.030i n1:textColor="@color/cy" n1:id="@id/tv_daily_rank_hall_of_fame_first_day_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/atv" c5e="@id/tv_daily_rank_hall_of_fame_first_day_subtitle" c5j="sac" c62="sac" c65="@id/nfl" style="@style/a_i" />
+    <X.030i n1:textColor="@color/d4" n1:gravity="center" n1:id="@id/tv_daily_rank_hall_of_fame_first_day_subtitle" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/atu" c5d="sac" c5j="sac" c62="sac" c65="@id/tv_daily_rank_hall_of_fame_first_day_title" style="@style/a_v" />
+</androidx.constraintlayout.widget.ConstraintLayout>

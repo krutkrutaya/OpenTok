@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.030i n1:textSize="12.0sp" n1:textColor="@color/bd" n1:id="@id/x94" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
-    <X.005S n1:layout_gravity="center" n1:id="@id/x96" n1:background="@color/da" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:maxHeight="3.0dip" n1:progressDrawable="@drawable/e_u" n1:thumb="@drawable/fgx" />
-</FrameLayout>

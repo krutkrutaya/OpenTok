@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/qgr" n1:layout_width="fill_parent" n1:layout_height="52.0dip" b5r="?ob" c66="sac" />
-    <X.12VH n1:id="@id/qh6" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="@dimen/vl" n1:layout_marginRight="@dimen/vl" n1:layout_marginHorizontal="@dimen/vl" c65="@id/qgr" />
-    <X.031L n1:id="@id/qgq" n1:layout_width="fill_parent" n1:layout_height="@dimen/w4" n1:layout_marginLeft="@dimen/vl" n1:layout_marginTop="@dimen/vt" n1:layout_marginRight="@dimen/vl" n1:layout_marginBottom="12.0dip" n1:text="@null" n1:textAlignment="center" n1:layout_marginHorizontal="@dimen/vl" c5d="sac" gc9="o7y" gca="ufs" gcz="bjs" />
-</androidx.constraintlayout.widget.ConstraintLayout>

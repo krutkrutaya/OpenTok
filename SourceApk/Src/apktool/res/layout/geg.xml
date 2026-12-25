@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/ced" n1:background="@drawable/e4c" n1:layout_width="fill_parent" n1:layout_height="500.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/k71" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5w="sac" c66="sac">
+        <FrameLayout n1:id="@id/ddo" n1:layout_width="50.0dip" n1:layout_height="60.0dip">
+            <androidx.appcompat.widget.AppCompatImageView n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="18.0dip" n1:layout_marginStart="16.0dip" fx5="@drawable/f8h" />
+        </FrameLayout>
+        <X.030i n1:textSize="17.0sp" n1:textColor="?f8i" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/title" n1:layout_width="wrap_content" n1:layout_height="60.0dip" n1:text="@null" bxt="qcv" />
+    </FrameLayout>
+    <X.02Ko n1:id="@id/cec" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/k71">
+        <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/zt8" n1:background="@drawable/dnk" n1:paddingBottom="20.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="8.0dip" n1:layout_marginRight="8.0dip" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" n1:layout_marginHorizontal="8.0dip">
+                <X.030i n1:textSize="16.0dip" n1:textColor="?f8i" n1:ellipsize="end" n1:id="@id/zuw" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="16.5dip" n1:text="@null" n1:singleLine="true" n1:layout_marginEnd="12.0dip" c5k="@id/ztb" c5s="0.0" c5t="yuw" c62="sac" c66="sac" style="@style/s3" />
+                <X.030i n1:textSize="14.0dip" n1:textColor="?faq" n1:ellipsize="end" n1:id="@id/ztk" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:text="@null" n1:includeFontPadding="false" n1:textIsSelectable="false" n1:textAlignment="viewStart" n1:layout_marginEnd="8.0dip" c5k="@id/ztb" c5t="yuw" c62="sac" c65="@id/zuw" style="@style/a_v" />
+                <X.0388 n1:id="@id/ztb" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="29.0dip" n1:checked="false" c5j="sac" c66="sac" />
+                <ImageView n1:id="@id/wmd" n1:layout_width="200.0dip" n1:layout_height="140.0dip" n1:layout_marginTop="5.5dip" c5j="sac" c5s="0.5" c62="sac" c65="@id/ztk" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <LinearLayout n1:gravity="start" n1:orientation="vertical" n1:id="@id/o_a" n1:background="@drawable/dnk" n1:paddingLeft="16.0dip" n1:paddingTop="15.0dip" n1:paddingRight="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="8.0dip" n1:layout_marginTop="15.0dip" n1:layout_marginRight="8.0dip" n1:layout_marginBottom="50.0dip" n1:layout_marginHorizontal="8.0dip" n1:paddingHorizontal="16.0dip">
+                <X.030i n1:textSize="16.0dip" n1:textColor="?f8i" n1:id="@id/n0b" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="16.0dip" n1:text="@null" style="@style/s3" />
+                <FrameLayout n1:id="@id/k74" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" c65="@id/k71">
+                    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                        <View n1:id="@id/view_content_divider" n1:background="?f_0" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+                        <androidx.recyclerview.widget.RecyclerView n1:id="@id/wjc" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" />
+                        <X.034a n1:layout_gravity="center" n1:id="@id/view_load_more_loading" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+                    </LinearLayout>
+                    <FrameLayout n1:id="@id/k80" n1:layout_width="fill_parent" n1:layout_height="210.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/k71">
+                        <X.034a n1:layout_gravity="center" n1:id="@id/pur" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+                        <X.0385 n1:layout_gravity="center" n1:id="@id/pth" n1:visibility="gone" n1:layout_width="130.0dip" n1:layout_height="96.0dip" />
+                    </FrameLayout>
+                </FrameLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </X.02Ko>
+</androidx.constraintlayout.widget.ConstraintLayout>

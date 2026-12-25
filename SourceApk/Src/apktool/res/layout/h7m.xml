@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/c9u" n1:paddingTop="2.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:gravity="center" n1:id="@id/c9v" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="13.0dip" n1:layout_marginBottom="8.0dip" n1:minWidth="64.0dip" n1:includeFontPadding="false" style="@style/si" />
+    <FrameLayout n1:layout_width="44.0dip" n1:layout_height="44.0dip">
+        <X.035M n1:id="@id/c9t" n1:layout_width="44.0dip" n1:layout_height="44.0dip" />
+        <View n1:layout_gravity="end|bottom" n1:id="@id/c9w" n1:background="@drawable/dpn" n1:layout_width="12.0dip" n1:layout_height="12.0dip" />
+        <ImageView n1:layout_gravity="end|bottom" n1:id="@id/c9x" n1:layout_width="10.0dip" n1:layout_height="10.0dip" n1:layout_margin="1.0dip" n1:scaleType="centerInside" n1:contentDescription="@null" />
+    </FrameLayout>
+    <X.030i n1:ellipsize="end" n1:gravity="center" n1:id="@id/c9y" n1:layout_width="fill_parent" n1:layout_height="14.0dip" n1:layout_marginTop="8.0dip" n1:maxLines="1" n1:includeFontPadding="false" style="@style/sj" />
+    <LinearLayout n1:gravity="center" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="14.0dip" n1:layout_marginTop="4.0dip">
+        <X.030i n1:gravity="center_vertical" n1:id="@id/c_0" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:includeFontPadding="false" style="@style/sj" />
+        <View n1:background="?f9b" n1:layout_width="1.0dip" n1:layout_height="8.0dip" n1:layout_marginLeft="4.0dip" n1:layout_marginRight="4.0dip" n1:layout_marginHorizontal="4.0dip" />
+        <X.030i n1:gravity="center_vertical" n1:id="@id/c9z" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:includeFontPadding="false" style="@style/sj" />
+    </LinearLayout>
+</LinearLayout>

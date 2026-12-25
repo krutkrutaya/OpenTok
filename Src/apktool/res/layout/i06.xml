@@ -1,3 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:orientation="vertical" n1:id="@id/sf5" n1:background="@drawable/fd3" n1:paddingTop="@dimen/wb" n1:paddingBottom="@dimen/wb" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:paddingVertical="@dimen/wb" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android" />

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="ex">440.0dip</dimen>
+    <item type="dimen" name="f2">60.000004%</item>
+    <item type="dimen" name="f3">90.0%</item>
+    <item type="dimen" name="f4">60.000004%</item>
+    <item type="dimen" name="f5">90.0%</item>
+    <item type="dimen" name="f8">55.000008%</item>
+    <item type="dimen" name="f9">79.99999%</item>
+    <dimen name="apl">1.0dip</dimen>
+</resources>

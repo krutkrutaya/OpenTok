@@ -1,0 +1,87 @@
+.class public final LX/1CqL;
+.super LX/03z6;
+.source "SourceFile"
+
+
+# annotations
+.annotation runtime LX/09Vr;
+    c = "com.ss.android.ugc.aweme.influencer.ecommercelive.us.billboard.EffectBillboardDisplayHelper"
+    f = "EffectBillboardDisplayHelper.kt"
+    l = {
+        0xb9,
+        0xc3
+    }
+    m = "cancelBillboardInner"
+.end annotation
+
+
+# instance fields
+.field public LL:Ljava/lang/Object;
+
+.field public LLJJIJI:LX/02zB;
+
+.field public LLJJIJIIJIL:Lkotlin/jvm/functions/Function1;
+
+.field public LLJJIJIL:LX/1Cua;
+
+.field public LLJJJ:LX/05Kr;
+
+.field public synthetic LLJJJIL:Ljava/lang/Object;
+
+.field public final synthetic LLJJJJ:LX/1CqH;
+
+.field public LLJJJJJIL:I
+
+
+# direct methods
+.method public constructor <init>(LX/1CqH;LX/03z4;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "LX/1CqH;",
+            "LX/03z4<",
+            "-",
+            "LX/1CqL;",
+            ">;)V"
+        }
+    .end annotation
+
+    iput-object p1, p0, LX/1CqL;->LLJJJJ:LX/1CqH;
+
+    invoke-direct {p0, p2}, LX/03z6;-><init>(LX/03z4;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 3
+
+    const-string v2, "EffectBillboardDisplayHelper@c417.cancelBillboardInner$1"
+
+    invoke-static {v2}, LX/02xm;->LIZ(Ljava/lang/String;)V
+
+    iput-object p1, p0, LX/1CqL;->LLJJJIL:Ljava/lang/Object;
+
+    iget v1, p0, LX/1CqL;->LLJJJJJIL:I
+
+    const/high16 v0, -0x80000000
+
+    or-int/2addr v1, v0
+
+    iput v1, p0, LX/1CqL;->LLJJJJJIL:I
+
+    iget-object v1, p0, LX/1CqL;->LLJJJJ:LX/1CqH;
+
+    const/4 v0, 0x0
+
+    invoke-virtual {v1, v0, v0, v0, p0}, LX/1CqH;->LIZLLL(Lcom/ss/android/ugc/aweme/influencer/ecommercelive/us/billboard/model/EffectRootData;Lkotlin/jvm/internal/AwS2S2301000_33_I1;Lkotlin/jvm/internal/AwS23S1201000_33_I1;LX/03z4;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-static {v2}, LX/02xm;->LIZIZ(Ljava/lang/String;)V
+
+    return-object v0
+.end method

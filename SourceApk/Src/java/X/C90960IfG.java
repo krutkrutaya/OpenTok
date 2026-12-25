@@ -1,0 +1,18 @@
+package X;
+
+import com.ss.android.ugc.aweme.appdiff.IHomepageAppDiffProtocol;
+import com.ss.android.ugc.aweme.framework.services.PluggableExtentionKt;
+import kotlin.jvm.functions.Function0;
+
+/* renamed from: X.0IfG, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes10.dex */
+public final class C90960IfG extends 02zD implements Function0<IHomepageAppDiffProtocol> {
+    public C90960IfG() {
+        super(0);
+    }
+
+    public final Object invoke() {
+        Object objPluggableSpi$default = PluggableExtentionKt.pluggableSpi$default(IHomepageAppDiffProtocol.class, false, false, false, 14, (Object) null);
+        return objPluggableSpi$default == null ? new IHomepageAppDiffProtocol.DowngradeInstance() : objPluggableSpi$default;
+    }
+}

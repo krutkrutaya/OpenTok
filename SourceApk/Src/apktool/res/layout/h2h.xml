@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0NZT n1:id="@id/p8l" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0IXz n1:id="@id/ota" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/pex" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <RelativeLayout n1:id="@id/video_view_container" n1:background="#ff3e3f49" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <X.0353 n1:id="@id/zqi" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" fn7="k2b" />
+            <X.0353 n1:id="@id/oy8" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" fn7="k2b" />
+            <View n1:id="@id/p82" n1:background="?f92" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" />
+            <View n1:id="@id/p5i" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            <X.0353 n1:id="@id/n9u" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            <X.01de n1:id="@id/nnt" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+            <FrameLayout n1:id="@id/pf0" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                <X.0IXz n1:id="@id/p8o" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            </FrameLayout>
+            <X.0IXz n1:id="@id/p2e" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        </RelativeLayout>
+        <android.view.SurfaceView n1:id="@id/p06" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <X.0353 n1:id="@id/oy7" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" fn7="k2b" />
+        <X.0RrG n1:id="@id/kjr" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <X.0bi2 n1:layout_gravity="center" n1:id="@id/p8n" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+        <X.0IXz n1:id="@id/c9h" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <X.0IXz n1:layout_gravity="end" n1:id="@id/c9a" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="14.0dip" n1:layout_marginRight="8.0dip" n1:layout_marginEnd="8.0dip" />
+        <X.0IXz n1:id="@id/otb" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <X.0IXz n1:id="@id/okb" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <X.0IXz n1:layout_gravity="end" n1:id="@id/oka" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="14.0dip" n1:layout_marginRight="8.0dip" n1:layout_marginEnd="8.0dip" />
+        <X.0IXz n1:id="@id/pd7" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="14.0dip" />
+        <X.0IXz n1:id="@id/p3f" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <X.0IXz n1:id="@id/p7f" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    </FrameLayout>
+    <FrameLayout n1:id="@id/ozy" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c62="sac" c66="sac" />
+    <View n1:id="@id/om2" n1:background="@color/ff" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="fill_parent" c5k="@id/pex" c62="sac" c66="sac" />
+    <View n1:id="@id/w9s" n1:background="@color/ff" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="fill_parent" c5j="sac" c61="@id/pex" c66="sac" />
+</X.0NZT>

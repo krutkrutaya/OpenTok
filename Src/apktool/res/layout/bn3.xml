@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:gravity="center|bottom" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="@dimen/wf" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <LinearLayout n1:gravity="center" n1:orientation="horizontal" n1:id="@id/pl_" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
-        <com.bytedance.lighten.loader.SmartImageView n1:layout_gravity="center_vertical" n1:id="@id/mms" n1:layout_width="20.0dip" n1:layout_height="20.0dip" />
-        <com.bytedance.tux.input.TuxTextView n1:textColor="@android:color/white" n1:layout_gravity="center_vertical" n1:id="@id/mmt" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="4.0dip" gcz="bka" />
-    </LinearLayout>
-    <com.ss.android.ugc.aweme.relation.follow.ui.RelationButton n1:id="@id/mmu" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" gca="ufs" />
-</LinearLayout>

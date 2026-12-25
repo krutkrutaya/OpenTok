@@ -1,0 +1,24 @@
+package X;
+
+import kotlin.jvm.functions.Function0;
+
+/* renamed from: X.0QV3, reason: invalid class name */
+/* loaded from: D:\OpenTok\work\dex\classes14.dex */
+public final class C0QV3 extends 02zD implements Function0<String> {
+    public final /* synthetic */ 09J2 LL;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C0QV3(09J2 r2) {
+        super(0);
+        this.LL = r2;
+    }
+
+    public final Object invoke() {
+        StringBuilder sbLIZ = C753602y4.LIZ();
+        sbLIZ.append("page_shown holder=");
+        sbLIZ.append(System.identityHashCode(this.LL));
+        sbLIZ.append(" trace=");
+        sbLIZ.append(this.LL.LIZ);
+        return C753602y4.LIZIZ(sbLIZ);
+    }
+}

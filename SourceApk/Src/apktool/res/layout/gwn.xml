@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat n1:orientation="vertical" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="72.0dip" n1:layout_height="fill_parent" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="8.0dip" n1:layout_marginStart="6.0dip" n1:layout_marginEnd="6.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_gravity="center" n1:id="@id/nee" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <X.0Rv2 n1:id="@id/nof" n1:padding="1.25dip" n1:visibility="invisible" n1:layout_width="66.0dip" n1:layout_height="66.0dip" c5d="sac" c5w="sac" c60="sac" c66="sac" fbk="2.5dip" />
+        <X.0353 n1:id="@id/nen" n1:layout_width="56.0dip" n1:layout_height="56.0dip" n1:importantForAccessibility="no" bc0="k2b" c5d="sac" c5w="sac" c60="sac" c66="sac" frc="true" />
+        <FrameLayout n1:id="@id/owi" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:translationX="2.5dip" n1:translationY="2.5dip" c5d="@id/nen" c5j="@id/nen">
+            <View n1:layout_gravity="center" n1:id="@id/owj" n1:background="@drawable/ecd" n1:layout_width="21.0dip" n1:layout_height="21.0dip" />
+            <View n1:layout_gravity="center" n1:id="@id/owh" n1:background="@drawable/ckw" n1:layout_width="16.0dip" n1:layout_height="16.0dip" />
+        </FrameLayout>
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/pfe" n1:layout_width="9.0dip" n1:layout_height="9.0dip" n1:translationX="2.5dip" n1:translationY="2.5dip" n1:importantForAccessibility="no" c5d="@id/owi" c5j="@id/owi" c62="@id/owi" c66="@id/owi" gdn="@raw/icon_video_fill" ggv="?axp" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.0Rv3 n1:textSize="12.0dip" n1:textColor="?ccf" n1:ellipsize="end" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/tv_name" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:maxWidth="72.0dip" n1:text="@null" n1:maxLines="1" style="@style/aa3" />
+</androidx.appcompat.widget.LinearLayoutCompat>

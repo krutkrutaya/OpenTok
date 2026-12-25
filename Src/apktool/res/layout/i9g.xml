@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<merge xmlns="">
-    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/kdk" n1:background="@drawable/e_c" n1:paddingTop="0.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5_="true" c66="sac"
-      xmlns:n1="http://schemas.android.com/apk/res/android">
-        <X.030i n1:textColor="?f8i" n1:ellipsize="end" n1:gravity="center" n1:id="@id/title" n1:layout_width="0.0dip" n1:layout_height="52.0dip" n1:maxLines="1" n1:layout_marginStart="46.0dip" n1:layout_marginEnd="6.0dip" c5_="true" c5k="@id/title_question" c62="sac" c66="sac" style="@style/a_h" />
-        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/title_question" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginEnd="16.0dip" bzt="?ekd" c0a="?g_d" c5d="@id/title" c5j="sac" c66="@id/title" />
-        <View n1:id="@id/title_divider" n1:background="?g9q" n1:layout_width="fill_parent" n1:layout_height="1.0px" c65="@id/title" />
-    </androidx.constraintlayout.widget.ConstraintLayout>
-</merge>

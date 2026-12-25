@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/tako_music_item_row" n1:paddingTop="8.0dip" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="@dimen/apv" n1:paddingStart="12.0dip" n1:paddingEnd="12.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/tako_music_item_cover_container" n1:layout_width="64.0dip" n1:layout_height="64.0dip" c5d="sac" c62="sac" c66="sac">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/tako_music_item_cover" n1:layout_width="fill_parent" n1:layout_height="fill_parent" bc0="ff9" bw5="?c_" fn6="?c_" frv="@dimen/d8" fry="?a1f" fs0="0.5dip" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/tako_music_item_play_icon" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_play_fill" ggv="?a0p" />
+        <com.bytedance.tux.status.loading.TuxSpinner n1:layout_gravity="center" n1:id="@id/tako_music_item_loading" n1:visibility="gone" n1:layout_width="20.0dip" n1:layout_height="20.0dip" ggv="?a0p" />
+    </FrameLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/tako_music_item_title" n1:layout_width="0.0dip" n1:layout_height="19.0dip" n1:layout_marginTop="2.0dip" n1:maxLines="1" n1:textAlignment="viewStart" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" c5k="@id/tako_music_item_shoot_container" c61="@id/tako_music_item_cover_container" c66="@id/tako_music_item_cover_container" gcz="bka" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/tako_music_item_author" n1:layout_width="0.0dip" n1:layout_height="17.0dip" n1:layout_marginTop="4.0dip" n1:maxLines="1" n1:textAlignment="viewStart" c5j="@id/tako_music_item_title" c62="@id/tako_music_item_title" c65="@id/tako_music_item_title" gcz="bkc" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/tako_music_item_meta" n1:layout_width="0.0dip" n1:layout_height="17.0dip" n1:layout_marginBottom="2.0dip" n1:maxLines="1" n1:textAlignment="viewStart" c5d="@id/tako_music_item_cover_container" c5j="@id/tako_music_item_title" c62="@id/tako_music_item_title" gcz="bkg" />
+    <FrameLayout n1:id="@id/tako_music_item_shoot_container" n1:background="@drawable/dhz" n1:layout_width="60.0dip" n1:layout_height="28.0dip" n1:importantForAccessibility="no" c5d="sac" c5j="sac" c66="sac">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/tako_music_item_shoot" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_video_fill" ggv="?a30" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<shape n1:shape="rectangle" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <gradient n1:startColor="#ffffeafc" n1:endColor="#fff1edff" n1:angle="0.0" />
-</shape>

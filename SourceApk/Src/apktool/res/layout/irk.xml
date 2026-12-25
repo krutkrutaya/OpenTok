@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="@android:color/transparent" n1:paddingLeft="16.0dip" n1:paddingTop="12.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="0.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/pgn" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:baselineAligned="true" c62="sac" c66="sac">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?pb" n1:id="@id/tvDiscountRate" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bk1" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tvPrice" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bk1" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tvOriginalPrice" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="4.0dip" gcz="bjq" />
+    </LinearLayout>
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/pgp" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" c62="sac" c65="@id/pgn">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?pb" n1:ellipsize="end" n1:id="@id/tvPromotion" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="2" gcz="bke" />
+    </LinearLayout>
+    <LinearLayout n1:gravity="top" n1:orientation="horizontal" n1:id="@id/pg1" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" c5j="sac" c62="sac" c65="@id/pgp">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:contentDescription="@null" n1:importantForAccessibility="no" n1:layout_marginEnd="3.0dip" gdn="@drawable/fph" gdq="13.0dip" ge3="13.0dip" ggv="?gv" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?gv" n1:ellipsize="end" n1:id="@id/tvFreeShipping" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="2" gcz="bke" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

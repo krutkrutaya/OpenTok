@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/ecq" n1:background="@drawable/fp8" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:contentDescription="@null" n1:importantForAccessibility="no" gdn="@drawable/fpk" gdq="14.0dip" ge3="14.0dip" ggv="?a30"
+      xmlns:n1="http://schemas.android.com/apk/res/android" />
+    <View n2:layout_gravity="center_vertical" n2:id="@id/z2s" n2:background="@drawable/fo7" n2:layout_width="0.5dip" n2:layout_height="12.0dip"
+      xmlns:n2="http://schemas.android.com/apk/res/android" />
+    <FrameLayout n3:id="@id/v6k" n3:layout_width="50.0dip" n3:layout_height="fill_parent"
+      xmlns:n3="http://schemas.android.com/apk/res/android">
+        <X.0311 n3:textColor="?a30" n3:textColorHighlight="?a1h" n3:gravity="center" n3:layout_gravity="center" n3:id="@id/jdj" n3:background="@null" n3:padding="0.0dip" n3:layout_width="fill_parent" n3:layout_height="fill_parent" n3:maxLines="1" n3:singleLine="true" n3:includeFontPadding="false" n3:digits="\ 0123456789" n3:inputType="number" n3:imeOptions="actionDone" n3:textAlignment="center" n3:importantForAutofill="no" gcz="bjs" />
+    </FrameLayout>
+    <View n4:layout_gravity="center_vertical" n4:id="@id/z2r" n4:background="@drawable/fo7" n4:layout_width="0.5dip" n4:layout_height="12.0dip"
+      xmlns:n4="http://schemas.android.com/apk/res/android" />
+    <com.bytedance.tux.icon.TuxIconView n5:id="@id/ecr" n5:background="@drawable/fp9" n5:layout_width="28.0dip" n5:layout_height="28.0dip" n5:contentDescription="@null" n5:importantForAccessibility="no" gdn="@drawable/fpl" gdq="14.0dip" ge3="14.0dip" ggv="?a30"
+      xmlns:n5="http://schemas.android.com/apk/res/android" />
+</merge>

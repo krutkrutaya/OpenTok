@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/two_step_activity" n1:background="?a0z" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/title_bar" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    <X.02Ko n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0">
+        <LinearLayout n1:orientation="vertical" n1:id="@id/two_step_verification_content" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <ImageView n1:gravity="center" n1:layout_gravity="center_horizontal" n1:id="@id/two_step_image_view" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="80.0dip" n1:layout_marginBottom="16.0dip" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="start" n1:id="@id/two_step_status_bar" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="36.0dip" n1:text="@null" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" gcz="bk0" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="start" n1:id="@id/two_step_status_description" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" gcz="bkc" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="start" n1:id="@id/yde" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="36.0dip" n1:text="@null" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" gcz="bka" />
+            <X.032S n1:id="@id/two_step_power_list" n1:background="@drawable/ahg" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" n1:nestedScrollingEnabled="false" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="start" n1:id="@id/two_step_footnote" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" gcz="bkr" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="start" n1:id="@id/trust_device_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" n1:text="@null" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" gcz="bka" />
+            <X.035H n1:id="@id/trust_device" n1:background="@drawable/ahg" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="16.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" />
+        </LinearLayout>
+    </X.02Ko>
+    <View n1:id="@id/turn_on_separator" n1:background="?a1e" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+    <X.031L n1:id="@id/turn_on" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="24.0dip" n1:text="@null" n1:layout_marginStart="20.0dip" n1:layout_marginEnd="20.0dip" gc9="o7y" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/hws" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:layout_marginStart="24.0dip" n1:layout_marginEnd="24.0dip" gcz="bjw" />
+    <X.05hh n1:layout_gravity="bottom" n1:id="@id/yze" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" gec="k2n" />
+</LinearLayout>

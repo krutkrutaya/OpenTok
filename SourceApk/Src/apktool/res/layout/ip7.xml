@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.tux.skeleton.TuxSkeletonLayout n1:id="@id/ttpay_portal_skeleton_layout" n1:padding="12.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" gfw="true" gg1="2.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <X.03GZ n1:layout_width="fill_parent" n1:layout_height="0.0dip" gfv="160.0dip" gfx="80%" gg1="12.0dip" gg4="q_q" />
+        <com.bytedance.tux.skeleton.TuxSkeletonLayout n1:id="@id/ya7" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vj" gfz="@layout/ip8" gg2="czt" gg3="vertical" />
+    </LinearLayout>
+</com.bytedance.tux.skeleton.TuxSkeletonLayout>

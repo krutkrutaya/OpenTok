@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <RelativeLayout n1:id="@id/wdw" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="52.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="@color/xk" n1:gravity="center_vertical" n1:id="@id/tv_cancel" n1:padding="10.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@string/fs2" n1:layout_centerVertical="true" n1:layout_marginStart="16.0dip" n1:layout_alignParentStart="true" gcz="bjq" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="@color/xk" n1:id="@id/tv_save" n1:padding="10.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@string/vc9" n1:layout_centerVertical="true" n1:layout_marginEnd="16.0dip" n1:layout_alignParentEnd="true" gcz="bjs" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="@color/xk" n1:gravity="center" n1:id="@id/tv_save_red" n1:background="@drawable/ad1" n1:paddingLeft="12.0dip" n1:paddingRight="12.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="32.0dip" n1:minWidth="72.0dip" n1:text="@string/vc9" n1:layout_centerVertical="true" n1:layout_marginEnd="16.0dip" n1:layout_alignParentEnd="true" gcz="bjs" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="@color/xk" n1:id="@id/tv_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_centerHorizontal="true" n1:layout_centerVertical="true" gcz="bjl" />
+    </RelativeLayout>
+    <FrameLayout n1:id="@id/gs_" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0">
+        <ImageView n1:layout_gravity="center" n1:id="@id/nsi" n1:visibility="gone" n1:layout_width="45.0dip" n1:layout_height="45.0dip" n1:src="@drawable/afp" n1:scaleType="centerInside" />
+    </FrameLayout>
+    <FrameLayout n1:layout_gravity="bottom" n1:id="@id/e9b" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+</LinearLayout>

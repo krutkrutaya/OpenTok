@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<X.0n9G n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginHorizontal="16.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.031m n1:id="@id/r0s" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_weight="1.0" n1:layout_marginEnd="8.0dip" bw7="@raw/icon_list_add" bw8="@null" gc5="true" gc9="o7y" gca="x7g" ge1="@raw/icon_list_add" ggv="?f6" />
-    <X.031L n1:id="@id/r1e" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_weight="1.0" gc9="o7y" gca="ufs" ge1="@raw/icon_video_fill" ggv="?f6" />
-</X.0n9G>

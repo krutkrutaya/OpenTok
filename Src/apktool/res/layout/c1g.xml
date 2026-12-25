@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:paddingLeft="12.0dip" n1:paddingTop="7.0dip" n1:paddingRight="12.0dip" n1:paddingBottom="7.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_centerVertical="true" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:alpha="0.75" gdn="@raw/icon_line_chart" gdq="16.0dip" ge3="16.0dip" ggv="?f6" />
-    <com.bytedance.tux.input.TuxTextView n1:textSize="15.0dip" n1:textColor="?f6" n1:ellipsize="end" n1:id="@id/tv_bc_insights_digest" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:lines="1" n1:layout_weight="1.0" n1:alpha="0.75" n1:layout_marginStart="9.0dip" gcz="bjq" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/tv_bc_insights_more_data" n1:background="@drawable/bl3" n1:paddingLeft="12.0dip" n1:paddingTop="8.0dip" n1:paddingRight="12.0dip" n1:paddingBottom="8.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bka" />
-</LinearLayout>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:id="@id/y8d" n1:paddingLeft="8.0dip" n1:paddingRight="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="8.0dip">
+        <LinearLayout n1:orientation="vertical" n1:id="@id/y8e" n1:background="@drawable/fob" n1:padding="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/e_3" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <LinearLayout n1:gravity="start|center" n1:orientation="horizontal" n1:id="@id/e_4" n1:background="@drawable/fo9" n1:layout_width="0.0dip" n1:layout_height="30.0dip" n1:paddingStart="8.0dip" n1:paddingEnd="8.0dip" c5j="sac" c62="sac" c66="sac">
+                    <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:id="@id/tvBuyDirect" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bke" />
+                    <com.bytedance.tux.icon.TuxIconView n1:id="@id/n79" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="4.0dip" gdn="@raw/icon_info_circle" ggv="?a0p" />
+                </LinearLayout>
+                <com.bytedance.tux.icon.TuxIconView n1:id="@id/n7_" n1:layout_width="30.0dip" n1:layout_height="30.0dip" n1:rotation="8.0" n1:importantForAccessibility="no" n1:layout_marginEnd="7.0dip" c5j="sac" c66="sac" gdn="@raw/icon_twinkle_star_fill" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <LinearLayout n1:gravity="start|top" n1:orientation="horizontal" n1:id="@id/uiu" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip">
+                <androidx.cardview.widget.CardView n1:layout_width="88.0dip" n1:layout_height="88.0dip" bj2="?a1f" bj3="@dimen/d_" bj4="0.0dip">
+                    <ImageView n1:id="@id/n8m" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" n1:contentDescription="@null" />
+                </androidx.cardview.widget.CardView>
+                <LinearLayout n1:orientation="vertical" n1:id="@id/uis" n1:layout_width="0.0dip" n1:layout_height="88.0dip" n1:layout_weight="1.0" n1:layout_marginStart="12.0dip">
+                    <LinearLayout n1:orientation="horizontal" n1:id="@id/pgn" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:baselineAligned="true">
+                        <com.bytedance.tux.input.TuxTextView n1:textColor="?pb" n1:id="@id/tvDiscountRate" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:includeFontPadding="false" gcz="bjg" />
+                        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tvPrice" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:includeFontPadding="false" gcz="bkh" />
+                        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tvOriginalPrice" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:includeFontPadding="false" n1:layout_marginStart="4.0dip" gcz="bkr" />
+                    </LinearLayout>
+                    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/pgp" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip">
+                        <com.bytedance.tux.input.TuxTextView n1:textColor="?pb" n1:ellipsize="end" n1:id="@id/tvPromotion" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" gcz="bkh" />
+                        <View n1:id="@id/tvDivider" n1:background="?a1e" n1:layout_width="1.0dip" n1:layout_height="8.0dip" n1:layout_marginLeft="4.0dip" n1:layout_marginRight="4.0dip" n1:layout_marginHorizontal="4.0dip" />
+                        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:id="@id/tvShippingStrategy" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" gcz="bkh" />
+                    </LinearLayout>
+                    <View n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+                    <ViewStub n1:id="@id/zbr" n1:layout="@layout/ir5" n1:layout_width="wrap_content" n1:layout_height="28.0dip" />
+                </LinearLayout>
+            </LinearLayout>
+            <View n1:id="@id/y8f" n1:background="?a1e" n1:layout_width="fill_parent" n1:layout_height="1.0dip" n1:layout_marginTop="18.0dip" n1:layout_marginBottom="10.0dip" />
+            <ViewStub n1:id="@id/zbq" n1:layout="@layout/ir4" n1:layout_width="fill_parent" n1:layout_height="28.0dip" />
+            <LinearLayout n1:orientation="vertical" n1:id="@id/o9t" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

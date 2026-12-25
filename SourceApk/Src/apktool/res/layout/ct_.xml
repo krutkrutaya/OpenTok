@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ss.android.ugc.aweme.views.RoundingCornerLayoutCL n1:id="@id/gqa" n1:layout_width="162.0dip" n1:layout_height="216.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/gzx" n1:layout_width="fill_parent" n1:layout_height="fill_parent" bc0="ff9" c5e="sac" c66="sac" fn7="ff9" />
+    <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:id="@id/wlz" n1:padding="12.0dip" n1:layout_width="wrap_content" n1:layout_height="fill_parent" c5d="sac" c5j="sac" c62="sac" c66="sac">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/gq2" n1:layout_width="40.0dip" n1:layout_height="40.0dip" gdn="@raw/icon_large_video" ggv="?a38" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:gravity="center" n1:id="@id/gq3" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" gcz="bkc" />
+    </LinearLayout>
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/smu" n1:visibility="gone" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:layout_marginTop="12.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="12.0dip" c5j="sac" c66="sac" gdn="@raw/icon_image_alt_1_fill" gdw="true" ggv="?f6" />
+    <ViewStub n1:id="@id/video_stack_transition_position_stub" n1:layout="@layout/d7r" n1:layout_width="wrap_content" n1:layout_height="@dimen/a7_" n1:layout_marginTop="@dimen/a7b" n1:layout_marginEnd="@dimen/a7b" c5j="sac" c66="sac" />
+    <com.bytedance.tux.status.loading.TuxSpinner n1:id="@id/pug" n1:layout_width="36.0dip" n1:layout_height="36.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/tiktok_logo_placeholder" n1:layout_width="100.0dip" n1:layout_height="100.0dip" n1:importantForAccessibility="no" c5d="sac" c5j="sac" c62="sac" c66="sac" gdn="@raw/icon_3pt_tiktok_logo" ggv="?c7" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/nsk" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:importantForAccessibility="no" c5d="@id/e31" c5j="sac" c62="sac" c66="sac" gdn="@raw/icon_play_fill" gdw="true" ggv="?f6" />
+    <androidx.appcompat.widget.AppCompatImageView n1:id="@id/e31" n1:background="@drawable/cbl" n1:layout_width="180.0dip" n1:layout_height="40.0dip" c5e="@id/cny" c5j="sac" c62="sac" />
+    <ViewStub n1:id="@id/top_story_badge_stub" n1:layout="@layout/ct6" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginStart="12.0dip" c62="sac" c66="sac" />
+    <ViewStub n1:id="@id/top_close_friend_badge_stub" n1:layout="@layout/ct5" n1:layout_width="wrap_content" n1:layout_height="20.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginStart="12.0dip" c62="sac" c66="sac" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/e3x" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="12.0dip" n1:layout_marginStart="12.0dip" c5e="@id/cny" c5j="sac" c62="sac">
+        <ViewStub n1:id="@id/warning_notice_tag_stub" n1:layout="@layout/ct8" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+        <ViewStub n1:id="@id/warning_notice_tv_stub" n1:layout="@layout/ct9" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+        <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/d3z" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <X.039t n1:id="@id/gor" n1:layout_width="16.0dip" n1:layout_height="16.0dip" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:gravity="start|center" n1:id="@id/gqp" n1:layout_width="116.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:textAlignment="viewStart" n1:layout_marginStart="4.0dip" gcz="bke" />
+        </LinearLayout>
+    </LinearLayout>
+    <X.031L n1:id="@id/h7b" n1:visibility="gone" n1:layout_width="138.0dip" n1:layout_height="32.0dip" n1:layout_marginBottom="12.0dip" c5e="@id/cny" c5j="sac" c62="sac" gc6="true" gc9="ydc" gca="x7g" />
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/cny" n1:background="?ch" n1:paddingTop="10.0dip" n1:paddingBottom="10.0dip" n1:layout_width="fill_parent" n1:layout_height="42.0dip" n1:paddingStart="@dimen/vi" n1:paddingEnd="@dimen/vi" c5d="sac" c5j="sac" c62="sac">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/co8" n1:layout_width="@dimen/vn" n1:layout_height="@dimen/vn" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="start|center" n1:id="@id/cpc" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_weight="1.0" n1:textAlignment="viewStart" n1:layout_marginStart="6.0dip" gcz="bka" />
+    </LinearLayout>
+</com.ss.android.ugc.aweme.views.RoundingCornerLayoutCL>

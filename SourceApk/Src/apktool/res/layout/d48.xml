@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxHeight="300.0dip" n1:minHeight="44.0dip" n1:splitMotionEvents="false" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_gravity="center" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/mtx" n1:background="@drawable/cbx" n1:clipChildren="false" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:minHeight="44.0dip" n1:layout_marginStart="12.0dip" n1:backgroundTint="?ew" c5d="sac" c5k="@id/iqi" c62="sac" c66="sac" c6s="8.0dip">
+            <FrameLayout n1:layout_gravity="center_vertical" n1:id="@id/ywz" n1:visibility="visible" n1:clipChildren="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="12.0dip" />
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/v9s" n1:visibility="gone" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginStart="4.0dip" gdn="@raw/icon_paperplane_fill" gdq="20.0dip" ge3="20.0dip" ggv="?f9" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:textColorHint="?f9" n1:ellipsize="end" n1:gravity="start|center" n1:layout_gravity="center_vertical" n1:id="@id/vvh" n1:paddingTop="10.0dip" n1:paddingBottom="10.0dip" n1:focusable="false" n1:focusableInTouchMode="false" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:hint="@null" n1:maxLines="1" n1:scrollHorizontally="false" n1:layout_weight="1.0" n1:textAlignment="viewStart" n1:paddingStart="8.0dip" n1:paddingEnd="12.0dip" gcz="bjm" />
+            <X.0zio n1:layout_gravity="center_vertical" n1:id="@id/j1e" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="20.0dip" />
+        </LinearLayout>
+        <androidx.appcompat.widget.AppCompatImageView n1:layout_gravity="bottom" n1:id="@id/iqi" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:tint="?ey" n1:scaleX="-1.0" n1:layout_marginEnd="8.0dip" n1:tintMode="src_in" c5d="sac" c5k="@id/mcj" c6s="8.0dip" fx5="@drawable/ce8" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/mcj" n1:background="@drawable/cev" n1:visibility="gone" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip" n1:backgroundTint="?ew" c5d="@id/mtx" c5k="@id/mck" c66="@id/mtx" gdn="@raw/icon_arrow_down_to_line_fill" gdq="20.0dip" ge3="20.0dip" ggv="?f6" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/mck" n1:background="@drawable/cev" n1:visibility="gone" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="12.0dip" n1:backgroundTint="?ew" c5d="@id/mtx" c5j="sac" c66="@id/mtx" gdn="@raw/icon_arrow_turn_up_right_fill" gdq="20.0dip" ge3="20.0dip" ggv="?f6" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

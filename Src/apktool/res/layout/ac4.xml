@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<X.0xoD n1:orientation="vertical" n1:id="@id/jy3" n1:layout_width="fill_parent" n1:layout_height="203.0dip" g8p="@dimen/a1m" g8z="true" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <FrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
-        <include layout="@layout/ac3" />
-    </FrameLayout>
-</X.0xoD>

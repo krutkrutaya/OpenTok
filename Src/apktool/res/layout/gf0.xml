@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/ci4" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.0353 n1:id="@id/ci6" n1:layout_width="130.0dip" n1:layout_height="96.0dip" n1:layout_marginTop="56.0dip" n1:src="@drawable/dnu" n1:scaleType="fitCenter" c5j="sac" c62="sac" c66="sac" />
-    <X.0329 n1:textSize="17.0dip" n1:textColor="?fan" n1:gravity="center" n1:id="@id/ci9" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:text="@null" n1:includeFontPadding="false" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" c5j="sac" c62="sac" c65="@id/ci6" style="@style/a_i" />
-    <X.0329 n1:textSize="14.0dip" n1:textColor="?faq" n1:gravity="center" n1:id="@id/ci5" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:text="@null" n1:maxLines="3" n1:includeFontPadding="false" n1:layout_marginStart="35.0dip" n1:layout_marginEnd="35.0dip" c5j="sac" c62="sac" c65="@id/ci9" style="@style/a_v" />
-    <X.0367 n1:id="@id/ci7" n1:layout_width="0.0dip" n1:layout_height="52.0dip" n1:layout_marginTop="8.0dip" n1:text="@null" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" bd8="true" bky="true" c5j="sac" c62="sac" c65="@id/ci5" style="@style/a8_" />
-</androidx.constraintlayout.widget.ConstraintLayout>

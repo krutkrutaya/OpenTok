@@ -1,0 +1,65 @@
+.class public final LX/0SY2;
+.super LX/02zD;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function0;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LX/02zD;",
+        "Lkotlin/jvm/functions/Function0<",
+        "Ljava/lang/Boolean;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic LL:LX/0SXw;
+
+
+# direct methods
+.method public constructor <init>(LX/0SXw;)V
+    .locals 1
+
+    iput-object p1, p0, LX/0SY2;->LL:LX/0SXw;
+
+    const/4 v0, 0x0
+
+    invoke-direct {p0, v0}, LX/02zD;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .locals 2
+
+    const-class v0, Lcom/bytedance/android/live/function/IRoomFunctionService;
+
+    invoke-static {v0}, LX/04jJ;->LIZJ(Ljava/lang/Class;)LX/04jR;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/bytedance/android/live/function/IRoomFunctionService;
+
+    invoke-interface {v0}, Lcom/bytedance/android/live/function/IRoomFunctionService;->getRoomStatus()LX/0SJm;
+
+    move-result-object v1
+
+    iget-object v0, p0, LX/0SY2;->LL:LX/0SXw;
+
+    iget-object v0, v0, LX/0SXw;->LIZ:Lcom/bytedance/android/livesdkapi/depend/model/live/Room;
+
+    invoke-virtual {v0}, Lcom/bytedance/android/livesdkapi/depend/model/live/Room;->getId()J
+
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    return-object v0
+.end method

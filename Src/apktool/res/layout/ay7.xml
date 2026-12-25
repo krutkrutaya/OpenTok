@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<X.1VJE n1:id="@id/v3q" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layoutDirection="locale" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <LinearLayout n1:orientation="horizontal" n1:id="@id/po6" n1:padding="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="8.0dip" n1:layout_marginTop="10.0dip" n1:layout_marginRight="8.0dip" n1:layout_marginBottom="10.0dip" n1:layout_marginHorizontal="8.0dip" n1:layout_marginVertical="10.0dip">
-        <com.bytedance.tux.icon.TuxIconView n1:id="@id/nxq" n1:layout_width="48.0dip" n1:layout_height="48.0dip" />
-        <com.bytedance.tux.input.TuxTextView n1:ellipsize="end" n1:layout_gravity="center_vertical" n1:id="@id/tv_guide_notice" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="2" n1:layout_weight="1.0" n1:layout_marginStart="10.0dip" gcz="bjq" />
-        <com.bytedance.tux.input.TuxTextView n1:textColor="?a3_" n1:gravity="center_vertical" n1:id="@id/tv_end_text_button" n1:layout_width="wrap_content" n1:layout_height="48.0dip" n1:paddingStart="8.0dip" n1:paddingEnd="2.0dip" n1:layout_marginStart="10.0dip" gcz="bjs" />
-    </LinearLayout>
-</X.1VJE>

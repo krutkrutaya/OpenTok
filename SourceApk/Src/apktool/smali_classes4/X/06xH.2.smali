@@ -1,0 +1,52 @@
+.class public final LX/06xH;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# direct methods
+.method public static LIZ(Ljava/util/List;)Z
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "*>;)Z"
+        }
+    .end annotation
+
+    if-eqz p0, :cond_0
+
+    invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
+
+    move-result p0
+
+    if-nez p0, :cond_0
+
+    const/4 p0, 0x0
+
+    return p0
+
+    :cond_0
+    const/4 p0, 0x1
+
+    return p0
+.end method
+
+.method public static LIZIZ(Ljava/util/List;)Z
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "*>;)Z"
+        }
+    .end annotation
+
+    invoke-static {p0}, LX/06xH;->LIZ(Ljava/util/List;)Z
+
+    move-result p0
+
+    xor-int/lit8 p0, p0, 0x1
+
+    return p0
+.end method

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/title_bar" n1:layout_width="fill_parent" n1:layout_height="52.0dip" c65="@id/ksb">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="start|center" n1:id="@id/de6" n1:paddingTop="11.0dip" n1:paddingBottom="11.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:paddingStart="11.0dip" n1:paddingEnd="20.0dip" gdn="@raw/icon_arrow_left_ltr" gdq="24.0dip" ge3="24.0dip" ggv="?a30" />
+        <LinearLayout n1:gravity="center_vertical" n1:layout_gravity="end|center" n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/xl1" n1:paddingTop="11.0dip" n1:paddingBottom="11.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:paddingStart="11.0dip" n1:paddingEnd="20.0dip" gdn="@raw/icon_3_lines_horizontal_2" gdq="24.0dip" ge3="24.0dip" ggv="?a30" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/de9" n1:paddingTop="11.0dip" n1:paddingBottom="11.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="8.0dip" n1:paddingStart="11.0dip" n1:paddingEnd="20.0dip" gdn="@raw/icon_arrow_right_ltr" gdq="24.0dip" ge3="24.0dip" ggv="?a30" />
+        </LinearLayout>
+        <View n1:layout_gravity="bottom" n1:id="@id/title_bottom_line" n1:background="?od" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_gravity="center" n1:id="@id/tv_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bjl" />
+    </FrameLayout>
+    <ImageView n1:id="@id/mhr" n1:layout_width="66.0dip" n1:layout_height="68.0dip" c5e="@id/lq3" c5j="sac" c5w="sac" c60="sac" c62="sac" c65="@id/title_bar" c67="0.34" c68="s6t" />
+    <View n1:id="@id/ksb" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5e="@id/title_bar" c66="sac" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:gravity="center" n1:id="@id/lq3" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="24.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" c5e="@id/em1" c5j="sac" c5w="sac" c60="sac" c62="sac" c65="@id/mhr" c6_="wrap" />
+    <X.031L n1:textColor="?f6" n1:gravity="center" n1:id="@id/em1" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="24.0dip" n1:layout_marginRight="32.0dip" n1:text="@null" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" c5d="sac" c5j="sac" c5w="sac" c60="sac" c62="sac" c65="@id/lq3" c6_="wrap" c6b="250.0dip" gc9="o7y" />
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c65="@id/title_bar">
+        <ViewStub n1:id="@id/unlogin_profile_content_layout_exp" n1:visibility="gone" n1:layout="@layout/cry" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" />
+        <LinearLayout n1:gravity="center" n1:layout_gravity="center" n1:orientation="vertical" n1:id="@id/unlogin_inbox_group_view" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="26.0dip" c65="@id/title_bar" />
+        <FrameLayout n1:id="@id/unlogin_marquee_login" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <ScrollView n1:layout_gravity="center_horizontal" n1:id="@id/unlogin_scroll_marquee" n1:scrollbars="none" n1:layout_width="wrap_content" n1:layout_height="111.0dip">
+                <FrameLayout n1:gravity="center" n1:layout_gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/unlogin_marquee" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+            </ScrollView>
+            <X.031L n1:layout_gravity="center_horizontal" n1:id="@id/unlogin_btn_login_signup" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="117.0dip" n1:text="@null" n1:layout_marginStart="48.0dip" n1:layout_marginEnd="48.0dip" gc5="true" gc9="o7y" gca="ufs" />
+        </FrameLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

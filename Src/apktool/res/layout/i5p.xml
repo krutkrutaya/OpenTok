@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.0354 n1:id="@id/mdu" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" />
-    <X.0326 n1:layout_gravity="end|top" n1:id="@id/v_q" n1:layout_width="24.0dip" n1:layout_height="24.0dip" />
-</FrameLayout>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:theme="@style/a07" n1:id="@id/top_image_editor_container" n1:fitsSystemWindows="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/top_image_editor_background_dim" n1:background="?f95" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <FrameLayout n1:id="@id/h5z" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5e="@id/e80" c5j="sac" c62="sac" c66="sac" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/e80" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/spe" n1:background="@drawable/ejq" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="80.0dip" n1:layout_marginBottom="12.0dip" n1:paddingStart="8.0dip" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip">
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:theme="@style/a0g" n1:id="@id/ft9" n1:padding="12.0dip" n1:layout_width="48.0dip" n1:layout_height="48.0dip" bzt="?d2r" c0a="?f_u" c5d="sac" c62="sac" c66="sac" />
+            <View n1:id="@id/vertical_gap" n1:background="?f_1" n1:layout_width="1.0dip" n1:layout_height="16.0dip" c5d="sac" c61="@id/ft9" c66="sac" />
+            <X.032S n1:id="@id/spd" n1:clipToPadding="false" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:overScrollMode="never" c5d="sac" c5j="sac" c61="@id/vertical_gap" c66="sac" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/brz" n1:background="?f92" n1:layout_width="fill_parent" n1:layout_height="56.0dip" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip">
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/de0" n1:background="@drawable/ejm" n1:padding="8.0dip" n1:layout_width="40.0dip" n1:layout_height="40.0dip" bzt="?ez5" c0a="?f9a" c5d="sac" c62="sac" c66="sac" />
+            <X.030i n1:textColor="?f92" n1:gravity="center" n1:id="@id/i29" n1:background="@drawable/ejn" n1:layout_width="wrap_content" n1:layout_height="40.0dip" n1:text="@null" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" c5d="sac" c5j="sac" c66="sac" style="@style/s4" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

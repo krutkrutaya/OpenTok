@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<X.17SX n1:id="@id/o8u" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/wrap_bg_container" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="4.0dip" c5d="sac" c62="sac" c66="sac">
-        <X.0PeA n1:id="@id/m6f" n1:layout_width="@dimen/b0y" n1:layout_height="@dimen/b0y" n1:layout_marginTop="8.0dip" n1:layout_marginStart="@dimen/b6f" bw5="@drawable/erv" bw6="ff9" c62="sac" c66="sac" fn6="?g9w" frc="true" />
-        <X.0AES n1:textColor="?g9l" n1:ellipsize="end" n1:id="@id/text" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minHeight="18.0dip" n1:textIsSelectable="false" n1:textDirection="anyRtl" n1:textAlignment="viewStart" n1:layout_marginStart="6.0dip" n1:layout_marginEnd="@dimen/b6f" c5_="true" c5j="sac" c5s="0.0" c61="@id/m6f" c66="@id/m6f" style="@style/a_x" />
-    </androidx.constraintlayout.widget.ConstraintLayout>
-</X.17SX>

@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.0367 n1:id="@id/watch_live" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" bzt="@drawable/fmu" bzu="false" style="@style/a9o" />
-    <X.0367 n1:id="@id/czn" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:layout_marginStart="8.0dip" bzt="?cw8" bzu="false" style="@style/a9o" />
-    <X.0367 n1:id="@id/rly" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_weight="1.0" n1:layout_marginStart="8.0dip" bzt="?cxg" bzu="false" style="@style/a9o" />
-    <X.0367 n1:id="@id/zi2" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_weight="1.0" n1:layout_marginStart="8.0dip" bzt="?epu" bzu="false" style="@style/a8l" />
-</LinearLayout>

@@ -1,0 +1,138 @@
+.class public final LX/0KyK;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LX/03C7;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "LX/03C7;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic LL:Lcom/ss/android/ugc/aweme/feed/model/Aweme;
+
+.field public final synthetic LLJJIJI:LX/09BG;
+
+
+# direct methods
+.method public constructor <init>(LX/09BG;Lcom/ss/android/ugc/aweme/feed/model/Aweme;)V
+    .locals 0
+
+    iput-object p2, p0, LX/0KyK;->LL:Lcom/ss/android/ugc/aweme/feed/model/Aweme;
+
+    iput-object p1, p0, LX/0KyK;->LLJJIJI:LX/09BG;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final accept(Ljava/lang/Object;)V
+    .locals 3
+
+    const-string v2, "NewVideoDescDelegate@fb8f.refreshRichTextTranslatedLayout$3"
+
+    invoke-static {v2}, LX/02xm;->LIZ(Ljava/lang/String;)V
+
+    check-cast p1, Lkotlin/Pair;
+
+    iget-object v0, p0, LX/0KyK;->LL:Lcom/ss/android/ugc/aweme/feed/model/Aweme;
+
+    invoke-virtual {v0}, Lcom/ss/android/ugc/aweme/feed/model/Aweme;->getAid()Ljava/lang/String;
+
+    move-result-object v1
+
+    iget-object v0, p0, LX/0KyK;->LLJJIJI:LX/09BG;
+
+    iget-object v0, v0, LX/09BG;->LLJJIJI:Lcom/ss/android/ugc/aweme/feed/assem/desc/VideoDescVM;
+
+    invoke-virtual {v0}, Lcom/bytedance/ext_power_list/AssemViewModelWithItem;->getItem()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/ss/android/ugc/aweme/feed/model/VideoItemParams;
+
+    if-eqz v0, :cond_2
+
+    invoke-virtual {v0}, Lcom/ss/android/ugc/aweme/feed/model/VideoItemParams;->getAweme()Lcom/ss/android/ugc/aweme/feed/model/Aweme;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_2
+
+    invoke-virtual {v0}, Lcom/ss/android/ugc/aweme/feed/model/Aweme;->getAid()Ljava/lang/String;
+
+    move-result-object v0
+
+    :goto_0
+    invoke-static {v1, v0}, Lkotlin/jvm/internal/Intrinsics;->LJI(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    iget-object v0, p0, LX/0KyK;->LLJJIJI:LX/09BG;
+
+    iget-object v1, v0, LX/09BG;->LLLIILIL:LX/09Bt;
+
+    invoke-virtual {p1}, Lkotlin/Pair;->getFirst()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, LX/0B79;
+
+    iput-object v0, v1, LX/09Bt;->LJII:LX/0B79;
+
+    iget-object v1, p0, LX/0KyK;->LLJJIJI:LX/09BG;
+
+    invoke-virtual {p1}, Lkotlin/Pair;->getSecond()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, LX/0B3M;
+
+    iput-object v0, v1, LX/09BG;->LLLIIL:LX/0B3M;
+
+    iget-object v1, p0, LX/0KyK;->LLJJIJI:LX/09BG;
+
+    iget-object v0, v1, LX/09BG;->LLLLLL:LX/0B1A;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v1}, LX/09BG;->LJLL()V
+
+    :cond_0
+    iget-object v0, p0, LX/0KyK;->LLJJIJI:LX/09BG;
+
+    iget-object v0, v0, LX/09BG;->LLJJL:Landroid/widget/FrameLayout;
+
+    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v1
+
+    const/4 v0, -0x2
+
+    iput v0, v1, Landroid/view/ViewGroup$LayoutParams;->height:I
+
+    :cond_1
+    invoke-static {v2}, LX/02xm;->LIZIZ(Ljava/lang/String;)V
+
+    return-void
+
+    :cond_2
+    const/4 v0, 0x0
+
+    goto :goto_0
+.end method

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1ZzX n1:layout_gravity="center" n1:id="@id/qcb" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    <com.bytedance.tux.navigation.TuxNavBar n1:layout_gravity="top" n1:id="@id/r9c" n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:layout_marginTop="12.0dip" />
+    <FrameLayout n1:layout_gravity="bottom" n1:id="@id/gsa" n1:background="@drawable/dib" n1:layout_width="fill_parent" n1:layout_height="96.0dip" n1:layout_marginBottom="64.0dip" />
+    <LinearLayout n1:layout_gravity="bottom" n1:orientation="vertical" n1:id="@id/gsb" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <LinearLayout n1:layout_gravity="center_horizontal" n1:id="@id/ibl" n1:visibility="invisible" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/h8d" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bka" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f7" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="/" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="4.0dip" gcz="bkt" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f8" n1:id="@id/total_duration" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bka" />
+        </LinearLayout>
+        <FrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip">
+            <X.005S n1:id="@id/x8w" n1:paddingTop="6.0dip" n1:paddingBottom="6.0dip" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxHeight="4.0dip" n1:max="100" n1:progressDrawable="@drawable/djg" n1:thumb="@drawable/djj" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" n1:splitTrack="false" />
+            <FrameLayout n1:id="@id/jma" n1:paddingTop="6.0dip" n1:paddingBottom="6.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip">
+                <View n1:layout_gravity="center_vertical" n1:background="@drawable/djf" n1:layout_width="fill_parent" n1:layout_height="4.0dip" />
+                <View n1:layout_gravity="start|center" n1:background="@drawable/djj" n1:layout_width="8.0dip" n1:layout_height="8.0dip" />
+            </FrameLayout>
+        </FrameLayout>
+        <LinearLayout n1:orientation="horizontal" n1:background="?es" n1:paddingTop="16.0dip" n1:paddingBottom="4.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:paddingStart="12.0dip" n1:paddingEnd="12.0dip">
+            <X.031L n1:id="@id/wmq" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_weight="1.0" gc5="true" gc9="o7y" gca="rjb" gdq="20.0dip" ge1="@raw/icon_arrow_down_to_line" ge3="20.0dip" />
+            <X.031L n1:id="@id/u5h" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_weight="1.0" n1:layout_marginStart="8.0dip" gc5="true" gc9="o7y" gca="ufs" gdq="20.0dip" ge1="@raw/icon_plus" ge3="20.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+    <X.07ZM n1:layout_gravity="center" n1:id="@id/tako_dual_loading_view" n1:visibility="gone" n1:layout_width="36.0dip" n1:layout_height="36.0dip" />
+</FrameLayout>

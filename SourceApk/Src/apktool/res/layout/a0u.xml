@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.13Rg n1:theme="?yx" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030Y n1:orientation="vertical" n1:id="@id/wge" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <com.bytedance.tux.widget.RadiusLayout n1:layout_gravity="center" n1:id="@id/visual_area" n1:background="?b1v" n1:focusable="true" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:alpha="0.0" bpb="@dimen/d2">
+            <X.0Aev n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <ScrollView n1:scrollbarThumbVertical="@drawable/a6t" n1:scrollbarAlwaysDrawVerticalTrack="false" n1:scrollbarStyle="outsideInset" n1:id="@id/wr6" n1:scrollbars="none" n1:fadingEdge="none" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:minHeight="18.0dip" n1:scrollbarFadeDuration="0" n1:fadeScrollbars="false" n1:overScrollMode="never" c6x="min(wrap_content,443dp)">
+                    <LinearLayout n1:layout_gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/gp2" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                        <X.0bAv n1:id="@id/top_image_area" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+                        <X.12Vu n1:id="@id/f70" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="22.0dip" n1:layout_marginRight="22.0dip" n1:layout_marginHorizontal="22.0dip" />
+                        <X.127x n1:id="@id/bny" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="18.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginRight="18.0dip" n1:layout_marginHorizontal="18.0dip" />
+                        <Space n1:layout_width="fill_parent" n1:layout_height="10.0dip" />
+                    </LinearLayout>
+                </ScrollView>
+                <View n1:id="@id/hxq" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c6x="wr6.height==443.dp?(bon.height==0.dp?0.dp:0.5dp):0dp" c7n="prev.bottom" />
+                <Space n1:id="@id/bs7" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c6x="wr6.height==443.dp?(bon.height==0.dp?10dp:14dp):(bon.height==0.dp?12dp:0.dp)" c7n="prev.bottom" />
+                <X.0cz4 n1:id="@id/bon" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c7n="prev.bottom" />
+            </X.0Aev>
+            <X.1Wjj n1:layout_gravity="end" n1:id="@id/d5q" n1:layout_width="44.0dip" n1:layout_height="44.0dip" n1:layout_alignParentTop="true" n1:layout_alignParentRight="true" n1:layout_alignParentEnd="true" />
+            <FrameLayout n1:layout_gravity="end|top" n1:id="@id/fv_" n1:paddingTop="16.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:paddingEnd="16.0dip">
+                <X.032p n1:id="@id/fup" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:contentDescription="?b2j" />
+            </FrameLayout>
+        </com.bytedance.tux.widget.RadiusLayout>
+    </X.030Y>
+</X.13Rg>

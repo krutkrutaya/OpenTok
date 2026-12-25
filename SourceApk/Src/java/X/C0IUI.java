@@ -1,0 +1,26 @@
+package X;
+
+import com.bytedance.android.livesdkapi.depend.model.live.LiveMode;
+
+/* renamed from: X.0iUI, reason: invalid class name */
+/* loaded from: D:\OpenTok\work\dex\classes21.dex */
+public /* synthetic */ class C0iUI {
+    public static final /* synthetic */ int[] LIZ;
+
+    static {
+        int[] iArr = new int[LiveMode.values().length];
+        try {
+            iArr[LiveMode.THIRD_PARTY.ordinal()] = 1;
+        } catch (NoSuchFieldError unused) {
+        }
+        try {
+            iArr[LiveMode.SCREEN_RECORD.ordinal()] = 2;
+        } catch (NoSuchFieldError unused2) {
+        }
+        try {
+            iArr[LiveMode.VIDEO.ordinal()] = 3;
+        } catch (NoSuchFieldError unused3) {
+        }
+        LIZ = iArr;
+    }
+}

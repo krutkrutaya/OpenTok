@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<X.033H n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="61.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.0315 n1:id="@id/task_step_state" n1:padding="2.0dip" n1:layout_width="20.0dip" n1:layout_height="20.0dip" c62="sac" c66="sac" />
-    <X.0315 n1:id="@id/uup" n1:paddingTop="20.0dip" n1:visibility="gone" n1:layout_width="8.0dip" n1:layout_height="fill_parent" c5j="@id/task_step_state" c62="@id/task_step_state" />
-    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/gi8" n1:layout_width="16.0dip" n1:layout_height="16.0dip" bzt="?eur" c5d="@id/task_step_state" c5j="@id/task_step_state" c62="@id/task_step_state" c66="@id/task_step_state" g6b="#ffb96f00" />
-    <X.030v n1:textSize="15.0dip" n1:id="@id/task_step_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:lines="1" n1:layout_alignParentTop="true" n1:layout_marginStart="4.0dip" c5j="sac" c61="@id/task_step_state" c66="@id/task_step_state" style="@style/a_k" />
-    <X.030i n1:textSize="12.0dip" n1:ellipsize="end" n1:id="@id/task_step_desc" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:lines="2" c5j="@id/task_step_title" c62="@id/task_step_title" c65="@id/task_step_title" style="@style/aa3" />
-</X.033H>

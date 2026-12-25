@@ -1,0 +1,125 @@
+.class public final LX/0vCs;
+.super LX/00IG;
+.source "SourceFile"
+
+
+# instance fields
+.field public final synthetic LL:Lcom/ss/android/ugc/aweme/im/messagelist/ui/IMMessagePowerListAssem;
+
+.field public final synthetic LLJJIJI:LX/032S;
+
+
+# direct methods
+.method public constructor <init>(Lcom/ss/android/ugc/aweme/im/messagelist/ui/IMMessagePowerListAssem;LX/032S;)V
+    .locals 0
+
+    iput-object p1, p0, LX/0vCs;->LL:Lcom/ss/android/ugc/aweme/im/messagelist/ui/IMMessagePowerListAssem;
+
+    iput-object p2, p0, LX/0vCs;->LLJJIJI:LX/032S;
+
+    invoke-direct {p0}, LX/00IG;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final LJJIIZI(Landroidx/recyclerview/widget/RecyclerView;I)V
+    .locals 3
+
+    const/4 v0, 0x1
+
+    if-ne p2, v0, :cond_0
+
+    iget-object v0, p0, LX/0vCs;->LL:Lcom/ss/android/ugc/aweme/im/messagelist/ui/IMMessagePowerListAssem;
+
+    iget-object v0, v0, Lcom/ss/android/ugc/aweme/im/messagelist/ui/IMMessagePowerListAssem;->LLJJJJLIIL:Lcom/bytedance/assem/arch/viewModel/AssemVMLazy;
+
+    invoke-virtual {v0}, Lcom/bytedance/assem/arch/viewModel/AssemVMLazy;->LIZ()Lcom/bytedance/assem/arch/viewModel/AssemViewModel;
+
+    move-result-object v2
+
+    check-cast v2, Lcom/ss/android/ugc/aweme/im/viewmodel/PanelStateViewModel;
+
+    sget-object v1, LX/0LEl;->LL:LX/0LEl;
+
+    invoke-virtual {v2}, Lcom/ss/android/ugc/aweme/im/viewmodel/PanelStateViewModel;->Va()LX/03gQ;
+
+    move-result-object v0
+
+    invoke-interface {v0}, LX/03gQ;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/Number;
+
+    invoke-virtual {v0}, Ljava/lang/Number;->intValue()I
+
+    move-result v0
+
+    invoke-virtual {v2, v1, v0}, Lcom/ss/android/ugc/aweme/im/viewmodel/PanelStateViewModel;->Ki(LX/0LDc;I)V
+
+    :cond_0
+    iget-object v0, p0, LX/0vCs;->LLJJIJI:LX/032S;
+
+    const/4 v2, 0x0
+
+    invoke-static {v0, v2}, LX/04aU;->LJ(Landroid/view/View;Ljava/lang/String;)LX/03cw;
+
+    move-result-object v1
+
+    const-class v0, Lcom/ss/android/ugc/aweme/im/messagelist/api/select/IMSelectTextAbility;
+
+    invoke-static {v1, v0, v2}, LX/04nN;->LIZ(LX/03cw;Ljava/lang/Class;Ljava/lang/String;)LX/03dX;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/ss/android/ugc/aweme/im/messagelist/api/select/IMSelectTextAbility;
+
+    if-eqz v0, :cond_1
+
+    invoke-interface {v0, p2}, Lcom/ss/android/ugc/aweme/im/messagelist/api/select/IMSelectTextAbility;->K9(I)V
+
+    :cond_1
+    return-void
+.end method
+
+.method public final LJJIJ(Landroidx/recyclerview/widget/RecyclerView;II)V
+    .locals 3
+
+    if-nez p3, :cond_0
+
+    if-nez p2, :cond_0
+
+    return-void
+
+    :cond_0
+    invoke-virtual {p1}, Landroidx/recyclerview/widget/RecyclerView;->getScrollState()I
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    iget-object v0, p0, LX/0vCs;->LLJJIJI:LX/032S;
+
+    const/4 v2, 0x0
+
+    invoke-static {v0, v2}, LX/04aU;->LJ(Landroid/view/View;Ljava/lang/String;)LX/03cw;
+
+    move-result-object v1
+
+    const-class v0, Lcom/ss/android/ugc/aweme/im/messagelist/api/select/IMSelectTextAbility;
+
+    invoke-static {v1, v0, v2}, LX/04nN;->LIZ(LX/03cw;Ljava/lang/Class;Ljava/lang/String;)LX/03dX;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/ss/android/ugc/aweme/im/messagelist/api/select/IMSelectTextAbility;
+
+    if-eqz v0, :cond_1
+
+    invoke-interface {v0}, Lcom/ss/android/ugc/aweme/im/messagelist/api/select/IMSelectTextAbility;->I8()V
+
+    :cond_1
+    return-void
+.end method

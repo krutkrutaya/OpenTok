@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:splitMotionEvents="false" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <FrameLayout n1:id="@id/klr" n1:focusable="true" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="52.0dip" c5j="sac" c62="sac" c66="sac">
-        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|center" n1:id="@id/klh" n1:layout_width="52.0dip" n1:layout_height="52.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_tick" gdq="20.0dip" ge3="20.0dip" ggv="?a30" />
-    </FrameLayout>
-    <androidx.recyclerview.widget.RecyclerView n1:id="@id/klq" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5j="sac" c62="sac" c65="@id/klr" />
-</androidx.constraintlayout.widget.ConstraintLayout>

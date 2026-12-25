@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/ipf" n1:layout_width="fill_parent" n1:layout_height="52.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/l2o" n1:padding="10.0dip" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginStart="16.0dip" c5d="sac" c62="sac" c66="sac" gdn="@raw/icon_chevron_left_ltr" gdq="24.0dip" ge3="24.0dip" ggv="?vd" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/vtz" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" gcz="bjl" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/lkv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:importantForAccessibility="no" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5d="sac" c5j="sac" c66="sac" gdn="@raw/icon_ellipsis_horizontal" gdq="24.0dip" ge3="24.0dip" ggv="?f6" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/f7x" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginEnd="16.0dip" c5d="sac" c5j="sac" c66="sac">
+        <View n1:id="@id/f7w" n1:background="@drawable/bs_" n1:layout_width="28.0dip" n1:layout_height="28.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/f7y" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:contentDescription="@null" c5d="sac" c5j="sac" c62="sac" c66="sac" gdn="@raw/icon_x_mark_small" ggv="?f8" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <FrameLayout n1:id="@id/f7z" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" c5d="sac" c5j="sac" c66="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

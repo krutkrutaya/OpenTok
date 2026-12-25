@@ -66,25 +66,29 @@ jobs:
 
       - name: Validate XML resources
         run: |
-          set -e
-          if [ -d SourceApk/Src/apktool/res ]; then
-            fail=0
-            while IFS= read -r -d '' f; do
-              if ! xmllint --noout "$f" 2>/tmp/xmlerr; then
-                echo "::warning::invalid XML: $f"
-                cat /tmp/xmlerr
-                fail=1
-              fi
-            done < <(find SourceApk/Src/apktool/res -name "*.xml" -print0 | head -c 0; true)
-            # full validation of AndroidManifest if present
-            if [ -f SourceApk/Src/apktool/AndroidManifest.xml ]; then
-              xmllint --noout SourceApk/Src/apktool/AndroidManifest.xml || { echo "::error::invalid AndroidManifest.xml"; exit 1; }
-              echo "AndroidManifest.xml valid"
-            fi
-            echo "XML validation done (fail=$fail)"
-          else
-            echo "no resources yet, skipping"
-          fi
+          python3 - <<'EOF'
+          import glob, os, sys, xml.etree.ElementTree as ET
+          bad = 0
+          files = glob.glob('SourceApk/Src/apktool/res/**/*.xml', recursive=True)
+          if files:
+              for f in files:
+                  try:
+                      ET.parse(f)
+                  except Exception as e:
+                      print(f'::warning::invalid XML: {f}: {e}')
+                      bad += 1
+              print(f'XML files checked: {len(files)}, invalid: {bad}')
+          m = 'SourceApk/Src/apktool/AndroidManifest.xml'
+          if os.path.exists(m):
+              try:
+                  ET.parse(m)
+              except Exception as e:
+                  print(f'::error::invalid AndroidManifest.xml: {e}')
+                  sys.exit(1)
+              print('AndroidManifest.xml valid')
+          else:
+              print('no manifest yet, skipping')
+          EOF
 
       - name: Validate YAML workflows
         run: |

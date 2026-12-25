@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:gravity="start" n1:orientation="vertical" n1:id="@id/vg_label" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0329 n1:textSize="11.0dip" n1:textColor="?f9a" n1:ellipsize="end" n1:id="@id/tv_title" n1:layout_width="140.0dip" n1:layout_height="12.0dip" n1:includeFontPadding="false" n1:alpha="0.4" bdf="11.0dip" bdg="9.0dip" bdj="uniform" style="@style/sl" />
+    <FrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="start|center" n1:id="@id/nma" n1:layout_width="14.0dip" n1:layout_height="14.0dip" />
+        <X.0329 n1:textSize="16.0dip" n1:textColor="?f9a" n1:ellipsize="end" n1:gravity="start" n1:layout_gravity="start|center" n1:id="@id/tv_content" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxLines="1" n1:includeFontPadding="false" n1:layout_marginStart="18.0dip" style="@style/s2" />
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center_vertical" n1:id="@id/nmf" n1:visibility="gone" n1:layout_width="14.0dip" n1:layout_height="14.0dip" />
+        <X.0329 n1:textSize="16.0dip" n1:textColor="?f9a" n1:ellipsize="end" n1:layout_gravity="start|center" n1:id="@id/tv_content_animation" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxLines="1" n1:includeFontPadding="false" n1:layout_marginStart="18.0dip" style="@style/s2" />
+    </FrameLayout>
+</merge>

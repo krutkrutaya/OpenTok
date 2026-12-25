@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<X.02Kn n1:id="@id/w5a" n1:background="?ch" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.1ESd n1:id="@id/w5y" n1:background="?ch" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
-    <X.05hh n1:id="@id/w6_" n1:background="?cb" n1:focusable="true" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
-</X.02Kn>

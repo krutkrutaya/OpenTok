@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<com.ss.android.ugc.aweme.im.sdk.chat.feature.reaction.reactioncontainer.view.ReactionContainerFrameLayout n1:layout_gravity="start" n1:id="@id/pjk" n1:visibility="gone" n1:clipChildren="false" n1:layout_width="wrap_content" n1:layout_height="@dimen/a6c" n1:layout_marginEnd="4.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <View n1:layout_gravity="end" n1:id="@id/ves" n1:background="@drawable/ccm" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="0.0dip" />
-    <androidx.recyclerview.widget.RecyclerView n1:layout_gravity="center_vertical" n1:id="@id/vfc" n1:background="@drawable/ccm" n1:layout_width="wrap_content" n1:layout_height="fill_parent" />
-</com.ss.android.ugc.aweme.im.sdk.chat.feature.reaction.reactioncontainer.view.ReactionContainerFrameLayout>

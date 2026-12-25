@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1KOa n1:id="@id/q_f" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5j="sac" c62="sac" c66="sac" />
+    <Space n1:id="@id/q_g" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="16.0dip" c5j="sac" c62="sac" c65="@id/q_f" />
+    <X.0329 n1:textColor="?f8n" n1:id="@id/tv_match_mode_info_guide" n1:background="@drawable/dzt" n1:paddingLeft="12.0dip" n1:paddingTop="8.0dip" n1:paddingRight="12.0dip" n1:paddingBottom="8.0dip" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="12.0dip" n1:text="@null" n1:layout_marginHorizontal="16.0dip" n1:paddingHorizontal="12.0dip" n1:paddingVertical="8.0dip" c5e="@id/q_a" c5j="sac" c62="sac" c65="@id/q_g" />
+    <X.17HV n1:id="@id/q_a" n1:layout_width="0.0dip" n1:layout_height="202.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5e="@id/q_7" c5j="sac" c62="sac" c65="@id/tv_match_mode_info_guide" />
+    <X.15xY n1:id="@id/q_7" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" c5j="sac" c62="sac" c65="@id/q_a" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/o_1" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="28.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5j="sac" c62="sac" c65="@id/q_7">
+        <X.0367 n1:id="@id/efw" n1:layout_width="0.0dip" n1:layout_height="44.0dip" n1:text="@null" c5d="sac" c5k="@id/ed3" c62="sac" c66="sac" style="@style/a9l" />
+        <X.0367 n1:id="@id/ed3" n1:layout_width="0.0dip" n1:layout_height="44.0dip" n1:text="@null" n1:layout_marginStart="8.0dip" c5d="sac" c5j="sac" c61="@id/efw" c66="sac" style="@style/a8t" />
+        <X.0367 n1:enabled="false" n1:id="@id/enw" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="44.0dip" n1:text="@null" c5d="sac" c5j="sac" c62="sac" c66="sac" style="@style/a8s" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

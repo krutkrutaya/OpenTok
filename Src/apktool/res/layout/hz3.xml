@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/s_c" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.0sNB n1:id="@id/no6" n1:layout_width="wrap_content" n1:layout_height="wrap_content" bem="24.0dip" bgi="24.0dip" bgj="32.0dip" bz2="@drawable/drj" bz3="56.0dip" />
-    <X.030i n1:textColor="?fan" n1:ellipsize="end" n1:id="@id/tv_user_name" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxLines="1" style="@style/aa1" />
-</LinearLayout>

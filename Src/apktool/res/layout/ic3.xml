@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.17Lk n1:id="@id/viewpager" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" c5w="sac" c60="sac" c66="sac" />
-    <X.1L4q n1:id="@id/mnd" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="4.0dip" c5d="sac" c5w="sac" c60="sac" fqg="@color/bh" fqh="@color/au" fqi="5.0dip" fqj="8.0dip" />
-</androidx.constraintlayout.widget.ConstraintLayout>

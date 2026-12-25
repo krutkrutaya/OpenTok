@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:layout_width="fill_parent" n1:layout_height="48.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textColor="?g9k" n1:id="@id/upgrade_animation_text" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="5.0dip" n1:layout_marginStart="58.0dip" c5d="sac" c62="sac" c66="sac" style="@style/aa3" />
+    <FrameLayout n1:id="@id/oma" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c62="sac" c66="sac">
+        <FrameLayout n1:id="@id/user_info_fl" n1:layout_width="100.0dip" n1:layout_height="100.0dip" n1:layout_marginTop="-25.0dip" n1:layout_marginStart="-20.0dip">
+            <X.038L n1:layout_gravity="center" n1:id="@id/xvi" n1:visibility="gone" n1:layout_width="80.0dip" n1:layout_height="80.0dip" />
+            <X.0cf5 n1:layout_gravity="center" n1:id="@id/user_avatar_iv" n1:layout_width="34.0dip" n1:layout_height="34.0dip" n1:src="@drawable/erw" bl3="?g9l" bl5="1.0dip" />
+            <X.0385 n1:layout_gravity="center" n1:id="@id/dfz" n1:visibility="gone" n1:layout_width="34.0dip" n1:layout_height="34.0dip" />
+            <ImageView n1:layout_gravity="end" n1:id="@id/op9" n1:background="@drawable/fqa" n1:padding="2.0dip" n1:visibility="gone" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:layout_marginTop="30.0dip" n1:src="@drawable/f2f" n1:layout_marginEnd="33.0dip" />
+            <FrameLayout n1:layout_gravity="center|bottom" n1:id="@id/dg3" n1:visibility="visible" n1:layout_width="32.0dip" n1:layout_height="wrap_content" n1:layout_marginBottom="30.0dip">
+                <X.035S n1:id="@id/kyh" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="@dimen/b6_" />
+                <FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginLeft="4.0dip" n1:layout_marginRight="4.0dip">
+                    <ImageView n1:id="@id/zrl" n1:visibility="gone" n1:layout_width="17.5dip" n1:layout_height="14.0dip" n1:src="@drawable/f2h" n1:alpha="0.0" n1:layout_marginStart="-20.0dip" />
+                </FrameLayout>
+            </FrameLayout>
+        </FrameLayout>
+    </FrameLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/user_level_description" n1:clipChildren="false" n1:layout_width="0.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginStart="60.0dip" n1:layout_marginEnd="13.0dip" c5k="@id/user_level_detail" c62="sac" c66="sac">
+        <X.030i n1:textColor="?g9m" n1:ellipsize="marquee" n1:id="@id/rbs" n1:focusable="true" n1:focusableInTouchMode="true" n1:fadingEdgeLength="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:singleLine="true" n1:marqueeRepeatLimit="marquee_forever" n1:requiresFadingEdge="horizontal" c5d="sac" c5j="sac" c5s="0.0" c62="sac" c66="sac" style="@style/aa1" />
+        <X.030i n1:theme="@style/a07" n1:id="@id/kze" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="fill_parent" c5d="sac" c5s="0.0" c5t="s6t" c62="sac" c66="sac" style="@style/aa3" />
+        <X.0YkO n1:theme="@style/a07" n1:ellipsize="marquee" n1:gravity="start|center" n1:id="@id/upgrade_text" n1:focusable="true" n1:focusableInTouchMode="true" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:singleLine="true" n1:marqueeRepeatLimit="marquee_forever" c5d="sac" c62="sac" c66="sac" style="@style/aa3" />
+        <X.0YkO n1:textColor="?g9m" n1:ellipsize="marquee" n1:gravity="start|center" n1:id="@id/will_sleep_text" n1:focusable="true" n1:focusableInTouchMode="true" n1:visibility="invisible" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:singleLine="true" n1:marqueeRepeatLimit="marquee_forever" c5d="sac" c62="sac" c66="sac" style="@style/aa3" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.034b n1:id="@id/user_level_bar" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="4.0dip" n1:layout_marginTop="5.0dip" n1:layout_marginEnd="13.0dip" be6="#14ffffff" c5k="@id/user_level_detail" c62="@id/user_level_description" c65="@id/user_level_description" ffa="100" />
+    <X.0385 n1:layout_gravity="center" n1:id="@id/yb0" n1:visibility="gone" n1:layout_width="11.0dip" n1:layout_height="11.0dip" n1:layout_marginTop="15.25dip" n1:src="@drawable/f5m" c62="@id/user_level_description" c66="sac" />
+    <X.0385 n1:id="@id/user_level_detail" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:src="@drawable/dys" n1:scaleType="centerInside" n1:layout_marginEnd="12.0dip" c5d="sac" c5j="sac" c66="sac" />
+</merge>

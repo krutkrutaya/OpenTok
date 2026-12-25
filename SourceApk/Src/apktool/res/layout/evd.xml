@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <FrameLayout n1:id="@id/un9" n1:paddingTop="12.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content"
+      xmlns:n1="http://schemas.android.com/apk/res/android">
+        <HorizontalScrollView n1:id="@id/un_" n1:scrollbars="none" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:fillViewport="false" n1:paddingStart="12.0dip" n1:paddingEnd="12.0dip">
+            <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/un8" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+        </HorizontalScrollView>
+    </FrameLayout>
+    <FrameLayout n2:clipChildren="false" n2:clipToPadding="false" n2:layout_width="fill_parent" n2:layout_height="62.0dip"
+      xmlns:n2="http://schemas.android.com/apk/res/android">
+        <LinearLayout n2:gravity="center_vertical" n2:layout_gravity="center|bottom" n2:orientation="horizontal" n2:id="@id/un7" n2:paddingTop="4.0dip" n2:paddingBottom="4.0dip" n2:layout_width="wrap_content" n2:layout_height="40.0dip" n2:layout_marginBottom="10.0dip" n2:paddingStart="4.0dip" n2:paddingEnd="4.0dip" n2:layout_marginStart="12.0dip" n2:layout_marginEnd="12.0dip" />
+    </FrameLayout>
+</merge>

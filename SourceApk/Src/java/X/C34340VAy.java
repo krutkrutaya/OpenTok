@@ -1,0 +1,22 @@
+package X;
+
+import kotlin.jvm.functions.Function0;
+
+/* renamed from: X.0VAy, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes16.dex */
+public final class C34340VAy extends 02zD implements Function0<Object> {
+    public final /* synthetic */ long LL;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C34340VAy(long j) {
+        super(0);
+        this.LL = j;
+    }
+
+    public final Object invoke() {
+        StringBuilder sbLIZ = 02y4.LIZ();
+        sbLIZ.append("Before Call onDisappear RecordPlayerPosition= ");
+        sbLIZ.append(this.LL);
+        return 02y4.LIZIZ(sbLIZ);
+    }
+}

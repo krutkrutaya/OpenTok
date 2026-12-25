@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0aY9 n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/top_bar_layout" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1NAW n1:id="@id/q4d" n1:layout_width="32.0dip" n1:layout_height="32.0dip" frv="2.0dip" />
+    <LinearLayout n1:gravity="center_vertical" n1:layout_gravity="center_vertical" n1:orientation="vertical" n1:id="@id/g9u" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <LinearLayout n1:layout_gravity="center_vertical" n1:id="@id/k10" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+            <X.036t n1:textColor="?a30" n1:ellipsize="end" n1:gravity="start" n1:id="@id/g9w" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:lines="1" gcz="bke" />
+            <X.036t n1:textColor="?a30" n1:ellipsize="end" n1:gravity="start" n1:id="@id/g9x" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:lines="1" gcz="bke" />
+            <X.036t n1:textColor="?a30" n1:ellipsize="end" n1:gravity="start" n1:id="@id/g9v" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:lines="1" gcz="bke" />
+        </LinearLayout>
+        <LinearLayout n1:layout_gravity="center_vertical" n1:id="@id/x6g" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+            <LinearLayout n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0">
+                <X.036t n1:textColor="?a33" n1:ellipsize="end" n1:gravity="start" n1:id="@id/g9r" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:lines="1" gcz="bkg" />
+                <X.036t n1:textColor="?a33" n1:ellipsize="end" n1:gravity="start" n1:id="@id/g9s" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:lines="1" gcz="bkg" />
+                <LinearLayout n1:id="@id/g9q" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+                    <X.036t n1:textColor="?a33" n1:ellipsize="end" n1:gravity="start" n1:id="@id/g9t" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:lines="1" n1:layout_weight="1.0" gcz="bkg" />
+                    <X.1NAW n1:id="@id/tail_icon" n1:layout_width="8.0dip" n1:layout_height="8.0dip" />
+                </LinearLayout>
+            </LinearLayout>
+            <X.036t n1:textColor="?a33" n1:ellipsize="end" n1:gravity="start" n1:id="@id/g9p" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:lines="1" gcz="bkg" />
+        </LinearLayout>
+    </LinearLayout>
+</X.0aY9>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/w2i" n1:paddingLeft="@dimen/vl" n1:paddingTop="@dimen/wb" n1:paddingRight="@dimen/vl" n1:paddingBottom="@dimen/wb" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="@dimen/vl" n1:paddingVertical="@dimen/wb" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:id="@id/tv_result" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxLines="2" gcz="bkc" />
+</FrameLayout>

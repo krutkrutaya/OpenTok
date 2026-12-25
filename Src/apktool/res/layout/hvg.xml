@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout n1:layout_gravity="bottom" n1:id="@id/vg_empty" n1:background="?fab" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginBottom="16.0dip" n1:layout_weight="1.0" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.0329 n1:textColor="?fap" n1:id="@id/tv_message" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="109.0dip" n1:text="@null" n1:layout_centerHorizontal="true" style="@style/a_v" />
-    <X.0367 n1:textColor="?cc1" n1:gravity="center" n1:id="@id/en4" n1:background="@drawable/ead" n1:layout_width="240.0dip" n1:layout_height="48.0dip" n1:layout_marginTop="24.0dip" n1:layout_marginBottom="16.0dip" n1:text="@null" n1:layout_below="@id/tv_message" n1:layout_centerHorizontal="true" c5d="sac" style="@style/a8j" />
-</RelativeLayout>

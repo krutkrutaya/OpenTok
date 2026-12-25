@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="?a13" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/ucp_checkout_nav" n1:background="?a2o" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c66="sac">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/ucp_checkout_back" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:contentDescription="@null" n1:layout_marginStart="6.0dip" n1:autoMirrored="true" c5d="sac" c62="sac" c66="sac" gdn="@raw/icon_chevron_left_offset_ltr" gdq="24.0dip" ge3="24.0dip" ggv="?a30" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/ucp_checkout_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" c5d="@id/ucp_checkout_back" c5j="sac" c62="sac" c66="sac" style="@style/a0u" />
+        <LinearLayout n1:gravity="center" n1:orientation="horizontal" n1:id="@id/ucp_checkout_security_row" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="8.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/ucp_checkout_title">
+            <com.bytedance.tux.icon.TuxIconView n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:contentDescription="@null" n1:importantForAccessibility="no" gdn="@raw/icon_shield_tick" gdq="12.0dip" ge3="12.0dip" ggv="?a3c" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a3c" n1:id="@id/ucp_checkout_security_text" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="4.0dip" style="@style/a0v" />
+        </LinearLayout>
+        <View n1:background="?od" n1:layout_width="fill_parent" n1:layout_height="0.5dip" c5d="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.recyclerview.widget.RecyclerView n1:id="@id/ucp_checkout_list" n1:background="?a13" n1:paddingBottom="8.0dip" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5e="@id/ucp_checkout_platform_coupon_banner" c65="@id/ucp_checkout_nav" />
+    <X.10Aq n1:id="@id/ucp_checkout_platform_coupon_banner" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5e="@id/ucp_checkout_bottom_bar" />
+    <X.10C3 n1:id="@id/ucp_checkout_bottom_bar" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

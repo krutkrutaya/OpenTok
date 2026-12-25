@@ -1,3 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<com.bytedance.tux.input.TuxTextView n1:textColor="?a0s" n1:ellipsize="end" n1:id="@id/tv_supplemental_info" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:textDirection="locale" n1:textAlignment="viewStart" gcz="bke" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android" />

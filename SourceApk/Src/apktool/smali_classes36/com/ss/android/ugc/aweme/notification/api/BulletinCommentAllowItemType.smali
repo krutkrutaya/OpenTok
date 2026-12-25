@@ -1,0 +1,68 @@
+.class public final Lcom/ss/android/ugc/aweme/notification/api/BulletinCommentAllowItemType;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# static fields
+.field public static final $stable:I = 0x8
+
+
+# instance fields
+.field public final cardType:Ljava/util/List;
+    .annotation runtime LX/03EW;
+        value = "card_type"
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Ljava/lang/Integer;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public final itemType:Ljava/lang/Integer;
+    .annotation runtime LX/03EW;
+        value = "bulletin_type"
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 2
+
+    const/4 v1, 0x0
+
+    const/4 v0, 0x0
+
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0, v1}, Lcom/ss/android/ugc/aweme/notification/api/BulletinCommentAllowItemType;-><init>(Ljava/lang/Integer;Ljava/util/List;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/Integer;Ljava/util/List;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Integer;",
+            "Ljava/util/List<",
+            "Ljava/lang/Integer;",
+            ">;)V"
+        }
+    .end annotation
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/ss/android/ugc/aweme/notification/api/BulletinCommentAllowItemType;->itemType:Ljava/lang/Integer;
+
+    iput-object p2, p0, Lcom/ss/android/ugc/aweme/notification/api/BulletinCommentAllowItemType;->cardType:Ljava/util/List;
+
+    return-void
+.end method

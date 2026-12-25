@@ -1,0 +1,19 @@
+.class public final LX/1S6O;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field public final LIZ:Z
+
+
+# direct methods
+.method public constructor <init>(ZZ)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-boolean p2, p0, LX/1S6O;->LIZ:Z
+
+    return-void
+.end method

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="@drawable/e35" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0353 n1:id="@id/wev" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <View n1:background="@drawable/ebt" n1:layout_width="fill_parent" n1:layout_height="90.0dip" c5d="sac" />
+    <LinearLayout n1:gravity="center_vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="14.0dip" n1:layout_marginRight="14.0dip" c5e="@id/wf4">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_width="14.0dip" n1:layout_height="14.0dip" bzt="?ewm" c0a="@color/a7d" />
+        <X.030i n1:textSize="11.0dip" n1:textColor="@color/bd" n1:id="@id/weu" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="2.0dip" fq3="true" />
+    </LinearLayout>
+    <X.030i n1:textSize="14.0sp" n1:textColor="@color/bd" n1:ellipsize="end" n1:gravity="start" n1:id="@id/wf4" n1:paddingLeft="12.0dip" n1:paddingRight="12.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="2.0dip" n1:maxLines="2" n1:textAlignment="viewStart" bxt="e04" c5e="@id/cpc" c62="sac" fq3="true" />
+    <X.030i n1:textSize="11.0sp" n1:textColor="@color/bd" n1:id="@id/cpc" n1:paddingLeft="12.0dip" n1:paddingRight="12.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="13.0dip" n1:textAlignment="viewStart" c5d="sac" c62="sac" />
+    <LinearLayout n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c62="sac" c66="sac">
+        <X.030i n1:textColor="@color/bd" n1:id="@id/p68" n1:background="@drawable/e43" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="12.0dip" n1:layout_marginTop="12.0dip" n1:text="@null" n1:paddingStart="5.0dip" n1:paddingEnd="5.0dip" n1:layout_marginStart="12.0dip" fq3="true" style="@style/aa0" />
+        <X.030i n1:textColor="@color/bd" n1:id="@id/khh" n1:background="@drawable/e3l" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:text="@null" n1:paddingStart="5.0dip" n1:paddingEnd="5.0dip" fq3="true" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

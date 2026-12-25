@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<com.ss.android.ugc.aweme.base.widget.FixedRatioFrameLayout n1:id="@id/dqd" n1:layout_width="fill_parent" n1:layout_height="wrap_content" bxz="k2u" gjp="0.75" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/nbi" n1:layout_width="fill_parent" n1:layout_height="fill_parent" fn6="@color/ap" fn7="ff9" />
-    <LinearLayout n1:gravity="bottom" n1:layout_gravity="bottom" n1:background="@drawable/d4z" n1:paddingBottom="4.0dip" n1:layout_width="fill_parent" n1:layout_height="40.0dip" n1:paddingStart="4.0dip">
-        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center_vertical" n1:id="@id/tv_bg_video_play_count" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:drawablePadding="1.0dip" n1:textDirection="locale" bt4="@drawable/d40" gcz="bkh" />
-    </LinearLayout>
-    <View n1:id="@id/v_bg_video_selected_border" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
-</com.ss.android.ugc.aweme.base.widget.FixedRatioFrameLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:layout_gravity="start|bottom" n1:layout_width="wrap_content" n1:layout_height="32.0dip" n1:layout_marginBottom="28.0dip" n1:paddingStart="6.0dip" n1:paddingEnd="3.0dip" n1:elevation="2.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/cxz" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:contentDescription="center_arrow" n1:layout_marginEnd="3.0dip" gdn="@raw/icon_chevron_left_fill_ltr" ggv="?fa" />
+    <com.bytedance.tux.input.TuxTextView n1:id="@id/ddv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="3.0dip" gcz="bkh" />
+    <FrameLayout n1:id="@id/d_l" n1:visibility="gone" n1:layout_width="26.0dip" n1:layout_height="26.0dip">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/d8j" n1:layout_width="fill_parent" n1:layout_height="fill_parent" frc="true" />
+        <X.08pU n1:id="@id/fmn" n1:padding="0.5dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" fbk="0.6dip" />
+    </FrameLayout>
+</LinearLayout>

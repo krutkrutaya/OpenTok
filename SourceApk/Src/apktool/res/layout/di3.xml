@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center" n1:orientation="vertical" n1:background="@drawable/acm" n1:layout_width="220.0dip" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?ok" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/tv_countdown_live" n1:background="@drawable/ar4" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="9.0dip" n1:text="@null" n1:paddingStart="4.0dip" n1:paddingEnd="4.0dip" gcz="bkq" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/tv_live_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="5.0dip" n1:text="My first LIVE!" n1:shadowColor="?pz" n1:shadowDx="-0.5" n1:shadowDy="0.5" n1:shadowRadius="2.0" n1:layout_marginStart="11.0dip" n1:layout_marginEnd="11.0dip" gcz="bjk" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_gravity="center_horizontal" n1:id="@id/z52" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="@id/sac" c5j="sac" c62="sac" c65="@id/tv_live_title">
+        <X.0cFW n1:id="@id/gvj" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5k="@id/tv_left" c62="sac" c66="sac" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/tv_left" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text=":" n1:layout_marginStart="5.0dip" n1:layout_marginEnd="5.0dip" c5d="@id/gvj" c5k="@id/gvk" c61="@id/gvj" c66="@id/gvj" gcz="bjg" />
+        <X.0cFW n1:id="@id/gvk" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5k="@id/tv_right" c61="@id/tv_left" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/tv_right" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text=":" n1:layout_marginStart="5.0dip" n1:layout_marginEnd="5.0dip" c5d="@id/gvk" c5x="@id/gvk" c5z="@id/gvl" c66="@id/gvk" gcz="bjg" />
+        <X.0cFW n1:id="@id/gvl" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5j="sac" c61="@id/tv_right" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/omu" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="0.0dip" n1:layout_marginBottom="9.0dip" n1:text="@null" n1:alpha="0.8" c5d="sac" c5w="@id/gvj" c60="@id/gvj" c65="@id/gvj" gcz="bkv" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/qk4" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="0.0dip" n1:layout_marginBottom="9.0dip" n1:text="@null" n1:alpha="0.8" c5d="sac" c5w="@id/gvk" c60="@id/gvk" c65="@id/gvk" gcz="bkv" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/w_w" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="0.0dip" n1:layout_marginBottom="9.0dip" n1:text="@null" n1:alpha="0.8" c5d="sac" c5w="@id/gvl" c60="@id/gvl" c65="@id/gvl" gcz="bkv" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

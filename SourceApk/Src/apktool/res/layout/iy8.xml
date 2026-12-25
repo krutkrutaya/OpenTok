@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_gravity="end" n1:id="@id/mgp" n1:background="@drawable/afi" n1:visibility="gone" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="6.0dip" n1:layout_marginEnd="6.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:layout_gravity="center" n1:background="@drawable/a9r" n1:layout_width="10.0dip" n1:layout_height="10.0dip" />
+</FrameLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:paddingTop="10.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="20.0dip" n1:paddingEnd="20.0dip">
+        <FrameLayout n1:id="@id/kqm" n1:padding="0.33000004dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c62="sac" c66="sac">
+            <X.0353 n1:id="@id/kqn" n1:layout_width="96.0dip" n1:layout_height="96.0dip" n1:scaleType="fitXY" frv="16.0dip" />
+            <X.0353 n1:id="@id/kqo" n1:background="@drawable/fct" n1:visibility="gone" n1:layout_width="92.0dip" n1:layout_height="120.0dip" n1:scaleType="fitXY" frv="8.0dip" />
+        </FrameLayout>
+        <LinearLayout n1:gravity="start|center" n1:layout_gravity="start" n1:orientation="vertical" n1:id="@id/cxn" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="11.0dip" n1:layout_marginStart="16.0dip" c5_="true" c5d="sac" c5j="sac" c5s="0.0" c61="@id/kqm" c66="sac" c67="0.0" c6_="wrap">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?fan" n1:ellipsize="end" n1:gravity="start|center" n1:id="@id/kra" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxHeight="50.0dip" n1:text="" n1:maxLines="2" n1:textAlignment="viewStart" gcz="bje" gey="20.0dip" />
+            <com.bytedance.tux.input.TuxTextView n1:textSize="12.0dip" n1:textColor="?fap" n1:ellipsize="end" n1:gravity="start|center" n1:id="@id/tv_tags" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:maxLines="1" gcz="bkg" />
+            <LinearLayout n1:orientation="horizontal" n1:id="@id/vg_tag_container" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="19.0dip" n1:layout_marginTop="8.0dip" />
+            <com.bytedance.tux.input.TuxTextView n1:textSize="12.0dip" n1:textColor="?fap" n1:ellipsize="end" n1:gravity="start|center" n1:id="@id/tv_game_desc" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:minWidth="89.0dip" n1:maxLines="2" gcz="bkg" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

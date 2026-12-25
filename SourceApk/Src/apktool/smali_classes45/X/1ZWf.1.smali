@@ -1,0 +1,82 @@
+.class public final LX/1ZWf;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LX/06eT;
+
+
+# instance fields
+.field public final synthetic LL:LX/1ZWU;
+
+
+# direct methods
+.method public constructor <init>(LX/1ZWU;)V
+    .locals 0
+
+    iput-object p1, p0, LX/1ZWf;->LL:LX/1ZWU;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final synthetic onBeforePageChange()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final onPageScrollStateChanged(I)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final onPageScrolled(IFI)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final onPageScrolledEnd(IFI)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final onPageSelected(I)V
+    .locals 1
+
+    iget-object v0, p0, LX/1ZWf;->LL:LX/1ZWU;
+
+    invoke-virtual {v0, p1}, LX/1ZWU;->LJIILJJIL(I)V
+
+    return-void
+.end method
+
+.method public final onPageSelected(IZ)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final onPageUnSelected(LX/04Lu;)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final synthetic onScrollToItemStart(I)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final synthetic onScrollToItemStart(IZ)V
+    .locals 0
+
+    return-void
+.end method

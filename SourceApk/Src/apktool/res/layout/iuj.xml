@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.tux.skeleton.TuxSkeletonLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="64.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <RelativeLayout n1:paddingTop="6.0dip" n1:paddingBottom="6.0dip" n1:layout_width="wrap_content" n1:layout_height="64.0dip" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip">
+        <X.03GZ n1:id="@id/mgs" n1:background="?eq" n1:layout_width="48.0dip" n1:layout_height="48.0dip" gfv="48.0dip" gfw="true" gg1="2.0dip" gg4="48.0dip" />
+        <X.03GZ n1:id="@id/oss" n1:background="?eq" n1:layout_width="168.0dip" n1:layout_height="18.0dip" n1:layout_marginStart="12.0dip" n1:layout_toEndOf="@id/mgs" gfv="18.0dip" gfw="true" gg4="168.0dip" />
+        <X.03GZ n1:id="@id/ost" n1:background="?eq" n1:layout_width="100.0dip" n1:layout_height="14.0dip" n1:layout_marginTop="6.0dip" n1:layout_below="@id/oss" n1:layout_marginStart="12.0dip" n1:layout_toEndOf="@id/mgs" gfv="14.0dip" gfw="true" gg4="100.0dip" />
+    </RelativeLayout>
+</com.bytedance.tux.skeleton.TuxSkeletonLayout>

@@ -1,0 +1,44 @@
+package X;
+
+import com.ss.android.ugc.aweme.feed.panel.BaseListFragmentPanel;
+import com.ss.android.ugc.feed.platform.panel.viewpager.IViewPagerComponentAbility;
+
+/* renamed from: X.0JNS, reason: invalid class name */
+/* loaded from: D:\OpenTok\work\dex\classes10.dex */
+public final class C0JNS implements Runnable {
+    public final /* synthetic */ IViewPagerComponentAbility LL;
+    public final /* synthetic */ C0JNL LLJJIJI;
+    public final /* synthetic */ int LLJJIJIIJIL;
+    public final /* synthetic */ BaseListFragmentPanel LLJJIJIL;
+
+    public C0JNS(BaseListFragmentPanel baseListFragmentPanel, IViewPagerComponentAbility iViewPagerComponentAbility, C0JNL c0jnl, int i) {
+        this.LLJJIJIL = baseListFragmentPanel;
+        this.LL = iViewPagerComponentAbility;
+        this.LLJJIJI = c0jnl;
+        this.LLJJIJIIJIL = i;
+    }
+
+    public final void LIZ() {
+        if (this.LL.NU0() != 0) {
+            this.LLJJIJIL.LLLILZJ.postDelayed(this, 100L);
+            return;
+        }
+        this.LLJJIJI.LJIIIIZZ(this.LLJJIJIIJIL, this.LLJJIJIL.getContext(), this.LLJJIJIL.LLLIIL.Nq());
+        07UC.LIZ("BaseListFragmentPanel");
+        this.LLJJIJIL.LLLILZJ.removeCallbacks(this);
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        boolean zLIZ;
+        02xm.LIZ("BaseListFragmentPanel@112.preRenderDescriptive$1");
+        try {
+            LIZ();
+        } finally {
+            if (!zLIZ) {
+            }
+            02xm.LIZIZ("BaseListFragmentPanel@112.preRenderDescriptive$1");
+        }
+        02xm.LIZIZ("BaseListFragmentPanel@112.preRenderDescriptive$1");
+    }
+}

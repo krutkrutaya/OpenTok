@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/slt" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <RelativeLayout n1:layout_gravity="start|top" n1:id="@id/slp" n1:background="@drawable/d13" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:layout_marginTop="9.0dip" n1:layout_marginStart="12.0dip">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_centerInParent="true" n1:contentDescription="close" gdn="@raw/icon_x_mark_small" ggv="?a0s" />
+    </RelativeLayout>
+    <RelativeLayout n1:layout_gravity="end|top" n1:id="@id/slu" n1:background="@drawable/d13" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:layout_marginTop="9.0dip" n1:layout_marginEnd="12.0dip">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/slv" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_centerInParent="true" n1:contentDescription="mute" gdn="@raw/icon_speaker_2_fill_ltr" ggv="?a0s" />
+    </RelativeLayout>
+    <FrameLayout n1:layout_gravity="center|top" n1:id="@id/slr" n1:layout_width="wrap_content" n1:layout_height="40.0dip" n1:layout_marginTop="9.0dip">
+        <View n1:layout_gravity="center" n1:id="@id/sls" n1:layout_width="@dimen/wa" n1:layout_height="@dimen/vt" />
+        <X.0DmQ n1:gravity="center_vertical" n1:layout_gravity="center" n1:id="@id/slq" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+    </FrameLayout>
+</FrameLayout>

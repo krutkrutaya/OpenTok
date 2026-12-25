@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:theme="@style/a07" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="@dimen/w9" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/yx_" n1:layout_width="30.0dip" n1:layout_height="30.0dip" n1:layout_marginTop="@dimen/w7" n1:layout_marginBottom="@dimen/w7" n1:importantForAccessibility="no" n1:layout_marginStart="@dimen/vl" n1:layout_marginVertical="@dimen/w7" c5k="@id/tvl_sug" c62="sac" c66="sac" gdn="@raw/icon_magnifying_glass_offset" gdq="16.0dip" ge3="16.0dip" ggv="?a32" />
+    <X.08X6 n1:id="@id/tvl_sug" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="@dimen/wb" c5d="@id/yx_" c5j="sac" c61="@id/yx_" c66="@id/yx_" />
+</androidx.constraintlayout.widget.ConstraintLayout>

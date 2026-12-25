@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.02Kn n1:id="@id/wge" n1:fitsSystemWindows="false" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1AKk n1:id="@id/tako_image_create_root_container" n1:background="?a0t" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <X.032S n1:id="@id/tako_image_create_power_list" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/tako_image_create_nav_bar" />
+        <FrameLayout n1:id="@id/tako_image_create_multi_tab_assem_container" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/tako_image_create_nav_bar" />
+        <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/tako_image_create_nav_bar" n1:layout_width="fill_parent" n1:layout_height="44.0dip" c5j="sac" c62="sac" c66="sac" />
+        <View n1:id="@id/tako_image_create_bottom_input_bg" n1:layout_width="fill_parent" n1:layout_height="98.0dip" c5d="sac" />
+        <FrameLayout n1:id="@id/tako_create_input_mask_bg" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac">
+            <FrameLayout n1:id="@id/tako_image_create_bottom_input_container" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="12.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginRight="12.0dip" n1:layout_marginBottom="42.0dip" n1:layout_marginHorizontal="12.0dip">
+                <X.0aWA n1:layout_gravity="center" n1:id="@id/tako_image_create_bottom_input" n1:layout_width="fill_parent" n1:layout_height="48.0dip" />
+                <X.1AKq n1:id="@id/tako_create_input_view" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+            </FrameLayout>
+        </FrameLayout>
+        <X.032S n1:id="@id/tako_image_create_action_power_list" n1:paddingTop="8.0dip" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="8.0dip" n1:layout_marginRight="8.0dip" n1:layout_marginHorizontal="8.0dip" n1:paddingVertical="8.0dip" c5e="@id/tako_image_create_bottom_input_container" c5j="sac" c62="sac" />
+    </X.1AKk>
+    <View n1:id="@id/sn0" n1:background="?a2m" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/smz" n1:fitsSystemWindows="false" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c53="com.google.android.material.bottomsheet.BottomSheetBehavior" />
+    <FrameLayout n1:id="@id/ub_" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</X.02Kn>

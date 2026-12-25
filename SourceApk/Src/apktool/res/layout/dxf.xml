@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/gzn" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <X.033V n1:id="@id/video_container" n1:background="@android:color/black" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" g_f="@dimen/d_" />
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/gzy" n1:background="@android:color/black" n1:layout_width="0.0dip" n1:layout_height="0.0dip" bc0="ff9" c5d="sac" c5j="sac" c62="sac" c66="sac" fn6="?c_" frc="false" frn="@android:color/black" frv="@dimen/d_" />
+        <View n1:id="@id/l4f" n1:background="@drawable/cnc" n1:layout_width="0.0dip" n1:layout_height="80.0dip" c5d="sac" c5j="sac" c62="sac" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/m5a" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginBottom="10.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="10.0dip" c5d="sac" c5j="sac" gdn="@raw/icon_speaker_2_ltr" ggv="?a0p" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/m5b" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginBottom="10.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="10.0dip" c5d="sac" c5j="sac" gdn="@raw/icon_speaker_2_slash_ltr" ggv="?a0p" />
+        <X.01Y5 n1:id="@id/m5g" n1:layout_width="wrap_content" n1:layout_height="wrap_content" bf4="ywk" boi="m5a,m5b" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:id="@id/hcx" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="8.0dip" n1:layout_marginTop="6.0dip" n1:layout_marginRight="8.0dip" n1:layout_marginBottom="10.0dip" n1:text="Playing 0:00/4:00" n1:layout_marginEnd="4.0dip" n1:layout_marginHorizontal="8.0dip" c5d="sac" c5k="@id/m5g" gcz="bke" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout n1:layout_gravity="start|center" n1:orientation="horizontal" n1:id="@id/cbd" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="8.0dip" n1:layout_marginTop="6.0dip" n1:layout_marginRight="8.0dip" n1:layout_marginHorizontal="8.0dip">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/cbb" n1:layout_width="@dimen/vl" n1:layout_height="@dimen/vl" bc0="k2b" frc="false" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="none" n1:id="@id/cbc" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="AI generation" n1:maxLines="1" n1:singleLine="true" n1:layout_weight="1.0" n1:layout_marginStart="3.0dip" gcz="bkh" />
+    </LinearLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="8.0dip" n1:layout_marginTop="6.0dip" n1:layout_marginRight="8.0dip" n1:text="Isa sent Universe and it is sent in your LIVE for the first time" n1:maxLines="4" n1:layout_marginHorizontal="8.0dip" gcz="bke" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/time" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="8.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginRight="8.0dip" n1:layout_marginBottom="8.0dip" n1:text="Today 12:13 AM" n1:layout_marginHorizontal="8.0dip" gcz="bkr" />
+</LinearLayout>

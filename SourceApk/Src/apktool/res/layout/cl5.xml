@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/jqv" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="20.0dip" n1:layout_marginEnd="20.0dip" c5j="sac" c66="sac" gdn="@raw/icon_x_mark_small" ggv="?a30" />
+    <FrameLayout n1:id="@id/jr5" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="33.0dip" c5j="sac" c62="sac" c66="sac">
+        <X.039t n1:id="@id/d8j" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="64.0dip" n1:layout_marginStart="64.0dip" gbo="y5i" />
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/jr6" n1:layout_width="343.0dip" n1:layout_height="153.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f7" n1:layout_gravity="center_horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="21.0dip" n1:text="@null" gcz="bjo" />
+    </FrameLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center_horizontal" n1:id="@id/txt_favorite_bold" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="27.0dip" n1:text="@null" n1:paddingStart="32.0dip" n1:paddingEnd="32.0dip" c5j="sac" c62="sac" c65="@id/jr5" gcz="bjh" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center_horizontal" n1:id="@id/txt_favorite_simple" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:text="@null" n1:paddingStart="32.0dip" n1:paddingEnd="32.0dip" c5j="sac" c62="sac" c65="@id/txt_favorite_bold" gcz="bjq" />
+    <X.031L n1:id="@id/eek" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="32.0dip" n1:layout_marginBottom="32.0dip" n1:text="@string/fs2" n1:layout_marginStart="32.0dip" c5d="sac" c5k="@id/ejg" c62="sac" c65="@id/txt_favorite_simple" gc9="o7y" gca="x7g" />
+    <X.031L n1:id="@id/ejg" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="32.0dip" n1:layout_marginBottom="32.0dip" n1:text="@null" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="32.0dip" c5j="sac" c61="@id/eek" c65="@id/txt_favorite_simple" gc9="o7y" gca="ufs" />
+</androidx.constraintlayout.widget.ConstraintLayout>

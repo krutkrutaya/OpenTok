@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:importantForAccessibility="noHideDescendants"
+      xmlns:n1="http://schemas.android.com/apk/res/android">
+        <ImageView n1:id="@id/m74" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:scaleType="fitCenter" n1:importantForAccessibility="no" n1:layout_marginEnd="12.0dip" />
+        <LinearLayout n1:orientation="vertical" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0">
+            <X.030i n1:textAppearance="@style/sc" n1:textColor="?fan" n1:id="@id/m78" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c8d="18.0dip" />
+            <X.030i n1:textAppearance="@style/sd" n1:textColor="?fap" n1:id="@id/m73" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" c8d="16.0dip" />
+        </LinearLayout>
+        <X.0326 n1:id="@id/m77" n1:focusable="false" n1:clickable="false" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="12.0dip" n1:buttonTint="@null" gfa="?f9y" gfc="?faq" />
+    </LinearLayout>
+    <LinearLayout n2:orientation="vertical" n2:id="@id/m76" n2:padding="16.0dip" n2:layout_width="fill_parent" n2:layout_height="wrap_content" n2:layout_marginTop="12.0dip"
+      xmlns:n2="http://schemas.android.com/apk/res/android">
+        <X.030i n2:textAppearance="@style/sf" n2:textColor="?fan" n2:layout_width="fill_parent" n2:layout_height="wrap_content" n2:text="@null" c8d="16.0dip" />
+    </LinearLayout>
+</merge>

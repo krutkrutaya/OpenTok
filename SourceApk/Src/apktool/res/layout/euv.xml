@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ss.android.ugc.aweme.base.widget.FixedRatioFrameLayout n1:background="@drawable/d22" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_margin="6.0dip" bxz="k2u" gjp="1.0" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.ss.android.ugc.aweme.views.RoundedFrameLayout n1:background="?cc" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_margin="2.0dip" frx="19.0dip">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/mdu" n1:background="@drawable/d1w" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <X.039z n1:layout_gravity="end|top" n1:id="@id/fj_" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" n1:layout_marginEnd="20.0dip" gcd="?f6" gce="fmn" gcf="qcv" gcg="?f6" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:layout_gravity="center|bottom" n1:id="@id/text" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="8.0dip" gcz="bjs" />
+    </com.ss.android.ugc.aweme.views.RoundedFrameLayout>
+</com.ss.android.ugc.aweme.base.widget.FixedRatioFrameLayout>

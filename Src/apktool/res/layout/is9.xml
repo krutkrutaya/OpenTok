@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:gravity="bottom" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:baselineAligned="true" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tvPrice" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bjk" />
-    <LinearLayout n1:gravity="bottom" n1:orientation="horizontal" n1:id="@id/ucp_recommend_secondary_price" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:baselineAligned="true" n1:baselineAlignedChildIndex="0">
-        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tvOriginalPrice" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="4.0dip" gcz="bkq" />
-        <com.bytedance.tux.input.TuxTextView n1:textColor="?a39" n1:id="@id/tvDiscountRate" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="2.0dip" gcz="bkq" />
-    </LinearLayout>
-</LinearLayout>

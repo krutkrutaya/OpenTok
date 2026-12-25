@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:gravity="center" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.035A n1:id="@id/pee" n1:background="@drawable/drj" n1:layout_width="28.0dip" n1:layout_height="28.0dip" g_i="28.0dip" />
-    <X.030i n1:textSize="13.0sp" n1:textColor="?f6" n1:ellipsize="end" n1:gravity="start" n1:id="@id/pej" n1:layout_width="162.0dip" n1:layout_height="wrap_content" n1:maxLines="3" n1:layout_marginStart="6.0dip" style="@style/aa0" />
-    <X.0367 n1:id="@id/peh" n1:layout_width="64.0dip" n1:layout_height="24.0dip" n1:text="@null" n1:layout_marginStart="4.0dip" style="@style/a99" />
-    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/l46" n1:visibility="gone" n1:layout_width="@dimen/vl" n1:layout_height="@dimen/vl" n1:importantForAccessibility="no" gdn="@raw/icon_chevron_right_offset_ltr" ggv="?ccg" />
-</LinearLayout>

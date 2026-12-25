@@ -1,0 +1,36 @@
+.class public final synthetic LX/01lU;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LX/017i;
+
+
+# instance fields
+.field public final synthetic LL:LX/00lN;
+
+
+# direct methods
+.method public synthetic constructor <init>(LX/00lN;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LX/01lU;->LL:LX/00lN;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final accept(Ljava/lang/Object;)V
+    .locals 1
+
+    iget-object v0, p0, LX/01lU;->LL:LX/00lN;
+
+    check-cast p1, LX/00Ra;
+
+    invoke-interface {v0, p1}, LX/00lN;->LIZ(LX/00Ra;)V
+
+    return-void
+.end method

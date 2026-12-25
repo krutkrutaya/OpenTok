@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/frr" n1:paddingBottom="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="8.0dip" n1:paddingEnd="8.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.00DK n1:orientation="vertical" n1:id="@id/gr8" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5n="0.1" />
+    <X.00DK n1:orientation="vertical" n1:id="@id/gq1" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5n="0.9" />
+    <androidx.appcompat.widget.LinearLayoutCompat n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/ppv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" c5e="@id/zn9" c5j="sac" c62="sac" c66="sac">
+        <com.bytedance.lighten.loader.SmartImageView n1:textColor="?a33" n1:gravity="center" n1:id="@id/nyk" n1:layout_width="22.0dip" n1:layout_height="22.0dip" n1:layout_marginEnd="8.0dip" gcz="bkc" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="center" n1:id="@id/tv_sug_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bkc" />
+    </androidx.appcompat.widget.LinearLayoutCompat>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/qxr" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:paddingHorizontal="16.0dip" c62="sac" c66="sac" gcz="bke" />
+    <X.032S n1:orientation="vertical" n1:id="@id/zn9" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" c4y="androidx.recyclerview.widget.LinearLayoutManager" c5_="true" c5j="sac" c62="sac" c65="@id/ppv" />
+    <X.032S n1:id="@id/zn5" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" c5_="true" c5d="sac" c5j="sac" c62="sac" c65="@id/qxr" />
+    <X.1A66 n1:orientation="vertical" n1:id="@id/zn4" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" c5_="true" c5d="sac" c5j="sac" c62="sac" c65="@id/qxr" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/m5m" n1:visibility="gone" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:importantForAccessibility="no" c5d="sac" c5j="sac" gdn="@raw/icon_gear" ggv="?a38" />
+</androidx.constraintlayout.widget.ConstraintLayout>

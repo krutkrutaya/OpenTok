@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:gravity="center" n1:id="@id/fmo" n1:background="@drawable/bsk" n1:visibility="gone" n1:layout_width="@dimen/w5" n1:layout_height="@dimen/w5" c5j="sac" c62="sac" c66="sac" />
+    <TextView n1:textSize="14.0dip" n1:textColor="@color/aah" n1:gravity="center" n1:id="@id/w19" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@string/l_s" c5j="sac" c62="sac" c66="sac" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/w13" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="23.0dip" c5j="sac" c62="sac" c66="sac">
+        <X.0c33 n1:id="@id/w15" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+        <ImageView n1:id="@id/w14" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:scaleType="center" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/w17" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+        <TextView n1:textSize="10.0sp" n1:textColor="@color/aah" n1:gravity="center" n1:id="@id/w18" n1:visibility="invisible" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/w12" n1:layout_width="@dimen/vj" n1:layout_height="@dimen/vj" n1:layout_margin="@dimen/wb" n1:contentDescription="@null" c60="sac" c66="sac" gdn="@raw/icon_bookmark_fill" ggv="?f6" />
+        <ImageView n1:id="@id/w11" n1:visibility="visible" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_marginBottom="36.0dip" n1:src="@drawable/bsn" n1:scaleType="fitCenter" n1:layout_marginStart="36.0dip" c5d="@id/w15" c62="@id/w15" />
+        <ImageView n1:id="@id/w0y" n1:visibility="invisible" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_marginBottom="36.0dip" n1:src="@drawable/brg" n1:scaleType="fitCenter" n1:layout_marginStart="36.0dip" c5d="@id/w15" c62="@id/w15" />
+        <FrameLayout n1:id="@id/w16" n1:background="@color/ml" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="@id/w15" c5j="@id/w15" c62="@id/w15" c66="@id/w15">
+            <X.01de n1:layout_gravity="center" n1:id="@id/w1_" n1:layout_width="20.0dip" n1:layout_height="11.0dip" fc2="false" fcc="true" />
+        </FrameLayout>
+        <X.18mu n1:id="@id/fmq" n1:background="@drawable/bsw" n1:visibility="invisible" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:layout_marginBottom="3.0dip" n1:layout_marginEnd="3.0dip" c5d="@id/w15" c5j="@id/w15" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <View n1:background="?a1e" n1:layout_width="fill_parent" n1:layout_height="0.5dip"
+      xmlns:n1="http://schemas.android.com/apk/res/android" />
+    <LinearLayout n2:gravity="center_vertical" n2:orientation="horizontal" n2:background="?a1k" n2:layout_width="fill_parent" n2:layout_height="wrap_content" n2:minHeight="36.0dip" n2:paddingStart="16.0dip" n2:paddingEnd="4.0dip"
+      xmlns:n2="http://schemas.android.com/apk/res/android">
+        <com.bytedance.tux.icon.TuxIconView n2:layout_width="16.0dip" n2:layout_height="16.0dip" n2:importantForAccessibility="no" gdn="@raw/icon_label_fill" ggv="?a39" />
+        <com.bytedance.tux.input.TuxTextView n2:textColor="?a30" n2:gravity="start|center" n2:id="@id/ucp_checkout_banner_text" n2:paddingTop="8.0dip" n2:paddingBottom="8.0dip" n2:layout_width="0.0dip" n2:layout_height="wrap_content" n2:layout_weight="1.0" n2:layout_marginStart="8.0dip" gcz="bke" />
+        <com.bytedance.tux.icon.TuxIconView n2:id="@id/ucp_checkout_banner_close" n2:focusable="true" n2:clickable="true" n2:layout_width="40.0dip" n2:layout_height="36.0dip" n2:contentDescription="@null" gdn="@raw/icon_x_mark" gdq="16.0dip" ge3="16.0dip" ggv="?a39" />
+    </LinearLayout>
+</merge>

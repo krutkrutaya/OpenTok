@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:paddingTop="8.0dip" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/gl6" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" c66="sac">
-        <X.0353 n1:id="@id/d8j" n1:layout_width="64.0dip" n1:layout_height="64.0dip" bw6="ff9" c5d="sac" c62="sac" c66="sac" c6v="10.0dip" fn6="?cce" frc="true" />
-        <X.030i n1:textColor="?fan" n1:id="@id/usf" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:layout_marginStart="12.0dip" c5_="true" c5e="@id/zir" c5j="sac" c5s="0.0" c61="@id/d8j" c66="sac" c67="0.0" style="@style/ry" />
-        <X.030i n1:textColor="?fap" n1:id="@id/zir" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:layout_marginBottom="10.0dip" n1:layout_marginStart="12.0dip" c5_="true" c5d="sac" c5j="sac" c5s="0.0" c61="@id/d8j" c65="@id/usf" c67="0.0" style="@style/sd" />
-    </androidx.constraintlayout.widget.ConstraintLayout>
-</FrameLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:paddingLeft="@dimen/vl" n1:paddingTop="@dimen/vl" n1:paddingRight="@dimen/vl" n1:paddingBottom="@dimen/w5" n1:layout_width="fill_parent" n1:layout_height="56.0dip" n1:paddingHorizontal="@dimen/vl" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/tb_" n1:background="@drawable/cy3" n1:layout_width="fill_parent" n1:layout_height="@dimen/wf" c5d="sac" c5j="sac" c62="sac" c66="sac">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/tbw" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:contentDescription="iv_search_icon" n1:layout_marginStart="@dimen/vf" c5d="sac" c62="sac" c66="sac" gdn="@raw/icon_magnifying_glass" ggv="?a30" />
+        <FrameLayout n1:id="@id/tba" n1:visibility="gone" n1:layout_width="30.0dip" n1:layout_height="30.0dip" n1:layout_marginEnd="8.0dip" c5d="sac" c5j="sac" c66="sac">
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:contentDescription="iv_clear_icon" gdn="@raw/icon_x_mark_circle_fill" ggv="?a38" />
+        </FrameLayout>
+        <X.0311 n1:textColor="?a30" n1:textColorHint="?vh" n1:ellipsize="end" n1:gravity="start|center" n1:layout_gravity="start|center" n1:id="@id/tbv" n1:focusable="true" n1:focusableInTouchMode="true" n1:layout_width="0.0dip" n1:layout_height="36.0dip" n1:hint="@null" n1:cursorVisible="true" n1:singleLine="true" n1:inputType="textNoSuggestions" n1:imeOptions="actionSearch" n1:textAlignment="viewStart" n1:layout_marginStart="4.0dip" c5d="sac" c5k="@id/tba" c61="@id/tbw" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:descendantFocusability="blocksDescendants" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.1Hlu n1:id="@id/voe" n1:paddingTop="32.0dip" n1:paddingBottom="12.0dip" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginStart="12.0dip" c2z="12.0dip" c3_="false" c4p="12.0dip" />
-</androidx.constraintlayout.widget.ConstraintLayout>

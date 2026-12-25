@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginLeft="10.0dip" n1:layout_marginRight="10.0dip" n1:layout_marginHorizontal="10.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <androidx.recyclerview.widget.RecyclerView n1:id="@id/vo3" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5e="@id/title_bar_container" c66="sac" c6r="0.0dip" />
-    <androidx.recyclerview.widget.RecyclerView n1:id="@id/pud" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5e="@id/title_bar_container" c66="sac" c6r="0.0dip" />
-    <LinearLayout n1:gravity="center_vertical" n1:id="@id/title_bar_container" n1:background="?a2u" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="43.0dip" c5d="sac" c5j="sac" c62="sac" />
-    <include layout="@layout/cfp" />
-</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.00DK n1:orientation="horizontal" n1:id="@id/pab" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5l="0.0dip" />
+    <X.00DK n1:orientation="horizontal" n1:id="@id/pa9" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5l="0.0dip" />
+    <X.00DK n1:orientation="vertical" n1:id="@id/paa" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5l="0.0dip" />
+    <X.00DK n1:orientation="vertical" n1:id="@id/pa_" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5l="0.0dip" />
+    <X.00DK n1:orientation="horizontal" n1:id="@id/pa8" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5l="0.0dip" />
+    <X.00DK n1:orientation="horizontal" n1:id="@id/pa7" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5l="0.0dip" />
+    <X.0IXz n1:id="@id/pb7" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <X.0IXz n1:id="@id/pb6" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="@id/pa9" c5j="@id/pa_" c62="@id/paa" c66="@id/pab" />
+    <X.0IXz n1:id="@id/paz" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="@id/pa9" c5j="@id/pa_" c62="@id/paa" c66="@id/pab" />
+    <X.0IXz n1:id="@id/pb5" n1:layout_width="172.0dip" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c66="sac" />
+    <X.0IXz n1:id="@id/pax" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" c5j="sac" c62="sac" c66="@id/pab" />
+    <X.0IXz n1:id="@id/pb4" n1:layout_width="wrap_content" n1:layout_height="0.0dip" n1:layout_marginTop="8.0dip" c5e="@id/pau" c5j="sac" c66="@id/pab" />
+    <X.0IXz n1:id="@id/pas" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginHorizontal="16.0dip" c5d="@id/pa7" c5j="sac" c62="sac" c66="@id/pa8" />
+    <X.0IXz n1:id="@id/pat" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="16.0dip" n1:layout_marginHorizontal="16.0dip" c5d="@id/pa9" c5j="sac" c62="sac" />
+    <X.0IXz n1:id="@id/pb3" n1:layout_width="0.0dip" n1:layout_height="20.0dip" n1:layout_marginLeft="2.0dip" n1:layout_marginRight="2.0dip" n1:layout_marginHorizontal="2.0dip" c5d="@id/pa9" c5j="sac" c62="sac" />
+    <X.0IXz n1:id="@id/pau" n1:layout_width="0.0dip" n1:layout_height="72.0dip" n1:layout_marginBottom="66.0dip" c5d="@id/pa9" c5j="sac" c62="sac" />
+    <X.0IXz n1:id="@id/pav" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="150.0dip" n1:layout_marginHorizontal="16.0dip" c5_="true" c5d="@id/pa9" c5j="sac" c62="sac" />
+    <X.0IXz n1:id="@id/pb2" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="56.0dip" c5d="@id/pa9" c5j="@id/pa_" c62="@id/paa" />
+</androidx.constraintlayout.widget.ConstraintLayout>

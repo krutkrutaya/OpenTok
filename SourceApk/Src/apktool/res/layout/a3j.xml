@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1QSs n1:id="@id/s7i" n1:background="@android:color/black" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/e95" n1:background="@color/re" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_alignParentBottom="true" n1:elevation="4.0dip">
+        <TextView n1:textSize="16.0sp" n1:textColor="?fo6" n1:layout_gravity="start" n1:id="@id/f01" n1:padding="16.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:foreground="?ftn" n1:text="@null" />
+        <LinearLayout n1:layout_gravity="center" n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+            <LinearLayout n1:layout_gravity="center" n1:orientation="horizontal" n1:id="@id/s2i" n1:padding="16.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:foreground="?ftn">
+                <X.1L2B n1:layout_gravity="center_vertical" n1:id="@id/s2h" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:src="@drawable/c4_" n1:tint="#ffffffff" />
+                <TextView n1:enabled="true" n1:textSize="14.0sp" n1:textColor="?fo6" n1:layout_gravity="center_vertical" n1:paddingLeft="4.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@string/nby" n1:paddingStart="4.0dip" />
+            </LinearLayout>
+            <TextView n1:textSize="16.0sp" n1:textColor="@color/rd" n1:layout_gravity="center" n1:id="@id/y5b" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+        </LinearLayout>
+        <TextView n1:textSize="16.0sp" n1:textColor="?fo5" n1:layout_gravity="end" n1:id="@id/ezy" n1:padding="16.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:foreground="?ftn" />
+    </FrameLayout>
+    <FrameLayout n1:id="@id/top_toolbar" n1:fitsSystemWindows="true" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_margin="8.0dip" n1:layout_alignParentRight="true">
+        <X.032z n1:id="@id/fjp" n1:padding="10.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+    </FrameLayout>
+</RelativeLayout>

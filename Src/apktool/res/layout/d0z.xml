@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.0Lz7 n1:textColor="?a33" n1:textColorHighlight="@color/zm" n1:gravity="center_vertical" n1:id="@id/m5z" n1:paddingTop="8.0dip" n1:paddingBottom="8.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="260.0dip" n1:minHeight="44.0dip" n1:paddingStart="12.0dip" n1:paddingEnd="12.0dip" gcz="bkc" gdt="36.0dip" gdv="12.0dip" />
-    <ViewStub n1:id="@id/video_stack_unavailable_stub" n1:layout="@layout/d10" n1:layout_width="162.0dip" n1:layout_height="216.0dip" />
-</FrameLayout>

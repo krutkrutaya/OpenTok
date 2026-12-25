@@ -1,0 +1,80 @@
+.class public final LX/0AhL;
+.super LX/02zD;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function0;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LX/02zD;",
+        "Lkotlin/jvm/functions/Function0<",
+        "Ljava/util/Map<",
+        "Ljava/lang/String;",
+        "+",
+        "Ljava/lang/Object;",
+        ">;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic LL:LX/0AhF;
+
+
+# direct methods
+.method public constructor <init>(LX/0AhF;)V
+    .locals 1
+
+    iput-object p1, p0, LX/0AhL;->LL:LX/0AhF;
+
+    const/4 v0, 0x0
+
+    invoke-direct {p0, v0}, LX/02zD;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .locals 2
+
+    iget-object v0, p0, LX/0AhL;->LL:LX/0AhF;
+
+    :try_start_0
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {}, LX/0AhF;->LIZ()Ljava/util/Map;
+
+    move-result-object v1
+
+    invoke-static {v1}, LX/030D;->constructor-impl(Ljava/lang/Object;)Ljava/lang/Object;
+
+    goto :goto_0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    :catchall_0
+    move-exception v0
+
+    new-instance v1, LX/030F;
+
+    invoke-direct {v1, v0}, LX/030F;-><init>(Ljava/lang/Throwable;)V
+
+    invoke-static {v1}, LX/030D;->constructor-impl(Ljava/lang/Object;)Ljava/lang/Object;
+
+    :goto_0
+    invoke-static {v1}, LX/030D;->isFailure-impl(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const/4 v1, 0x0
+
+    :cond_0
+    return-object v1
+.end method

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/mcv" n1:layout_width="wrap_content" n1:layout_height="17.0dip" n1:layout_marginTop="12.0dip" n1:text="@null" c5k="@id/o18" c5t="s6t" c62="sac" c66="sac" gcz="bke" />
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/o18" n1:visibility="gone" n1:layout_width="13.0dip" n1:layout_height="13.0dip" n1:layout_marginStart="4.0dip" c5d="@id/mcv" c5j="sac" c61="@id/mcv" c66="@id/mcv" gdn="@raw/icon_info_circle" ggv="?a38" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/ndg" n1:visibility="visible" n1:layout_width="@dimen/asg" n1:layout_height="@dimen/asg" n1:layout_marginEnd="12.0dip" c5d="@id/mcv" c5j="sac" c66="@id/mcv" gdn="@raw/icon_x_mark_small" ggv="?a30" />
+    <androidx.recyclerview.widget.RecyclerView n1:id="@id/vns" n1:layout_width="fill_parent" n1:layout_height="99.0dip" n1:layout_marginTop="10.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/mcv" />
+</androidx.constraintlayout.widget.ConstraintLayout>

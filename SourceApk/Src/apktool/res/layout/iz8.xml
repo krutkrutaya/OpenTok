@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.1P6E n1:id="@id/cvi" n1:background="@android:color/transparent" n1:layout_width="fill_parent" n1:layout_height="wrap_content" bu3="0.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1WG9 n1:id="@id/fz_" n1:fitsSystemWindows="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c7g="wpw|jgf|j8u" fsr="200" g6i="false">
+        <X.01VJ n1:id="@id/x_fold_toolbar" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="0.0dip" n1:contentInsetStart="0.0dip" n1:contentInsetEnd="0.0dip" n1:contentInsetLeft="0.0dip" n1:contentInsetRight="0.0dip" bon="0.0dip" bop="0.0dip" boq="0.0dip" bor="0.0dip" c57="spm" />
+    </X.1WG9>
+</X.1P6E>

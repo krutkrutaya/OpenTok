@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/oxu" n1:paddingLeft="20.0dip" n1:paddingRight="20.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:paddingHorizontal="20.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ScrollView n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:fillViewport="true" n1:layout_weight="1.0">
+        <LinearLayout n1:orientation="vertical" n1:paddingLeft="8.0dip" n1:paddingRight="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="8.0dip">
+            <LinearLayout n1:orientation="vertical" n1:id="@id/oxp" n1:paddingTop="10.0dip" n1:paddingBottom="10.0dip" n1:focusable="true" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" n1:paddingVertical="10.0dip">
+                <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                    <X.030i n1:textSize="16.0dip" n1:textColor="?fan" n1:id="@id/oxs" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_weight="1.0" n1:layout_marginEnd="12.0dip" style="@style/a_x" />
+                    <X.0326 n1:id="@id/oxr" n1:focusable="false" n1:clickable="false" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:importantForAccessibility="no" gfa="?f_2" gfc="?f9z" />
+                </LinearLayout>
+                <X.030i n1:textSize="13.0dip" n1:textColor="?fap" n1:id="@id/oxq" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" style="@style/a_y" />
+            </LinearLayout>
+            <LinearLayout n1:orientation="vertical" n1:id="@id/oxw" n1:paddingTop="10.0dip" n1:paddingBottom="10.0dip" n1:focusable="true" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:paddingVertical="10.0dip">
+                <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                    <X.030i n1:textSize="16.0dip" n1:textColor="?fan" n1:id="@id/oy0" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_weight="1.0" n1:layout_marginEnd="12.0dip" style="@style/a_x" />
+                    <X.0326 n1:id="@id/oxz" n1:focusable="false" n1:clickable="false" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:importantForAccessibility="no" gfa="?f_2" gfc="?f9z" />
+                </LinearLayout>
+                <X.030i n1:textSize="13.0dip" n1:textColor="?fap" n1:id="@id/oxx" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" style="@style/a_y" />
+                <X.0353 n1:id="@id/oxy" n1:layout_width="130.0dip" n1:layout_height="130.0dip" n1:layout_marginTop="10.0dip" n1:contentDescription="@null" bc0="k28" frv="16.0dip" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <X.030i n1:textColor="?fap" n1:gravity="center" n1:id="@id/oxv" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginBottom="16.0dip" n1:layout_marginVertical="16.0dip" style="@style/a_y" />
+    <X.0367 n1:textColor="?f_n" n1:id="@id/oxt" n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:text="@null" fp5="@dimen/b31" style="@style/a_6" />
+</LinearLayout>

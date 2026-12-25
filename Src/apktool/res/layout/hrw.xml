@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <TextureView n1:id="@id/texture_placeholder" n1:visibility="gone" n1:layout_width="1.0dip" n1:layout_height="1.0dip" />
-    <X.030i n1:textColor="?f5k" n1:id="@id/vuj" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="150.0dip" n1:layout_marginStart="10.0dip" c62="sac" c66="sac" style="@style/a_i" />
-    <X.030i n1:textColor="?f5k" n1:id="@id/ibj" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:layout_marginStart="10.0dip" c62="sac" c65="@id/vuj" style="@style/a_i" />
-    <X.030i n1:textColor="?f5k" n1:id="@id/video_size_text" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:layout_marginStart="10.0dip" c62="sac" c65="@id/ibj" style="@style/a_i" />
-</androidx.constraintlayout.widget.ConstraintLayout>

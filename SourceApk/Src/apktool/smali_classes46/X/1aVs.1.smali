@@ -1,0 +1,42 @@
+.class public final LX/1aVs;
+.super LX/1aVq;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = LX/1aVq;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "f"
+.end annotation
+
+
+# instance fields
+.field public final LIZ:Ljava/lang/String;
+
+.field public final LIZIZ:Ljava/lang/String;
+
+.field public final LIZJ:Ljava/lang/String;
+
+.field public final LIZLLL:Z
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
+    .locals 0
+
+    invoke-direct {p0}, LX/1aVq;-><init>()V
+
+    iput-object p1, p0, LX/1aVs;->LIZ:Ljava/lang/String;
+
+    iput-object p2, p0, LX/1aVs;->LIZIZ:Ljava/lang/String;
+
+    iput-object p3, p0, LX/1aVs;->LIZJ:Ljava/lang/String;
+
+    iput-boolean p4, p0, LX/1aVs;->LIZLLL:Z
+
+    return-void
+.end method

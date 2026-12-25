@@ -1,0 +1,66 @@
+package X;
+
+/* renamed from: X.0RiE, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes14.dex */
+public final class C161800RiE {
+    public 0DnU LIZ;
+    public int LIZIZ;
+    public 0DnU LIZJ;
+    public 0DnU LIZLLL;
+    public 0DnU LJ;
+    public 0DnU LJFF;
+    public 0DnU LJI;
+    public 0DnU LJII;
+    public 0DnU LJIIIIZZ;
+    public 0DnU LJIIIZ;
+    public 0DnU LJIIJ;
+    public 0DnU LJIIJJI;
+    public 0DnU LJIIL;
+    public 0DnU LJIILIIL;
+    public 0DnU LJIILJJIL;
+    public 0DnU LJIILL;
+    public 0DnU LJIILLIIL;
+    public 0DnU LJIIZILJ;
+    public int LJJ;
+    public int LJJI;
+    public int LJJIFFI;
+    public int LJJII;
+    public int LJJIII;
+    public Integer LJJIIJ;
+    public Integer LJJIIJZLJL;
+    public Integer LJJIIZ;
+    public Integer LJJIIZI;
+    public Integer LJJIJ;
+    public Integer LJJIJIIJI;
+    public Integer LJJIJIIJIL;
+    public float LJJIJL;
+    public int LJJIJLIJ;
+    public float LJJIL;
+    public 0DnU LJJJ;
+    public 0DnU LJJJI;
+    public 0DnU LJJJIL;
+    public 0DnU LJJJJ;
+    public int LJJJJI;
+    public 0DnU LJJJJIZL;
+    public 0DnU LJJJJJ;
+    public double LJJJJJL;
+    public double LJJJJL;
+    public int LJJJJLI;
+    public 0DnU LJJJJLL;
+    public double LJJJJZ;
+    public double LJJJJZI;
+    public int LJJJLIIL;
+    public 0DnU LJJJLL;
+    public double LJJJLZIJ;
+    public double LJJJZ;
+    public 0DnU LJJL;
+    public float LJJLI;
+    public int LJJLIIIIJ;
+    public int LJIJ = -1;
+    public int LJIJI = -1;
+    public int LJIJJ = -1;
+    public int LJIJJLI = -1;
+    public int LJIL = -1;
+    public int LJJIJIL = -16777216;
+    public int LJJIZ = 3;
+}

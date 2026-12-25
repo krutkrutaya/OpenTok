@@ -1,3 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<View n1:id="@id/tv_tab_dot" n1:background="@drawable/bxt" n1:visibility="gone" n1:layout_width="8.0dip" n1:layout_height="8.0dip" n1:layout_marginLeft="-12.0dip" n1:layout_marginTop="17.0dip" n1:layout_marginStart="-12.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android" />

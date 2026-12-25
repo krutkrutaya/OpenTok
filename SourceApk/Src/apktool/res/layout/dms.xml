@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_centerInParent="true" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1Wxj n1:orientation="horizontal" n1:id="@id/wq3" n1:scrollbars="none" n1:layout_width="fill_parent" n1:layout_height="56.0dip" n1:scaleType="centerCrop" n1:layout_centerInParent="true">
+        <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <X.0c2O n1:id="@id/n2k" n1:layout_width="wrap_content" n1:layout_height="56.0dip" n1:layout_marginLeft="40.0dip" n1:layout_marginRight="40.0dip" />
+        </LinearLayout>
+    </X.1Wxj>
+    <LinearLayout n1:gravity="center" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_centerInParent="true">
+        <View n1:layout_gravity="center_vertical" n1:id="@id/n8u" n1:background="#99161823" n1:layout_width="40.0dip" n1:layout_height="56.0dip" />
+        <View n1:id="@id/vFrameCover" n1:layout_width="0.0dip" n1:layout_height="56.0dip" n1:layout_weight="1.0" />
+        <View n1:id="@id/n8_" n1:background="#99161823" n1:layout_width="40.0dip" n1:layout_height="56.0dip" />
+    </LinearLayout>
+    <ImageView n1:id="@id/n8n" n1:layout_width="4.0dip" n1:layout_height="83.0dip" n1:layout_marginLeft="40.0dip" n1:src="@drawable/at8" n1:layout_centerVertical="true" n1:layout_marginStart="40.0dip" />
+</RelativeLayout>

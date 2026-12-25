@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.tux.widget.RadiusLayout n1:id="@id/va9" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0Oec n1:id="@id/x_w" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/x_j" n1:layout_width="fill_parent" n1:layout_height="52.0dip" />
+        <androidx.recyclerview.widget.RecyclerView n1:scrollbarThumbVertical="@drawable/a6t" n1:scrollbarStyle="outsideInset" n1:id="@id/x_u" n1:paddingTop="8.0dip" n1:paddingBottom="8.0dip" n1:scrollbars="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_below="@id/x_j" n1:fadeScrollbars="false" />
+        <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="12.0dip" n1:layout_alignBottom="@id/x_u" n1:layout_marginHorizontal="16.0dip" n1:layout_marginVertical="12.0dip">
+            <X.031L n1:id="@id/vice_button" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:layout_marginEnd="8.0dip" />
+            <X.031L n1:id="@id/x9t" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" />
+        </LinearLayout>
+    </X.0Oec>
+</com.bytedance.tux.widget.RadiusLayout>

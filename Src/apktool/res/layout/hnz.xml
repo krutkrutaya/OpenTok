@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout n1:layout_width="wrap_content" n1:layout_height="44.0dip" n1:layout_marginStart="@dimen/w5" n1:layout_marginEnd="@dimen/w5" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <FrameLayout n1:id="@id/txt_bg" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minWidth="64.0dip" n1:minHeight="28.0dip" n1:layout_centerVertical="true" n1:paddingStart="10.0dip" n1:paddingEnd="10.0dip">
-        <X.0329 n1:textSize="14.0dip" n1:textColor="?cce" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/text_header_font_title_txt" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minWidth="48.0dip" n1:maxLines="1" n1:includeFontPadding="false" />
-    </FrameLayout>
-    <X.035M n1:layout_gravity="end|bottom" n1:id="@id/text_header_font_status_img" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:layout_marginBottom="-5.0dip" n1:layout_alignBottom="@id/txt_bg" n1:layout_marginEnd="0.0dip" n1:layout_alignEnd="@id/txt_bg" />
-</RelativeLayout>

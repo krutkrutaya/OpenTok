@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:id="@id/tv_add_replay_tips" n1:background="?a0v" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="3" n1:paddingStart="16.0dip" n1:paddingEnd="32.0dip" gcz="bjq" />
-    <com.bytedance.tux.icon.TuxIconView n1:id="@id/lw0" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="@dimen/vi" n1:importantForAccessibility="no" n1:layout_marginEnd="@dimen/vi" n1:layout_alignParentEnd="true" gdn="@raw/icon_x_mark" ggv="?a32" />
-</RelativeLayout>

@@ -1,0 +1,58 @@
+.class public final LX/1TBU;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LX/19D1;
+
+
+# instance fields
+.field public final synthetic LIZ:Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "LX/19CU;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Ljava/util/List;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "LX/19CU;",
+            ">;)V"
+        }
+    .end annotation
+
+    iput-object p1, p0, LX/1TBU;->LIZ:Ljava/util/List;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onFailed()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final onStart()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final onSuccess()V
+    .locals 0
+
+    return-void
+.end method

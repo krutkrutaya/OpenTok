@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<com.bytedance.tux.widget.RadiusLayout n1:background="@drawable/bgs" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_margin="8.0dip" n1:paddingStart="16.0dip" n1:paddingEnd="12.0dip" n1:paddingVertical="12.0dip" bpb="@dimen/cz" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/lqd" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:paddingEnd="20.0dip" gcz="bk_" />
-    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end" n1:id="@id/fv3" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_x_mark" ggv="?a33" />
-</com.bytedance.tux.widget.RadiusLayout>

@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<merge n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.09Tm n1:id="@id/k95" n1:layout_width="58.0dip" n1:layout_height="58.0dip">
-        <X.039u n1:layout_gravity="center" n1:id="@id/db3" n1:layout_width="56.0dip" n1:layout_height="56.0dip" n1:contentDescription="@null" fry="?c6" fs0="1.0dip" />
-    </X.09Tm>
-</merge>

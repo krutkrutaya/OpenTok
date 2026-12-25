@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<merge n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <LinearLayout n1:layout_gravity="center|top" n1:orientation="vertical" n1:id="@id/n8k" n1:paddingTop="14.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="8.0dip" n1:paddingEnd="8.0dip">
-        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center|top" n1:layout_gravity="center_horizontal" n1:id="@id/tvPreviewTitle" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="8.0dip" n1:maxHeight="42.0dip" n1:maxLines="2" gcz="bjh" gey="16.0dip" />
-        <LinearLayout n1:layout_gravity="center|top" n1:orientation="vertical" n1:id="@id/pgp" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
-        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center" n1:layout_gravity="center_horizontal" n1:id="@id/tvPreviewContent" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxHeight="125.0dip" n1:maxLines="5" n1:paddingStart="8.0dip" n1:paddingEnd="8.0dip" gcz="bjh" gey="16.0dip" />
-    </LinearLayout>
-</merge>

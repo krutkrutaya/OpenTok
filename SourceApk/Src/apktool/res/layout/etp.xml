@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="bottom" n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/ffn" n1:paddingLeft="4.0dip" n1:paddingRight="4.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="·" n1:textDirection="locale" n1:paddingHorizontal="4.0dip" gcz="bkc" />
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/translation_button" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/translation_button_text" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:textDirection="locale" gcz="bke" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/translation_button_chevron_icon" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:paddingStart="2.0dip" gdn="@raw/icon_chevron_down_fill" gdq="12.0dip" ge3="12.0dip" ggv="?a30" />
+    </LinearLayout>
+</LinearLayout>

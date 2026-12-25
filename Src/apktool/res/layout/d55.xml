@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:paddingStart="12.0dip" n1:paddingEnd="0.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/m6k" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:contentDescription="voice call" n1:layout_marginEnd="16.0dip" gdn="@raw/icon_phone" gdq="24.0dip" ge3="24.0dip" ggv="?a30" />
-    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/m5e" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:contentDescription="starred icon in chatroom's title bar" n1:layout_marginEnd="16.0dip" gdq="24.0dip" ge3="24.0dip" />
-    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/m1e" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:contentDescription="detail icon in chatroom's title bar" n1:layout_marginEnd="16.0dip" gdn="@raw/icon_ellipsis_horizontal" gdq="24.0dip" ge3="24.0dip" ggv="?a30" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a1g" n1:layout_gravity="center_vertical" n1:id="@id/title_bar_right_text" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginEnd="16.0dip" c5d="sac" c5j="sac" c66="sac" gcz="bjs" />
-</LinearLayout>

@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:layout_gravity="center" n1:layout_width="24.0dip" n1:layout_height="24.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <ImageView n1:id="@id/nfm" n1:background="@drawable/ebp" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:scaleType="centerCrop" c5d="sac" c5j="sac" c62="sac" c66="sac" />
-    <X.1Wj1 n1:id="@id/view_progressbar" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:rotationY="180.0" c19="#e6ffffff" c1b="0.0dip" c1c="24.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" g7r="@android:color/transparent" g7w="1.5dip" />
-</androidx.constraintlayout.widget.ConstraintLayout>

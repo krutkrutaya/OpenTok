@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0Aev n1:id="@id/f07" n1:paddingLeft="14.0dip" n1:paddingRight="14.0dip" n1:paddingBottom="14.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="14.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.031L n1:id="@id/k0d" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c7o="x5x.gone||third_button.visible||this.tag==1?parent.width:             (wrap_content>(0.5*parent.width-5dp)||x5x.width>(0.5*parent.width-5dp)?               parent.width:               0.5*parent.width-5dp)" />
+    <X.031L n1:id="@id/x5x" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c76="k0d.width>0.5*parent.width?0dp:(prev.right+10dp)" c7n="this.gone?prev.bottom:(k0d.width>0.5*parent.width?(prev.bottom+10dp):prev.top)" />
+    <X.031L n1:id="@id/third_button" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c7n="this.gone?prev.bottom:(prev.bottom+10dp)" c7o="parent.width" />
+</X.0Aev>

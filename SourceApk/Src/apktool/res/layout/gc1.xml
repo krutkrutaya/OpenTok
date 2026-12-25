@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/toolbar_progress_layout" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:alpha="0.0">
+        <View n1:layout_gravity="center" n1:id="@id/toolbar_progress_circle_bg" n1:background="@drawable/azh" n1:layout_width="40.0dip" n1:layout_height="40.0dip" frc="true" />
+        <X.0ogc n1:layout_gravity="center" n1:id="@id/toolbar_progress_view" n1:layout_width="34.0dip" n1:layout_height="34.0dip" />
+        <FrameLayout n1:layout_gravity="center" n1:id="@id/toolbar_progress_complete_cover_container" n1:visibility="gone" n1:layout_width="28.0dip" n1:layout_height="28.0dip">
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/toolbar_progress_complete_template_base" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:contentDescription="template base" gdn="@raw/icon_color_template" />
+            <FrameLayout n1:layout_gravity="center" n1:layout_width="20.069977dip" n1:layout_height="24.079987dip" n1:translationX="-2.649994dip" n1:translationY="-0.25dip" n1:rotation="-14.0">
+                <com.bytedance.lighten.loader.SmartImageView n1:layout_gravity="center" n1:id="@id/toolbar_progress_complete_cover" n1:background="@drawable/azj" n1:padding="1.0dip" n1:layout_width="20.069977dip" n1:layout_height="24.079987dip" bc0="ff9" fn6="@drawable/azi" fn7="ff9" frv="@dimen/d9" />
+            </FrameLayout>
+        </FrameLayout>
+    </FrameLayout>
+</FrameLayout>

@@ -1,0 +1,101 @@
+.class public final Lttpobfuscated/x5$i;
+.super LX/02zD;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function0;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LX/02zD;",
+        "Lkotlin/jvm/functions/Function0<",
+        "LX/060Z;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final a:Lttpobfuscated/x5$i;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Lttpobfuscated/x5$i;
+
+    invoke-direct {v0}, Lttpobfuscated/x5$i;-><init>()V
+
+    sput-object v0, Lttpobfuscated/x5$i;->a:Lttpobfuscated/x5$i;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    invoke-direct {p0, v0}, LX/02zD;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()LX/060Z;
+    .locals 4
+
+    new-instance v3, LX/063l;
+
+    invoke-direct {v3}, LX/063l;-><init>()V
+
+    sget-object v2, Ljava/util/concurrent/TimeUnit;->MILLISECONDS:Ljava/util/concurrent/TimeUnit;
+
+    const-wide/16 v0, 0x7530
+
+    invoke-virtual {v3, v0, v1, v2}, LX/063l;->connectTimeout(JLjava/util/concurrent/TimeUnit;)LX/063l;
+
+    invoke-virtual {v3, v0, v1, v2}, LX/063l;->writeTimeout(JLjava/util/concurrent/TimeUnit;)LX/063l;
+
+    invoke-virtual {v3, v0, v1, v2}, LX/063l;->readTimeout(JLjava/util/concurrent/TimeUnit;)LX/063l;
+
+    new-instance v1, Lttpobfuscated/df;
+
+    sget-object v0, Lttp/orbu/sdk/configuration/model/ServerAPIType;->PKI:Lttp/orbu/sdk/configuration/model/ServerAPIType;
+
+    invoke-direct {v1, v0}, Lttpobfuscated/df;-><init>(Lttp/orbu/sdk/configuration/model/ServerAPIType;)V
+
+    invoke-virtual {v3, v1}, LX/063l;->addInterceptor(LX/06Vw;)LX/063l;
+
+    new-instance v2, LX/03Iq;
+
+    const-string v0, "01cb9"
+
+    filled-new-array {v0}, [Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v0, "YCtuUwA8StnfVEMkQVycM5FdaaGlHttuDaqi4I2UKswSdVhgev4c+ppKmg=="
+
+    invoke-direct {v2, v0, v1}, LX/03Iq;-><init>(Ljava/lang/String;[Ljava/lang/String;)V
+
+    invoke-static {v3, v2}, LX/03Ir;->n0(LX/063l;LX/03Iq;)LX/060Z;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public bridge synthetic invoke()Ljava/lang/Object;
+    .locals 1
+
+    invoke-virtual {p0}, Lttpobfuscated/x5$i;->a()LX/060Z;
+
+    move-result-object v0
+
+    return-object v0
+.end method

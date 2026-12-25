@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gi_">Etkinleştir</string>
+    <string name="gia">Google Play hizmetlerini etkinleştirmezseniz %1$s çalışmaz.</string>
+    <string name="gib">Google Play hizmetlerini etkinleştirin</string>
+    <string name="gic">Yükle</string>
+    <string name="gid">%1$s, şu anda cihazınızda bulunmayan Google Play hizmetleri olmadan çalışmaz.</string>
+    <string name="gie">Google Play hizmetlerini edinin</string>
+    <string name="gif">Google Play hizmetlerinin kullanılabilirliği</string>
+    <string name="gig">Google Play Hizmetleri hatası</string>
+    <string name="gih">%1$s, Google Play hizmetleriyle ilgili sorun yaşıyor. Lütfen tekrar deneyin.</string>
+    <string name="gii">%1$s, Google Play hizmetleri olmadan çalışmaz ve bu hizmetler cihazınız tarafından desteklenmiyor.</string>
+    <string name="gij">Güncelle</string>
+    <string name="gik">Google Play hizmetlerini güncellemezseniz %1$s çalışmayacak.</string>
+    <string name="gil">Google Play hizmetlerini güncelleyin</string>
+    <string name="gim">%1$s, şu anda güncellenmekte olan Google Play hizmetleri olmadan çalışmaz.</string>
+    <string name="gin">Google Play hizmetlerinin yeni sürümü gerekiyor. Kendisini kısa süre içinde güncelleyecektir.</string>
+    <string name="nqs">@android:string/ok</string>
+</resources>

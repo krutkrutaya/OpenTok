@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<animated-vector android:drawable="@drawable/f2s"
-  xmlns:android="http://schemas.android.com/apk/res/android">
-    <target android:name="rotation_target" android:animation="@animator/y" />
-</animated-vector>

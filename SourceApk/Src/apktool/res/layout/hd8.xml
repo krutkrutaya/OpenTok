@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textColor="?fan" n1:gravity="center" n1:id="@id/j4h" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="57.0dip" n1:layout_marginBottom="60.0dip" n1:text="@null" n1:layout_marginStart="14.0dip" n1:layout_marginEnd="14.0dip" style="@style/a_i" />
+    <X.030i n1:textColor="?cch" n1:gravity="center" n1:id="@id/j6_" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="45.0dip" n1:layout_marginBottom="40.0dip" n1:text="@null" style="@style/a_y" />
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="13.0dip">
+        <View n1:background="?f3m" n1:layout_width="0.0dip" n1:layout_height="0.5dip" n1:layout_weight="1.0" />
+        <X.030i n1:textColor="?ccg" n1:id="@id/i_p" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip" style="@style/a_l" />
+        <View n1:background="?f3m" n1:layout_width="0.0dip" n1:layout_height="0.5dip" n1:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0OfW n1:id="@id/qpw" n1:paddingBottom="0.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/liy" n1:background="?a0z" n1:layout_width="0.0dip" n1:layout_height="8.0dip" n1:layout_marginBottom="16.0dip" c5j="sac" c62="sac" c66="sac" />
+    <FrameLayout n1:id="@id/kc8" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c65="@id/liy" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="start" n1:id="@id/x1r" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:maxLines="1" n1:textDirection="locale" n1:textAlignment="viewStart" n1:paddingHorizontal="16.0dip" c5k="@id/x1t" c62="sac" c65="@id/liy" gcz="bjl" />
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/x1t" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:importantForAccessibility="noHideDescendants" n1:layout_marginEnd="16.0dip" c5d="@id/x1r" c5j="sac" c61="@id/x1r" c66="@id/x1r">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/x1u" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:lines="1" gcz="bke" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/nvp" n1:layout_width="12.0dip" n1:layout_height="12.0dip" gdn="@raw/icon_chevron_right_offset_fill_ltr" ggv="?a33" />
+    </LinearLayout>
+</X.0OfW>

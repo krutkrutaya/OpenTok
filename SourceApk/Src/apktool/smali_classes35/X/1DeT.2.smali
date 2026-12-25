@@ -1,0 +1,49 @@
+.class public final synthetic LX/1DeT;
+.super LX/02zt;
+.source "SourceFile"
+
+
+# static fields
+.field public static final LL:LX/1DeT;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, LX/1DeT;
+
+    invoke-direct {v0}, LX/1DeT;-><init>()V
+
+    sput-object v0, LX/1DeT;->LL:LX/1DeT;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 4
+
+    const-class v3, LX/1DcZ;
+
+    const-string v2, "getSnapshot()Lcom/ss/android/ugc/aweme/ecommerce/auction/page/AuctionUiState;"
+
+    const/4 v1, 0x0
+
+    const-string v0, "snapshot"
+
+    invoke-direct {p0, v3, v0, v2, v1}, LX/02zt;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final get(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    check-cast p1, LX/1DcZ;
+
+    iget-object v0, p1, LX/1DcZ;->LL:LX/1De6;
+
+    return-object v0
+.end method

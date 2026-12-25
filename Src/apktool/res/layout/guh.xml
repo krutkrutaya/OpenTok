@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.032V n1:id="@id/svg" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="0.0dip" n1:paddingEnd="0.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c66="sac" g0z="@null" g1_="?fan" g1c="true" g1d="e21" g1g="500.0dip" g1i="d4f" g1k="10.0dip" g1l="4.0dip" g1m="4.0dip" g1n="10.0dip" g1o="@null" />
-    <View n1:id="@id/e61" n1:background="?f_0" n1:layout_width="fill_parent" n1:layout_height="0.5dip" c5d="@id/svg" />
-</androidx.constraintlayout.widget.ConstraintLayout>

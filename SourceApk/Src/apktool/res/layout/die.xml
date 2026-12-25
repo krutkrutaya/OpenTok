@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/fok" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <com.bytedance.tux.input.TuxTextView n1:gravity="center" n1:id="@id/tv_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginHorizontal="32.0dip" c5j="sac" c62="sac" c66="sac" gcz="bje" gey="9.0dip" />
+        <androidx.recyclerview.widget.RecyclerView n1:id="@id/whu" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" bxb="1.0" c5j="sac" c62="sac" c65="@id/tv_title" />
+        <X.031L n1:id="@id/ehc" n1:layout_width="0.0dip" n1:layout_height="44.0dip" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="10.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginBottom="12.0dip" n1:text="@null" n1:layout_marginHorizontal="32.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/whu" gc9="o7y" gcz="bjo" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <FrameLayout n1:id="@id/k91" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/nra" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:contentDescription="@null" gdn="@raw/icon_large_wifi_slash" ggv="?a30" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.0353 n1:id="@id/o7c" n1:layout_width="200.0dip" n1:layout_height="257.0dip" n1:layout_marginTop="44.0dip" c5j="sac" c62="sac" c66="sac" />
-    <X.030i n1:textSize="28.0dip" n1:textColor="?f8i" n1:id="@id/o7d" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" n1:text="@null" c5j="sac" c62="sac" c65="@id/o7c" style="@style/rx" />
-    <X.030i n1:textSize="15.0dip" n1:textColor="?fan" n1:gravity="center" n1:id="@id/ttlive_position_preview_mask_content" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginRight="32.0dip" n1:text="@null" n1:layout_marginHorizontal="32.0dip" c5j="sac" c62="sac" c65="@id/o7d" style="@style/a_j" />
-    <X.0367 n1:textColor="?cce" n1:id="@id/ttlive_position_preview_mask_confirm" n1:layout_width="0.0dip" n1:layout_height="48.0dip" n1:layout_marginLeft="32.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginBottom="32.0dip" n1:text="@null" n1:layout_marginHorizontal="32.0dip" bky="true" c5d="sac" c5j="sac" c62="sac" style="@style/a8t" />
-</androidx.constraintlayout.widget.ConstraintLayout>

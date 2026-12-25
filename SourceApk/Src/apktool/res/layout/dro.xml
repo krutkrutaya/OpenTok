@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0bRR n1:gravity="center_horizontal" n1:layout_gravity="center" n1:orientation="vertical" n1:background="@drawable/acp" n1:padding="12.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="154.0dip" n1:minWidth="136.0dip" n1:minHeight="107.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a39" n1:ellipsize="end" n1:gravity="center_horizontal" n1:layout_gravity="center_horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxWidth="130.0dip" n1:text="@null" n1:maxLines="1" gcz="bkc" gey="12.0sp" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center_horizontal" n1:layout_gravity="center_horizontal" n1:id="@id/tv_live_event_date" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxWidth="130.0dip" n1:text="@null" n1:maxLines="1" gcz="bjh" gey="12.0sp" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:gravity="center_horizontal" n1:id="@id/tv_live_event_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxWidth="130.0dip" n1:maxLines="2" gcz="bkc" />
+    <X.031L n1:ellipsize="end" n1:id="@id/ei8" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:maxWidth="130.0dip" n1:text="@null" n1:maxLines="1" gc6="true" gc9="tiny" gca="ufs" gey="12.0sp" />
+</X.0bRR>

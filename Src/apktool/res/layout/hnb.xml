@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<X.034S n1:gravity="center" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.01de n1:layout_gravity="center" n1:id="@id/o8p" n1:layout_width="fill_parent" n1:layout_height="60.0dip" n1:layout_marginBottom="2.0dip" n1:scaleType="centerCrop" n1:alpha="0.0" />
-    <X.0353 n1:layout_gravity="center" n1:id="@id/nl2" n1:layout_width="fill_parent" n1:layout_height="60.0dip" n1:layout_marginBottom="2.0dip" n1:scaleType="centerCrop" n1:alpha="0.0" />
-</X.034S>

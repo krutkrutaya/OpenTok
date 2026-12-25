@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="horizontal" n1:id="@id/video_cover_layout" n1:paddingLeft="12.0dip" n1:paddingTop="@dimen/vi" n1:paddingRight="12.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="12.0dip" c5e="@id/e4e" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:layout_width="56.0dip" n1:layout_height="56.0dip">
+        <X.030b n1:id="@id/video_cover" n1:layout_width="fill_parent" n1:layout_height="fill_parent" bc0="ff9" frv="@dimen/d7" />
+        <FrameLayout n1:layout_gravity="end|top" n1:id="@id/hjd" n1:layout_width="30.0dip" n1:layout_height="30.0dip">
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|top" n1:id="@id/hjb" n1:padding="2.0dip" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_x_mark_small" gdq="16.0dip" gdw="true" ge3="16.0dip" ggv="?f6" />
+        </FrameLayout>
+        <View n1:id="@id/uae" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    </FrameLayout>
+</LinearLayout>

@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<X.1O2x n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent">
-        <X.1Nu7 n1:id="@id/player_view" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_centerInParent="true" c5d="sac" c5j="sac" c62="sac" c66="sac" />
-        <X.1Ns6 n1:id="@id/t6b" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_centerInParent="true" bs2="kob" c5d="sac" c5j="sac" c62="sac" c66="sac" />
-    </androidx.constraintlayout.widget.ConstraintLayout>
-</X.1O2x>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:paddingEnd="8.0dip" c5d="sac" c5j="sac" c5s="0.0" c61="@id/ddr" c66="sac" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <include n1:id="@id/d9w" n1:layout_width="44.0dip" n1:layout_height="44.0dip" n1:layout_marginEnd="12.0dip" c5d="sac" c5k="@id/plk" c62="sac" c66="sac" layout="@layout/ivc" />
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="vertical" n1:id="@id/plk" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5d="sac" c5k="@id/qsr" c61="@id/d9w" c66="sac">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:id="@id/tv_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" gcz="bju" />
+        <FrameLayout n1:id="@id/moo" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/tv_history_date" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bkc" />
+            <LinearLayout n1:gravity="center_vertical" n1:layout_gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/po5" n1:visibility="gone" n1:clipChildren="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+                <X.01de n1:id="@id/o8r" n1:layout_width="64.0dip" n1:layout_height="5.0dip" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/tv_progress" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="8.0dip" gcz="bkc" />
+            </LinearLayout>
+        </FrameLayout>
+    </LinearLayout>
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/qsr" n1:visibility="gone" n1:layout_width="44.0dip" n1:layout_height="44.0dip" n1:contentDescription="@string/nol" c5d="sac" c5j="sac" c66="sac" gdn="@raw/icon_ellipsis_horizontal" gdq="24.0dip" ge3="24.0dip" ggv="?f6" />
+</androidx.constraintlayout.widget.ConstraintLayout>

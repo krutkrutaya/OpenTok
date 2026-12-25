@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout n1:id="@id/wbq" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_alignStart="@id/kl_" n1:layout_alignEnd="@id/kl_" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <TextView n1:textSize="10.0dip" n1:textColor="@color/a00" n1:gravity="center_vertical" n1:id="@id/lyy" n1:background="#ff1b1b1b" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:text="@null" n1:lines="1" n1:drawablePadding="3.0dip" n1:drawableStart="@drawable/bzc" n1:paddingStart="7.0dip" n1:paddingEnd="0.0dip" />
-    <TextView n1:textSize="8.0dip" n1:gravity="end|center" n1:id="@id/lz8" n1:background="@drawable/asv" n1:padding="4.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="7.0dip" n1:text="@null" n1:maxLines="1" n1:drawableStart="@drawable/c4k" />
-</RelativeLayout>

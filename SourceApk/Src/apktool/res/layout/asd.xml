@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/fqf" n1:layout_width="fill_parent" n1:layout_height="48.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/lxd" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginStart="16.0dip" c5d="sac" c5w="sac" c62="sac" c66="sac" gdq="16.0dip" ge3="16.0dip" ggv="?a30" />
+    <X.0cJI n1:id="@id/nri" n1:visibility="gone" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginStart="16.0dip" c5d="sac" c62="sac" c66="sac" />
+    <X.01Y5 n1:id="@id/dd6" n1:layout_width="wrap_content" n1:layout_height="wrap_content" bf4="j59" boi="lxd,nri" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_notification_group" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="12.0dip" n1:layout_marginStart="12.0dip" c5d="sac" c5x="@id/lxd" c61="@id/lxd" c66="sac" gcz="bjs" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/lxe" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginEnd="15.5dip" c5d="sac" c5j="sac" c60="sac" c66="sac" gdn="@raw/icon_tick_fill" gdq="20.0dip" ge3="20.0dip" ggv="?a1g" />
+    <ImageView n1:id="@id/nrj" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginRight="22.0dip" n1:src="@drawable/ane" n1:scaleType="centerInside" n1:layout_marginEnd="22.0dip" c5d="sac" c5j="sac" c60="sac" c66="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

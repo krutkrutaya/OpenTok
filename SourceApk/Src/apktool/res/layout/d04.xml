@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ss.android.ugc.aweme.views.RoundingCornerLayoutCL n1:id="@id/v_k" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:foreground="@drawable/cdr" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/ubb" n1:visibility="visible" n1:layout_width="162.0dip" n1:layout_height="216.0dip" n1:scaleType="centerCrop" n1:contentDescription="@string/video" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <ViewStub n1:id="@id/top_story_badge_stub" n1:layout="@layout/ct7" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginStart="12.0dip" c62="sac" c66="sac" />
+    <View n1:background="@drawable/cbl" n1:layout_width="0.0dip" n1:layout_height="52.0dip" c5d="sac" c5j="sac" c62="sac" />
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/udc" n1:focusable="false" n1:visibility="visible" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:importantForAccessibility="no" c5d="sac" c5j="sac" c62="sac" c66="sac" gdn="@raw/icon_play_fill" gdw="true" ggv="?a0p" />
+    <X.039t n1:id="@id/ua6" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginBottom="12.0dip" n1:layout_marginStart="12.0dip" c5d="sac" c62="sac" />
+    <FrameLayout n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="12.0dip" c5d="@id/ua6" c5j="sac" c61="@id/ua6" c66="@id/ua6">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:ellipsize="end" n1:gravity="start" n1:id="@id/ua7" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" gcz="bke" />
+    </FrameLayout>
+</com.ss.android.ugc.aweme.views.RoundingCornerLayoutCL>

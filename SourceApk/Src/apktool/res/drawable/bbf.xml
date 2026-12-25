@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns="">
+    <item>
+        <shape>
+            <size n1:height="100.0dip" n1:width="100.0dip"
+              xmlns:n1="http://schemas.android.com/apk/res/android" />
+            <solid n2:color="?a1f"
+              xmlns:n2="http://schemas.android.com/apk/res/android" />
+            <corners n3:topLeftRadius="@dimen/d6" n3:topRightRadius="@dimen/d6" n3:bottomLeftRadius="0.0dip" n3:bottomRightRadius="0.0dip"
+              xmlns:n3="http://schemas.android.com/apk/res/android" />
+            <stroke n4:width="0.5dip" n4:color="?od"
+              xmlns:n4="http://schemas.android.com/apk/res/android" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/ni0" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:layout_marginEnd="6.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.038J n1:layout_gravity="center" n1:id="@id/ni1" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:scaleType="center" fn6="@drawable/abi" frv="6.0dip" g8q="wgt" />
+    <ImageView n1:layout_gravity="center" n1:id="@id/def" n1:background="@drawable/ayl" n1:visibility="gone" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:scaleType="center" n1:alpha="0.6" />
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|bottom" n1:id="@id/p8c" n1:visibility="invisible" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:layout_marginBottom="4.0dip" n1:scaleType="centerInside" n1:contentDescription="live photo icon" n1:layout_marginEnd="4.0dip" gdn="@raw/icon_live_photo" gdq="12.0dip" ge3="12.0dip" ggv="?a0p" />
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="start|top" n1:id="@id/c9n" n1:visibility="gone" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:layout_marginTop="4.0dip" n1:scaleType="centerInside" n1:contentDescription="age restriction warning" n1:layout_marginStart="4.0dip" gdn="@raw/icon_exclamation_mark_circle" gdq="12.0dip" ge3="12.0dip" ggv="?a0s" />
+    <X.0323 n1:textColor="@color/u5" n1:layout_gravity="center" n1:id="@id/tv_duration" n1:paddingLeft="2.0dip" n1:paddingRight="2.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:shadowColor="@color/t4" n1:shadowDx="0.0" n1:shadowDy="2.0" n1:shadowRadius="3.0" n1:paddingStart="2.0dip" n1:paddingEnd="2.0dip" style="@style/ai6" />
+    <View n1:layout_gravity="center" n1:id="@id/nhz" n1:background="@drawable/aze" n1:visibility="gone" n1:layout_width="48.0dip" n1:layout_height="48.0dip" />
+    <ImageView n1:layout_gravity="center" n1:id="@id/ni2" n1:background="@drawable/azf" n1:visibility="gone" n1:layout_width="48.0dip" n1:layout_height="48.0dip" />
+    <TextView n1:textColor="@color/xk" n1:gravity="center" n1:layout_gravity="end|top" n1:id="@id/tv_image_indicator" n1:background="@drawable/cfr" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="3.0dip" n1:layout_marginRight="3.0dip" n1:layout_marginEnd="3.0dip" style="@style/ai5" />
+</FrameLayout>

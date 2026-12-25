@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/r0p" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.00DK n1:orientation="vertical" n1:id="@id/ywk" n1:layout_width="0.0dip" n1:layout_height="fill_parent" c5k="@id/xsc" c5l="8.0dip" c62="sac" />
+    <FrameLayout n1:id="@id/xsc" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:translationX="2.0dip" c5k="@id/h1y" c5t="s6t" c62="@id/ywk" c66="sac" c6a="300.0dip" />
+    <FrameLayout n1:id="@id/h1y" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5k="@id/xwf" c61="@id/xsc" c66="sac" c6a="300.0dip" />
+    <FrameLayout n1:id="@id/xwf" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:translationX="-2.0dip" c5j="@id/j59" c61="@id/h1y" c66="sac" c6a="300.0dip" />
+    <X.00DK n1:orientation="vertical" n1:id="@id/j59" n1:layout_width="0.0dip" n1:layout_height="fill_parent" c5j="sac" c5m="8.0dip" c61="@id/h1y" />
+</androidx.constraintlayout.widget.ConstraintLayout>

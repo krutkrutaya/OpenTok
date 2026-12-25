@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <X.031L n1:id="@id/wp0" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="300.0dip" gc5="false" gc9="tiny" gca="gk3" ge1="@raw/icon_info_circle_fill"
+      xmlns:n1="http://schemas.android.com/apk/res/android" />
+</merge>

@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/video_mask_view" n1:background="@drawable/bct" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <ImageView n1:id="@id/lyr" n1:layout_width="72.0dip" n1:layout_height="72.0dip" n1:src="@drawable/b1i" c5e="@id/title" c5j="sac" c62="sac" c66="sac" c68="s6t" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:id="@id/title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" n1:text="Thanks for reporting" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" c5e="@id/go7" c5j="sac" c62="sac" c65="@id/lyr" gcz="bjo" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?f7" n1:gravity="center" n1:id="@id/go7" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" c5e="@id/ezg" c5j="sac" c62="sac" c65="@id/title" gcz="bk_" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:id="@id/ezg" n1:background="@drawable/bcu" n1:layout_width="0.0dip" n1:layout_height="44.0dip" n1:layout_marginStart="32.5dip" n1:layout_marginEnd="32.5dip" c5d="sac" c5j="sac" c62="sac" c66="sac" c67="0.8" gcz="bjs" />
-</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.0367 n1:textAppearance="@style/s4" n1:layout_gravity="center" n1:id="@id/rvt" n1:background="@drawable/e84" n1:paddingTop="@dimen/vi" n1:paddingBottom="@dimen/vi" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="@dimen/vi" n1:maxWidth="200.0dip" n1:minWidth="130.0dip" n1:minHeight="@dimen/w4" n1:textAlignment="center" n1:paddingVertical="@dimen/vi" style="@style/a8t" />
-</LinearLayout>

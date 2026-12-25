@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/ju9" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/ju8" n1:paddingTop="6.0dip" n1:paddingBottom="6.0dip" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:paddingStart="8.0dip" n1:paddingEnd="8.0dip" c5d="sac" c5j="sac" c5s="0.0" c62="sac" c66="sac" c6_="wrap">
-        <com.ss.android.ugc.aweme.base.ui.SmartAvatarImageView n1:id="@id/g5p" n1:layout_width="26.0dip" n1:layout_height="26.0dip" c5d="sac" c62="sac" c66="sac" />
-        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:layout_gravity="start|center" n1:id="@id/g5q" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="2" n1:textDirection="locale" n1:layout_marginStart="8.0dip" c5d="sac" c5j="sac" c61="@id/g5p" c66="sac" c6_="wrap" gcz="bjq" />
-    </androidx.constraintlayout.widget.ConstraintLayout>
-</androidx.constraintlayout.widget.ConstraintLayout>

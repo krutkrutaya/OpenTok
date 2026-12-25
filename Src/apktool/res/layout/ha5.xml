@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:orientation="horizontal" n1:paddingTop="6.0dip" n1:paddingBottom="8.0dip" n1:focusable="true" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="8.0dip" n1:paddingEnd="8.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <LinearLayout n1:orientation="vertical" n1:id="@id/piz" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5j="sac" c62="sac" c66="sac">
-        <X.030i n1:textColor="?g_c" n1:ellipsize="end" n1:id="@id/tv_key" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="2" style="@style/a_v" />
-        <X.030i n1:textColor="?g_c" n1:ellipsize="end" n1:id="@id/tv_value" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="5.0dip" n1:lines="1" style="@style/a_v" />
-    </LinearLayout>
-    <View n1:background="@color/bv" n1:layout_width="fill_parent" n1:layout_height="1.0dip" n1:layout_marginTop="3.0dip" c65="@id/piz" />
-</androidx.constraintlayout.widget.ConstraintLayout>

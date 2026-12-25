@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:orientation="vertical" n1:id="@id/gl6" n1:background="@drawable/e0a" n1:padding="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <EditText n1:id="@id/title_entity_edit_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:hint="please input title" n1:inputType="textMultiLine" style="@style/a_j" />
-    <X.0367 n1:id="@id/title_entity_edit_confirm" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:layout_marginLeft="32.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginBottom="29.0dip" n1:text="@null" n1:layout_marginHorizontal="32.0dip" style="@style/alc" />
-</LinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="?a2m" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.00DK n1:orientation="vertical" n1:id="@id/lfa" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5n="0.5" />
+    <X.00DK n1:orientation="vertical" n1:id="@id/fth" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="64.0dip" c5n="0.5" />
+    <View n1:id="@id/ftg" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c59="true" c5_="true" c5d="sac" c5j="sac" c5r="0.8" c61="@id/fth" c66="sac" />
+    <X.01de n1:id="@id/cst" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:autoMirrored="true" c5d="sac" c5i="H,1:1" c5j="sac" c61="@id/lfa" c66="sac" fc2="true" fcc="true" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/le8" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:textAlignment="textEnd" n1:paddingStart="32.0dip" n1:paddingEnd="32.0dip" c5j="sac" c62="sac" c65="@id/cst" gcz="bjh" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:focusable="true" n1:focusableInTouchMode="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/top_background" n1:background="@drawable/eht" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5r="0.25" c66="sac" />
+    <View n1:id="@id/e30" n1:background="@drawable/ehq" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c5r="0.25" />
+    <View n1:id="@id/l24" n1:layout_width="wrap_content" n1:layout_height="1.0dip" n1:layout_marginBottom="112.0dip" c5d="sac" c5j="sac" c62="sac" />
+    <X.1W9B n1:id="@id/p9n" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <X.0IXz n1:id="@id/p6z" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="18.0dip" c5j="sac" c62="sac" c65="@id/l24" />
+</androidx.constraintlayout.widget.ConstraintLayout>

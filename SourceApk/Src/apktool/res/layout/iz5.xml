@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_horizontal" n1:layout_gravity="center" n1:orientation="vertical" n1:layout_width="226.0dip" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.033i n1:textColor="?f6" n1:textColorHint="?f8" n1:gravity="start|center" n1:id="@id/jf0" n1:background="@null" n1:layout_width="226.0dip" n1:layout_height="wrap_content" n1:maxWidth="206.0dip" n1:hint="@null" n1:maxLines="3" n1:shadowColor="@color/co" n1:shadowRadius="10.0" n1:lineSpacingExtra="3.0dip" n1:textCursorDrawable="@drawable/d_j" gcz="bjh" />
+    <Space n1:id="@id/oh0" n1:layout_width="16.0dip" n1:layout_height="12.0dip" />
+    <X.033i n1:textColor="@color/cy" n1:textColorHint="@color/d6" n1:gravity="start|center" n1:id="@id/jey" n1:layout_width="197.0dip" n1:layout_height="52.0dip" n1:maxWidth="153.0dip" n1:hint="@null" n1:maxLines="1" n1:textCursorDrawable="@drawable/d_j" gcz="bjs" />
+    <X.033i n1:textColor="@color/cy" n1:textColorHint="@color/d6" n1:gravity="start|center" n1:id="@id/jez" n1:layout_width="197.0dip" n1:layout_height="52.0dip" n1:maxWidth="153.0dip" n1:hint="@null" n1:maxLines="1" n1:textCursorDrawable="@drawable/d_j" gcz="bjs" />
+</LinearLayout>

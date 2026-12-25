@@ -1,0 +1,28 @@
+package X;
+
+import com.ss.android.ugc.aweme.im.protocal.IMAccountsChunkProtocol;
+
+@09Vr(c = "com.ss.android.ugc.aweme.im.protocal.IMAccountsChunkProtocol", f = "IMAccountsChunkProtocol.kt", l = {92}, m = "runLocalSearch")
+/* renamed from: X.1Sat, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes42.dex */
+public final class C326411Sat extends 03z6 {
+    public Object LL;
+    public /* synthetic */ Object LLJJIJI;
+    public final /* synthetic */ IMAccountsChunkProtocol LLJJIJIIJIL;
+    public int LLJJIJIL;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C326411Sat(IMAccountsChunkProtocol iMAccountsChunkProtocol, 03z4<? super C326411Sat> r2) {
+        super(r2);
+        this.LLJJIJIIJIL = iMAccountsChunkProtocol;
+    }
+
+    public final Object invokeSuspend(Object obj) {
+        02xm.LIZ("IMAccountsChunkProtocol@7f7c.runLocalSearch$1");
+        this.LLJJIJI = obj;
+        this.LLJJIJIL |= Integer.MIN_VALUE;
+        Object objLJIIJJI = this.LLJJIJIIJIL.LJIIJJI(null, this);
+        02xm.LIZIZ("IMAccountsChunkProtocol@7f7c.runLocalSearch$1");
+        return objLJIIJJI;
+    }
+}

@@ -1,0 +1,131 @@
+package X;
+
+import android.content.Context;
+import android.util.SparseArray;
+import android.util.SparseIntArray;
+import com.ss.android.ugc.playerkit.model.AutoDubbingConfig;
+import java.util.List;
+import ni.shikatu.okio.Segment;
+
+/* renamed from: X.03Rf, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes2.dex */
+public final class C074203Rf {
+    public Context LIZ;
+    public EnumC142803hN LIZIZ;
+    public final boolean LIZJ;
+    public final boolean LIZLLL;
+    public final boolean LJ;
+    public SparseIntArray LJFF;
+    public SparseArray LJI;
+    public C105203bJ LJII;
+    public AutoDubbingConfig LJIIIIZZ;
+    public int LJIIIZ;
+    public boolean LJIIJ;
+    public final int LJIIJJI;
+    public InterfaceC103103ay LJIIL;
+    public 0tlB LJIILIIL;
+    public boolean LJIILJJIL;
+    public int LJIILL;
+    public int LJIILLIIL;
+    public boolean LJIIZILJ;
+    public int LJIJ;
+    public int LJIJI;
+    public int LJIJJ;
+    public 06Yz LJIJJLI;
+    public final 05uC LJIL;
+    public boolean LJJ;
+    public int LJJI;
+    public int LJJIFFI;
+    public int LJJII;
+    public boolean LJJIII;
+    public int LJJIIJ;
+    public int LJJIIJZLJL;
+    public boolean LJJIIZ;
+    public final int LJJIIZI;
+    public final int LJJIJ;
+    public int LJJIJIIJI;
+    public int LJJIJIIJIL;
+    public boolean LJJIJIL;
+    public boolean LJJIJL;
+    public final boolean LJJIJLIJ;
+    public boolean LJJIL;
+    public int LJJIZ;
+    public int LJJJ;
+    public int LJJJI;
+    public final boolean LJJJIL;
+    public final int LJJJJ;
+    public final int LJJJJI;
+    public C085103Vk LJJJJIZL;
+    public boolean LJJJJJ;
+    public final boolean LJJJJJL;
+    public final int LJJJJL;
+    public final int LJJJJLI;
+    public List<C120403dl> LJJJJLL;
+
+    public C074203Rf() {
+        this.LJIILJJIL = true;
+        this.LJIILL = 1;
+        this.LJIIZILJ = true;
+        this.LJJIJ = 30;
+        this.LJJIJIIJI = 576;
+        this.LJJIJIIJIL = Segment.SHARE_MINIMUM;
+        this.LJJIJL = true;
+        this.LJJJJ = 2;
+    }
+
+    public C074203Rf(1Wfv r3) {
+        this.LJJIJ = 30;
+        this.LJJJJ = 2;
+        this.LIZ = r3.LIZ;
+        this.LIZIZ = r3.LIZIZ;
+        this.LIZJ = r3.LJIIIZ;
+        this.LIZLLL = r3.LJIIJ;
+        this.LJ = r3.LJIIJJI;
+        this.LJFF = r3.LIZLLL;
+        this.LJI = r3.LJ;
+        this.LJII = r3.LJI;
+        this.LJIIIIZZ = r3.LJFF;
+        this.LJIIIZ = r3.LJIIL;
+        this.LJIIJ = r3.LJIILIIL;
+        this.LJIIJJI = r3.LJIILJJIL;
+        this.LJIIL = null;
+        this.LJIILIIL = null;
+        this.LJIILJJIL = r3.LJIILL;
+        this.LJIILL = r3.LJIILLIIL;
+        this.LJIILLIIL = r3.LJIIZILJ;
+        this.LJIIZILJ = r3.LJIJ;
+        this.LJIJ = r3.LJIJI;
+        this.LJIJI = r3.LJIJJ;
+        this.LJIJJ = r3.LJIJJLI;
+        this.LJIJJLI = r3.LIZJ;
+        this.LJIL = null;
+        this.LJJ = r3.LJIL;
+        this.LJJI = r3.LJJ;
+        this.LJJIFFI = r3.LJJI;
+        this.LJJII = r3.LJJIFFI;
+        this.LJJIII = r3.LJJII;
+        this.LJJIIJ = r3.LJJIII;
+        this.LJJIIJZLJL = r3.LJJIIJ;
+        this.LJJIIZ = r3.LJJIIJZLJL;
+        this.LJJIIZI = r3.LJJIIZ;
+        this.LJJIJ = r3.LJJIIZI;
+        this.LJJIJIIJI = r3.LJJIJ;
+        this.LJJIJIIJIL = r3.LJJIJIIJI;
+        this.LJJIJIL = r3.LJJIJIIJIL;
+        this.LJJIJL = r3.LJJIJIL;
+        this.LJJIJLIJ = r3.LJJIJL;
+        this.LJJIL = r3.LJJIJLIJ;
+        this.LJJIZ = r3.LJJIL;
+        this.LJJJ = r3.LJJIZ;
+        this.LJJJI = r3.LJJJ;
+        this.LJJJIL = r3.LJJJI;
+        this.LJJJJ = r3.LJJJIL;
+        this.LJJJJI = r3.LJJJJ;
+        this.LJJJJIZL = r3.LJII;
+        this.LJJJJJ = r3.LJJJJI;
+        this.LJJJJJL = r3.LJJJJIZL;
+        this.LJJJJL = r3.LJJJJJ;
+        this.LJJJJLI = r3.LJJJJJL;
+        this.LJJJJLL = r3.LJIIIIZZ;
+    }
+}

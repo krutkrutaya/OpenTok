@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.12rM n1:id="@id/vnu" n1:paddingBottom="10.0dip" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c66="sac" />
+    <X.039d n1:id="@id/hiz" n1:background="@drawable/bt3" n1:paddingLeft="12.0dip" n1:paddingTop="8.0dip" n1:paddingRight="12.0dip" n1:paddingBottom="8.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:src="@drawable/cs0" n1:paddingStart="12.0dip" n1:paddingEnd="12.0dip" n1:layout_marginEnd="16.0dip" c5e="@id/hj0" c5j="sac" g6b="?a30" />
+    <Space n1:id="@id/hj0" n1:layout_width="wrap_content" n1:layout_height="53.0dip" c5d="sac" c5j="sac" />
+    <X.05hh n1:id="@id/j0u" n1:layout_width="fill_parent" n1:layout_height="fill_parent" gec="luy" />
+    <X.07ZM n1:id="@id/j0t" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:layout_marginTop="100.0dip" c5j="sac" c62="sac" c66="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

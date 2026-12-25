@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/xiw" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/your_lists_title_bar" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c66="sac" />
+    <X.03G6 n1:id="@id/your_lists_tab" n1:layout_width="fill_parent" n1:layout_height="40.0dip" c65="@id/your_lists_title_bar" g0z="@null" g1_="?a1c" g1e="2.0dip" g1h="0.0dip" g1l="16.0dip" g1m="16.0dip" gge="false" ggf="text" />
+    <androidx.viewpager2.widget.ViewPager2 n1:id="@id/your_lists_view_pager" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/your_lists_tab" />
+</androidx.constraintlayout.widget.ConstraintLayout>

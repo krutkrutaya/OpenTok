@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/v86" n1:paddingTop="16.0dip" n1:paddingBottom="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="16.0dip">
+        <X.030i n1:textColor="?fan" n1:id="@id/tv_recent_joined_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginEnd="8.0dip" c5k="@id/ehv" c62="sac" c66="sac" style="@style/a_x" />
+        <X.036M n1:id="@id/ehv" n1:layout_width="88.0dip" n1:layout_height="32.0dip" n1:text="@null" n1:layout_marginEnd="12.0dip" c5k="@id/efa" c66="sac" fp5="16.0dip" style="@style/a8l" />
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/efa" n1:layout_width="32.0dip" n1:layout_height="32.0dip" bzt="?eza" bzw="@style/k4" c00="0.5" c0a="?fan" c0d="0.5" c5j="sac" c66="sac" cwr="?f_1" />
+        <X.030i n1:textColor="?faq" n1:id="@id/tv_recent_joined_subtitle" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:text="@null" c5k="@id/ehv" c62="sac" c65="@id/tv_recent_joined_title" style="@style/aa1" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.recyclerview.widget.RecyclerView n1:id="@id/wka" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="22.0dip" n1:overScrollMode="never" n1:layout_marginStart="12.0dip" />
+</LinearLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/mp1" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="20.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5j="sac" c62="sac" c66="sac">
+        <X.039s n1:id="@id/o22" n1:layout_width="20.0dip" n1:layout_height="20.0dip" fry="?a1e" fs0="0.5dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:id="@id/tv_web_name_top" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="6.0dip" gcz="bkc" />
+    </LinearLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/tv_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxLines="1" n1:textDirection="locale" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5j="sac" c62="sac" c65="@id/mp1" c6w="16.0dip" gcz="bjs" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/tv_summary" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:maxLines="2" n1:textDirection="locale" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5j="sac" c62="sac" c65="@id/tv_title" gcz="bkc" />
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/mp0" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="20.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5j="sac" c62="sac" c65="@id/tv_summary">
+        <X.039s n1:id="@id/o21" n1:layout_width="20.0dip" n1:layout_height="20.0dip" fry="?a1e" fs0="0.5dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:id="@id/tv_web_name_bottom" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="6.0dip" gcz="bkc" />
+    </LinearLayout>
+    <View n1:id="@id/hxq" n1:background="?a1e" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_marginTop="16.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5d="sac" c65="@id/mp0" c6w="16.0dip" />
+</androidx.constraintlayout.widget.ConstraintLayout>

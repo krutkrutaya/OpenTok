@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/k4z" n1:layout_width="fill_parent" n1:layout_height="40.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0353 n1:id="@id/luh" n1:layout_width="@dimen/vi" n1:layout_height="@dimen/vi" n1:layout_marginEnd="21.0dip" c5d="sac" c5j="sac" c5t="s6t" c61="@id/tv_catch_beans_guidance_scroll" c66="sac" />
+    <X.030i n1:textSize="13.0sp" n1:textColor="?che" n1:ellipsize="marquee" n1:id="@id/tv_catch_beans_guidance_scroll" n1:focusable="true" n1:focusableInTouchMode="true" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:singleLine="true" n1:includeFontPadding="true" n1:marqueeRepeatLimit="marquee_forever" n1:layout_marginStart="21.0dip" n1:layout_marginEnd="4.0dip" n1:letterSpacing="0.01" c5d="sac" c5k="@id/luh" c5t="s6t" c62="sac" c66="sac" c6_="wrap" style="@style/aa0" />
+</androidx.constraintlayout.widget.ConstraintLayout>

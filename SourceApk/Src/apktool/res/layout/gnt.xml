@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="@drawable/dwc" n1:paddingBottom="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0353 n1:id="@id/o0k" n1:layout_width="@dimen/ax1" n1:layout_height="@dimen/ax0" n1:scaleType="centerCrop" c5j="sac" c62="sac" c66="sac" frv="16.0dip" />
+    <X.0353 n1:id="@id/o0l" n1:layout_width="120.0dip" n1:layout_height="120.0dip" n1:layout_marginTop="11.0dip" n1:scaleType="fitXY" c5j="@id/o0k" c62="@id/o0k" c66="@id/o0k" />
+    <X.0353 n1:id="@id/o0i" n1:layout_width="92.0dip" n1:layout_height="33.0dip" n1:layout_marginTop="90.0dip" n1:scaleType="fitCenter" c5j="sac" c62="sac" c66="@id/o0l" />
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/hwn" n1:background="@drawable/dw9" n1:padding="4.0dip" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginEnd="16.0dip" bzt="?eza" c0a="?fap" c5j="sac" c66="sac" />
+    <X.030i n1:textColor="?fao" n1:ellipsize="end" n1:gravity="center" n1:id="@id/jor" n1:paddingLeft="20.0dip" n1:paddingRight="20.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:text="@null" n1:maxLines="3" n1:paddingHorizontal="20.0dip" bdf="20.0dip" bdg="17.0dip" bdj="uniform" c5j="sac" c62="sac" c65="@id/o0k" style="@style/a_d" />
+    <X.030i n1:textColor="?fap" n1:gravity="center" n1:id="@id/tv_privilege_content" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:text="@null" n1:layout_marginStart="20.0dip" n1:layout_marginEnd="20.0dip" c5j="sac" c62="sac" c65="@id/jor" style="@style/a_y" />
+    <androidx.cardview.widget.CardView n1:id="@id/bpl" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:layout_margin="20.0dip" n1:layout_marginTop="20.0dip" bj2="?f_2" bj3="24.0dip" bj4="0.0dip" bj6="0.0dip" c5j="sac" c62="sac" c65="@id/tv_privilege_content">
+        <X.030i n1:textColor="?f_n" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/bpj" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="12.0dip" n1:layout_marginRight="12.0dip" n1:layout_marginHorizontal="12.0dip" style="@style/a_o" />
+    </androidx.cardview.widget.CardView>
+    <X.030i n1:textColor="?faq" n1:gravity="center" n1:id="@id/lq3" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:text="@null" n1:layout_marginStart="20.0dip" n1:layout_marginEnd="20.0dip" c5j="sac" c62="sac" c65="@id/bpl" style="@style/sj" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.input.TuxTextView n1:textColor="@color/xn" n1:gravity="center_vertical" n1:id="@id/tv_desc" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="22.0dip" n1:layout_marginRight="16.0dip" n1:text="@null" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" gcz="bkh" />
-    <X.033b n1:id="@id/videoRecyclerView" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" bwj="16.0dip" c2z="16.0dip" c4p="16.0dip" />
-    <FrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip">
-        <X.0nc0 n1:layout_gravity="center_vertical" n1:id="@id/cry" n1:layout_width="10.0dip" n1:layout_height="2.0dip" n1:layout_marginStart="38.0dip" c21="false" fri="10.0dip" gik="true" />
-    </FrameLayout>
-</LinearLayout>

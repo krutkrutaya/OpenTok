@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/tako_image_container" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/tako_image_cover" n1:layout_width="120.0dip" n1:layout_height="120.0dip" bc0="ff9" bw5="?c_" c5d="sac" c5j="sac" c62="sac" c66="sac" fn6="?c_" />
+    <FrameLayout n1:id="@id/tako_image_loading_mask" n1:background="?a0i" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <X.03Iu n1:id="@id/tako_image_loading_view" n1:visibility="gone" n1:layout_width="48.0dip" n1:layout_height="48.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:id="@id/tako_image_loading_progress" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" c66="sac" gcz="bjs" />
+</androidx.constraintlayout.widget.ConstraintLayout>

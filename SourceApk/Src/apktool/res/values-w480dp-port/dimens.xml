@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="aco">0.0dip</dimen>
+    <dimen name="acq">22.0dip</dimen>
+    <dimen name="acr">48.0dip</dimen>
+    <dimen name="acv">48.0dip</dimen>
+    <dimen name="acw">48.0dip</dimen>
+    <dimen name="ad9">0.0dip</dimen>
+</resources>

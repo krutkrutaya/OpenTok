@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/ot4" n1:background="@drawable/ckq" n1:paddingTop="1.5dip" n1:paddingBottom="1.5dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:paddingStart="4.0dip" n1:paddingEnd="4.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:gravity="start|center" n1:id="@id/tv_live_boost_toggle_info_title" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="172.0dip" n1:singleLine="true" n1:textDirection="locale" n1:textAlignment="viewStart" gcz="bkv" />
-</LinearLayout>

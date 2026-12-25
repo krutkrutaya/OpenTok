@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/nav" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:scaleType="fitEnd" c5d="sac" c5i="1:1" c5j="sac" c66="sac" frd="@dimen/wb" frj="@dimen/wb" />
-    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/lw6" n1:layout_width="@dimen/vl" n1:layout_height="@dimen/vl" c5d="@id/tv_benefits_title" c62="sac" c66="@id/tv_benefits_title" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_benefits_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vi" n1:layout_marginStart="@dimen/wb" n1:layout_marginEnd="@dimen/vi" c5j="sac" c61="@id/lw6" c66="sac" gcz="bka" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/tv_benefits_content" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" n1:layout_marginBottom="@dimen/vi" n1:layout_marginEnd="@dimen/vi" c5d="sac" c5j="sac" c62="@id/tv_benefits_title" c65="@id/tv_benefits_title" gcz="bkc" />
-    <View n1:id="@id/tv_benefits_divider" n1:background="?a1e" n1:layout_width="fill_parent" n1:layout_height="1.0px" n1:layout_marginEnd="@dimen/vi" c5d="sac" c5j="sac" c62="sac" />
-</androidx.constraintlayout.widget.ConstraintLayout>

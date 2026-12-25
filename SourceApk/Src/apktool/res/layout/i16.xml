@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:id="@id/lue" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:divider="@drawable/feg" n1:showDividers="middle" />
+    <X.0353 n1:id="@id/luf" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" bc0="k28" frv="8.0dip" />
+</LinearLayout>

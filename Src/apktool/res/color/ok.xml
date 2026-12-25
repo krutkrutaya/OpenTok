@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<selector xmlns="">
-    <item n1:color="?bmc" n1:alpha="0.1"
-      xmlns:n1="http://schemas.android.com/apk/res/android" />
-</selector>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/mtw" n1:paddingLeft="12.0dip" n1:paddingRight="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="12.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.032S n1:id="@id/sm8" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" c62="sac" c66="sac" />
+    <View n1:id="@id/ytx" n1:background="?a1e" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="0.5dip" n1:layout_marginTop="12.0dip" c5e="@id/isg" c5j="sac" c62="sac" c65="@id/sm8" />
+    <com.ss.android.ugc.aweme.tako.botpage.bottombox.view.TakoEditText n1:textColor="?a30" n1:textColorHint="?a33" n1:gravity="center_vertical" n1:id="@id/isg" n1:paddingTop="11.0dip" n1:paddingBottom="11.0dip" n1:focusableInTouchMode="true" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginBottom="4.0dip" n1:minHeight="44.0dip" n1:hint="@null" n1:maxLines="5" n1:maxLength="5000" n1:fadeScrollbars="true" n1:textCursorDrawable="@drawable/dig" n1:textAlignment="viewStart" n1:paddingVertical="11.0dip" n1:lineHeight="24.0dip" c5d="sac" c5k="@id/tako_photo_picker_entrance_view_layout" c62="sac" c65="@id/sm7" gcz="bk3" />
+    <FrameLayout n1:id="@id/xd9" n1:visibility="gone" n1:layout_width="42.0dip" n1:layout_height="48.0dip" c5d="sac" c5j="sac">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/xd8" n1:layout_width="@dimen/apr" n1:layout_height="@dimen/apr" n1:layout_marginStart="10.0dip" />
+    </FrameLayout>
+    <FrameLayout n1:id="@id/tako_photo_picker_entrance_view_layout" n1:visibility="visible" n1:layout_width="30.0dip" n1:layout_height="48.0dip" n1:layout_marginStart="12.0dip" c5d="sac" c5k="@id/xd9">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/tako_photo_picker_entrance_icon" n1:layout_width="@dimen/apq" n1:layout_height="@dimen/apq" n1:importantForAccessibility="no" gdn="@raw/icon_image_square" gdq="@dimen/apq" ge3="@dimen/apq" ggv="?a30" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

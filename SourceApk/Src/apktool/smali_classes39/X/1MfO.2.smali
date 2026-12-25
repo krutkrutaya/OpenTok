@@ -1,0 +1,72 @@
+.class public final synthetic LX/1MfO;
+.super LX/03Js;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function1;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LX/03Js;",
+        "Lkotlin/jvm/functions/Function1<",
+        "Ljava/lang/Boolean;",
+        "Lkotlin/Unit;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic LL:LX/1MfI;
+
+.field public final synthetic LLJJIJI:LX/1MfP;
+
+
+# direct methods
+.method public constructor <init>(LX/1MfI;LX/1MfP;)V
+    .locals 6
+
+    move-object v0, p0
+
+    iput-object p1, v0, LX/1MfO;->LL:LX/1MfI;
+
+    iput-object p2, v0, LX/1MfO;->LLJJIJI:LX/1MfP;
+
+    const/4 v1, 0x1
+
+    const-class v2, LX/07v7;
+
+    const-string v3, "onSwipeBack"
+
+    const-string v4, "setFullGestureCallbacks$onSwipeBack(Lcom/ss/android/ugc/aweme/ui/fragment/PostModeDetailPageFragmentCommon;Lcom/ss/android/ugc/aweme/ui/view/CustomConstraintLayout;Z)V"
+
+    const/4 v5, 0x0
+
+    invoke-direct/range {v0 .. v5}, LX/03Js;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 3
+
+    check-cast p1, Ljava/lang/Boolean;
+
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v2
+
+    iget-object v1, p0, LX/1MfO;->LL:LX/1MfI;
+
+    iget-object v0, p0, LX/1MfO;->LLJJIJI:LX/1MfP;
+
+    invoke-static {v1, v0, v2}, LX/1MfM;->LIZ(LX/1MfI;LX/1MfP;Z)V
+
+    sget-object v0, Lkotlin/Unit;->LIZ:Lkotlin/Unit;
+
+    return-object v0
+.end method

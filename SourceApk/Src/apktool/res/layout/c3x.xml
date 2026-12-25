@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/pjh" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f8" n1:id="@id/tv_discover" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="19.0dip" n1:layout_marginBottom="12.0dip" n1:text="@null" n1:drawableLeft="@drawable/bls" n1:drawablePadding="5.0dip" n1:drawableStart="@drawable/bls" n1:layout_marginStart="16.0dip" c62="sac" c66="sac" gcz="bkb" />
+    <X.0awW n1:id="@id/viewpager" n1:layout_width="fill_parent" n1:layout_height="165.0dip" n1:layout_below="@id/tv_discover" c65="@id/tv_discover" />
+    <View n1:id="@id/yzf" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c65="@id/tv_discover" />
+    <X.11rE n1:id="@id/i2p" n1:paddingBottom="4.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c1c="5.0dip" c1e="5.0dip" c1i="0.34" c5d="@id/viewpager" c5j="sac" c62="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

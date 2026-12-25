@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:gravity="start|bottom" n1:orientation="horizontal" n1:paddingBottom="@dimen/w5" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.0LeJ n1:id="@id/d9w" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="8.0dip">
-        <X.0LzD n1:id="@id/d9y" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
-    </X.0LeJ>
-    <View n1:id="@id/q7t" n1:visibility="gone" n1:layout_width="@dimen/vi" n1:layout_height="@dimen/vd" />
-    <include layout="@layout/d1x" />
-</LinearLayout>

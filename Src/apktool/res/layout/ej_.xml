@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:background="?a11" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.11Po n1:id="@id/title_view" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c62="sac" c66="sac" />
-    <X.0348 n1:id="@id/ke1" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" bwt="olu" bwv="3" c62="sac" c65="@id/title_view" />
-    <LinearLayout n1:orientation="vertical" n1:id="@id/two_column_amenities" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5j="sac" c62="sac" c65="@id/title_view" />
-    <X.01Y5 n1:id="@id/cmx" n1:layout_width="wrap_content" n1:layout_height="wrap_content" bf4="e21" boi="ke1,two_column_amenities" />
-    <View n1:id="@id/te8" n1:background="?o8" n1:layout_width="fill_parent" n1:layout_height="8.0dip" n1:layout_marginTop="20.0dip" c65="@id/cmx" />
-</androidx.constraintlayout.widget.ConstraintLayout>

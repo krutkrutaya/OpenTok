@@ -1,0 +1,62 @@
+.class public final LX/0ad5;
+.super Landroid/view/ViewOutlineProvider;
+.source "SourceFile"
+
+
+# instance fields
+.field public final synthetic LIZ:F
+
+
+# direct methods
+.method public constructor <init>(F)V
+    .locals 0
+
+    iput p1, p0, LX/0ad5;->LIZ:F
+
+    invoke-direct {p0}, Landroid/view/ViewOutlineProvider;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getOutline(Landroid/view/View;Landroid/graphics/Outline;)V
+    .locals 6
+
+    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
+
+    move-result v0
+
+    if-lez v0, :cond_0
+
+    invoke-virtual {p1}, Landroid/view/View;->getHeight()I
+
+    move-result v0
+
+    if-lez v0, :cond_0
+
+    const/4 v1, 0x0
+
+    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
+
+    move-result v3
+
+    invoke-virtual {p1}, Landroid/view/View;->getHeight()I
+
+    move-result v4
+
+    iget v5, p0, LX/0ad5;->LIZ:F
+
+    float-to-int v0, v5
+
+    add-int/2addr v4, v0
+
+    move-object v0, p2
+
+    move v2, v1
+
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Outline;->setRoundRect(IIIIF)V
+
+    :cond_0
+    return-void
+.end method

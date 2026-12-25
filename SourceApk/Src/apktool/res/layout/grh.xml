@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:layout_marginBottom="10.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0329 n1:textColor="?fan" n1:ellipsize="end" n1:id="@id/tv_select_revenue_share_ratio_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="5.5dip" n1:text="@null" n1:maxLines="1" n1:layout_alignParentTop="true" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="12.0dip" n1:layout_toStartOf="@id/tv_select_revenue_share_ratio" n1:layout_alignParentStart="true" style="@style/a_n" />
+    <X.0329 n1:textColor="?faq" n1:id="@id/tv_select_revenue_share_ratio_des" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="5.5dip" n1:text="@null" n1:layout_below="@id/tv_select_revenue_share_ratio_title" n1:textAlignment="viewStart" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" n1:layout_alignParentStart="true" n1:layout_alignParentEnd="true" style="@style/a_y" />
+    <X.0326 n1:id="@id/tv_select_revenue_share_ratio" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="5.0dip" n1:layout_alignParentTop="true" n1:layout_marginEnd="16.0dip" n1:layout_alignParentEnd="true" />
+</RelativeLayout>

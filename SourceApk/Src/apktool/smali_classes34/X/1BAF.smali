@@ -1,0 +1,242 @@
+.class public final LX/1BAF;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic LL:I
+
+.field public final synthetic LLJJIJI:I
+
+.field public final synthetic LLJJIJIIJIL:Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Lcom/ss/android/ugc/aweme/feed/model/Aweme;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public final synthetic LLJJIJIL:LX/0RIx;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "LX/0RIx<",
+            "Ljava/lang/Object;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(IILjava/util/List;LX/0RIx;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(II",
+            "Ljava/util/List<",
+            "+",
+            "Lcom/ss/android/ugc/aweme/feed/model/Aweme;",
+            ">;",
+            "LX/0RIx<",
+            "Ljava/lang/Object;",
+            ">;)V"
+        }
+    .end annotation
+
+    iput p1, p0, LX/1BAF;->LL:I
+
+    iput p2, p0, LX/1BAF;->LLJJIJI:I
+
+    iput-object p3, p0, LX/1BAF;->LLJJIJIIJIL:Ljava/util/List;
+
+    iput-object p4, p0, LX/1BAF;->LLJJIJIL:LX/0RIx;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final LIZ()V
+    .locals 12
+
+    iget v2, p0, LX/1BAF;->LL:I
+
+    iget v0, p0, LX/1BAF;->LLJJIJI:I
+
+    if-gt v2, v0, :cond_4
+
+    :goto_0
+    iget-object v1, p0, LX/1BAF;->LLJJIJIIJIL:Ljava/util/List;
+
+    monitor-enter v1
+
+    :try_start_0
+    invoke-interface {v1}, Ljava/util/Collection;->isEmpty()Z
+
+    move-result v0
+
+    xor-int/lit8 v0, v0, 0x1
+
+    const/4 v4, 0x0
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {v1}, Ljava/util/List;->size()I
+
+    move-result v0
+
+    if-ge v2, v0, :cond_0
+
+    invoke-interface {v1, v2}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v3
+
+    goto :goto_1
+
+    :cond_0
+    move-object v3, v4
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    :goto_1
+    monitor-exit v1
+
+    if-eqz v3, :cond_2
+
+    iget-object v1, p0, LX/1BAF;->LLJJIJIL:LX/0RIx;
+
+    check-cast v3, Lcom/ss/android/ugc/aweme/feed/model/Aweme;
+
+    invoke-virtual {v3}, Lcom/ss/android/ugc/aweme/feed/model/Aweme;->getVideo()Lcom/ss/android/ugc/aweme/feed/model/Video;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_3
+
+    invoke-virtual {v0}, Lcom/ss/android/ugc/aweme/feed/model/Video;->getCover()Lcom/ss/android/ugc/aweme/base/model/UrlModel;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_3
+
+    invoke-virtual {v0}, Lcom/ss/android/ugc/aweme/base/model/UrlModel;->getUrlList()Ljava/util/List;
+
+    move-result-object v0
+
+    :goto_2
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {v0}, LX/0RIx;->LIZIZ(Ljava/util/List;)Ljava/lang/String;
+
+    move-result-object v6
+
+    sget-object v5, LX/0Gk3;->LIZ:LX/0Gk3;
+
+    const/4 v7, 0x0
+
+    const-string v8, ""
+
+    const/4 v9, -0x1
+
+    const/4 v11, 0x0
+
+    move v10, v9
+
+    invoke-virtual/range {v5 .. v11}, LX/0Gk3;->LIZ(Ljava/lang/String;LX/1V2w;Ljava/lang/String;IIZ)LX/0RWz;
+
+    iget-object v1, p0, LX/1BAF;->LLJJIJIL:LX/0RIx;
+
+    invoke-virtual {v3}, Lcom/ss/android/ugc/aweme/feed/model/Aweme;->getAuthor()Lcom/ss/android/ugc/aweme/profile/model/User;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {v0}, Lcom/ss/android/ugc/aweme/profile/model/User;->getAvatarThumb()Lcom/ss/android/ugc/aweme/base/model/UrlModel;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {v0}, Lcom/ss/android/ugc/aweme/base/model/UrlModel;->getUrlList()Ljava/util/List;
+
+    move-result-object v4
+
+    :cond_1
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {v4}, LX/0RIx;->LIZIZ(Ljava/util/List;)Ljava/lang/String;
+
+    move-result-object v6
+
+    sget-object v5, LX/0Gk3;->LIZ:LX/0Gk3;
+
+    const-string v8, ""
+
+    move v10, v9
+
+    invoke-virtual/range {v5 .. v11}, LX/0Gk3;->LIZ(Ljava/lang/String;LX/1V2w;Ljava/lang/String;IIZ)LX/0RWz;
+
+    :cond_2
+    iget v0, p0, LX/1BAF;->LLJJIJI:I
+
+    if-eq v2, v0, :cond_4
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_0
+
+    :cond_3
+    move-object v0, v4
+
+    goto :goto_2
+
+    :catchall_0
+    move-exception v0
+
+    monitor-exit v1
+
+    throw v0
+
+    :cond_4
+    return-void
+.end method
+
+.method public final run()V
+    .locals 3
+
+    const-string v2, "SearchImagePreloader@5679.prefetchOnFling$1"
+
+    invoke-static {v2}, LX/02xm;->LIZ(Ljava/lang/String;)V
+
+    :try_start_0
+    invoke-virtual {p0}, LX/1BAF;->LIZ()V
+
+    goto :goto_0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    :catchall_0
+    move-exception v1
+
+    invoke-static {v1}, LX/08pR;->LIZ(Ljava/lang/Throwable;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    throw v1
+
+    :cond_0
+    :goto_0
+    invoke-static {v2}, LX/02xm;->LIZIZ(Ljava/lang/String;)V
+
+    return-void
+.end method

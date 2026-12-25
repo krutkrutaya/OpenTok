@@ -1,0 +1,24 @@
+package X;
+
+import kotlin.Unit;
+import kotlin.jvm.functions.Function0;
+
+/* renamed from: X.0DKL, reason: invalid class name */
+/* loaded from: D:\OpenTok\work\dex\classes7.dex */
+public final class C0DKL extends 02zD implements Function0<Unit> {
+    public final /* synthetic */ int LL;
+    public final /* synthetic */ boolean LLJJIJI;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C0DKL(int i, boolean z) {
+        super(0);
+        this.LL = i;
+        this.LLJJIJI = z;
+    }
+
+    public final Object invoke() {
+        C0CV0.LLJLIL = this.LL > 0 ? "count" : this.LLJJIJI ? "dot" : "none";
+        C0CV0.LJII();
+        return Unit.LIZ;
+    }
+}

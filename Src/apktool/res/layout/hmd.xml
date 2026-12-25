@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:gravity="start|center" n1:orientation="horizontal" n1:background="@drawable/e5b" n1:layout_width="wrap_content" n1:layout_height="24.0dip" n1:paddingStart="4.0dip" n1:paddingEnd="8.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.0353 n1:id="@id/czo" n1:layout_width="16.0dip" n1:layout_height="16.0dip" bw5="@drawable/f61" bw6="ff9" fn6="?g9w" frc="true" />
-    <X.030i n1:textColor="?g9u" n1:ellipsize="end" n1:gravity="center" n1:id="@id/czu" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:text="@null" n1:maxLines="1" n1:layout_marginStart="4.0dip" style="@style/aa0" />
-    <androidx.appcompat.widget.AppCompatImageView n1:id="@id/ttlive_message_be_at_arrow" n1:visibility="gone" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:layout_marginStart="6.0dip" fx5="@drawable/eva" />
-</LinearLayout>

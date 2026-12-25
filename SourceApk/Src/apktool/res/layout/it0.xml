@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0xoD n1:orientation="horizontal" n1:id="@id/z3k" n1:background="?a0n" n1:paddingLeft="6.0dip" n1:paddingTop="6.0dip" n1:paddingRight="6.0dip" n1:paddingBottom="6.0dip" n1:layout_width="fill_parent" n1:layout_height="60.0dip" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" g8_="?a0n" g8p="@dimen/d7" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.cardview.widget.CardView n1:id="@id/nzp" n1:visibility="gone" n1:layout_width="@dimen/ap2" n1:layout_height="@dimen/ap2" bj2="?ev" bj3="@dimen/d7">
+        <ImageView n1:id="@id/text_img" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:src="@drawable/c5o" n1:scaleType="centerInside" n1:importantForAccessibility="no" />
+    </androidx.cardview.widget.CardView>
+    <androidx.cardview.widget.CardView n1:id="@id/nwo" n1:layout_width="@dimen/ap2" n1:layout_height="@dimen/ap2" n1:layout_marginEnd="8.0dip" bj2="?ev" bj3="@dimen/d7" bj4="0.0dip">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/x_6" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:src="@drawable/c6g" n1:scaleType="centerInside" />
+    </androidx.cardview.widget.CardView>
+    <androidx.cardview.widget.CardView n1:id="@id/nk3" n1:visibility="gone" n1:layout_width="@dimen/ap2" n1:layout_height="@dimen/ap2" n1:layout_marginLeft="2.0dip" n1:layout_marginRight="8.0dip" n1:layout_marginStart="2.0dip" n1:layout_marginEnd="8.0dip" bj2="?ev" bj3="@dimen/d7" bj4="0.0dip">
+        <TextView n1:textSize="8.0sp" n1:textColor="?f6" n1:gravity="center_horizontal" n1:layout_gravity="center" n1:id="@id/l1w" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="GIPHY" n1:drawableTop="@drawable/c2_" n1:drawablePadding="4.0dip" />
+    </androidx.cardview.widget.CardView>
+    <androidx.recyclerview.widget.RecyclerView n1:id="@id/ogi" n1:fadingEdgeLength="3.0dip" n1:layout_width="fill_parent" n1:layout_height="@dimen/ap2" n1:requiresFadingEdge="horizontal" />
+</X.0xoD>

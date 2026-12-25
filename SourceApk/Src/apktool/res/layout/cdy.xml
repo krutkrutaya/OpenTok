@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="28.0dip" n1:maxWidth="140.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/ihz" n1:layout_width="20.0dip" n1:layout_height="20.0dip" c5d="sac" c62="sac" c66="sac" />
+    <TextView n1:textSize="13.0dip" n1:textStyle="bold" n1:textColor="?a0s" n1:ellipsize="end" n1:id="@id/ii0" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="104.0dip" n1:maxLines="1" n1:includeFontPadding="false" n1:lineSpacingMultiplier="1.05" n1:layout_marginEnd="@dimen/yq" n1:textFontWeight="900" c5_="true" c5d="sac" c5j="sac" c61="@id/ihz" c66="sac" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/ihy" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" c5j="sac" c66="@id/ii0" gdn="@raw/icon_chevron_right_offset_small_ltr" gdw="true" ggv="?f7" />
+</androidx.constraintlayout.widget.ConstraintLayout>

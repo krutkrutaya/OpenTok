@@ -1,0 +1,11 @@
+.class public interface abstract Lcom/ss/android/ugc/aweme/ad/feed/component/videoshrink/ICommerceLandingPageVideoShrinkAbility;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LX/03dX;
+
+
+# virtual methods
+.method public abstract An1()Z
+.end method

@@ -1,0 +1,15 @@
+package X;
+
+import kotlin.jvm.functions.Function1;
+
+/* renamed from: X.1mGH, reason: invalid class name */
+/* loaded from: D:\OpenTok\work\dex\classes53.dex */
+public final class C1mGH extends 02zD implements Function1<06mm, Boolean> {
+    public C1mGH() {
+        super(1);
+    }
+
+    public final Object invoke(Object obj) {
+        return Boolean.valueOf(obj instanceof C1mFR);
+    }
+}

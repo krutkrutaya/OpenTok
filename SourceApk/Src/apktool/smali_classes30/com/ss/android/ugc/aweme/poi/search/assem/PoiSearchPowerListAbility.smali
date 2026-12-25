@@ -1,0 +1,11 @@
+.class public interface abstract Lcom/ss/android/ugc/aweme/poi/search/assem/PoiSearchPowerListAbility;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LX/03dX;
+
+
+# virtual methods
+.method public abstract getPowerList()LX/032S;
+.end method

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/q4g" n1:background="?cb" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/iql" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c66="sac" />
+    <X.0311 n1:textColor="?a30" n1:textColorHint="?a38" n1:gravity="center_vertical" n1:id="@id/iqk" n1:paddingLeft="@dimen/vi" n1:paddingTop="@dimen/vl" n1:paddingRight="@dimen/vi" n1:paddingBottom="@dimen/vl" n1:focusable="true" n1:focusableInTouchMode="true" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="@dimen/vl" n1:minHeight="52.0dip" n1:inputType="textMultiLine" n1:textAlignment="viewStart" n1:layout_marginHorizontal="16.0dip" n1:paddingHorizontal="@dimen/vi" n1:paddingVertical="@dimen/vl" c5d="sac" c5j="sac" c62="sac" c65="@id/iql" gcz="bjv" />
+    <X.034B n1:id="@id/pur" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

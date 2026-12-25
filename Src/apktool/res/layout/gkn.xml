@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:focusable="true" n1:focusableInTouchMode="true" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginHorizontal="16.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.0sA2 n1:id="@id/s5t" n1:layout_width="0.0dip" n1:layout_height="40.0dip" n1:layout_marginTop="16.0dip" c5k="@id/s5s" c5s="0.5" c62="sac" c66="sac" style="@style/a9r" />
-    <X.0sA2 n1:id="@id/s5s" n1:layout_width="0.0dip" n1:layout_height="40.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginStart="8.0dip" c5k="@id/s5u" c5s="0.5" c61="@id/s5t" c66="sac" style="@style/a9r" />
-    <X.0sA2 n1:id="@id/s5u" n1:layout_width="0.0dip" n1:layout_height="40.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginStart="8.0dip" c5k="@id/s5v" c5s="0.5" c61="@id/s5s" c66="sac" style="@style/a9r" />
-    <X.0sA2 n1:id="@id/s5v" n1:layout_width="0.0dip" n1:layout_height="40.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginStart="8.0dip" c5j="sac" c5s="0.5" c61="@id/s5u" c66="sac" style="@style/a9r" />
-</androidx.constraintlayout.widget.ConstraintLayout>

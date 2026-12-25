@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="89.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.cardview.widget.CardView n1:id="@id/xjg" n1:layout_width="fill_parent" n1:layout_height="81.0dip" bj3="12.0dip" bj4="0.0dip" c5j="sac" c62="sac" c66="sac">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <View n1:id="@id/u0q" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.cardview.widget.CardView>
+    <X.0354 n1:id="@id/j2_" n1:layout_width="65.0dip" n1:layout_height="65.0dip" n1:layout_marginStart="8.0dip" c5d="@id/xjg" c62="@id/xjg" c66="@id/xjg" g_f="8.0dip" />
+    <X.030i n1:textColor="?fan" n1:id="@id/tv_by" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:lines="1" n1:layout_marginStart="12.0dip" c5d="@id/xjg" c61="@id/j2_" c66="@id/xjg" style="@style/a_l" />
+    <X.0353 n1:id="@id/d8j" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginStart="4.0dip" bw5="@drawable/f61" bw6="ff9" c5d="@id/xjg" c61="@id/tv_by" c66="@id/xjg" fn6="?cce" frc="true" />
+    <X.030i n1:textColor="?fan" n1:ellipsize="end" n1:gravity="start" n1:id="@id/tv_nick_name" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:lines="1" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="20.0dip" c5d="@id/xjg" c5j="sac" c61="@id/d8j" c66="@id/xjg" style="@style/a_l" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <LinearLayout n1:gravity="center_vertical" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
-        <com.bytedance.tux.input.TuxTextView n1:textSize="15.0dip" n1:textColor="?f9" n1:layout_gravity="center_horizontal" n1:id="@id/tv_retry_msg" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bjq" />
-        <com.bytedance.tux.input.TuxTextView n1:textSize="14.0dip" n1:textColor="?f6" n1:layout_gravity="center_horizontal" n1:id="@id/tv_retry" n1:background="@drawable/ddn" n1:paddingLeft="27.5dip" n1:paddingTop="5.5dip" n1:paddingRight="27.5dip" n1:paddingBottom="5.5dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:text="@null" n1:paddingStart="27.5dip" n1:paddingEnd="27.5dip" gcz="bka" />
-    </LinearLayout>
-</FrameLayout>

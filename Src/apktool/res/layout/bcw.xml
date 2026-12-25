@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/x_v" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="@dimen/ri" n1:paddingEnd="@dimen/ri" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.icon.TuxIconView n1:id="@id/ons" n1:layout_width="16.0dip" n1:layout_height="16.0dip" c62="sac" c66="sac" gdn="@raw/icon_truck_moving_ltr" ggv="?a30" />
-    <LinearLayout n1:orientation="vertical" n1:id="@id/qk2" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="4.0dip" c5k="@id/w9m" c61="@id/ons" c66="sac" c6v="0.0dip" />
-    <com.bytedance.tux.icon.TuxIconView n1:id="@id/w9m" n1:layout_width="12.0dip" n1:layout_height="12.0dip" c5d="sac" c5j="sac" c66="sac" gdn="@raw/icon_chevron_right_offset_ltr" ggv="?a33" />
-</androidx.constraintlayout.widget.ConstraintLayout>

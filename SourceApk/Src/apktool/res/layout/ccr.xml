@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/mit" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:layout_marginStart="6.0dip" c5d="sac" c62="sac" c66="sac">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/im3" n1:layout_width="78.0dip" n1:layout_height="78.0dip" frv="@dimen/cz" />
+        <LinearLayout n1:gravity="center" n1:id="@id/dre" n1:visibility="gone" n1:layout_width="78.0dip" n1:layout_height="78.0dip" />
+    </FrameLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/czx" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c62="sac" c66="sac">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/gui" n1:visibility="gone" n1:layout_width="70.0dip" n1:layout_height="20.0dip" n1:layout_marginLeft="12.0dip" n1:layout_marginTop="4.0dip" c5w="sac" c66="sac">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/guh" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="14.0dip" n1:textDirection="ltr" c5d="sac" c5w="sac" c66="sac" gcz="bk9" />
+            <X.10Uo n1:textColor="?f6" n1:id="@id/vsh" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="24.0dip" n1:textAlignment="viewStart" c5d="sac" c5s="0.0" c5w="sac" c66="sac" gcz="bk9" />
+            <X.10Uo n1:textColor="?f6" n1:id="@id/jjv" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="-7.0dip" n1:alpha="1.0" n1:textDirection="ltr" n1:textAlignment="viewStart" c5d="sac" c5s="0.0" c5x="@id/vsh" c60="sac" c66="sac" gcz="bkf" visibility="gone" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/gta" n1:visibility="gone" n1:layout_width="29.0dip" n1:layout_height="29.0dip" c5w="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.1NxN n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/ul0" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="1.0dip" n1:maxLines="1" n1:includeFontPadding="false" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="28.0dip" c2g="true" c5j="sac" c61="@id/mit" c66="@id/mit" fbz="16.0dip" gcz="bka" />
+    <FrameLayout n1:id="@id/d1l" n1:clipChildren="false" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" c5j="sac" c62="@id/ul0" c65="@id/ul0" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/h8r" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5e="@id/in2" c62="@id/ul0" gcz="bkg" />
+    <FrameLayout n1:id="@id/in2" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="-2.0dip" n1:layout_marginEnd="8.0dip" c5d="sac" c5s="0.0" c5u="1.0" c62="@id/ul0">
+        <X.0OEv n1:id="@id/in5" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="8.0dip" fo_="?a30" />
+        <X.0OEv n1:id="@id/in4" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="8.0dip" fo_="?a30" />
+    </FrameLayout>
+    <FrameLayout n1:id="@id/ins" n1:visibility="gone" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/xw" n1:layout_marginStart="-2.0dip" n1:layout_marginEnd="8.0dip" c5j="sac" c5s="0.0" c5u="1.0" c62="@id/ul0" c65="@id/ul0" />
+    <X.031L n1:textColor="?f6" n1:ellipsize="end" n1:id="@id/ild" n1:paddingLeft="8.0dip" n1:paddingRight="8.0dip" n1:layout_width="wrap_content" n1:layout_height="24.0dip" n1:layout_marginBottom="2.0dip" n1:minWidth="64.0dip" n1:layout_marginEnd="2.0dip" n1:paddingHorizontal="8.0dip" c5d="sac" c5j="sac" gc9="tiny" gca="ufs" gcz="bkh" />
+    <X.031L n1:textColor="?f6" n1:ellipsize="end" n1:id="@id/il_" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="24.0dip" n1:layout_marginBottom="2.0dip" n1:text="double_bid" c5d="sac" c5j="sac" c5s="0.0" c5u="1.0" c61="@id/il9" gc9="tiny" gca="ufs" gcz="bkh" />
+    <X.031L n1:ellipsize="end" n1:id="@id/il9" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="24.0dip" n1:layout_marginBottom="2.0dip" n1:maxLines="1" n1:layout_marginStart="@dimen/xj" n1:layout_marginEnd="6.0dip" c5d="sac" c5k="@id/il_" c5s="0.0" c5u="1.0" c62="@id/ul0" gc9="tiny" gca="x7g" gcz="bkh" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="end" n1:id="@id/qbt" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginBottom="2.0dip" n1:maxLines="1" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="2.0dip" c5d="sac" c5j="sac" c5t="s6t" c61="@id/in2" gcz="bka" />
+</merge>

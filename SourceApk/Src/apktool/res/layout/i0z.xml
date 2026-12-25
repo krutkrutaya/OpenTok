@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:background="?f_0" n1:layout_width="fill_parent" n1:layout_height="1.0px" n1:layout_marginBottom="15.0dip" />
+    <X.031L n1:id="@id/vpb" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip" n1:text="@null" n1:layout_marginHorizontal="16.0dip" bdf="16.0sp" gcz="bju" />
+    <X.031L n1:id="@id/vty" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginRight="16.0dip" n1:text="@null" n1:layout_marginHorizontal="16.0dip" bdf="16.0sp" gca="x7g" gcz="bju" />
+    <com.bytedance.tux.input.TuxTextView n1:gravity="center" n1:id="@id/l2y" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginRight="16.0dip" n1:text="@null" n1:layout_marginHorizontal="16.0dip" gcz="bjw" />
+    <com.bytedance.tux.input.TuxTextView n1:gravity="center" n1:id="@id/view_more_playbook_button" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginRight="16.0dip" n1:text="@null" n1:layout_marginHorizontal="16.0dip" gcz="bjw" />
+    <X.031L n1:id="@id/view_more_playbook_primary_button" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginRight="16.0dip" n1:text="@null" n1:layout_marginHorizontal="16.0dip" bdf="16.0sp" gcz="bju" />
+</LinearLayout>

@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <FrameLayout n1:id="@id/zop" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="40.0dip" c62="sac" c66="sac">
-        <X.03GZ n1:layout_gravity="center" n1:layout_width="fill_parent" n1:layout_height="fill_parent" gfv="q_q" gfw="true" gg1="8.0dip" gg4="q_q" />
-    </FrameLayout>
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/zo_" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c62="sac" c66="sac" gcz="bjq" />
-</androidx.constraintlayout.widget.ConstraintLayout>

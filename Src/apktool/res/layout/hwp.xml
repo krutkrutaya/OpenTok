@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout n1:id="@id/fw6" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.0329 n1:textSize="15.0sp" n1:textColor="?f8i" n1:ellipsize="end" n1:id="@id/fw_" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginBottom="8.0dip" n1:text="@null" n1:maxLines="2" n1:layout_alignParentTop="true" n1:textAlignment="viewStart" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="12.0dip" n1:layout_alignParentStart="true" style="@style/a_n" />
-    <X.0329 n1:textSize="13.0sp" n1:textColor="?faq" n1:ellipsize="end" n1:id="@id/fw7" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="12.0dip" n1:text="@null" n1:maxLines="5" n1:layout_below="@id/fw_" n1:lineSpacingExtra="3.0dip" n1:textAlignment="viewStart" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" n1:layout_alignParentStart="true" bxt="vr4" />
-    <RelativeLayout n1:gravity="center_vertical" n1:id="@id/fw9" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:layout_alignBottom="@id/fw_" n1:layout_alignParentTop="true" n1:layout_marginEnd="16.0dip" n1:layout_alignParentEnd="true">
-        <X.03A0 n1:gravity="center_vertical" n1:id="@id/fw8" n1:clickable="true" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:checked="false" />
-    </RelativeLayout>
-</RelativeLayout>

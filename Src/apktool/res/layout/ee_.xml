@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/flf" n1:background="?vo" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.032S n1:id="@id/cjp" n1:background="?cb" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
-</androidx.constraintlayout.widget.ConstraintLayout>

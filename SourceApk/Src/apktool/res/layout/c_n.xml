@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/po0" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:baselineAligned="true"
+      xmlns:n1="http://schemas.android.com/apk/res/android">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:gravity="start" n1:id="@id/tv_product_sales_price" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:textAlignment="viewStart" gcz="bjo" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f_" n1:ellipsize="end" n1:gravity="start" n1:id="@id/tv_product_original_price" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:textAlignment="viewStart" n1:layout_marginStart="4.0dip" gcz="bkg" />
+    </LinearLayout>
+    <LinearLayout n2:gravity="center_vertical" n2:orientation="horizontal" n2:id="@id/po_" n2:visibility="gone" n2:layout_width="wrap_content" n2:layout_height="fill_parent"
+      xmlns:n2="http://schemas.android.com/apk/res/android">
+        <X.120h n2:id="@id/vck" n2:layout_width="wrap_content" n2:layout_height="wrap_content" gfd="?f7" gff="?c_" />
+        <com.bytedance.tux.input.TuxTextView n2:textColor="?a33" n2:ellipsize="end" n2:gravity="start" n2:id="@id/tv_rating" n2:layout_width="wrap_content" n2:layout_height="wrap_content" n2:maxLines="1" n2:textAlignment="viewStart" n2:layout_marginStart="3.0dip" gcz="bkg" />
+        <View n2:id="@id/hyb" n2:background="?od" n2:layout_width="1.0dip" n2:layout_height="8.0dip" n2:layout_marginStart="4.0dip" n2:layout_marginEnd="4.0dip" />
+        <com.bytedance.tux.input.TuxTextView n2:textColor="?a33" n2:ellipsize="end" n2:gravity="start" n2:id="@id/tv_sales" n2:layout_width="wrap_content" n2:layout_height="wrap_content" n2:maxLines="1" n2:textAlignment="viewStart" gcz="bkg" />
+    </LinearLayout>
+    <FrameLayout n3:gravity="center_vertical" n3:id="@id/k_4" n3:visibility="gone" n3:layout_width="wrap_content" n3:layout_height="fill_parent"
+      xmlns:n3="http://schemas.android.com/apk/res/android" />
+</merge>

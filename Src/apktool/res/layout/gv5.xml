@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="16.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.030i n1:id="@id/tv_dialog_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="15.0dip" n1:layout_marginBottom="15.0dip" n1:text="@null" n1:layout_marginVertical="15.0dip" c5e="@id/time_options_recycler_view" c5j="sac" c62="sac" c66="sac" style="@style/a_h" />
-    <X.034Y n1:id="@id/time_options_recycler_view" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="32.0dip" c5d="sac" c62="sac" c65="@id/tv_dialog_title" c67="0.0" />
-</androidx.constraintlayout.widget.ConstraintLayout>

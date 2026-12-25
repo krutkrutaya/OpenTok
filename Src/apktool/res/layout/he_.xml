@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:gravity="center_vertical" n1:layout_gravity="center_vertical" n1:orientation="horizontal" n1:background="?g98" n1:paddingLeft="8.0dip" n1:paddingTop="7.0dip" n1:paddingRight="8.0dip" n1:paddingBottom="7.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:paddingHorizontal="8.0dip" n1:paddingVertical="7.0dip" fp5="2.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.030i n1:textColor="?g_a" n1:ellipsize="end" n1:gravity="center" n1:id="@id/n5l" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="17.0dip" n1:maxLines="1" n1:includeFontPadding="false" style="@style/aa0" />
-    <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center_vertical" n1:id="@id/n3x" n1:visibility="gone" n1:layout_width="17.0dip" n1:layout_height="17.0dip" c0a="?g_a" />
-    <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center_vertical" n1:id="@id/hj_" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:layout_marginStart="4.0dip" bzt="?ez5" c0a="?g_b" />
-</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0QeQ n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/odk" n1:background="?a0i" n1:focusable="true" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="32.0dip" n1:layout_margin="4.0dip" n1:paddingStart="8.0dip" n1:paddingEnd="6.0dip" frx="@dimen/dd" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:ellipsize="end" n1:id="@id/tv_view_chapters" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:layout_weight="1.0" n1:layout_marginEnd="2.0dip" gcz="bke" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/nd2" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_chevron_up" ggv="?a0p" />
+</X.0QeQ>

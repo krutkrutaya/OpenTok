@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_margin="@dimen/b5l" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/bpl" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="@dimen/b5l">
+        <X.0367 n1:id="@id/czp" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="@dimen/b5l" n1:text="@null" n1:layout_weight="1.0" n1:layout_marginStart="@dimen/b5l" style="@style/a8_" />
+        <X.0367 n1:id="@id/watch_live_button" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_weight="1.0" n1:layout_marginStart="@dimen/b5l" style="@style/a9e" />
+        <X.0367 n1:id="@id/oux" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="@dimen/b5k" n1:layout_weight="1.0" bzt="?e2w" c0a="?a30" style="@style/a9e" />
+        <X.0367 n1:id="@id/unlinkmic_button" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="@dimen/b5k" n1:layout_weight="1.0" bzt="@drawable/ffc" style="@style/a9e" />
+        <X.0367 n1:id="@id/kf4" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="@dimen/b5k" n1:layout_marginRight="@dimen/b5l" n1:text="@null" n1:layout_weight="1.0" n1:layout_marginStart="@dimen/b5k" n1:layout_marginEnd="@dimen/b5l" style="@style/a8l" />
+        <X.0367 n1:id="@id/zi6" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginRight="@dimen/b5l" n1:text="@null" n1:layout_weight="3.1" n1:layout_marginEnd="@dimen/b5l" style="@style/a8l" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="@drawable/e05" n1:paddingTop="10.0dip" n1:paddingBottom="10.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingVertical="10.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:id="@id/tv_duration" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="5.5dip" n1:layout_marginBottom="5.5dip" n1:layout_marginVertical="5.5dip" c5d="sac" c62="sac" c66="sac" style="@style/a_o" />
+    <X.17QQ n1:id="@id/time_option_radio_btn" n1:focusable="false" n1:focusableInTouchMode="false" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:scaleX="0.9" n1:scaleY="0.9" c5d="sac" c5j="sac" c66="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

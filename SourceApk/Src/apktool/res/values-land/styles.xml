@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="tp" parent="@style/t3">
+        <item name="android:backgroundDimAmount">?g_4</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowAnimationStyle">@style/bg</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="c_c">@style/a42</item>
+    </style>
+    <style name="tv" parent="@style/t3">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowAnimationStyle">@style/bg</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowSoftInputMode">adjustResize</item>
+        <item name="gkc">false</item>
+        <item name="gkm">true</item>
+    </style>
+    <style name="vw" parent="@style/vp">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowAnimationStyle">@style/bl</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+    <style name="a3q" parent="@style/hm">
+        <item name="g14">ff8</item>
+        <item name="g1i">k2f</item>
+    </style>
+    <style name="a42" parent="@style/a3k">
+        <item name="android:backgroundDimAmount">?g_4</item>
+        <item name="android:background">?g9_</item>
+        <item name="android:elevation">0.0dip</item>
+        <item name="bgr">@dimen/a9n</item>
+        <item name="c_1">false</item>
+        <item name="c_5">@dimen/a9y</item>
+        <item name="c__">0.0dip</item>
+        <item name="g7m">@dimen/a9n</item>
+    </style>
+    <style name="a6l" parent="@style/a3c">
+        <item name="android:textAppearance">?g4o</item>
+        <item name="android:textColor">?bm_</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:maxLines">@integer/by</item>
+    </style>
+</resources>

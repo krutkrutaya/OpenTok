@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:layout_width="fill_parent" n1:layout_height="59.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:layout_gravity="center" n1:id="@id/rdz" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="New follower" gcz="bjl" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|center" n1:id="@id/re0" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:contentDescription="close new follower sheet" n1:layout_marginEnd="10.0dip" gdn="@raw/icon_x_mark_small" ggv="?a0p" />
+    </FrameLayout>
+    <androidx.compose.ui.platform.ComposeView n1:id="@id/rdy" n1:layout_width="fill_parent" n1:layout_height="531.0dip" />
+</LinearLayout>

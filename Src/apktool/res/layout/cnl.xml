@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout n1:background="@color/r_" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.0pul n1:id="@id/videoSurface" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginLeft="@dimen/bdl" n1:layout_marginRight="@dimen/bdl" />
-    <ImageView n1:id="@id/videoSurfaceCover" n1:background="@color/r_" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginLeft="@dimen/bdl" n1:layout_marginRight="@dimen/bdl" />
-    <ProgressBar n1:id="@id/videoLoading" n1:visibility="gone" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:layout_centerInParent="true" />
-    <TextView n1:textSize="14.0sp" n1:textColor="#fff5f5f5" n1:id="@id/videoError" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_centerInParent="true" />
-    <ImageView n1:id="@id/nsp" n1:visibility="gone" n1:layout_width="45.0dip" n1:layout_height="45.0dip" n1:scaleType="centerInside" n1:layout_centerInParent="true" />
-</RelativeLayout>

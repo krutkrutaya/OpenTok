@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.widget.RadiusLayout n1:layout_gravity="start" n1:id="@id/top1_aigc_image_root" n1:layout_width="fill_parent" n1:layout_height="wrap_content" bpb="@dimen/d8" fp6="?a1e" fp9="0.5dip">
-        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/top1_aigc_image" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:contentDescription="@null" n1:importantForAccessibility="no" bc0="ff9" />
-    </com.bytedance.tux.widget.RadiusLayout>
-</FrameLayout>

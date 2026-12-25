@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1Nu7 n1:id="@id/ivp" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ImageView n1:id="@id/l2p" n1:padding="8.0dip" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:src="@drawable/coy" />
+    <X.031L n1:textColor="?f6" n1:layout_gravity="end|bottom" n1:id="@id/y84" n1:paddingLeft="20.0dip" n1:paddingTop="4.5dip" n1:paddingRight="20.0dip" n1:paddingBottom="4.5dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gca="gk3" />
+</FrameLayout>

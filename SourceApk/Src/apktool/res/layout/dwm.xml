@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="horizontal" n1:id="@id/utl" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/txt_status" n1:layout_width="wrap_content" n1:layout_height="fill_parent" gcz="bk_" />
+    <View n1:id="@id/ytx" n1:background="?f6" n1:layout_width="1.0dip" n1:layout_height="10.0dip" n1:layout_marginTop="3.0dip" n1:layout_marginBottom="3.0dip" n1:alpha="0.75" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip" />
+    <RelativeLayout n1:id="@id/utr" n1:clipChildren="false" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0">
+        <HorizontalScrollView n1:scrollbars="none" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:layout_centerVertical="true" n1:layout_alignParentStart="true">
+            <X.033m n1:orientation="horizontal" n1:id="@id/utq" n1:layout_width="wrap_content" n1:layout_height="fill_parent" />
+        </HorizontalScrollView>
+    </RelativeLayout>
+</LinearLayout>

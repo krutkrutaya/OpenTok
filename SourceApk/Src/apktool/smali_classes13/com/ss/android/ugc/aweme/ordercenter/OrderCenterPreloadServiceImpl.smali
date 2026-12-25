@@ -1,0 +1,60 @@
+.class public final Lcom/ss/android/ugc/aweme/ordercenter/OrderCenterPreloadServiceImpl;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/ss/android/ugc/aweme/setting/services/IOrderCenterPreloadService;
+
+
+# static fields
+.field public static volatile synthetic LIZ:Lcom/ss/android/ugc/aweme/ordercenter/OrderCenterPreloadServiceImpl;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static synthetic LIZ()Lcom/ss/android/ugc/aweme/ordercenter/OrderCenterPreloadServiceImpl;
+    .locals 2
+
+    sget-object v0, Lcom/ss/android/ugc/aweme/ordercenter/OrderCenterPreloadServiceImpl;->LIZ:Lcom/ss/android/ugc/aweme/ordercenter/OrderCenterPreloadServiceImpl;
+
+    if-eqz v0, :cond_0
+
+    return-object v0
+
+    :cond_0
+    const-class v1, Lcom/ss/android/ugc/aweme/ordercenter/OrderCenterPreloadServiceImpl;
+
+    monitor-enter v1
+
+    :try_start_0
+    sget-object v0, Lcom/ss/android/ugc/aweme/ordercenter/OrderCenterPreloadServiceImpl;->LIZ:Lcom/ss/android/ugc/aweme/ordercenter/OrderCenterPreloadServiceImpl;
+
+    if-nez v0, :cond_1
+
+    new-instance v0, Lcom/ss/android/ugc/aweme/ordercenter/OrderCenterPreloadServiceImpl;
+
+    invoke-direct {v0}, Lcom/ss/android/ugc/aweme/ordercenter/OrderCenterPreloadServiceImpl;-><init>()V
+
+    sput-object v0, Lcom/ss/android/ugc/aweme/ordercenter/OrderCenterPreloadServiceImpl;->LIZ:Lcom/ss/android/ugc/aweme/ordercenter/OrderCenterPreloadServiceImpl;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    :cond_1
+    monitor-exit v1
+
+    return-object v0
+
+    :catchall_0
+    move-exception v0
+
+    monitor-exit v1
+
+    throw v0
+.end method

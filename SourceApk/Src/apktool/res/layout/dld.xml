@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.035B n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="64.0dip" n1:layout_marginLeft="8.0dip" n1:layout_marginRight="8.0dip" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip" g8p="7.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0323 n1:textColor="@color/t5" n1:gravity="center" n1:id="@id/fgr" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:layout_marginRight="16.0dip" n1:text="@null" n1:layout_alignParentRight="true" n1:layout_marginEnd="16.0dip" n1:layout_alignParentEnd="true" style="@style/ai9" />
+    <View n1:id="@id/fgs" n1:background="@color/sp" n1:layout_width="0.5dip" n1:layout_height="36.0dip" n1:layout_marginRight="16.0dip" n1:layout_toLeftOf="@id/fgr" n1:layout_centerVertical="true" n1:layout_marginEnd="16.0dip" n1:layout_toStartOf="@id/fgr" />
+    <com.ss.android.ugc.tools.view.style.StyleRecyclerView n1:id="@id/six" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="6.0dip" n1:layout_marginRight="6.0dip" n1:layout_toLeftOf="@id/fgs" n1:layout_centerInParent="true" n1:layout_toStartOf="@id/fgs" g8j="6.0dip" g8k="false" />
+</X.035B>

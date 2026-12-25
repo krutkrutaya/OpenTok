@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="?cc1" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/yyq" n1:layout_width="fill_parent" n1:layout_height="44.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginHorizontal="16.0dip" c66="sac">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/mgv" n1:layout_width="15.0dip" n1:layout_height="15.0dip" n1:importantForAccessibility="no" c0a="?f5g" c5d="sac" c62="sac" c66="sac" gdn="?eul" />
+        <X.030i n1:textSize="15.0dip" n1:textColor="?ccg" n1:layout_gravity="center_vertical" n1:id="@id/text_state" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="6.0dip" c5d="sac" c61="@id/mgv" c66="sac" style="@style/a_l" />
+        <X.030i n1:textSize="15.0dip" n1:textColor="?ccg" n1:layout_gravity="center_vertical" n1:id="@id/text_state_Tips" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="20.0dip" n1:layout_marginEnd="20.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" style="@style/a_l" />
+        <X.0IXz n1:id="@id/e7a" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/zpk" n1:layout_width="fill_parent" n1:layout_height="292.0dip" n1:layout_marginTop="16.0dip" c5j="sac" c62="sac" c65="@id/yyq">
+        <SurfaceView n1:id="@id/zpq" n1:background="?f98" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <X.030i n1:textColor="?g9k" n1:gravity="center_horizontal" n1:id="@id/tv_camera_off_tips" n1:background="?c96" n1:paddingTop="95.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:text="@null" c62="sac" c66="sac" style="@style/s2" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.0IXz n1:id="@id/widget_pause" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="@id/zpk" c5j="@id/zpk" c62="@id/zpk" c66="@id/zpk" />
+    <LinearLayout n1:gravity="center" n1:orientation="horizontal" n1:id="@id/widget_container" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="50.0dip" n1:layout_marginBottom="10.0dip" c5d="@id/zpk" c5j="sac">
+        <X.0IXz n1:id="@id/e7b" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+        <X.0IXz n1:id="@id/e4o" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="40.0dip" n1:layout_marginRight="40.0dip" n1:layout_marginHorizontal="40.0dip" />
+        <X.0IXz n1:id="@id/e4i" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+    </LinearLayout>
+    <X.0IXz n1:id="@id/iax" n1:layout_width="fill_parent" n1:layout_height="266.0dip" n1:layout_marginBottom="21.0dip" c5d="sac" />
+    <FrameLayout n1:id="@id/ias" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/od9" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" c65="@id/zpk">
+        <X.030i n1:textColor="?f9d" n1:gravity="center" n1:id="@id/text_go_live_tips" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" c5j="sac" c62="sac" c66="sac" style="@style/rw" />
+        <androidx.appcompat.widget.AppCompatImageView n1:id="@id/mip" n1:layout_width="120.0dip" n1:layout_height="120.0dip" n1:layout_marginTop="16.0dip" c5j="sac" c62="sac" c65="@id/text_go_live_tips" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.0IXz n1:id="@id/ojq" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c65="@id/yyq" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/bot" n1:layout_width="wrap_content" n1:layout_height="32.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="4.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <Space n1:layout_width="12.0dip" n1:layout_height="wrap_content" />
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/bow" n1:visibility="gone" n1:layout_width="@dimen/a35" n1:layout_height="@dimen/a34" n1:scaleType="center" />
+    <Space n1:id="@id/yq8" n1:layout_width="4.0dip" n1:layout_height="wrap_content" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center_horizontal" n1:id="@id/bpe" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Add to Story" n1:maxLines="1" gcz="bk_" />
+    <Space n1:layout_width="12.0dip" n1:layout_height="wrap_content" />
+    <X.039x n1:id="@id/bos" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="12.0dip" n1:layout_marginStart="-8.0dip" gc3="i2e" />
+</LinearLayout>

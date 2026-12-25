@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:background="@drawable/fon" n1:padding="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:layout_marginBottom="4.0dip" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="4.0dip" n1:elevation="2.0dip" n1:outlineProvider="background">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tvReviewerName" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="8.0dip" gcz="bka" />
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/o9l" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="8.0dip">
+            <X.120e n1:id="@id/vds" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gfd="?ov" gfe="4.5" gff="?a1d" ght="15.0dip" ghu="2.0dip" />
+        </LinearLayout>
+        <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="8.0dip">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tvReviewContent" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:breakStrategy="simple" gcz="bjq" />
+            <FrameLayout n1:id="@id/k3b" n1:layout_width="67.0dip" n1:layout_height="67.0dip" n1:layout_marginStart="12.0dip">
+                <ImageView n1:id="@id/n8t" n1:background="@drawable/foo" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" n1:contentDescription="@null" n1:importantForAccessibility="no" n1:outlineProvider="background" n1:clipToOutline="true" />
+            </FrameLayout>
+        </LinearLayout>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tvReviewDate" n1:layout_width="fill_parent" n1:layout_height="wrap_content" gcz="bkc" />
+    </LinearLayout>
+</FrameLayout>

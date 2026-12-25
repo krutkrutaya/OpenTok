@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:id="@id/qjf" n1:background="?a0t" n1:paddingBottom="10.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="55.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <EditText n1:textSize="16.0dip" n1:textColor="?a30" n1:gravity="bottom" n1:id="@id/qjg" n1:background="@drawable/cqp" n1:paddingBottom="5.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:maxHeight="55.0dip" n1:minHeight="32.0dip" n1:textCursorDrawable="@drawable/cqq" n1:paddingStart="10.0dip" n1:paddingEnd="10.0dip" n1:layout_marginStart="13.0dip" />
+    <FrameLayout n1:id="@id/qje" n1:background="@drawable/cqs" n1:layout_width="46.0dip" n1:layout_height="28.0dip" n1:layout_marginLeft="10.0dip" n1:layout_alignBottom="@id/qjg" n1:layout_toEndOf="@id/qjg">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/qjd" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:contentDescription="keyboard confirm button" gdn="@raw/icon_arrow_up_fill" ggv="?f6" />
+    </FrameLayout>
+</RelativeLayout>

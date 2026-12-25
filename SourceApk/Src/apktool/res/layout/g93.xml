@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:layout_width="fill_parent" n1:layout_height="50.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1AVp n1:id="@id/tako_voice_glow_bar_background" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:paddingStart="8.0dip" n1:paddingEnd="8.0dip">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/tako_voice_glow_bar_stop" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_stop_fill" gdq="20.0dip" ge3="20.0dip" ggv="?a0p" />
+        <FrameLayout n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip">
+            <X.10ZC n1:layout_gravity="center_vertical" n1:id="@id/tako_voice_glow_bar_waveform" n1:layout_width="fill_parent" n1:layout_height="26.0dip" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:ellipsize="end" n1:layout_gravity="center" n1:id="@id/tako_voice_glow_bar_thinking" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" gcz="bke" />
+        </FrameLayout>
+        <FrameLayout n1:id="@id/tako_voice_glow_bar_send_container" n1:layout_width="36.0dip" n1:layout_height="36.0dip">
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/tako_voice_glow_bar_send" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:importantForAccessibility="no" gdn="@raw/icon_arrow_up_fill" gdq="20.0dip" ge3="20.0dip" ggv="?a24" />
+            <com.bytedance.tux.status.loading.TuxSpinner n1:layout_gravity="center" n1:id="@id/tako_voice_glow_bar_loading" n1:visibility="gone" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_spinner_normal" ggv="@android:color/black" />
+        </FrameLayout>
+    </LinearLayout>
+</merge>

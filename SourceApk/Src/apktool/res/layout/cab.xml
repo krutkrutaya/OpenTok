@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_gravity="end" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/wpv" n1:paddingTop="12.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="12.0dip" c62="sac" c66="sac" gcz="bke" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/toggle_icon" n1:paddingTop="14.0dip" n1:layout_width="31.0dip" n1:layout_height="27.0dip" n1:contentDescription="collapse" n1:paddingStart="6.0dip" n1:paddingEnd="12.0dip" c5j="sac" c5s="1.0" c61="@id/wpv" c66="sac" gdn="@raw/icon_chevron_collapse_fill" gdq="13.0dip" ge3="13.0dip" ggv="?f6" />
+    <X.0cf3 n1:gravity="center" n1:orientation="horizontal" n1:id="@id/iny" n1:paddingTop="8.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:maxHeight="133.0dip" bw4="8.0dip" c65="@id/wpv" fnv="e21" gkb="26.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:scrollbarSize="2.0dip" n1:scrollbarThumbVertical="@drawable/bpb" n1:scrollbarTrackVertical="@drawable/bpc" n1:scrollbarStyle="outsideInset" n1:textColor="?f6" n1:id="@id/wpt" n1:scrollbars="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="10.0dip" n1:maxLines="7" n1:fadeScrollbars="false" n1:paddingStart="12.0dip" n1:layout_marginEnd="4.0dip" gcz="bjs" />
+    </X.0cf3>
+</androidx.constraintlayout.widget.ConstraintLayout>

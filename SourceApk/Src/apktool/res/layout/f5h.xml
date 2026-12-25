@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/mey" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/iqa" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/ub_" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <SurfaceView n1:id="@id/zph" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/is1" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <X.0bwV n1:id="@id/iqu" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ViewStub n1:id="@id/view_stub_global_edit_sticker_container_new_engine" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginBottom="62.0dip" />
+    <FrameLayout n1:id="@id/g1v" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ViewStub n1:id="@id/mhg" n1:layout="@layout/ac8" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/rff" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ViewStub n1:id="@id/view_stub_global_edit_sticker_container_new_engine_higher_layer" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ViewStub n1:id="@id/view_stub_item_edit_sticker_container_new_engine_higher_layer" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginBottom="62.0dip" />
+    <FrameLayout n1:id="@id/i2d" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/top_bar" n1:layout_width="fill_parent" n1:layout_height="44.0dip" n1:layout_marginTop="47.0dip" c5w="sac" c66="sac" />
+    <FrameLayout n1:id="@id/obx" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/e34" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" c62="sac" />
+    <FrameLayout n1:id="@id/obw" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/is3" n1:background="@color/da" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.038J n1:id="@id/mj_" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="fitXY" n1:layout_centerInParent="true" />
-    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/y5_" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_centerInParent="true" />
-    <ImageView n1:id="@id/mjb" n1:visibility="visible" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_margin="1.0dip" n1:src="@drawable/c68" n1:scaleType="fitXY" n1:layout_alignParentRight="true" n1:layout_alignParentBottom="true" n1:layout_alignParentEnd="true" />
-    <X.0359 n1:id="@id/np2" n1:background="@drawable/c69" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_margin="1.0dip" n1:layout_alignParentRight="true" n1:layout_alignParentBottom="true" n1:layout_alignParentEnd="true" fbu="5.0dip" />
-</RelativeLayout>

@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/us_order_submit_user_trust_item_container" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/us_order_submit_user_trust_item_text" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c62="sac" c66="sac" gcz="bk_" />
-    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/us_order_submit_user_trust_images_layout" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c62="sac" c66="sac">
-        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/us_order_submit_user_trust_images_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c62="@id/us_order_submit_user_trust_images_layout" c66="@id/us_order_submit_user_trust_images_layout" gcz="bk_" />
-        <X.0348 n1:id="@id/us_order_submit_user_trust_images" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c62="@id/us_order_submit_user_trust_images_title" c65="@id/us_order_submit_user_trust_images_title" c6w="0.0dip" />
-    </androidx.constraintlayout.widget.ConstraintLayout>
-</androidx.constraintlayout.widget.ConstraintLayout>

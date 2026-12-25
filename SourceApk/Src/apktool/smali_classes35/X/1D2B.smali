@@ -1,0 +1,67 @@
+.class public final LX/1D2B;
+.super LX/0BJW;
+.source "SourceFile"
+
+
+# instance fields
+.field public final synthetic LL:Lcom/bytedance/lighten/loader/SmartImageView;
+
+.field public final synthetic LLJJIJI:LX/1D2A;
+
+
+# direct methods
+.method public constructor <init>(Lcom/bytedance/lighten/loader/SmartImageView;LX/1D2A;)V
+    .locals 0
+
+    iput-object p1, p0, LX/1D2B;->LL:Lcom/bytedance/lighten/loader/SmartImageView;
+
+    iput-object p2, p0, LX/1D2B;->LLJJIJI:LX/1D2A;
+
+    invoke-direct {p0}, LX/0BJW;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final LIZ(Landroid/graphics/Bitmap;)V
+    .locals 2
+
+    if-eqz p1, :cond_0
+
+    iget-object v0, p0, LX/1D2B;->LL:Lcom/bytedance/lighten/loader/SmartImageView;
+
+    invoke-virtual {v0, p1}, LX/030Z;->setImageBitmap(Landroid/graphics/Bitmap;)V
+
+    :cond_0
+    iget-object v0, p0, LX/1D2B;->LLJJIJI:LX/1D2A;
+
+    const/4 v1, 0x1
+
+    iput-boolean v1, v0, LX/1D2A;->LJIIIZ:Z
+
+    invoke-virtual {v0}, LX/1D2A;->LIZJ()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    iget-object v0, p0, LX/1D2B;->LLJJIJI:LX/1D2A;
+
+    iput-boolean v1, v0, LX/1D2A;->LJIIJJI:Z
+
+    iget-object v0, v0, LX/1D2A;->LJI:Lkotlin/jvm/functions/Function0;
+
+    if-eqz v0, :cond_1
+
+    invoke-interface {v0}, Lkotlin/jvm/functions/Function0;->invoke()Ljava/lang/Object;
+
+    :cond_1
+    return-void
+.end method
+
+.method public final onFailed(Ljava/lang/Throwable;)V
+    .locals 0
+
+    return-void
+.end method

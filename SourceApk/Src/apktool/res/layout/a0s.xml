@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:id="@id/mzu" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <X.02Ko n1:id="@id/n02" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0">
+            <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                <ImageView n1:layout_gravity="center_horizontal" n1:id="@id/mzs" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxWidth="460.0dip" />
+                <X.08X6 n1:layout_gravity="center_horizontal" n1:id="@id/n09" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="36.0dip" n1:layout_marginEnd="36.0dip" />
+                <com.bytedance.tux.input.TuxTextView n1:gravity="center_horizontal" n1:id="@id/n06" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginStart="36.0dip" n1:layout_marginEnd="36.0dip" />
+                <LinearLayout n1:orientation="vertical" n1:id="@id/mzw" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="32.0dip" n1:layout_marginStart="36.0dip" n1:layout_marginEnd="36.0dip" />
+                <View n1:id="@id/e7_" n1:layout_width="fill_parent" n1:layout_height="20.0dip" />
+            </LinearLayout>
+        </X.02Ko>
+        <View n1:id="@id/n03" n1:layout_width="fill_parent" n1:layout_height="1.0px" n1:layout_marginBottom="12.0dip" />
+        <LinearLayout n1:layout_gravity="center_horizontal" n1:orientation="horizontal" n1:id="@id/mzg" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" />
+    </LinearLayout>
+    <X.1Wjj n1:layout_gravity="end|top" n1:id="@id/d5q" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="14.0dip" n1:layout_marginEnd="16.0dip" />
+    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/mzx" n1:layout_width="fill_parent" n1:layout_height="52.0dip" />
+</FrameLayout>

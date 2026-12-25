@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.032V n1:id="@id/zxy" n1:paddingTop="16.0dip" n1:paddingBottom="12.0dip" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginHorizontal="16.0dip" c66="sac" fw9="false" g11="32.0dip" g13="8.0dip" g14="jxf" g15="@color/a55" g16="yv3" g17="@null" g1_="?cce" g1a="?cce" g1b="?cce" g1d="e21" g1e="0.0dip" g1h="30.0dip" g1i="wqy" g1l="0.0dip" g1m="0.0dip" g1o="@null" g1p="?cce" g1t="@style/a3r" g1u="?cch" g5i="15.0dip" />
+    <X.0cLW n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" c5e="@id/gsb" c65="@id/top_line">
+        <androidx.viewpager2.widget.ViewPager2 n1:id="@id/viewpager" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    </X.0cLW>
+</LinearLayout>

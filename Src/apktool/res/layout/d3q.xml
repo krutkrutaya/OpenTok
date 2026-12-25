@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:focusable="true" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <View n1:id="@id/q94" n1:background="?pz" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
-    <androidx.recyclerview.widget.RecyclerView n1:id="@id/qd9" n1:layout_width="fill_parent" n1:layout_height="84.0dip" n1:paddingStart="8.0dip" c5d="sac" />
-    <com.bytedance.tux.skeleton.TuxSkeletonLayout n1:id="@id/qd8" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="84.0dip" n1:paddingStart="8.0dip" c5d="sac" gfw="true" gfz="@layout/czi" gg2="czt" gg3="lsh" />
-</androidx.constraintlayout.widget.ConstraintLayout>

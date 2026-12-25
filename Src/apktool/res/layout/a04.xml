@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:layout_gravity="start|center" n1:id="@id/tv_photo_layout_debug" n1:background="?c6" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="250.0dip" n1:layout_marginStart="8.0dip" gcz="bkg" />
-</FrameLayout>

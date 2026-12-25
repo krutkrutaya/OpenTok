@@ -1,0 +1,206 @@
+.class public final LX/1APa;
+.super LX/03z8;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function2;
+
+
+# annotations
+.annotation runtime LX/09Vr;
+    c = "com.ss.android.ugc.aweme.tako.calendar.TakoCalendarConnectionManager$onConsentCancelled$1"
+    f = "TakoCalendarConnectionManager.kt"
+    l = {
+        0x3b
+    }
+    m = "invokeSuspend"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LX/03z8;",
+        "Lkotlin/jvm/functions/Function2<",
+        "LX/033M;",
+        "LX/03z4<",
+        "-",
+        "Lkotlin/Unit;",
+        ">;",
+        "Ljava/lang/Object;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public LL:I
+
+.field public final synthetic LLJJIJI:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;LX/03z4;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "LX/03z4<",
+            "-",
+            "LX/1APa;",
+            ">;)V"
+        }
+    .end annotation
+
+    iput-object p1, p0, LX/1APa;->LLJJIJI:Ljava/lang/String;
+
+    const/4 v0, 0x2
+
+    invoke-direct {p0, v0, p2}, LX/03z8;-><init>(ILX/03z4;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final create(Ljava/lang/Object;LX/03z4;)LX/03z4;
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Object;",
+            "LX/03z4<",
+            "*>;)",
+            "LX/03z4<",
+            "Lkotlin/Unit;",
+            ">;"
+        }
+    .end annotation
+
+    new-instance v1, LX/1APa;
+
+    iget-object v0, p0, LX/1APa;->LLJJIJI:Ljava/lang/String;
+
+    invoke-direct {v1, v0, p2}, LX/1APa;-><init>(Ljava/lang/String;LX/03z4;)V
+
+    return-object v1
+.end method
+
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
+
+    check-cast p2, LX/03z4;
+
+    invoke-virtual {p0, p1, p2}, Lh3s/a;->create(Ljava/lang/Object;LX/03z4;)LX/03z4;
+
+    move-result-object v1
+
+    check-cast v1, Lh3s/a;
+
+    sget-object v0, Lkotlin/Unit;->LIZ:Lkotlin/Unit;
+
+    invoke-virtual {v1, v0}, Lh3s/a;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 15
+
+    const-string v8, "TakoCalendarConnectionManager@684e.onConsentCancelled$1"
+
+    invoke-static {v8}, LX/02xm;->LIZ(Ljava/lang/String;)V
+
+    invoke-static {}, LX/042Q;->LJFF()Ljava/lang/Object;
+
+    move-result-object v7
+
+    iget v0, p0, LX/1APa;->LL:I
+
+    const/4 v1, 0x1
+
+    if-eqz v0, :cond_1
+
+    if-ne v0, v1, :cond_3
+
+    invoke-static/range {p1 .. p1}, LX/042g;->LIZIZ(Ljava/lang/Object;)V
+
+    :cond_0
+    sget-object v0, Lkotlin/Unit;->LIZ:Lkotlin/Unit;
+
+    invoke-static {v8}, LX/02xm;->LIZIZ(Ljava/lang/String;)V
+
+    return-object v0
+
+    :cond_1
+    invoke-static/range {p1 .. p1}, LX/042g;->LIZIZ(Ljava/lang/Object;)V
+
+    const-class v9, Lcom/ss/android/ugc/aweme/tako/ccl/api/TakoClientAgentService;
+
+    const/4 v10, 0x0
+
+    const/16 v13, 0xe
+
+    const/4 v14, 0x0
+
+    move v11, v10
+
+    move v12, v10
+
+    invoke-static/range {v9 .. v14}, Lcom/ss/android/ugc/aweme/framework/services/PluggableExtentionKt;->pluggableSpi$default(Ljava/lang/Class;ZZZILjava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/ss/android/ugc/aweme/tako/ccl/api/TakoClientAgentService;
+
+    if-eqz v0, :cond_0
+
+    sget-object v6, LX/1APe;->LIZ:LX/1APe;
+
+    iget-object v5, p0, LX/1APa;->LLJJIJI:Ljava/lang/String;
+
+    new-instance v4, LX/1APZ;
+
+    invoke-direct {v4, v0, v14}, LX/1APZ;-><init>(Lcom/ss/android/ugc/aweme/tako/ccl/api/TakoClientAgentService;LX/03z4;)V
+
+    iput v1, p0, LX/1APa;->LL:I
+
+    new-instance v3, Lcom/ss/android/ugc/aweme/tako/ccl/calendar/CalendarStatusNotification;
+
+    sget-object v2, LX/03FD;->INSTANCE:LX/03FD;
+
+    const-string v1, "consent_cancelled"
+
+    const-string v0, "none"
+
+    invoke-direct {v3, v1, v0, v2, v5}, Lcom/ss/android/ugc/aweme/tako/ccl/calendar/CalendarStatusNotification;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;)V
+
+    invoke-virtual {v6, v3, v4, p0}, LX/1APe;->LIZ(Lcom/ss/android/ugc/aweme/tako/ccl/calendar/CalendarStatusNotification;Lkotlin/jvm/functions/Function2;LX/03z4;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    invoke-static {}, LX/042Q;->LJFF()Ljava/lang/Object;
+
+    move-result-object v0
+
+    if-eq v1, v0, :cond_2
+
+    sget-object v1, Lkotlin/Unit;->LIZ:Lkotlin/Unit;
+
+    :cond_2
+    if-ne v1, v7, :cond_0
+
+    invoke-static {v8}, LX/02xm;->LIZIZ(Ljava/lang/String;)V
+
+    return-object v7
+
+    :cond_3
+    new-instance v1, Ljava/lang/IllegalStateException;
+
+    const-string v0, "call to \'resume\' before \'invoke\' with coroutine"
+
+    invoke-direct {v1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+.end method

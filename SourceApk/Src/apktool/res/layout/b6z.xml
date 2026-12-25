@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/pga" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0jQy n1:id="@id/se_" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="@dimen/wb" n1:layout_marginStart="44.0dip" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/pg_" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    <GridLayout n1:orientation="horizontal" n1:id="@id/l5h" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:columnCount="2" n1:layout_marginStart="44.0dip" />
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/ea8" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" n1:layout_marginStart="44.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a36" n1:id="@id/tvBreakdownText" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bku" />
+    </LinearLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tvAdditionalClarification" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" gcz="bkr" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tvAutoPayDisplayText" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" gcz="bkr" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tvAgreementDisclosure" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" gcz="bkr" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tvLoanDisclosure" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" gcz="bkr" />
+    <LinearLayout n1:layout_gravity="center_horizontal" n1:orientation="horizontal" n1:id="@id/pha" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="12.0dip">
+        <X.039x n1:layout_gravity="center_vertical" n1:id="@id/uw8" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="4.0dip" gc3="i2e" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bkc" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/m0c" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:contentDescription="show more" gdn="@raw/icon_chevron_down" ggv="?a33" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/m4w" n1:visibility="gone" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:contentDescription="show more" gdn="@raw/icon_chevron_right_offset_ltr" ggv="?a33" />
+    </LinearLayout>
+</LinearLayout>

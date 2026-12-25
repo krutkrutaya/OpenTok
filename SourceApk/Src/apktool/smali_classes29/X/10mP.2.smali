@@ -1,0 +1,105 @@
+.class public final LX/10mP;
+.super LX/00X3;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/ss/android/ugc/aweme/tako/botpage/components/flowmarkdown/handler/TakoDataCollectionTagHandler;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "a"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LX/00X3<",
+        "Ljava/lang/String;",
+        "LX/06Yv<",
+        "+",
+        "Landroid/graphics/Bitmap;",
+        ">;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final LJI:LX/03v2;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    const/16 v0, 0x20
+
+    invoke-direct {p0, v0}, LX/00X3;-><init>(I)V
+
+    invoke-static {}, LX/03uV;->LIZ()LX/03v2;
+
+    move-result-object v0
+
+    iput-object v0, p0, LX/10mP;->LJI:LX/03v2;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final LIZIZ(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 2
+
+    check-cast p2, LX/06Yv;
+
+    invoke-static {}, LX/1aRt;->LIZ()Z
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    invoke-interface {p2}, LX/03LW;->isCompleted()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    :try_start_0
+    invoke-interface {p2}, LX/06Yv;->LIZIZ()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Landroid/graphics/Bitmap;
+
+    if-eqz v1, :cond_0
+
+    invoke-virtual {v1}, Landroid/graphics/Bitmap;->isRecycled()Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    invoke-static {v1}, LX/00fM;->LJJJ(Landroid/graphics/Bitmap;)V
+
+    :cond_0
+    sget-object v0, Lkotlin/Unit;->LIZ:Lkotlin/Unit;
+
+    invoke-static {v0}, LX/030D;->constructor-impl(Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    :catchall_0
+    move-exception v1
+
+    new-instance v0, LX/030F;
+
+    invoke-direct {v0, v1}, LX/030F;-><init>(Ljava/lang/Throwable;)V
+
+    invoke-static {v0}, LX/030D;->constructor-impl(Ljava/lang/Object;)Ljava/lang/Object;
+
+    :cond_1
+    return-void
+.end method

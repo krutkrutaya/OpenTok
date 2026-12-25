@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:background="@drawable/fe0" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="12.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/ecg" n1:padding="8.0dip" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:contentDescription="delete" bzt="?evy" c5j="sac" c66="sac" />
-    <LinearLayout n1:orientation="vertical" n1:paddingTop="4.0dip" n1:paddingBottom="4.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="4.0dip" n1:layout_marginEnd="32.0dip" c5z="@id/ecg" c62="sac" c66="sac">
-        <EditText n1:id="@id/io8" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:hint="please input title" n1:inputType="textMultiLine" style="@style/a_j" />
-        <EditText n1:id="@id/io3" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:hint="please input description" n1:inputType="textMultiLine" style="@style/a_j" />
-    </LinearLayout>
-</androidx.constraintlayout.widget.ConstraintLayout>

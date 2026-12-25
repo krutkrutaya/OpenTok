@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/dpb" n1:background="?es" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ImageView n1:id="@id/mh_" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="matrix" c5d="sac" />
+    <FrameLayout n1:id="@id/wge" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5d="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

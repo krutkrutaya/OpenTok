@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:background="@drawable/ckh" n1:paddingLeft="16.0dip" n1:paddingTop="@dimen/vi" n1:paddingRight="16.0dip" n1:paddingBottom="@dimen/vi" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="16.0dip" n1:paddingVertical="@dimen/vi" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.030i n1:textColor="?fan" n1:id="@id/lpr" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginEnd="4.0dip" c5k="@id/lnu" c5t="yuv" c62="sac" c66="sac" style="@style/s1" />
-    <com.bytedance.tux.icon.TuxIconView n1:id="@id/lnu" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" c5j="sac" c66="sac" gdn="@raw/icon_x_mark" gdq="16.0dip" ge3="16.0dip" ggv="?fap" />
-    <X.030i n1:textColor="?faq" n1:id="@id/lpn" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vx" n1:text="@null" c5j="sac" c62="sac" c65="@id/lpr" style="@style/sd" />
-    <X.030i n1:textColor="?fax" n1:id="@id/lpt" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/wb" n1:text="@null" c5j="sac" c62="sac" c65="@id/lpn" style="@style/sc" />
-</androidx.constraintlayout.widget.ConstraintLayout>

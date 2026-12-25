@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.032S n1:id="@id/mcc" n1:paddingLeft="@dimen/a63" n1:paddingRight="@dimen/a63" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:paddingHorizontal="@dimen/a63" />
-</FrameLayout>

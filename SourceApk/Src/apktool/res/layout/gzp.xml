@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/ogs" n1:background="@drawable/egt" n1:paddingLeft="3.0dip" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="@dimen/vi" n1:paddingEnd="3.0dip" n1:layout_marginStart="@dimen/wb" n1:layout_marginEnd="@dimen/wb" c5d="sac" c5j="sac" c62="sac">
+        <X.032S n1:id="@id/ogr" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:overScrollMode="never" c5d="sac" c5k="@id/spd" c62="sac" c66="sac" />
+        <View n1:id="@id/hyp" n1:layout_width="@dimen/vp" n1:layout_height="@dimen/vl" n1:layout_marginStart="@dimen/w5" n1:layout_marginEnd="@dimen/w5" c5d="sac" c5k="@id/spd" c61="@id/ogr" c66="sac" />
+        <X.032S n1:id="@id/spd" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c61="@id/ogr" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

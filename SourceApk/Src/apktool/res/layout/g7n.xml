@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1Ael n1:id="@id/rug" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:fillViewport="true" n1:overScrollMode="never">
+        <X.0mFM n1:orientation="vertical" n1:id="@id/gl6" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <LinearLayout n1:gravity="start" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip">
+                <com.bytedance.lighten.loader.SmartImageView n1:id="@id/nmi" n1:visibility="gone" n1:layout_width="22.0dip" n1:layout_height="22.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="8.0dip" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_title_line_1" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" gcz="bjg" />
+            </LinearLayout>
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="start" n1:id="@id/tv_title_line_2" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" n1:text="@null" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" gcz="bjg" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:gravity="start" n1:id="@id/tv_hint" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" n1:text="@null" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" gcz="bk_" />
+            <X.032S n1:id="@id/vjc" n1:paddingTop="24.0dip" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:overScrollMode="never" n1:nestedScrollingEnabled="false" />
+        </X.0mFM>
+    </X.1Ael>
+</FrameLayout>

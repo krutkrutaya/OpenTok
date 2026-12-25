@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.1OcM n1:background="@android:color/black" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0IXz n1:id="@id/pb0" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <X.0IXz n1:id="@id/paw" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <X.0IXz n1:id="@id/pay" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <X.0IXz n1:id="@id/par" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="12.0dip" c62="sac" c66="sac" />
+    <X.0IXz n1:id="@id/pb1" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" c62="@id/par" c65="@id/par" />
+</X.1OcM>

@@ -1,0 +1,67 @@
+package X;
+
+import java.util.List;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function1;
+
+/* renamed from: X.1Kqy, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes38.dex */
+public final /* synthetic */ class C231881Kqy extends C054703Js implements Function1<Integer, Unit> {
+    public C231881Kqy(Object obj) {
+        super(1, obj, DialogC0225037i.class, "onColorItemClick", "onColorItemClick(I)V", 0);
+    }
+
+    @Override // kotlin.jvm.functions.Function1
+    public final Unit invoke(Integer num) {
+        C232081KrI c232081KrI;
+        List list;
+        List list2;
+        int iIntValue = num.intValue();
+        DialogC0225037i dialogC0225037i = (DialogC0225037i) this.receiver;
+        1Hwx r2 = dialogC0225037i.LLLIL;
+        if (r2 != null) {
+            if (iIntValue < 0) {
+                int i = 1Hwx.LLJJJIL;
+            } else {
+                1Iyq r1 = r2.LLJJIJIIJIL;
+                r1.LJIILL = 0.25f;
+                ((00IL) r1).LIZ = iIntValue;
+                r2.LL.startSmoothScroll(r1);
+            }
+        }
+        0Rv8 r0 = dialogC0225037i.LLLILZ;
+        if (r0 != null && (list2 = r0.LL) != null) {
+            for (Object obj : list2) {
+                if (obj instanceof C232081KrI) {
+                    ((C232081KrI) obj).LIZIZ = false;
+                }
+            }
+        }
+        0Rv8 r02 = dialogC0225037i.LLLILZ;
+        Object objLJJLIIIJ = null;
+        if (r02 != null && (list = r02.LL) != null) {
+            objLJJLIIIJ = C03SI.LJJLIIIJ(iIntValue, list);
+        }
+        if ((objLJJLIIIJ instanceof C232081KrI) && (c232081KrI = (C232081KrI) objLJJLIIIJ) != null) {
+            c232081KrI.LIZIZ = true;
+            0Rv8 r03 = dialogC0225037i.LLLILZ;
+            if (r03 != null) {
+                r03.notifyDataSetChanged();
+            }
+            C231391KqB c231391KqB = dialogC0225037i.LLLIZZ;
+            if (c231391KqB == null) {
+                dialogC0225037i.LJLJJI(EnumC231291Kq1.TEXT_COLOR);
+            } else {
+                C231821Kqs c231821Kqs = c231391KqB.LIZJ;
+                if (c231821Kqs == null || c231821Kqs.LIZIZ != c232081KrI.LIZ) {
+                    C231821Kqs c231821Kqs2 = c231391KqB.LIZJ;
+                    if (c231821Kqs2 != null) {
+                        c231821Kqs2.LIZIZ = c232081KrI.LIZ;
+                    }
+                    dialogC0225037i.LJLJJI(EnumC231291Kq1.TEXT_COLOR);
+                }
+            }
+        }
+        return Unit.LIZ;
+    }
+}

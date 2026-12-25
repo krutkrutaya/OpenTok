@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/ttlive_game_dual_device_position_select_layout" n1:layout_width="311.0dip" n1:layout_height="167.0dip" n1:layout_marginTop="32.0dip" c5j="sac" c62="sac" c66="sac">
+        <androidx.appcompat.widget.AppCompatImageView n1:id="@id/ttlive_game_dual_device_position_select_bg" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:src="@drawable/dxm" n1:alpha="0.2" />
+        <androidx.appcompat.widget.AppCompatImageView n1:id="@id/iau" n1:background="@drawable/e1b" n1:padding="3.0dip" n1:layout_width="86.0dip" n1:layout_height="66.0dip" n1:layout_marginLeft="13.0dip" n1:layout_marginTop="13.0dip" n1:elevation="6.0dip" c5w="sac" c66="sac" />
+        <androidx.appcompat.widget.AppCompatImageView n1:id="@id/iaw" n1:background="@drawable/e1b" n1:padding="3.0dip" n1:layout_width="86.0dip" n1:layout_height="66.0dip" n1:layout_marginTop="13.0dip" n1:layout_marginRight="13.0dip" n1:elevation="6.0dip" c60="sac" c66="sac" />
+        <androidx.appcompat.widget.AppCompatImageView n1:id="@id/iat" n1:background="@drawable/e1b" n1:padding="3.0dip" n1:layout_width="86.0dip" n1:layout_height="66.0dip" n1:layout_marginLeft="13.0dip" n1:layout_marginBottom="13.0dip" n1:elevation="6.0dip" c5d="sac" c5w="sac" />
+        <androidx.appcompat.widget.AppCompatImageView n1:id="@id/iav" n1:background="@drawable/e1b" n1:padding="3.0dip" n1:layout_width="86.0dip" n1:layout_height="66.0dip" n1:layout_marginRight="13.0dip" n1:layout_marginBottom="13.0dip" n1:elevation="6.0dip" c5d="sac" c60="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.030i n1:textSize="13.0dip" n1:textColor="?a33" n1:gravity="center" n1:id="@id/ttlive_game_dual_device_position_select_tips" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="20.0dip" n1:layout_marginRight="32.0dip" n1:text="@null" n1:layout_marginHorizontal="32.0dip" c5j="sac" c62="sac" c65="@id/ttlive_game_dual_device_position_select_layout" style="@style/a_y" />
+    <X.0367 n1:textColor="@color/a_5" n1:id="@id/ttlive_game_connected_confirm" n1:layout_width="0.0dip" n1:layout_height="48.0dip" n1:layout_marginLeft="32.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginBottom="12.0dip" n1:text="@null" n1:layout_marginHorizontal="32.0dip" c5d="sac" c5j="sac" c62="sac" style="@style/a8t" />
+</androidx.constraintlayout.widget.ConstraintLayout>

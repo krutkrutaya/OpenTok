@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:paddingStart="34.0dip" n1:paddingEnd="34.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textColor="?fan" n1:gravity="center" n1:id="@id/title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:textAlignment="center" c5j="sac" c62="sac" c66="sac" style="@style/rr" />
+    <X.030i n1:textColor="?fan" n1:gravity="center" n1:id="@id/os2" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="32.0dip" n1:text="@null" n1:textAlignment="center" c5j="sac" c62="sac" c65="@id/title" style="@style/rz" />
+    <LinearLayout n1:orientation="horizontal" n1:background="@drawable/eo0" n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:layout_marginTop="24.0dip" n1:layout_marginBottom="40.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/os2">
+        <X.030i n1:textColor="?fan" n1:layout_gravity="center_vertical" n1:id="@id/g5c" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="16.0dip" style="@style/s4" />
+        <View n1:layout_width="0.0dip" n1:layout_height="1.0dip" n1:layout_weight="1.0" />
+        <X.03A0 n1:layout_gravity="center_vertical" n1:id="@id/jzi" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:checked="true" n1:layout_marginEnd="16.0dip" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

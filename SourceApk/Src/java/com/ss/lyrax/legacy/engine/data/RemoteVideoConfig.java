@@ -1,0 +1,28 @@
+package com.ss.lyrax.legacy.engine.data;
+
+import X.02y4;
+
+/* loaded from: D:\OpenTok\work\dex\classes25.dex */
+public class RemoteVideoConfig {
+    public final int LIZ;
+    public final int LIZIZ;
+    public final int LIZJ;
+
+    public RemoteVideoConfig(int i, int i2, int i3) {
+        this.LIZ = i;
+        this.LIZIZ = i2;
+        this.LIZJ = i3;
+    }
+
+    public final String toString() {
+        StringBuilder sbLIZ = 02y4.LIZ();
+        sbLIZ.append("RemoteVideoConfig{width=");
+        sbLIZ.append(this.LIZ);
+        sbLIZ.append(", height=");
+        sbLIZ.append(this.LIZIZ);
+        sbLIZ.append(", framerate=");
+        sbLIZ.append(this.LIZJ);
+        sbLIZ.append('}');
+        return 02y4.LIZIZ(sbLIZ);
+    }
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/wf8" n1:focusable="true" n1:focusableInTouchMode="true" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/title_bar" n1:layout_width="fill_parent" n1:layout_height="44.0dip" c5j="sac" c62="sac" c66="sac" />
+    <include n1:layout_width="fill_parent" n1:layout_height="36.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginBottom="4.0dip" n1:layout_marginVertical="4.0dip" c65="@id/title_bar" layout="@layout/iwa" />
+    <X.00DK n1:orientation="horizontal" n1:id="@id/ovl" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5l="96.0dip" />
+    <LinearLayout n1:gravity="center_vertical" n1:id="@id/topic_tag_list_container" n1:layout_width="fill_parent" n1:layout_height="54.0dip" c65="@id/ovl">
+        <androidx.recyclerview.widget.RecyclerView n1:scrollbarSize="1.0dip" n1:scrollbarThumbVertical="@drawable/a6t" n1:id="@id/topic_tag_list" n1:background="?cb" n1:paddingLeft="14.0dip" n1:paddingRight="14.0dip" n1:scrollbars="horizontal" n1:layout_width="fill_parent" n1:layout_height="30.0dip" c53="@null" />
+    </LinearLayout>
+    <X.05hh n1:id="@id/z0u" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="152.0dip" c5d="sac" c65="@id/topic_tag_list_container" gec="k2n" />
+    <X.032S n1:id="@id/topic_list" n1:paddingTop="2.0dip" n1:paddingBottom="18.0dip" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c65="@id/topic_tag_list_container" />
+    <X.032S n1:id="@id/w2e" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginTop="8.0dip" c5d="sac" c65="@id/ovl" />
+</androidx.constraintlayout.widget.ConstraintLayout>

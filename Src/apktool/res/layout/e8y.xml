@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:baselineAligned="false" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <Space n1:id="@id/yy7" n1:layout_width="11.0dip" n1:layout_height="fill_parent" />
-    <include n1:layout_width="wrap_content" n1:layout_height="wrap_content" layout="@layout/e8x" />
-    <include n1:layout_gravity="center_vertical" n1:id="@id/qjv" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" layout="@layout/e8w" />
-    <com.ss.android.ugc.aweme.relation.follow.ui.RelationButton n1:layout_gravity="center_vertical" n1:id="@id/vrm" n1:layout_width="88.0dip" n1:layout_height="32.0dip" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="16.0dip" gc9="ydc" gca="x7g" gcz="bka" />
-</LinearLayout>

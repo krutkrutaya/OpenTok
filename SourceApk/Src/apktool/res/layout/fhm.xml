@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="horizontal" n1:id="@id/pmb" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <TextSwitcher n1:layout_gravity="start|center" n1:id="@id/ts_marquee_text" n1:background="@null" n1:paddingLeft="32.5dip" n1:paddingRight="0.0dip" n1:layout_width="fill_parent" n1:layout_height="36.0dip" n1:inAnimation="@anim/fq" n1:outAnimation="@anim/g4" n1:paddingStart="32.5dip" n1:paddingEnd="0.0dip" />
+</LinearLayout>

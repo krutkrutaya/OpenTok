@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:gravity="center_vertical" n1:orientation="vertical" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <View n1:background="?od" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
-    <LinearLayout n1:id="@id/pk1" n1:padding="@dimen/vl" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
-        <com.bytedance.tux.icon.TuxIconView n1:layout_width="@dimen/vr" n1:layout_height="@dimen/vr" n1:importantForAccessibility="no" gdn="@raw/icon_plus_small" ggv="?a36" />
-        <com.bytedance.tux.input.TuxTextView n1:textColor="?a36" n1:ellipsize="end" n1:gravity="start" n1:layout_gravity="start" n1:id="@id/tv_create_poi_hint" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="@dimen/vi" gcz="bjq" />
-    </LinearLayout>
-</LinearLayout>

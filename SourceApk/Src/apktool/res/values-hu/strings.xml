@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gi_">Engedélyezés</string>
+    <string name="gia">A(z) %1$s alkalmazás csak akkor működik, ha engedélyezi a Google Play-szolgáltatásokat.</string>
+    <string name="gib">Google Play-szolgáltatások engedélyezése</string>
+    <string name="gic">Telepítés</string>
+    <string name="gid">A(z) %1$s alkalmazás nem fut a Google Play-szolgáltatások nélkül, amelyek hiányoznak az eszközről.</string>
+    <string name="gie">A Google Play-szolgáltatások beszerzése</string>
+    <string name="gif">Google Play-szolgáltatások elérhetősége</string>
+    <string name="gig">Google Play-szolgáltatások – hiba</string>
+    <string name="gih">A(z) %1$s alkalmazás problémába ütközött a Google Play-szolgáltatások használata során. Próbálkozzon újra.</string>
+    <string name="gii">A(z) %1$s alkalmazás nem fut a Google Play-szolgáltatások nélkül, amelyeket eszköze nem támogat.</string>
+    <string name="gij">Frissítés</string>
+    <string name="gik">A(z) %1$s alkalmazás csak akkor fog működni, ha frissíti a Google Play-szolgáltatásokat.</string>
+    <string name="gil">A Google Play-szolgáltatások frissítése</string>
+    <string name="gim">A(z) %1$s alkalmazás nem fut a Google Play-szolgáltatások nélkül, amelyek frissítése folyamatban van.</string>
+    <string name="gin">A Google Play-szolgáltatások új verziójára van szükség. A szolgáltatás hamarosan frissíti önmagát.</string>
+    <string name="nqs">@android:string/ok</string>
+</resources>

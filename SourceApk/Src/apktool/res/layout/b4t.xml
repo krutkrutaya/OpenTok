@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.1XNc n1:background="?a11" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/gdp" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5j="sac" c62="sac" c66="sac" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/g_v" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/gdp">
+        <FrameLayout n1:id="@id/g_s" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c66="sac" />
+        <X.1TqU n1:id="@id/gci" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c4y="androidx.recyclerview.widget.LinearLayoutManager" c5e="@id/g_w" c5w="sac" c62="sac" c65="@id/g_s" />
+        <FrameLayout n1:id="@id/g_z" n1:visibility="invisible" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:elevation="2.0dip" c5j="sac" c62="sac" c65="@id/g_s" />
+        <FrameLayout n1:layout_gravity="bottom" n1:id="@id/g_w" n1:background="?cb" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" c62="sac" />
+        <FrameLayout n1:id="@id/gda" n1:background="?a0t" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+        <FrameLayout n1:id="@id/gah" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5e="@id/g_w" c5j="sac" c62="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <FrameLayout n1:id="@id/wri" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:elevation="10.0dip" n1:outlineProvider="none" c5j="sac" c62="sac" c66="sac" />
+</X.1XNc>

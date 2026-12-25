@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:id="@id/jun" n1:layout_width="135.0dip" n1:layout_height="180.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.032Z n1:id="@id/juk" n1:background="@drawable/cjb" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" n1:alpha="0.7" />
+    <FrameLayout n1:id="@id/jum" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ImageView n1:id="@id/jul" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:src="@drawable/bej" n1:scaleType="center" n1:layout_alignParentTop="true" n1:layout_alignParentRight="true" n1:layout_alignParentEnd="true" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:id="@id/juo" n1:background="@drawable/bvn" n1:layout_width="wrap_content" n1:layout_height="16.0dip" n1:layout_alignParentLeft="true" n1:layout_alignParentTop="true" n1:paddingStart="5.0dip" n1:paddingEnd="5.0dip" n1:layout_alignParentStart="true" gcz="bkf" />
+</RelativeLayout>

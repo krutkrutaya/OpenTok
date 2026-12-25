@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/gn1" n1:layout_width="fill_parent" n1:layout_height="36.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/m58" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:scaleType="fitXY" c5d="sac" c62="sac" c66="sac" fn6="?f_1" />
+    <com.bytedance.tux.input.TuxTextView n1:textSize="17.0dip" n1:textColor="?fan" n1:ellipsize="end" n1:id="@id/tv_platforms" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="12.0dip" c5d="sac" c5k="@id/enj" c5s="0.0" c61="@id/m58" c66="sac" gcz="bjo" />
+    <X.031L n1:enabled="true" n1:textColor="?fan" n1:id="@id/enj" n1:background="?f_1" n1:layout_width="wrap_content" n1:layout_height="28.0dip" n1:minWidth="70.0dip" n1:text="@null" n1:paddingStart="8.0dip" n1:paddingEnd="8.0dip" bdf="24.0dip" bdg="20.0dip" bdj="uniform" c5d="sac" c5j="sac" c66="sac" gc5="true" gc6="true" gc9="ydc" gca="x7g" />
+</androidx.constraintlayout.widget.ConstraintLayout>

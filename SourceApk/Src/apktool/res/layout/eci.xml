@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:theme="@style/yz" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/t0_" n1:layout_width="fill_parent" n1:layout_height="@dimen/akn" />
+    <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0">
+        <FrameLayout n1:id="@id/t07" n1:background="@drawable/cww" n1:layout_width="@dimen/akm" n1:layout_height="@dimen/akm" n1:elevation="@dimen/akl" n1:clipToOutline="true">
+            <com.bytedance.lighten.loader.SmartImageView n1:id="@id/t08" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" n1:importantForAccessibility="no" />
+            <FrameLayout n1:id="@id/t09" n1:background="?a0j" n1:focusable="false" n1:visibility="gone" n1:clickable="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                <com.bytedance.tux.status.loading.TuxSpinner n1:layout_gravity="center" n1:focusable="false" n1:clickable="false" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:importantForAccessibility="no" ggv="?a0p" />
+            </FrameLayout>
+        </FrameLayout>
+        <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/akk">
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/t0a" n1:background="@drawable/cwv" n1:padding="@dimen/aki" n1:layout_width="@dimen/akj" n1:layout_height="@dimen/akj" n1:importantForAccessibility="no" gdn="@raw/icon_image_stack" ggv="?a1c" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/t06" n1:background="@drawable/cwv" n1:padding="@dimen/aki" n1:layout_width="@dimen/akj" n1:layout_height="@dimen/akj" n1:importantForAccessibility="no" n1:layout_marginStart="@dimen/akh" gdn="@raw/icon_ai_autocut" ggv="?a1c" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

@@ -1,3 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:id="@id/svx" n1:background="@drawable/e2q" n1:paddingBottom="@dimen/vr" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="@dimen/vl" n1:layout_marginTop="@dimen/vl" n1:layout_marginRight="@dimen/vl" n1:layout_marginHorizontal="@dimen/vl" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android" />

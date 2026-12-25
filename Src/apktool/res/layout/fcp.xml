@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:paddingBottom="20.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.032S n1:id="@id/u97" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
-    <View n1:id="@id/hxq" n1:background="?a1e" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
-</FrameLayout>

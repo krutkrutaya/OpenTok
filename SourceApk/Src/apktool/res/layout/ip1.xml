@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:paddingLeft="16.0dip" n1:paddingTop="8.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="16.0dip" n1:paddingVertical="8.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.039t n1:id="@id/ttpay_p2p_user_avatar" n1:layout_width="56.0dip" n1:layout_height="56.0dip" n1:contentDescription="@null" />
+    <LinearLayout n1:orientation="vertical" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:layout_marginStart="12.0dip">
+        <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:baselineAligned="true">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/ttpay_p2p_user_name" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" gcz="bjs" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/ttpay_p2p_user_relation" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="4.0dip" gcz="bkc" />
+        </LinearLayout>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/ttpay_p2p_user_username" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:maxLines="1" gcz="bkc" />
+    </LinearLayout>
+    <X.031L n1:id="@id/ttpay_p2p_user_action" n1:layout_width="wrap_content" n1:layout_height="32.0dip" n1:layout_marginStart="8.0dip" gca="x7g" gcz="bjs" />
+</LinearLayout>

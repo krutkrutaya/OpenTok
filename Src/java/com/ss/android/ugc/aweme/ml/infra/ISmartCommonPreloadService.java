@@ -1,6 +1,0 @@
-package com.ss.android.ugc.aweme.ml.infra;
-
-/* loaded from: D:\OpenTok\work\dex\classes6.dex */
-public interface ISmartCommonPreloadService {
-    void checkAndInit();
-}

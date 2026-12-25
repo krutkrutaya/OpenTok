@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:paddingBottom="50.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:id="@id/log" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="14.0dip" n1:layout_marginBottom="14.0dip" n1:src="@drawable/coy" n1:tint="?a30" n1:contentDescription="close page" n1:layout_marginEnd="16.0dip" c5j="sac" c66="sac" />
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/lny" n1:layout_width="72.0dip" n1:layout_height="72.0dip" n1:layout_marginTop="14.0dip" bc0="ff9" c5j="sac" c62="sac" c65="@id/log" frv="12.0dip" />
+    <ImageView n1:id="@id/loa" n1:background="@drawable/atn" n1:layout_width="72.0dip" n1:layout_height="72.0dip" n1:scaleType="centerCrop" n1:contentDescription="loading bg" c62="@id/lny" c66="@id/lny" />
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/lob" n1:layout_width="56.0dip" n1:layout_height="56.0dip" n1:contentDescription="loading animation" c5d="@id/lny" c5j="@id/lny" c62="@id/lny" c66="@id/lny" gdn="@raw/icon_color_gradient_spinner" />
+    <com.bytedance.tux.input.TuxTextView n1:id="@id/lnz" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:text="@null" c5j="sac" c62="sac" c65="@id/lny" gcz="bjh" />
+    <com.bytedance.tux.input.TuxTextView n1:id="@id/lnx" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:layout_marginBottom="14.0dip" n1:text="@null" c5d="sac" c5j="sac" c62="sac" c65="@id/lnz" gcz="bjv" />
+</androidx.constraintlayout.widget.ConstraintLayout>

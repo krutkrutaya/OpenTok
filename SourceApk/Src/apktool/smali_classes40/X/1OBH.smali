@@ -1,0 +1,766 @@
+.class public final LX/1OBH;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;
+
+
+# instance fields
+.field public final synthetic LL:LX/1OBI;
+
+
+# direct methods
+.method public constructor <init>(LX/1OBI;)V
+    .locals 0
+
+    iput-object p1, p0, LX/1OBH;->LL:LX/1OBI;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final synthetic getWrapperedListener()Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;
+    .locals 1
+
+    invoke-static {p0}, LX/08PH;->LIZ(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;)Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final synthetic onBrightnessChanged(Ljava/lang/String;F)V
+    .locals 0
+
+    invoke-static {p0, p1, p2}, LX/08PH;->LIZIZ(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;F)V
+
+    return-void
+.end method
+
+.method public final onBufferedPercent(Ljava/lang/String;JI)V
+    .locals 1
+
+    iget-object v0, p0, LX/1OBH;->LL:LX/1OBI;
+
+    iget-object v0, v0, LX/1OBI;->LJ:LX/1Nu7;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p1, p2, p3, p4}, LX/1Nu7;->onBufferedPercent(Ljava/lang/String;JI)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public final synthetic onBufferedTimeMs(Ljava/lang/String;J)V
+    .locals 0
+
+    invoke-static {p0, p1, p2, p3}, LX/08PH;->LIZLLL(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;J)V
+
+    return-void
+.end method
+
+.method public final synthetic onBuffering(Ljava/lang/String;Z)V
+    .locals 0
+
+    invoke-static {p0, p1, p2}, LX/08PH;->LJ(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;Z)V
+
+    return-void
+.end method
+
+.method public final synthetic onBuffering(Ljava/lang/String;ZLX/08IE;)V
+    .locals 0
+
+    invoke-static {p0, p1, p2, p3}, LX/08PH;->LJFF(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;ZLX/08IE;)V
+
+    return-void
+.end method
+
+.method public final onBuffering(Z)V
+    .locals 2
+
+    if-eqz p1, :cond_2
+
+    iget-object v1, p0, LX/1OBH;->LL:LX/1OBI;
+
+    iget-boolean v0, v1, LX/1OBI;->LJIIJJI:Z
+
+    if-nez v0, :cond_1
+
+    iget-object v0, v1, LX/1OBI;->LJ:LX/1Nu7;
+
+    const/4 v1, 0x1
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, v1}, LX/1Nu7;->onBuffering(Z)V
+
+    :cond_0
+    iget-object v0, p0, LX/1OBH;->LL:LX/1OBI;
+
+    iput-boolean v1, v0, LX/1OBI;->LJIIJJI:Z
+
+    :cond_1
+    return-void
+
+    :cond_2
+    iget-object v1, p0, LX/1OBH;->LL:LX/1OBI;
+
+    iget-boolean v0, v1, LX/1OBI;->LJIIJJI:Z
+
+    if-eqz v0, :cond_1
+
+    iget-object v0, v1, LX/1OBI;->LJ:LX/1Nu7;
+
+    const/4 v1, 0x0
+
+    if-eqz v0, :cond_3
+
+    invoke-virtual {v0, v1}, LX/1Nu7;->onBuffering(Z)V
+
+    :cond_3
+    iget-object v0, p0, LX/1OBH;->LL:LX/1OBI;
+
+    iput-boolean v1, v0, LX/1OBI;->LJIIJJI:Z
+
+    return-void
+.end method
+
+.method public final synthetic onCompleteLoaded(Ljava/lang/String;Z)V
+    .locals 0
+
+    invoke-static {p0, p1, p2}, LX/08PH;->LJII(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;Z)V
+
+    return-void
+.end method
+
+.method public final synthetic onCrosstalkHappened(Ljava/lang/String;)V
+    .locals 0
+
+    invoke-static {p0, p1}, LX/08PH;->LJIIIIZZ(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final synthetic onCrosstalkHappened(Ljava/lang/String;Ljava/util/List;)V
+    .locals 0
+
+    invoke-static {p0, p1, p2}, LX/08PH;->LJIIIZ(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;Ljava/util/List;)V
+
+    return-void
+.end method
+
+.method public final synthetic onDecoderBuffering(Ljava/lang/String;Z)V
+    .locals 0
+
+    invoke-static {p0, p1, p2}, LX/08PH;->LJIIJ(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;Z)V
+
+    return-void
+.end method
+
+.method public final synthetic onDecoderBuffering(Ljava/lang/String;ZLX/08IE;)V
+    .locals 0
+
+    invoke-static {p0, p1, p2, p3}, LX/08PH;->LJIIJJI(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;ZLX/08IE;)V
+
+    return-void
+.end method
+
+.method public final onDecoderBuffering(Z)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final synthetic onFrameAboutToBeRendered(IJJLjava/util/Map;)V
+    .locals 0
+
+    invoke-static/range {p0 .. p6}, LX/08PH;->LJIILIIL(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;IJJLjava/util/Map;)V
+
+    return-void
+.end method
+
+.method public final synthetic onLiveRenderFirstFrame(Ljava/lang/String;LX/093l;)V
+    .locals 0
+
+    invoke-static {p0, p1, p2}, LX/08PH;->LJIILJJIL(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;LX/093l;)V
+
+    return-void
+.end method
+
+.method public final synthetic onLoopPlay(Ljava/lang/String;I)V
+    .locals 0
+
+    invoke-static {p0, p1, p2}, LX/08PH;->LJIILL(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;I)V
+
+    return-void
+.end method
+
+.method public final synthetic onMaskInfoCallback(Ljava/lang/String;LX/0Gg4;)V
+    .locals 0
+
+    invoke-static {p0, p1, p2}, LX/08PH;->LJIILLIIL(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;LX/0Gg4;)V
+
+    return-void
+.end method
+
+.method public final onPausePlay(Ljava/lang/String;)V
+    .locals 1
+
+    iget-object v0, p0, LX/1OBH;->LL:LX/1OBI;
+
+    iget-object v0, v0, LX/1OBI;->LJ:LX/1Nu7;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p1}, LX/1Nu7;->onPausePlay(Ljava/lang/String;)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public final synthetic onPausePlay(Ljava/lang/String;LX/08IE;)V
+    .locals 0
+
+    invoke-static {p0, p1, p2}, LX/08PH;->LJIJ(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;LX/08IE;)V
+
+    return-void
+.end method
+
+.method public final onPlayCompleted(Ljava/lang/String;)V
+    .locals 1
+
+    iget-object v0, p0, LX/1OBH;->LL:LX/1OBI;
+
+    iget-object v0, v0, LX/1OBI;->LJIIZILJ:LX/1OBK;
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {v0}, LX/1OBK;->onComplete()V
+
+    :cond_0
+    return-void
+.end method
+
+.method public final synthetic onPlayCompleted(Ljava/lang/String;I)V
+    .locals 0
+
+    invoke-static {p0, p1, p2}, LX/08PH;->LJIJJ(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;I)V
+
+    return-void
+.end method
+
+.method public final onPlayCompletedFirstTime(Ljava/lang/String;)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final synthetic onPlayCompletedFirstTime(Ljava/lang/String;LX/08IE;)V
+    .locals 0
+
+    invoke-static {p0, p1, p2}, LX/08PH;->LJIL(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;LX/08IE;)V
+
+    return-void
+.end method
+
+.method public final onPlayFailed(LX/0Gg5;)V
+    .locals 2
+
+    iget-object v0, p0, LX/1OBH;->LL:LX/1OBI;
+
+    iget-object v1, v0, LX/1OBI;->LJ:LX/1Nu7;
+
+    if-eqz v1, :cond_0
+
+    invoke-static {p1}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v1, v0}, LX/1Nu7;->LLILII(Ljava/lang/String;)V
+
+    :cond_0
+    iget-object v0, p0, LX/1OBH;->LL:LX/1OBI;
+
+    iget-object v0, v0, LX/1OBI;->LJIIZILJ:LX/1OBK;
+
+    if-eqz v0, :cond_1
+
+    invoke-interface {v0}, LX/1OBK;->onFailed()V
+
+    :cond_1
+    return-void
+.end method
+
+.method public final synthetic onPlayFailed(Ljava/lang/String;LX/0Gg5;)V
+    .locals 0
+
+    invoke-static {p0, p1, p2}, LX/08PH;->LJJ(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;LX/0Gg5;)V
+
+    return-void
+.end method
+
+.method public final synthetic onPlayFailed(Ljava/lang/String;LX/0Gg5;LX/08IE;)V
+    .locals 0
+
+    invoke-static {p0, p1, p2, p3}, LX/08PH;->LJJI(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;LX/0Gg5;LX/08IE;)V
+
+    return-void
+.end method
+
+.method public final synthetic onPlayPause(Ljava/lang/String;)V
+    .locals 0
+
+    invoke-static {p0, p1}, LX/08PH;->LJJII(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final synthetic onPlayPrepare(Ljava/lang/String;)V
+    .locals 0
+
+    invoke-static {p0, p1}, LX/08PH;->LJJIII(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final synthetic onPlayPrepared(Ljava/lang/String;)V
+    .locals 0
+
+    invoke-static {p0, p1}, LX/08PH;->LJJIIJ(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final onPlayProgressChange(F)V
+    .locals 4
+
+    :try_start_0
+    iget-object v1, p0, LX/1OBH;->LL:LX/1OBI;
+
+    iget-object v0, v1, LX/1OBI;->LJFF:Lcom/ss/android/ugc/aweme/feed/model/Video;
+
+    if-eqz v0, :cond_0
+
+    iget v1, v1, LX/1OBI;->LJIIL:I
+
+    invoke-virtual {v0}, Lcom/ss/android/ugc/aweme/feed/model/Video;->getVideoLength()I
+
+    move-result v0
+
+    div-int/2addr v1, v0
+
+    int-to-float v2, v1
+
+    const/high16 v0, 0x41200000    # 10.0f
+
+    div-float/2addr v2, v0
+
+    goto :goto_0
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    :cond_0
+    const/4 v2, 0x0
+
+    :goto_0
+    iget-object v1, p0, LX/1OBH;->LL:LX/1OBI;
+
+    iget-boolean v0, v1, LX/1OBI;->LJIILIIL:Z
+
+    const/4 v3, 0x0
+
+    if-eqz v0, :cond_1
+
+    cmpl-float v0, p1, v2
+
+    if-lez v0, :cond_1
+
+    iget-object v0, v1, LX/1OBI;->LIZ:LX/1Nu7;
+
+    invoke-virtual {v0}, LX/1Nu7;->LJIIIIZZ()V
+
+    iget-object v0, p0, LX/1OBH;->LL:LX/1OBI;
+
+    iput-boolean v3, v0, LX/1OBI;->LJIILIIL:Z
+
+    :cond_1
+    iget-object v1, p0, LX/1OBH;->LL:LX/1OBI;
+
+    iget-boolean v0, v1, LX/1OBI;->LJIILJJIL:Z
+
+    if-eqz v0, :cond_2
+
+    invoke-virtual {v1}, LX/1OBI;->mute()V
+
+    iget-object v0, p0, LX/1OBH;->LL:LX/1OBI;
+
+    iput-boolean v3, v0, LX/1OBI;->LJIILJJIL:Z
+
+    :cond_2
+    iget-object v0, p0, LX/1OBH;->LL:LX/1OBI;
+
+    iget-object v0, v0, LX/1OBI;->LJ:LX/1Nu7;
+
+    if-eqz v0, :cond_3
+
+    invoke-virtual {v0, p1}, LX/1Nu7;->onPlayProgressChange(F)V
+
+    :cond_3
+    iget-object v2, p0, LX/1OBH;->LL:LX/1OBI;
+
+    iget v0, v2, LX/1OBI;->LJIIIZ:F
+
+    cmpg-float v0, v0, p1
+
+    const/4 v1, 0x1
+
+    if-nez v0, :cond_5
+
+    iget v0, v2, LX/1OBI;->LJIIJ:I
+
+    add-int/lit8 v0, v0, 0x1
+
+    iput v0, v2, LX/1OBI;->LJIIJ:I
+
+    :goto_1
+    iget v0, v2, LX/1OBI;->LJIIJ:I
+
+    if-le v0, v1, :cond_4
+
+    invoke-virtual {p0, v1}, LX/1OBH;->onBuffering(Z)V
+
+    :goto_2
+    iget-object v0, p0, LX/1OBH;->LL:LX/1OBI;
+
+    iput p1, v0, LX/1OBI;->LJIIIZ:F
+
+    return-void
+
+    :cond_4
+    invoke-virtual {p0, v3}, LX/1OBH;->onBuffering(Z)V
+
+    goto :goto_2
+
+    :cond_5
+    iput v3, v2, LX/1OBI;->LJIIJ:I
+
+    goto :goto_1
+.end method
+
+.method public final synthetic onPlayProgressChange(Ljava/lang/String;JJ)V
+    .locals 0
+
+    invoke-static/range {p0 .. p5}, LX/08PH;->LJJIIZ(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;JJ)V
+
+    return-void
+.end method
+
+.method public final synthetic onPlayRelease(Ljava/lang/String;)V
+    .locals 0
+
+    invoke-static {p0, p1}, LX/08PH;->LJJIIZI(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final synthetic onPlayStop(Ljava/lang/String;)V
+    .locals 0
+
+    invoke-static {p0, p1}, LX/08PH;->LJJIJ(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final synthetic onPlayStop(Ljava/lang/String;Lorg/json/JSONObject;)V
+    .locals 0
+
+    invoke-static {p0, p1, p2}, LX/08PH;->LJJIJIIJI(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;Lorg/json/JSONObject;)V
+
+    return-void
+.end method
+
+.method public final synthetic onPlayStop(Ljava/lang/String;Lorg/json/JSONObject;LX/08IE;)V
+    .locals 0
+
+    invoke-static {p0, p1, p2, p3}, LX/08PH;->LJJIJIIJIL(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;Lorg/json/JSONObject;LX/08IE;)V
+
+    return-void
+.end method
+
+.method public final synthetic onPlayStop(Ljava/lang/String;Z)V
+    .locals 0
+
+    invoke-static {p0, p1, p2}, LX/08PH;->LJJIJIL(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;Z)V
+
+    return-void
+.end method
+
+.method public final synthetic onPlayerInternalEvent(Ljava/lang/String;ILorg/json/JSONObject;)V
+    .locals 0
+
+    invoke-static {p0, p1, p2, p3}, LX/08PH;->LJJIJL(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;ILorg/json/JSONObject;)V
+
+    return-void
+.end method
+
+.method public final synthetic onPlaying(Ljava/lang/String;)V
+    .locals 0
+
+    invoke-static {p0, p1}, LX/08PH;->LJJIJLIJ(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final synthetic onPlaying(Ljava/lang/String;LX/08IE;)V
+    .locals 0
+
+    invoke-static {p0, p1, p2}, LX/08PH;->LJJIL(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;LX/08IE;)V
+
+    return-void
+.end method
+
+.method public final synthetic onPreRenderSessionMissed(Ljava/lang/String;)V
+    .locals 0
+
+    invoke-static {p0, p1}, LX/08PH;->LJJIZ(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final onPreparePlay(Ljava/lang/String;)V
+    .locals 3
+
+    iget-object v2, p0, LX/1OBH;->LL:LX/1OBI;
+
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+
+    move-result-wide v0
+
+    iput-wide v0, v2, LX/1OBI;->LJI:J
+
+    iget-object v1, p0, LX/1OBH;->LL:LX/1OBI;
+
+    iget-boolean v0, v1, LX/1OBI;->LJIILJJIL:Z
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v1}, LX/1OBI;->mute()V
+
+    iget-object v1, p0, LX/1OBH;->LL:LX/1OBI;
+
+    const/4 v0, 0x0
+
+    iput-boolean v0, v1, LX/1OBI;->LJIILJJIL:Z
+
+    :cond_0
+    return-void
+.end method
+
+.method public final synthetic onPreparePlay(Ljava/lang/String;LX/08IE;)V
+    .locals 0
+
+    invoke-static {p0, p1, p2}, LX/08PH;->LJJJI(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;LX/08IE;)V
+
+    return-void
+.end method
+
+.method public final onRenderFirstFrame(LX/093l;)V
+    .locals 6
+
+    iget-object v0, p0, LX/1OBH;->LL:LX/1OBI;
+
+    iget-object v0, v0, LX/1OBI;->LJ:LX/1Nu7;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, LX/1Nu7;->LJIIIZ()V
+
+    :cond_0
+    iget-object v5, p0, LX/1OBH;->LL:LX/1OBI;
+
+    iget-wide v3, v5, LX/1OBI;->LJI:J
+
+    const-wide/16 v1, 0x0
+
+    cmp-long v0, v3, v1
+
+    if-eqz v0, :cond_1
+
+    iput-wide v1, v5, LX/1OBI;->LJI:J
+
+    :cond_1
+    iget-boolean v0, v5, LX/1OBI;->LJIILJJIL:Z
+
+    if-eqz v0, :cond_2
+
+    invoke-virtual {v5}, LX/1OBI;->mute()V
+
+    iget-object v1, p0, LX/1OBH;->LL:LX/1OBI;
+
+    const/4 v0, 0x0
+
+    iput-boolean v0, v1, LX/1OBI;->LJIILJJIL:Z
+
+    :cond_2
+    return-void
+.end method
+
+.method public final synthetic onRenderFirstFrame(Ljava/lang/String;LX/093l;)V
+    .locals 0
+
+    invoke-static {p0, p1, p2}, LX/08PH;->LJJJIL(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;LX/093l;)V
+
+    return-void
+.end method
+
+.method public final synthetic onRenderFirstFrameFromResume(Ljava/lang/String;)V
+    .locals 0
+
+    invoke-static {p0, p1}, LX/08PH;->LJJJJI(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final synthetic onRenderReady(LX/08IE;)V
+    .locals 0
+
+    invoke-static {p0, p1}, LX/08PH;->LJJJJIZL(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;LX/08IE;)V
+
+    return-void
+.end method
+
+.method public final synthetic onRenderSeekComplete(Ljava/lang/String;Z)V
+    .locals 0
+
+    invoke-static {p0, p1, p2}, LX/08PH;->LJJJJJ(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;Z)V
+
+    return-void
+.end method
+
+.method public final synthetic onResolutionSwitchComplete(Ljava/lang/String;LX/06Rd;ZLjava/lang/String;)V
+    .locals 0
+
+    invoke-static {p0, p1, p2, p3, p4}, LX/08PH;->LJJJJJL(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;LX/06Rd;ZLjava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final synthetic onResolutionSwitchStart(Ljava/lang/String;LX/06Rd;LX/06Rd;Ljava/lang/String;)V
+    .locals 0
+
+    invoke-static {p0, p1, p2, p3, p4}, LX/08PH;->LJJJJL(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;LX/06Rd;LX/06Rd;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final onResumePlay(Ljava/lang/String;)V
+    .locals 1
+
+    iget-object v0, p0, LX/1OBH;->LL:LX/1OBI;
+
+    iget-object v0, v0, LX/1OBI;->LJ:LX/1Nu7;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p1}, LX/1Nu7;->onResumePlay(Ljava/lang/String;)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public final synthetic onResumePlay(Ljava/lang/String;LX/08IE;)V
+    .locals 0
+
+    invoke-static {p0, p1, p2}, LX/08PH;->LJJJJLL(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;LX/08IE;)V
+
+    return-void
+.end method
+
+.method public final onRetryOnError(LX/0Gg5;)V
+    .locals 2
+
+    iget-object v0, p0, LX/1OBH;->LL:LX/1OBI;
+
+    iget-object v1, v0, LX/1OBI;->LJ:LX/1Nu7;
+
+    if-eqz v1, :cond_0
+
+    invoke-static {p1}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v1, v0}, LX/1Nu7;->LJLLLL(Ljava/lang/String;)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public final synthetic onRetryOnError(Ljava/lang/String;LX/0Gg5;)V
+    .locals 0
+
+    invoke-static {p0, p1, p2}, LX/08PH;->LJJJJZ(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;LX/0Gg5;)V
+
+    return-void
+.end method
+
+.method public final synthetic onSeekEnd(Ljava/lang/String;Z)V
+    .locals 0
+
+    invoke-static {p0, p1, p2}, LX/08PH;->LJJJLIIL(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;Z)V
+
+    return-void
+.end method
+
+.method public final synthetic onSeekStart(Ljava/lang/String;IF)V
+    .locals 0
+
+    invoke-static {p0, p1, p2, p3}, LX/08PH;->LJJJLL(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;IF)V
+
+    return-void
+.end method
+
+.method public final synthetic onSpeedChanged(Ljava/lang/String;F)V
+    .locals 0
+
+    invoke-static {p0, p1, p2}, LX/08PH;->LJJJLZIJ(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;F)V
+
+    return-void
+.end method
+
+.method public final synthetic onStopPlay(Ljava/lang/String;)V
+    .locals 0
+
+    invoke-static {p0, p1}, LX/08PH;->LJJJZ(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final synthetic onVideoBitrateChanged(Ljava/lang/String;LX/06Rd;I)V
+    .locals 0
+
+    invoke-static {p0, p1, p2, p3}, LX/08PH;->LJJL(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;LX/06Rd;I)V
+
+    return-void
+.end method
+
+.method public final synthetic onVideoSecondFrame(Ljava/lang/String;)V
+    .locals 0
+
+    invoke-static {p0, p1}, LX/08PH;->LJJLI(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final synthetic onVideoSizeChanged(Ljava/lang/String;II)V
+    .locals 0
+
+    invoke-static {p0, p1, p2, p3}, LX/08PH;->LJJLIIIIJ(Lcom/ss/android/ugc/aweme/player/sdk/api/OnUIPlayListener;Ljava/lang/String;II)V
+
+    return-void
+.end method

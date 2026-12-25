@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/titlebar_root_view" n1:layout_width="fill_parent" n1:layout_height="@dimen/aon" n1:minHeight="@dimen/aon" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:layout_gravity="start|center" n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="6.0dip" n1:layout_marginStart="6.0dip">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/nas" n1:padding="10.0dip" n1:visibility="visible" n1:layout_width="44.0dip" n1:layout_height="44.0dip" n1:contentDescription="go_back" gdn="@raw/icon_chevron_left_ltr" gdq="24.0dip" ge3="24.0dip" ggv="?a30" />
+        <X.031u n1:layout_gravity="center_vertical" n1:id="@id/ndh" n1:padding="10.0dip" n1:visibility="invisible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:src="@drawable/dcb" />
+    </LinearLayout>
+    <LinearLayout n1:gravity="center" n1:layout_gravity="center" n1:orientation="vertical" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/tv_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:lines="1" n1:maxEms="9" gcz="bjw" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/tv_sub_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:lines="1" n1:maxEms="15" gcz="bks" />
+    </LinearLayout>
+</FrameLayout>

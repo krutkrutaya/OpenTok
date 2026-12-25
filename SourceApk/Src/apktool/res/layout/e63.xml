@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView n1:gravity="start|bottom" n1:layout_gravity="start|top" n1:id="@id/quv" n1:layout_width="fill_parent" n1:layout_height="wrap_content" bwi="@dimen/adj" style="?fek" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android" />

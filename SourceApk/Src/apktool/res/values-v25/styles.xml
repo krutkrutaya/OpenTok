@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="lz" parent="@style/m_" />
+    <style name="m0" parent="@style/ma" />
+    <style name="m_" parent="@android:style/Theme.Material.NoActionBar" />
+    <style name="ma" parent="@android:style/Theme.Material.Light.NoActionBar" />
+</resources>

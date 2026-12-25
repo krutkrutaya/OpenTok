@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/view_pager_container" n1:background="@android:color/transparent" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.viewpager.widget.ViewPager n1:orientation="horizontal" n1:id="@id/view_pager_autocut_photo" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+    <com.ss.android.ugc.aweme.image.widget.DotIndicatorView n1:layout_gravity="center|bottom" n1:id="@id/i2p" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="82.0dip" />
+</FrameLayout>

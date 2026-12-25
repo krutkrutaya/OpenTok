@@ -1,0 +1,56 @@
+.class public final synthetic LX/08bd;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic LL:Lcom/bytedance/assem/arch/core/Assembler;
+
+.field public final synthetic LLJJIJI:Lcom/bytedance/assem/arch/reused/ReusedAssem;
+
+.field public final synthetic LLJJIJIIJIL:Lkotlin/jvm/functions/Function1;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/bytedance/assem/arch/core/Assembler;Lcom/bytedance/assem/arch/reused/ReusedUIAssem;Lkotlin/jvm/functions/Function1;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LX/08bd;->LL:Lcom/bytedance/assem/arch/core/Assembler;
+
+    iput-object p2, p0, LX/08bd;->LLJJIJI:Lcom/bytedance/assem/arch/reused/ReusedAssem;
+
+    iput-object p3, p0, LX/08bd;->LLJJIJIIJIL:Lkotlin/jvm/functions/Function1;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 5
+
+    iget-object v4, p0, LX/08bd;->LL:Lcom/bytedance/assem/arch/core/Assembler;
+
+    iget-object v3, p0, LX/08bd;->LLJJIJI:Lcom/bytedance/assem/arch/reused/ReusedAssem;
+
+    iget-object v2, p0, LX/08bd;->LLJJIJIIJIL:Lkotlin/jvm/functions/Function1;
+
+    const-string v1, "Assembler@49f9.reusedLogicAssem$1L"
+
+    invoke-static {v1}, LX/02xm;->LIZ(Ljava/lang/String;)V
+
+    new-instance v0, LX/08bf;
+
+    invoke-direct {v0, v2}, LX/08bf;-><init>(Lkotlin/jvm/functions/Function1;)V
+
+    invoke-virtual {v4, v3, v0}, Lcom/bytedance/assem/arch/core/Assembler;->Xa3(Lcom/bytedance/assem/arch/reused/ReusedAssem;Lkotlin/jvm/functions/Function1;)V
+
+    invoke-static {v1}, LX/02xm;->LIZIZ(Ljava/lang/String;)V
+
+    return-void
+.end method

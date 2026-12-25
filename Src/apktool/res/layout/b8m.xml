@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:background="@drawable/cwy" n1:layout_width="fill_parent" n1:layout_height="48.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.032K n1:id="@id/sx5" n1:paddingLeft="4.0dip" n1:paddingTop="8.0dip" n1:paddingRight="4.0dip" n1:paddingBottom="8.0dip" n1:layout_width="32.0dip" n1:layout_height="40.0dip" n1:layout_marginLeft="12.0dip" n1:paddingStart="4.0dip" n1:paddingEnd="4.0dip" n1:layout_marginStart="12.0dip" c5d="sac" c62="sac" c66="sac" gcw="@drawable/c57" gfk="@drawable/c3r" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?b6x" n1:id="@id/sxb" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="@dimen/bcp" n1:text="00:00" n1:layout_marginStart="@dimen/bcp" c5d="sac" c61="@id/sx5" c66="sac" gcz="?b75" style="@style/alz" />
-    <X.0OsA n1:id="@id/yc0" n1:layout_width="0.0dip" n1:layout_height="40.0dip" n1:paddingStart="@dimen/bcv" n1:paddingEnd="@dimen/bcv" c5d="sac" c5k="@id/video_duration" c61="@id/sxb" c66="sac" />
-    <X.032K n1:id="@id/yc5" n1:paddingLeft="4.0dip" n1:paddingTop="8.0dip" n1:paddingRight="4.0dip" n1:paddingBottom="8.0dip" n1:layout_width="32.0dip" n1:layout_height="40.0dip" n1:layout_marginRight="12.0dip" n1:paddingStart="4.0dip" n1:paddingEnd="4.0dip" n1:layout_marginEnd="12.0dip" c5d="sac" c5j="sac" c66="sac" gcw="@drawable/c50" gfk="@drawable/c51" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?b6x" n1:id="@id/video_duration" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginRight="@dimen/bcp" n1:text="00:00" n1:layout_marginEnd="@dimen/bcp" c5d="sac" c5k="@id/yc5" c66="sac" gcz="?b75" style="@style/alz" />
-</androidx.constraintlayout.widget.ConstraintLayout>

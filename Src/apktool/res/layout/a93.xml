@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:background="?a0t" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/ttsa_anchor_image" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginBottom="4.0dip" n1:layout_marginStart="4.0dip" n1:layout_marginVertical="4.0dip" c5d="sac" c62="sac" c66="sac" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/ttsa_anchor_text" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxLines="1" n1:layout_marginStart="6.0dip" n1:layout_marginEnd="4.0dip" c5e="@id/co7" c5j="sac" c61="@id/ttsa_anchor_image" c66="sac" gcz="bke" />
-    <X.00DK n1:orientation="horizontal" n1:id="@id/co7" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5n="0.5" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/ttsa_anchor_bottom_label_text" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginBottom="6.0dip" n1:maxLines="1" n1:layout_marginStart="6.0dip" n1:layout_marginEnd="4.0dip" c5d="sac" c5j="sac" c61="@id/ttsa_anchor_image" c65="@id/co7" gcz="bkg" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/ttsa_anchor_opt_selling_point_text" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginBottom="6.0dip" n1:maxLines="1" n1:layout_marginStart="6.0dip" n1:layout_marginEnd="4.0dip" c5d="sac" c5j="sac" c61="@id/ttsa_anchor_image" c65="@id/co7" gcz="bkg" />
-</androidx.constraintlayout.widget.ConstraintLayout>

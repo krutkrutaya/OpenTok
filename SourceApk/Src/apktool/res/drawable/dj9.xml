@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns="">
+    <item>
+        <shape n1:shape="rectangle"
+          xmlns:n1="http://schemas.android.com/apk/res/android">
+            <padding n1:left="1.1999817dip" n1:top="1.1999817dip" n1:right="1.1999817dip" n1:bottom="1.1999817dip" />
+            <solid n1:color="?g3u" />
+            <corners n1:radius="@dimen/d3" />
+        </shape>
+    </item>
+    <item>
+        <shape n2:shape="rectangle"
+          xmlns:n2="http://schemas.android.com/apk/res/android">
+            <padding n2:left="1.1999817dip" n2:top="1.1999817dip" n2:right="1.1999817dip" n2:bottom="1.1999817dip" />
+            <solid n2:color="?g3v" />
+            <corners n2:radius="@dimen/d3" />
+        </shape>
+    </item>
+    <item>
+        <shape n3:shape="rectangle"
+          xmlns:n3="http://schemas.android.com/apk/res/android">
+            <padding n3:left="1.1999817dip" n3:top="1.1999817dip" n3:right="1.1999817dip" n3:bottom="1.1999817dip" />
+            <solid n3:color="?g3w" />
+            <corners n3:radius="@dimen/d3" />
+        </shape>
+    </item>
+    <item>
+        <shape n4:shape="rectangle"
+          xmlns:n4="http://schemas.android.com/apk/res/android">
+            <padding n4:left="1.1999817dip" n4:top="1.1999817dip" n4:right="1.1999817dip" n4:bottom="1.1999817dip" />
+            <solid n4:color="?g3x" />
+            <corners n4:radius="@dimen/d3" />
+        </shape>
+    </item>
+    <item>
+        <shape n5:shape="rectangle"
+          xmlns:n5="http://schemas.android.com/apk/res/android">
+            <padding n5:left="1.1999817dip" n5:top="1.1999817dip" n5:right="1.1999817dip" n5:bottom="1.1999817dip" />
+            <solid n5:color="?g3y" />
+            <corners n5:radius="@dimen/d3" />
+        </shape>
+    </item>
+</layer-list>

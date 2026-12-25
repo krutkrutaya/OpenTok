@@ -1,0 +1,95 @@
+package Z;
+
+/* compiled from: r8-map-id-773bec2914d11fd89d2ff74b83fb197a7280bbe73acdc7578346f94ab351ce23 */
+/* loaded from: D:\OpenTok\work\apktool\assets\tty\bundled\classes.dex */
+public abstract class ue {
+    public static final te[] a;
+
+    static {
+        te[] teVarArr = new te[191];
+        teVarArr[0] = new te(0, "region_australia", "Australia", "au", "50501", "Telstra", hs.a("en", "Australia", "ru", "Австралия"));
+        teVarArr[1] = new te(1, "region_austria", "Austria", "at", "23201", "A1 Telekom", hs.a("en", "Austria", "ru", "Австрия"));
+        teVarArr[2] = new te(2, "region_azerbaijan", "Azerbaijan", "az", "40001", "Azercell", hs.a("en", "Azerbaijan", "ru", "Азербайджан"));
+        teVarArr[3] = new te(3, "region_albania", "Albania", "al", "27601", "ONE", hs.a("en", "Albania", "ru", "Албания"));
+        teVarArr[4] = new te(4, "region_algeria", "Algeria", "dz", "60301", "Mobilis", hs.a("en", "Algeria", "ru", "Алжир"));
+        teVarArr[5] = new te(5, "region_angola", "Angola", "ao", "63102", "Unitel", hs.a("en", "Angola", "ru", "Ангола"));
+        teVarArr[6] = new te(6, "region_andorra", "Andorra", "ad", "21303", "Andorra Telecom", hs.a("en", "Andorra", "ru", "Андорра"));
+        teVarArr[7] = new te(7, "region_antigua", "Antigua and Barbuda", "ag", "344920", "Flow", hs.a("en", "Antigua and Barbuda", "ru", "Антигуа и Барбуда"));
+        teVarArr[8] = new te(8, "region_argentina", "Argentina", "ar", "722310", "Claro", hs.a("en", "Argentina", "ru", "Аргентина"));
+        teVarArr[9] = new te(9, "region_armenia", "Armenia", "am", "28305", "Team Telecom", hs.a("en", "Armenia", "ru", "Армения"));
+        teVarArr[10] = new te(11, "region_bahamas", "Bahamas", "bs", "364030", "BTC", hs.a("en", "Bahamas", "ru", "Багамы"));
+        teVarArr[11] = new te(12, "region_bangladesh", "Bangladesh", "bd", "47001", "Grameenphone", hs.a("en", "Bangladesh", "ru", "Бангладеш"));
+        teVarArr[12] = new te(13, "region_barbados", "Barbados", "bb", "342600", "Flow", hs.a("en", "Barbados", "ru", "Барбадос"));
+        teVarArr[13] = new te(14, "region_belarus", "Belarus", "by", "25701", "A1", hs.a("en", "Belarus", "ru", "Беларусь"));
+        teVarArr[14] = new te(15, "region_belize", "Belize", "bz", "70267", "DigiCell", hs.a("en", "Belize", "ru", "Белиз"));
+        teVarArr[15] = new te(16, "region_belgium", "Belgium", "be", "20601", "Proximus", hs.a("en", "Belgium", "ru", "Бельгия"));
+        teVarArr[16] = new te(17, "region_benin", "Benin", "bj", "61603", "MTN", hs.a("en", "Benin", "ru", "Бенин"));
+        teVarArr[17] = new te(18, "region_bermuda", "Bermuda", "bm", "35000", "One Communications", hs.a("en", "Bermuda", "ru", "Бермуды"));
+        teVarArr[18] = new te(19, "region_bulgaria", "Bulgaria", "bg", "28401", "A1 Bulgaria", hs.a("en", "Bulgaria", "ru", "Болгария"));
+        teVarArr[19] = new te(20, "region_bolivia", "Bolivia", "bo", "73602", "Entel", hs.a("en", "Bolivia", "ru", "Боливия"));
+        teVarArr[20] = new te(21, "region_bosnia", "Bosnia and Herzegovina", "ba", "21805", "m:tel", hs.a("en", "Bosnia and Herzegovina", "ru", "Босния и Герцеговина"));
+        teVarArr[21] = new te(22, "region_botswana", "Botswana", "bw", "65201", "Mascom", hs.a("en", "Botswana", "ru", "Ботсвана"));
+        teVarArr[22] = new te(23, "region_brazil", "Brazil", "br", "72406", "Vivo", hs.a("en", "Brazil", "ru", "Бразилия"));
+        teVarArr[23] = new te(24, "region_brunei", "Brunei", "bn", "52811", "DST", hs.a("en", "Brunei", "ru", "Бруней"));
+        teVarArr[24] = new te(25, "region_burkina_faso", "Burkina Faso", "bf", "61301", "Onatel", hs.a("en", "Burkina Faso", "ru", "Буркина-Фасо"));
+        teVarArr[25] = new te(26, "region_burundi", "Burundi", "bi", "64201", "Econet", hs.a("en", "Burundi", "ru", "Бурунди"));
+        teVarArr[26] = new te(27, "region_bhutan", "Bhutan", "bt", "40211", "B-Mobile", hs.a("en", "Bhutan", "ru", "Бутан"));
+        teVarArr[27] = new te(28, "region_vanuatu", "Vanuatu", "vu", "54105", "Digicel", hs.a("en", "Vanuatu", "ru", "Вануату"));
+        teVarArr[28] = new te(30, "region_uk", "United Kingdom", "gb", "23410", "O2", hs.a("en", "United Kingdom", "ru", "Великобритания"));
+        teVarArr[29] = new te(31, "region_hungary", "Hungary", "hu", "21630", "Telekom", hs.a("en", "Hungary", "ru", "Венгрия"));
+        teVarArr[30] = new te(32, "region_venezuela", "Venezuela", "ve", "73404", "Movistar", hs.a("en", "Venezuela", "ru", "Венесуэла"));
+        teVarArr[31] = new te(33, "region_timor_leste", "Timor-Leste", "tl", "51402", "Telemor", hs.a("en", "Timor-Leste", "ru", "Восточный Тимор"));
+        teVarArr[32] = new te(34, "region_vietnam", "Vietnam", "vn", "45204", "Viettel", hs.a("en", "Vietnam", "ru", "Вьетнам"));
+        teVarArr[33] = new te(35, "region_gabon", "Gabon", "ga", "62801", "Libertis", hs.a("en", "Gabon", "ru", "Габон"));
+        teVarArr[34] = new te(36, "region_haiti", "Haiti", "ht", "37203", "Natcom", hs.a("en", "Haiti", "ru", "Гаити"));
+        teVarArr[35] = new te(37, "region_guyana", "Guyana", "gy", "73801", "GTT", hs.a("en", "Guyana", "ru", "Гайана"));
+        teVarArr[36] = new te(38, "region_gambia", "Gambia", "gm", "60702", "Africell", hs.a("en", "Gambia", "ru", "Гамбия"));
+        teVarArr[37] = new te(39, "region_ghana", "Ghana", "gh", "62001", "MTN", hs.a("en", "Ghana", "ru", "Гана"));
+        teVarArr[38] = new te(40, "region_guadeloupe", "Guadeloupe", "gp", "34001", "Orange", hs.a("en", "Guadeloupe", "ru", "Гваделупа"));
+        teVarArr[39] = new te(41, "region_guatemala", "Guatemala", "gt", "70402", "Tigo", hs.a("en", "Guatemala", "ru", "Гватемала"));
+        teVarArr[40] = new te(42, "region_guinea", "Guinea", "gn", "61101", "Orange", hs.a("en", "Guinea", "ru", "Гвинея"));
+        teVarArr[41] = new te(43, "region_guinea_bissau", "Guinea-Bissau", "gw", "63203", "Orange", hs.a("en", "Guinea-Bissau", "ru", "Гвинея-Бисау"));
+        teVarArr[42] = new te(44, "region_germany", "Germany", "de", "26201", "Telekom", hs.a("en", "Germany", "ru", "Германия"));
+        teVarArr[43] = new te(45, "region_honduras", "Honduras", "hn", "708002", "Tigo", hs.a("en", "Honduras", "ru", "Гондурас"));
+        teVarArr[44] = new te(46, "region_hong_kong", "Hong Kong", "hk", "45400", "CSL", hs.a("en", "Hong Kong", "ru", "Гонконг"));
+        teVarArr[45] = new te(47, "region_grenada", "Grenada", "gd", "352110", "Flow", hs.a("en", "Grenada", "ru", "Гренада"));
+        teVarArr[46] = new te(48, "region_greenland", "Greenland", "gl", "29001", "Tele Greenland", hs.a("en", "Greenland", "ru", "Гренландия"));
+        teVarArr[47] = new te(49, "region_greece", "Greece", "gr", "20201", "Cosmote", hs.a("en", "Greece", "ru", "Греция"));
+        teVarArr[48] = new te(50, "region_georgia", "Georgia", "ge", "28202", "MagtiCom", hs.a("en", "Georgia", "ru", "Грузия"));
+        teVarArr[49] = new te(51, "region_denmark", "Denmark", "dk", "23801", "TDC", hs.a("en", "Denmark", "ru", "Дания"));
+        teVarArr[50] = new te(52, "region_djibouti", "Djibouti", "dj", "63801", "Evatis", hs.a("en", "Djibouti", "ru", "Джибути"));
+        teVarArr[51] = new te(53, "region_dominica", "Dominica", "dm", "366110", "Flow", hs.a("en", "Dominica", "ru", "Доминика"));
+        teVarArr[52] = new te(54, "region_dom_rep", "Dominican Republic", "do", "37001", "Claro", hs.a("en", "Dominican Republic", "ru", "Доминиканская Республика"));
+        teVarArr[53] = new te(55, "region_drc", "DR Congo", "cd", "63001", "Vodacom", hs.a("en", "DR Congo", "ru", "Демократическая Республика Конго"));
+        teVarArr[54] = new te(56, "region_egypt", "Egypt", "eg", "60202", "Vodafone", hs.a("en", "Egypt", "ru", "Египет"));
+        teVarArr[55] = new te(57, "region_zambia", "Zambia", "zm", "64501", "Airtel", hs.a("en", "Zambia", "ru", "Замбия"));
+        teVarArr[56] = new te(58, "region_zimbabwe", "Zimbabwe", "zw", "64804", "Econet", hs.a("en", "Zimbabwe", "ru", "Зимбабве"));
+        teVarArr[57] = new te(59, "region_israel", "Israel", "il", "42501", "Partner", hs.a("en", "Israel", "ru", "Израиль"));
+        teVarArr[58] = new te(61, "region_indonesia", "Indonesia", "id", "51010", "Telkomsel", hs.a("en", "Indonesia", "ru", "Индонезия"));
+        teVarArr[59] = new te(62, "region_jordan", "Jordan", "jo", "41601", "Zain", hs.a("en", "Jordan", "ru", "Иордания"));
+        teVarArr[60] = new te(63, "region_iraq", "Iraq", "iq", "41805", "Asiacell", hs.a("en", "Iraq", "ru", "Ирак"));
+        teVarArr[61] = new te(65, "region_ireland", "Ireland", "ie", "27201", "Vodafone", hs.a("en", "Ireland", "ru", "Ирландия"));
+        teVarArr[62] = new te(66, "region_iceland", "Iceland", "is", "27401", "Síminn", hs.a("en", "Iceland", "ru", "Исландия"));
+        teVarArr[63] = new te(67, "region_spain", "Spain", "es", "21401", "Movistar", hs.a("en", "Spain", "ru", "Испания"));
+        teVarArr[64] = new te(68, "region_italy", "Italy", "it", "22201", "TIM", hs.a("en", "Italy", "ru", "Италия"));
+        teVarArr[65] = new te(69, "region_cape_verde", "Cape Verde", "cv", "62501", "CV Móvel", hs.a("en", "Cape Verde", "ru", "Кабо-Верде"));
+        teVarArr[66] = new te(70, "region_kazakhstan", "Kazakhstan", "kz", "40101", "Beeline", hs.a("en", "Kazakhstan", "ru", "Казахстан"));
+        teVarArr[67] = new te(71, "region_cambodia", "Cambodia", "kh", "45601", "Cellcard", hs.a("en", "Cambodia", "ru", "Камбоджа"));
+        teVarArr[68] = new te(72, "region_cameroon", "Cameroon", "cm", "62401", "MTN", hs.a("en", "Cameroon", "ru", "Камерун"));
+        teVarArr[69] = new te(73, "region_canada", "Canada", "ca", "302720", "Rogers", hs.a("en", "Canada", "ru", "Канада"));
+        teVarArr[70] = new te(74, "region_qatar", "Qatar", "qa", "42701", "Ooredoo", hs.a("en", "Qatar", "ru", "Катар"));
+        teVarArr[71] = new te(75, "region_kenya", "Kenya", "ke", "63902", "Safaricom", hs.a("en", "Kenya", "ru", "Кения"));
+        teVarArr[72] = new te(76, "region_cyprus", "Cyprus", "cy", "28001", "Cytamobile-Vodafone", hs.a("en", "Cyprus", "ru", "Кипр"));
+        teVarArr[73] = new te(77, "region_kiribati", "Kiribati", "ki", "54501", "ATHKL", hs.a("en", "Kiribati", "ru", "Кирибати"));
+        teVarArr[74] = new te(79, "region_colombia", "Colombia", "co", "732101", "Claro", hs.a("en", "Colombia", "ru", "Колумбия"));
+        teVarArr[75] = new te(80, "region_comoros", "Comoros", "km", "65401", "Comores Telecom", hs.a("en", "Comoros", "ru", "Коморы"));
+        teVarArr[76] = new te(82, "region_costa_rica", "Costa Rica", "cr", "71201", "ICE", hs.a("en", "Costa Rica", "ru", "Коста-Рика"));
+        teVarArr[77] = new te(83, "region_ivory_coast", "Ivory Coast", "ci", "61203", "Orange", hs.a("en", "Ivory Coast", "ru", "Кот-д'Ивуар"));
+        teVarArr[78] = new te(85, "region_kuwait", "Kuwait", "kw", "41902", "Zain", hs.a("en", "Kuwait", "ru", "Кувейт"));
+        teVarArr[79] = new te(87, "region_laos", "Laos", "la", "45701", "Lao Telecom", hs.a("en", "Laos", "ru", "Лаос"));
+        hs.a(teVarArr);
+        hs.b(teVarArr);
+        hs.c(teVarArr);
+        a = teVarArr;
+    }
+}

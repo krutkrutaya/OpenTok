@@ -1,0 +1,201 @@
+.class public final LX/1Nbr;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LX/0ut9;
+
+
+# static fields
+.field public static final synthetic LIZIZ:I
+
+
+# instance fields
+.field public final LIZ:LX/1NSG;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    sget-object v0, LX/1NSG;->US_MEMBERSHIP:LX/1NSG;
+
+    iput-object v0, p0, LX/1Nbr;->LIZ:LX/1NSG;
+
+    return-void
+.end method
+
+.method public static final LJFF(Lcom/ss/android/ugc/aweme/ecommerce/base/pdp/us/core/page/vm/PdpViewModel;LX/0ut4;)Lcom/ss/android/ugc/aweme/ecommerce/base/pdp/repository/dto/CheckPopUpEntry;
+    .locals 10
+
+    iget-object v0, p0, Lcom/ss/android/ugc/aweme/ecommerce/base/pdp/us/core/page/vm/PdpViewModel;->LLJLL:Lcom/ss/android/ugc/aweme/ecommerce/base/pdp/repository/dto/ProductPackStruct;
+
+    const/4 v9, 0x0
+
+    if-eqz v0, :cond_1
+
+    iget-object v0, v0, Lcom/ss/android/ugc/aweme/ecommerce/base/pdp/repository/dto/ProductPackStruct;->nextRequestScenes:Ljava/util/List;
+
+    if-eqz v0, :cond_1
+
+    invoke-static {v0, p1}, LX/0kii;->LIZ(Ljava/util/List;LX/0ut4;)Ljava/lang/String;
+
+    move-result-object v8
+
+    :goto_0
+    sget-object v0, LX/0kiA;->LIZ:LX/0YGn;
+
+    invoke-virtual {p0}, Lcom/ss/android/ugc/aweme/ecommerce/base/pdp/us/core/page/vm/PdpViewModel;->getProductId()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/0kiA;->LIZ(Ljava/lang/String;)Ljava/util/Map;
+
+    move-result-object v1
+
+    new-instance v2, Lcom/ss/android/ugc/aweme/ecommerce/base/pdp/repository/dto/CheckPopUpEntry;
+
+    invoke-virtual {p0}, Lcom/ss/android/ugc/aweme/ecommerce/base/pdp/us/core/page/vm/PdpViewModel;->getProductId()Ljava/lang/String;
+
+    move-result-object v3
+
+    sget-object v0, LX/1NSG;->US_MEMBERSHIP:LX/1NSG;
+
+    invoke-virtual {v0}, LX/1NSG;->getValue()I
+
+    move-result v0
+
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v4
+
+    invoke-static {v1}, LX/06ke;->LJIIIIZZ(Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v5
+
+    const/4 v6, 0x0
+
+    const/4 v0, 0x3
+
+    invoke-static {v9, v0}, LX/06eF;->LJFF(Ljava/lang/String;I)Lcom/ss/android/ugc/aweme/ecommercebase/pagesource/PageSourceInfo;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    invoke-static {v0}, LX/06ke;->LJIIIIZZ(Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v9
+
+    :cond_0
+    move-object v7, v6
+
+    move-object p0, v6
+
+    invoke-direct/range {v2 .. v10}, Lcom/ss/android/ugc/aweme/ecommerce/base/pdp/repository/dto/CheckPopUpEntry;-><init>(Ljava/lang/String;Ljava/lang/Integer;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    return-object v2
+
+    :cond_1
+    move-object v8, v9
+
+    goto :goto_0
+.end method
+
+
+# virtual methods
+.method public final LIZ(Lcom/ss/android/ugc/aweme/ecommerce/base/pdp/us/core/page/vm/PdpViewModel;Ljava/lang/String;Ljava/lang/Integer;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/ss/android/ugc/aweme/ecommerce/base/pdp/us/core/page/vm/PdpViewModel;",
+            "Ljava/lang/String;",
+            "Ljava/lang/Integer;",
+            "Ljava/lang/String;",
+            "Ljava/util/List<",
+            "Lcom/ss/android/ugc/aweme/ecommerce/base/address/dto/Region;",
+            ">;",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            ")V"
+        }
+    .end annotation
+
+    invoke-static/range {p0 .. p8}, LX/1Nal;->LIZJ(LX/0ut9;Lcom/ss/android/ugc/aweme/ecommerce/base/pdp/us/core/page/vm/PdpViewModel;Ljava/lang/String;Ljava/lang/Integer;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final LIZIZ(Lcom/ss/android/ugc/aweme/ecommerce/base/pdp/us/core/page/vm/PdpViewModel;Ljava/lang/String;)V
+    .locals 0
+
+    invoke-static {p0, p1, p2}, LX/1Nal;->LIZIZ(LX/0ut9;Lcom/ss/android/ugc/aweme/ecommerce/base/pdp/us/core/page/vm/PdpViewModel;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final LIZJ(Lcom/ss/android/ugc/aweme/ecommerce/base/pdp/repository/dto/PopUpResponseData;Lcom/ss/android/ugc/aweme/ecommerce/base/pdp/us/core/page/vm/PdpViewModel;Ljava/lang/String;)V
+    .locals 0
+
+    invoke-static {p1, p2, p3}, LX/1Nal;->LIZ(Lcom/ss/android/ugc/aweme/ecommerce/base/pdp/repository/dto/PopUpResponseData;Lcom/ss/android/ugc/aweme/ecommerce/base/pdp/us/core/page/vm/PdpViewModel;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final LIZLLL(Lcom/ss/android/ugc/aweme/ecommerce/base/pdp/us/core/page/vm/PdpViewModel;LX/0ut4;)Lcom/ss/android/ugc/aweme/ecommerce/base/pdp/repository/dto/CheckPopUpEntry;
+    .locals 1
+
+    invoke-static {p1, p2}, LX/1Nbr;->LJFF(Lcom/ss/android/ugc/aweme/ecommerce/base/pdp/us/core/page/vm/PdpViewModel;LX/0ut4;)Lcom/ss/android/ugc/aweme/ecommerce/base/pdp/repository/dto/CheckPopUpEntry;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final LJ(Lcom/ss/android/ugc/aweme/ecommerce/base/pdp/us/core/page/vm/PdpViewModel;LX/0ut4;Ljava/lang/String;)V
+    .locals 9
+
+    move-object v1, p1
+
+    invoke-static {v1, p2}, LX/1Nbr;->LJFF(Lcom/ss/android/ugc/aweme/ecommerce/base/pdp/us/core/page/vm/PdpViewModel;LX/0ut4;)Lcom/ss/android/ugc/aweme/ecommerce/base/pdp/repository/dto/CheckPopUpEntry;
+
+    move-result-object v0
+
+    iget-object v2, v0, Lcom/ss/android/ugc/aweme/ecommerce/base/pdp/repository/dto/CheckPopUpEntry;->couponContext:Ljava/lang/String;
+
+    iget-object v3, v0, Lcom/ss/android/ugc/aweme/ecommerce/base/pdp/repository/dto/CheckPopUpEntry;->triggerType:Ljava/lang/Integer;
+
+    iget-object v4, v0, Lcom/ss/android/ugc/aweme/ecommerce/base/pdp/repository/dto/CheckPopUpEntry;->selectedAddressId:Ljava/lang/String;
+
+    iget-object v5, v0, Lcom/ss/android/ugc/aweme/ecommerce/base/pdp/repository/dto/CheckPopUpEntry;->shipToAddr:Ljava/util/List;
+
+    iget-object v6, v0, Lcom/ss/android/ugc/aweme/ecommerce/base/pdp/repository/dto/CheckPopUpEntry;->passThroughParams:Ljava/lang/String;
+
+    const/4 v7, 0x0
+
+    move-object v0, p0
+
+    move-object v8, v7
+
+    invoke-virtual/range {v0 .. v8}, LX/1Nbr;->LIZ(Lcom/ss/android/ugc/aweme/ecommerce/base/pdp/us/core/page/vm/PdpViewModel;Ljava/lang/String;Ljava/lang/Integer;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final getId()LX/1NSG;
+    .locals 1
+
+    iget-object v0, p0, LX/1Nbr;->LIZ:LX/1NSG;
+
+    return-object v0
+.end method

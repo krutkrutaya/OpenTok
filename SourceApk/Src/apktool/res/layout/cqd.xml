@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/kmm" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="49.599976dip" n1:minWidth="288.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/kml" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="198.0dip" n1:layout_marginTop="48.0dip" n1:layout_marginBottom="32.0dip" n1:maxLines="4" n1:textAlignment="viewStart" n1:layout_marginStart="24.0dip" n1:layout_marginEnd="24.0dip" gcz="bje" />
+    <X.08X6 n1:layout_gravity="center_horizontal" n1:id="@id/kmn" n1:layout_width="fill_parent" n1:layout_height="66.0dip" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" />
+    <LinearLayout n1:layout_gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/ze2" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/kmp" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:textAlignment="viewStart" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" gcz="bjq" />
+        <LinearLayout n1:orientation="vertical" n1:id="@id/kmk" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="28.0dip" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" />
+        <X.035u n1:id="@id/pp2" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" c4j="?f6" />
+    </LinearLayout>
+</LinearLayout>

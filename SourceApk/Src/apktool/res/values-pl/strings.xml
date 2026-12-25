@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gi_">Włącz</string>
+    <string name="gia">Aplikacja %1$s nie będzie działać, jeśli nie włączysz Usług Google Play.</string>
+    <string name="gib">Włącz Usługi Google Play</string>
+    <string name="gic">Zainstaluj</string>
+    <string name="gid">%1$s nie będzie działać, jeśli nie zainstalujesz na urządzeniu Usług Google Play.</string>
+    <string name="gie">Pobierz Usługi Google Play</string>
+    <string name="gif">Dostępność Usług Google Play</string>
+    <string name="gig">Błąd Usług Google Play</string>
+    <string name="gih">%1$s ma problem z dostępem do Usług Google Play. Spróbuj jeszcze raz.</string>
+    <string name="gii">%1$s nie będzie działać bez Usług Google Play, które nie są obecnie obsługiwane przez urządzenie.</string>
+    <string name="gij">Aktualizuj</string>
+    <string name="gik">Aplikacja %1$s nie będzie działać, jeśli nie zaktualizujesz Usług Google Play.</string>
+    <string name="gil">Zaktualizuj Usługi Google Play</string>
+    <string name="gim">Aplikacja %1$s nie będzie działać bez Usług Google Play, które są obecnie aktualizowane.</string>
+    <string name="gin">Wymagana jest nowa wersja Usług Google Play. Wkrótce nastąpi automatyczna aktualizacja.</string>
+    <string name="nby">Oryginał</string>
+    <string name="ncb">Aparat</string>
+    <string name="nqs">@android:string/ok</string>
+</resources>

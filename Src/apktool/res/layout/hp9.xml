@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:orientation="horizontal" n1:id="@id/hqh" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.0353 n1:id="@id/ng0" n1:layout_width="120.0dip" n1:layout_height="240.0dip" />
-    <com.bytedance.android.live.design.widget.LiveEditText n1:textColor="@color/a6k" n1:gravity="start|top" n1:layout_gravity="start" n1:id="@id/jdz" n1:padding="5.0dip" n1:layout_width="fill_parent" n1:layout_height="240.0dip" n1:textCursorDrawable="@drawable/eky" n1:layout_marginStart="5.0dip" style="@style/a_j" />
-</LinearLayout>

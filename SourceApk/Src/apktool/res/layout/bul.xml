@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.02Kn n1:orientation="vertical" n1:id="@id/gl6" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.033v n1:id="@id/cv6" n1:background="@null" n1:layout_width="fill_parent" n1:layout_height="wrap_content" bu3="0.0dip">
+        <X.1WG9 n1:id="@id/fz7" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c7g="wpw|jgf">
+            <LinearLayout n1:gravity="center_vertical" n1:orientation="vertical" n1:paddingTop="12.0dip" n1:paddingBottom="24.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="32.0dip" n1:paddingEnd="32.0dip" c57="sab" c7g="wpw|j8t|j8u">
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" gcz="bk0" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:gravity="center" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:text="@null" gcz="bk_" />
+            </LinearLayout>
+        </X.1WG9>
+        <FrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <X.033T n1:layout_gravity="start" n1:id="@id/zxy" n1:layout_width="wrap_content" n1:layout_height="44.0dip" g0z="@null" g1_="?a1c" g1e="2.0dip" g1g="0.0dip" g1h="0.0dip" g1i="wqy" g1l="16.0dip" g1m="16.0dip" g1p="?a33" g1u="?a30" />
+            <View n1:layout_gravity="bottom" n1:background="?ob" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+        </FrameLayout>
+    </X.033v>
+    <X.0BV8 n1:id="@id/viewpager" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c53="@null" />
+</X.02Kn>

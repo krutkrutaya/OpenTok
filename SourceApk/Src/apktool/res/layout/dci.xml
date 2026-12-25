@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:paddingTop="10.0dip" n1:paddingBottom="10.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="48.0dip" n1:paddingStart="24.0dip" n1:paddingEnd="24.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.10aY n1:textColor="?a0p" n1:gravity="center" n1:id="@id/vmh" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:textDirection="firstStrong" n1:letterSpacing="0.0" n1:breakStrategy="simple" n1:hyphenationFrequency="none" gcz="bjo" gg9="false" />
+    <X.1ONG n1:textColor="?a30" n1:gravity="center" n1:id="@id/vmg" n1:background="@null" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:scrollHorizontally="false" n1:inputType="textCapSentences|textMultiLine" n1:imeOptions="flagNoExtractUi" n1:textCursorDrawable="@null" n1:textDirection="firstStrong" n1:letterSpacing="0.0" n1:breakStrategy="simple" n1:hyphenationFrequency="none" gcz="bjl" gg9="false" />
+</FrameLayout>

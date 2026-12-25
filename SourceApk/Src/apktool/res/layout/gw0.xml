@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/h8c" n1:background="@drawable/eka" n1:visibility="gone" n1:layout_width="254.0dip" n1:layout_height="36.0dip" n1:layout_marginStart="12.0dip" c5d="sac" c62="sac" c66="sac">
+        <X.0iCG n1:layout_gravity="start|center" n1:id="@id/h8b" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:layout_marginStart="4.0dip" blx="@color/a3c" />
+    </FrameLayout>
+    <X.0gOb n1:id="@id/g1t" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="36.0dip" n1:layout_marginStart="44.0dip" c5d="sac" c62="sac" c66="sac" />
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/i_4" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5d="sac" c62="sac" c66="sac">
+        <LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/g1b" n1:layout_width="40.0dip" n1:layout_height="36.0dip" n1:layout_marginStart="8.0dip" c5d="sac" c62="sac" c66="sac">
+            <X.0iCG n1:id="@id/g1c" n1:layout_width="22.0dip" n1:layout_height="22.0dip" n1:layout_marginTop="2.0dip" blx="@color/a3c" c2h="true" />
+            <View n1:layout_width="wrap_content" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+            <X.0329 n1:textColor="@color/a_5" n1:ellipsize="end" n1:gravity="center" n1:id="@id/i_a" n1:layout_width="40.0dip" n1:layout_height="12.0dip" n1:text="@null" n1:maxLines="1" n1:includeFontPadding="false" n1:alpha="0.6" n1:textAlignment="center" bdf="10.0dip" bdg="9.0dip" bdj="uniform" style="@style/aa_" />
+        </LinearLayout>
+        <include n1:id="@id/undo_button" layout="@layout/hhd" />
+        <include n1:id="@id/w0h" layout="@layout/hhd" />
+        <View n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" />
+        <include n1:id="@id/fgq" n1:visibility="gone" layout="@layout/hhd" />
+        <include n1:id="@id/w4o" layout="@layout/hhd" />
+        <include n1:id="@id/h9c" n1:visibility="gone" layout="@layout/hhd" />
+        <include n1:id="@id/rg2" layout="@layout/hhd" />
+        <include n1:id="@id/jgh" n1:layout_width="40.0dip" n1:layout_height="36.0dip" n1:layout_marginEnd="8.0dip" layout="@layout/hhd" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

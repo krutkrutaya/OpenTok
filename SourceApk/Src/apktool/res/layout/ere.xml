@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.11sf n1:orientation="horizontal" n1:id="@id/txi" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.032S n1:id="@id/txc" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:overScrollMode="never" n1:nestedScrollingEnabled="false" c5d="sac" c5e="sac" c5j="sac" c62="sac" />
+    <FrameLayout n1:id="@id/txj" n1:layout_width="75.0dip" n1:layout_height="fill_parent">
+        <X.0BAq n1:textColor="?a33" n1:gravity="center" n1:layout_gravity="center" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bk_" gdp="@raw/icon_chevron_right_slim_thin_ltr" gds="14.399994dip" gdv="2.8299866dip" ge5="7.1999817dip" ggx="?a33" />
+    </FrameLayout>
+</X.11sf>

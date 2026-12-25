@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="104.0dip" n1:layout_height="137.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center_vertical" n1:id="@id/py8" n1:paddingLeft="12.0dip" n1:layout_width="fill_parent" n1:layout_height="44.0dip" n1:text="@null" n1:drawableLeft="@drawable/bza" n1:drawablePadding="4.0dip" n1:paddingStart="12.0dip" gcz="bk_" />
+    <View n1:background="?a0q" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center_vertical" n1:id="@id/rkl" n1:paddingLeft="12.0dip" n1:layout_width="fill_parent" n1:layout_height="44.0dip" n1:drawableLeft="@drawable/bz_" n1:drawablePadding="4.0dip" n1:paddingStart="12.0dip" gcz="bk_" />
+    <View n1:background="?a0q" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center_vertical" n1:id="@id/vvw" n1:paddingLeft="12.0dip" n1:layout_width="fill_parent" n1:layout_height="44.0dip" n1:text="@string/v1_" n1:drawableLeft="@drawable/bzb" n1:drawablePadding="4.0dip" n1:paddingStart="12.0dip" gcz="bk_" />
+</LinearLayout>

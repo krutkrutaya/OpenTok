@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<X.0xoD n1:gravity="center" n1:paddingLeft="0.0dip" n1:paddingTop="0.0dip" n1:paddingRight="12.0dip" n1:paddingBottom="0.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:contentDescription="@null" n1:paddingStart="0.0dip" n1:paddingEnd="12.0dip" g8b="false" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.ss.android.ugc.tools.view.style.StyleImageView n1:layout_gravity="center_vertical" n1:id="@id/mdu" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:src="@drawable/c8x" g8e="false" />
-    <X.0323 n1:textSize="15.0sp" n1:ellipsize="end" n1:layout_gravity="center_vertical" n1:id="@id/text" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="4.0dip" n1:text="@null" n1:maxLines="1" n1:layout_marginStart="4.0dip" />
-</X.0xoD>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:paddingTop="8.0dip" n1:paddingBottom="8.0dip" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/mb2" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" c66="sac" c6a="240.0dip">
+        <FrameLayout n1:id="@id/may" n1:layout_width="144.0dip" n1:layout_height="64.0dip" n1:layout_marginTop="12.0dip" n1:importantForAccessibility="no" c5j="sac" c62="sac" c66="sac">
+            <X.01de n1:id="@id/max" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:importantForAccessibility="no" />
+            <ImageView n1:id="@id/mb0" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="fitCenter" n1:importantForAccessibility="no" />
+        </FrameLayout>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/mb3" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:text="@null" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" c5j="sac" c62="sac" c65="@id/may" gcz="bjs" />
+        <X.031L n1:enabled="false" n1:gravity="center" n1:id="@id/mb1" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginBottom="12.0dip" n1:text="@null" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/mb3" gc5="false" gc6="true" gc9="qcv" gca="x7g" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/maz" n1:focusable="true" n1:clickable="true" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="10.0dip" n1:contentDescription="@null" n1:layout_marginEnd="10.0dip" c5j="sac" c66="sac" gdn="@raw/icon_x_mark_fill_small" gdq="16.0dip" ge3="16.0dip" ggv="?a33" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

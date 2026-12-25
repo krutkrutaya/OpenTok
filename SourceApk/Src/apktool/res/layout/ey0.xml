@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ss.android.ugc.aweme.base.widget.FixedRatioFrameLayout n1:id="@id/gl6" n1:layout_width="fill_parent" n1:layout_height="wrap_content" bxz="k2u" gjp="0.75" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/cover" n1:layout_width="fill_parent" n1:layout_height="fill_parent" fn6="@color/d2" fn7="ff9" />
+    <View n1:id="@id/u4y" n1:background="?pz" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end" n1:layout_width="15.0dip" n1:layout_height="15.0dip" n1:layout_marginTop="6.0dip" n1:layout_marginEnd="6.0dip" gdn="@raw/icon_image" ggv="?f6" />
+    <com.bytedance.tux.tag.TuxTag n1:layout_gravity="start|top" n1:id="@id/tv_top" n1:paddingLeft="6.0dip" n1:paddingTop="2.0dip" n1:paddingRight="8.5dip" n1:paddingBottom="2.5dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="6.0dip" n1:layout_marginTop="6.0dip" n1:text="@null" n1:paddingStart="6.0dip" n1:paddingEnd="8.5dip" n1:layout_marginStart="6.0dip" gbr="?a1g" gcz="bkg" ggi="qcv" ggj="?f6" />
+    <LinearLayout n1:gravity="bottom" n1:layout_gravity="bottom" n1:orientation="horizontal" n1:id="@id/mfb" n1:background="@drawable/d2o" n1:paddingBottom="4.0dip" n1:layout_width="fill_parent" n1:layout_height="50.0dip">
+        <X.0BAq n1:textColor="?f6" n1:layout_gravity="start|bottom" n1:id="@id/tv_play_count" n1:visibility="visible" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:layout_marginStart="4.0dip" gcz="bkg" gdt="15.0dip" gdv="1.0dip" ge1="@raw/icon_eye" ge6="15.0dip" ggy="?f6" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/video_locked" n1:layout_width="15.0dip" n1:layout_height="15.0dip" n1:layout_marginLeft="5.0dip" n1:layout_marginRight="6.0dip" n1:layout_marginStart="5.0dip" n1:layout_marginEnd="6.0dip" gdn="@raw/icon_lock_small" ggv="?f6" />
+    </LinearLayout>
+</com.ss.android.ugc.aweme.base.widget.FixedRatioFrameLayout>

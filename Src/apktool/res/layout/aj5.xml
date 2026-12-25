@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:layout_gravity="bottom" n1:id="@id/title_input_container" n1:background="@drawable/aj9" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="36.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end" n1:id="@id/g46" n1:paddingTop="10.0dip" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:contentDescription="@null" n1:paddingStart="0.0dip" n1:paddingEnd="18.0dip" gdn="@raw/icon_chevron_collapse_fill" gdq="16.0dip" ge3="16.0dip" ggv="?a30" />
-</FrameLayout>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_weight="1.0" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:layout_gravity="center" n1:id="@id/k76" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <FrameLayout n1:id="@id/zoom_image_layer" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <X.0QPR n1:layout_gravity="center" n1:id="@id/zoom_image" n1:layout_width="fill_parent" n1:layout_height="fill_parent" bc0="k28" />
+            <X.0QPR n1:layout_gravity="center" n1:id="@id/sno" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" bc0="k28" />
+        </FrameLayout>
+        <FrameLayout n1:id="@id/i0n" n1:focusable="false" n1:visibility="gone" n1:clickable="false" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <X.07ZM n1:layout_gravity="center" n1:id="@id/tux_loading_view" n1:layout_width="32.0dip" n1:layout_height="32.0dip" />
+        <LinearLayout n1:gravity="center" n1:layout_gravity="center" n1:orientation="vertical" n1:id="@id/snp" n1:background="?a0i" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bjk" />
+            <X.031L n1:id="@id/snn" n1:layout_width="182.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" n1:text="@null" gc9="o7y" gca="x7g" ge1="@raw/icon_camera_fill" />
+        </LinearLayout>
+        <X.01de n1:id="@id/snq" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    </FrameLayout>
+    <ViewStub n1:layout_gravity="center|bottom" n1:id="@id/dv0" n1:layout="@layout/ctb" n1:inflatedId="@id/duz" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="34.0dip" />
+</FrameLayout>

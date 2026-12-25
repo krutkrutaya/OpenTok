@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:orientation="vertical" n1:id="@id/volume_panel_layout" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.033b n1:id="@id/wip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <RelativeLayout n1:id="@id/kd2" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/w45" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_centerInParent="true">
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/w3r" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:layout_marginTop="1.0dip" n1:contentDescription="@null" gdn="@raw/icon_arrow_clockwise" ggv="?f6" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/w41" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="5.0dip" gcz="bke" />
+        </LinearLayout>
+        <X.05hh n1:layout_gravity="center_vertical" n1:id="@id/ypd" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_centerInParent="true" />
+    </RelativeLayout>
+</RelativeLayout>

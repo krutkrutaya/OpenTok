@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:orientation="vertical" n1:background="?cb" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <include layout="@layout/iye" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a38" n1:gravity="center" n1:layout_width="fill_parent" n1:layout_height="20.0dip" n1:layout_marginTop="20.0dip" n1:text="@null" gcz="bk_" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="top" n1:id="@id/tv_content" n1:paddingLeft="20.0dip" n1:paddingRight="20.0dip" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginLeft="20.0dip" n1:layout_marginTop="12.0dip" n1:layout_weight="1.0" n1:paddingStart="20.0dip" n1:paddingEnd="20.0dip" n1:layout_marginStart="20.0dip" gcz="bjq" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?cb" n1:gravity="center" n1:layout_gravity="center_horizontal" n1:id="@id/tv_copy" n1:background="?a30" n1:layout_width="335.0dip" n1:layout_height="44.0dip" n1:text="@null" gcz="bjq" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a38" n1:layout_gravity="center_horizontal" n1:id="@id/tv_notion" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" n1:layout_marginBottom="20.0dip" n1:text="@null" gcz="bkg" />
-</LinearLayout>

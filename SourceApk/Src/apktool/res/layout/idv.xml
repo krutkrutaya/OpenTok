@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.1Xds n1:gravity="start|center" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:paddingStart="12.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <include n1:gravity="start|center" n1:id="@id/o_t" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="fill_parent" layout="@layout/idw" />
+    <include n1:gravity="start|center" n1:id="@id/o_u" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="fill_parent" layout="@layout/idw" />
+    <include n1:gravity="start|center" n1:id="@id/o_v" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="fill_parent" layout="@layout/idw" />
+    <include n1:gravity="start|center" n1:id="@id/o_w" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="fill_parent" layout="@layout/idw" />
+    <X.030i n1:textSize="15.0dip" n1:textColor="?cce" n1:gravity="start|center" n1:layout_gravity="start" n1:id="@id/take_the_stage_bar_text_next_stage" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:text="@null" style="@style/a_k" />
+</X.1Xds>

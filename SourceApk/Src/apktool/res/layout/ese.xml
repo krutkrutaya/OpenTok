@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/tzi" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/gzn" n1:layout_width="100.0dip" n1:layout_height="100.0dip" c5d="sac" c62="sac" c66="sac">
+        <com.bytedance.tux.widget.RadiusLayout n1:id="@id/h07" n1:layout_width="fill_parent" n1:layout_height="fill_parent" bpb="@dimen/d_">
+            <X.0Axs n1:layout_gravity="center" n1:id="@id/texture_video" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            <com.bytedance.lighten.loader.SmartImageView n1:layout_gravity="center" n1:id="@id/gzx" n1:layout_width="fill_parent" n1:layout_height="fill_parent" bc0="ff9" frv="@dimen/d_" />
+        </com.bytedance.tux.widget.RadiusLayout>
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|top" n1:id="@id/nso" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="8.0dip" n1:contentDescription="play" n1:layout_marginEnd="8.0dip" gdn="@raw/icon_play_fill" ggv="?a0p" />
+    </FrameLayout>
+    <com.bytedance.tux.input.TuxTextView n1:gravity="center" n1:id="@id/tv_defunct_bg" n1:background="@drawable/cy1" n1:paddingTop="@dimen/w1" n1:paddingBottom="@dimen/w1" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="20.0dip" c5d="@id/gzn" c5j="@id/gzn" c62="@id/gzn" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/tzj" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="@dimen/vi" c5d="sac" c5j="sac" c61="@id/gzn" c66="sac">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/tkg" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:textAlignment="viewStart" c5j="sac" c62="sac" c66="sac" gcz="bjs" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:id="@id/tte" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxLines="1" n1:textAlignment="viewStart" c5j="sac" c62="sac" c65="@id/tkg" c6w="4.0dip" gcz="bkc" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:id="@id/t99" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxLines="1" n1:textAlignment="viewStart" c5j="sac" c62="sac" c65="@id/tte" c6w="4.0dip" gcz="bkc" />
+        <X.0cfT n1:orientation="horizontal" n1:id="@id/tags_layout" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" c5j="sac" c62="sac" c65="@id/t99" c6w="4.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="end" n1:id="@id/tox" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:maxLines="1" c5_="true" c5j="sac" c5s="1.0" c62="sac" c65="@id/tags_layout" c6w="8.0dip" gcz="bkh" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/ter" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" c5_="true" c5d="@id/teq" c5k="@id/teq" c5s="1.0" c5t="s6t" c62="sac" c66="@id/teq" gcz="bkg" />
+        <X.0BAq n1:textColor="?a39" n1:id="@id/teq" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="@dimen/vx" c5_="true" c5j="sac" c65="@id/tox" gcz="bks" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <View n1:id="@id/hiu" n1:background="?cb" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:alpha="0.5" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center" n1:id="@id/tv_defunct" n1:paddingTop="@dimen/w1" n1:paddingBottom="@dimen/w1" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:paddingStart="@dimen/vx" n1:paddingEnd="@dimen/vx" c5d="@id/tv_defunct_bg" c5j="@id/tv_defunct_bg" c62="@id/tv_defunct_bg" c66="@id/tv_defunct_bg" gcz="bks" gey="10.0dip" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,114 @@
+.class public final LX/0K5N;
+.super LX/02zD;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function1;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LX/02zD;",
+        "Lkotlin/jvm/functions/Function1<",
+        "Ljava/lang/Long;",
+        "Lkotlin/Unit;",
+        ">;"
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    const/4 v0, 0x1
+
+    invoke-direct {p0, v0}, LX/02zD;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 5
+
+    check-cast p1, Ljava/lang/Number;
+
+    invoke-virtual {p1}, Ljava/lang/Number;->longValue()J
+
+    move-result-wide v2
+
+    sget-object v0, LX/0K5F;->LL:LX/0K5F;
+
+    :try_start_0
+    invoke-static {}, LX/0K7B;->LIZ()Z
+
+    move-result v0
+
+    const/4 v4, 0x0
+
+    if-eqz v0, :cond_1
+
+    invoke-static {}, LX/0K7D;->LIZ()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    invoke-static {}, LX/0K5F;->LJIIL()LX/01oq;
+
+    move-result-object v1
+
+    const-string v0, "key_cache_explore_available"
+
+    invoke-interface {v1, v0, v4}, LX/01oq;->getBoolean(Ljava/lang/String;Z)Z
+
+    move-result v4
+
+    goto :goto_1
+
+    :goto_0
+    const/4 v4, 0x1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    :cond_1
+    :goto_1
+    const-string v1, "key_cache_explore_fallback_persist_at"
+
+    if-eqz v4, :cond_2
+
+    :try_start_1
+    invoke-static {}, LX/0K5F;->LJIIL()LX/01oq;
+
+    move-result-object v0
+
+    invoke-interface {v0, v1, v2, v3}, LX/01oq;->LIZLLL(Ljava/lang/String;J)V
+
+    goto :goto_2
+
+    :cond_2
+    sget-boolean v0, LX/0K5F;->LLJJL:Z
+
+    if-nez v0, :cond_3
+
+    invoke-static {}, LX/0K5F;->LJIIJJI()Lcom/bytedance/keva/Keva;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v1, v2, v3}, Lcom/bytedance/keva/Keva;->storeLong(Ljava/lang/String;J)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    :catchall_0
+    :cond_3
+    :goto_2
+    sget-object v0, Lkotlin/Unit;->LIZ:Lkotlin/Unit;
+
+    return-object v0
+.end method

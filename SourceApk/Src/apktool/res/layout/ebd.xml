@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/r9c" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c66="sac" />
+    <X.1GTs n1:id="@id/hx9" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c65="@id/r9c" />
+</androidx.constraintlayout.widget.ConstraintLayout>

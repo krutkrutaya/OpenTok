@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <LinearLayout n1:id="@id/eo_" n1:background="@drawable/av9" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_margin="12.0dip" n1:elevation="3.0dip" n1:outlineProvider="background">
-        <com.bytedance.tux.icon.TuxIconView n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="12.0dip" gdn="@raw/icon_exclamation_mark_circle" ggv="?a15" />
-        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center_vertical" n1:id="@id/tv_gradient_punish_warning_content" n1:paddingTop="8.0dip" n1:paddingBottom="8.0dip" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:minHeight="66.0dip" n1:layout_weight="1.0" gcz="bkc" />
-        <com.bytedance.tux.icon.TuxIconView n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="16.0dip" gdn="@raw/icon_chevron_right_ltr" ggv="?a30" />
-    </LinearLayout>
-</LinearLayout>

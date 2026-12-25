@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/ysq" n1:focusable="true" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="94.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.18pG n1:id="@id/fh3" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginEnd="7.0dip" bfz="@color/aah" bg0="12.0dip" bg1="2.0dip" bsg="?f9" bsh="15.0dip" c2f="false" c5d="sac" c5j="sac" c62="sac" c66="sac" fgw="false" fwb="@color/aai" fwc="8.0dip" fwd="4" fwe="1.0dip" fwm="@color/aah" fwn="?a2s" fwo="10.0dip" fwq="0.0dip" />
-</androidx.constraintlayout.widget.ConstraintLayout>

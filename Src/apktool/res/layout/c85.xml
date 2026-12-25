@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:layout_gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/sna" n1:layout_width="wrap_content" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <View n1:layout_gravity="center_vertical" n1:id="@id/snd" n1:background="?a1e" n1:visibility="gone" n1:layout_width="1.0dip" n1:layout_height="16.0dip" />
-    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/sn_" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gdn="@raw/icon_camera" ggv="?a32" />
-    <View n1:layout_gravity="center_vertical" n1:id="@id/sne" n1:background="?a1e" n1:visibility="gone" n1:layout_width="1.0dip" n1:layout_height="16.0dip" />
-</LinearLayout>

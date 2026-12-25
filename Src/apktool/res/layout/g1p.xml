@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/tako_markdown_container" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <FrameLayout n1:id="@id/gm3" n1:paddingBottom="4.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c66="sac">
-        <com.ss.android.ugc.aweme.tako.botpage.components.flowmarkdown.typewriter.TypewriterMarkdownTextView n1:id="@id/tako_markdown_content" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
-        <FrameLayout n1:layout_gravity="start|top" n1:id="@id/tako_markdown_around_overlay" n1:focusable="false" n1:visibility="gone" n1:clickable="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
-    </FrameLayout>
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/z82" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="8.0dip" c62="sac" c65="@id/gm3" gcz="bke" />
-</androidx.constraintlayout.widget.ConstraintLayout>

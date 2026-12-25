@@ -1,3 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<com.bytedance.tux.input.TuxTextView n1:textColor="?es" n1:layout_gravity="center" n1:id="@id/j1r" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minWidth="@dimen/a0d" n1:minHeight="@dimen/a0d" gcz="bji" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android" />

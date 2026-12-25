@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:orientation="vertical" n1:id="@id/tod" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <FrameLayout n1:id="@id/tne" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
-    <X.033c n1:id="@id/toc" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
-    <X.05hh n1:id="@id/tof" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="400.0dip" gec="k2n" />
-</LinearLayout>

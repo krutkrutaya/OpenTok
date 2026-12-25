@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:id="@id/gl6" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/top_devider" n1:background="?oa" n1:focusable="true" n1:focusableInTouchMode="true" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+    <LinearLayout n1:focusable="true" n1:focusableInTouchMode="true" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_above="@id/e2q" n1:layout_below="@id/top_devider">
+        <X.032S n1:id="@id/stp" n1:focusable="true" n1:focusableInTouchMode="true" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    </LinearLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/e2q" n1:paddingBottom="20.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_alignParentBottom="true">
+        <View n1:id="@id/hxq" n1:background="?a1e" n1:layout_width="fill_parent" n1:layout_height="0.5dip" c5e="@id/zoa" c5j="sac" c62="sac" c66="sac" />
+        <FrameLayout n1:id="@id/zoa" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5e="@id/yq2" c5j="sac" c62="sac" c65="@id/hxq" />
+        <X.00H7 n1:id="@id/yq2" n1:background="?oa" n1:layout_width="fill_parent" n1:layout_height="12.0dip" c5e="@id/eau" c5j="sac" c62="sac" c65="@id/zoa" />
+        <X.031L n1:id="@id/eau" n1:layout_width="fill_parent" n1:layout_height="44.0dip" n1:layout_marginBottom="8.0dip" n1:text="@null" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5e="@id/fdr" c5j="sac" c62="sac" c65="@id/yq2" gc5="false" gc9="o7y" gca="ufs" gcz="bjs" />
+        <FrameLayout n1:id="@id/fdr" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5e="@id/toko_bottom_sign" c5j="sac" c62="sac" c65="@id/eau" />
+        <LinearLayout n1:id="@id/toko_bottom_sign" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" c65="@id/fdr">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bkc" />
+            <androidx.appcompat.widget.AppCompatImageView n1:layout_gravity="center_vertical" n1:id="@id/tokopedia_icon" n1:layout_width="67.0dip" n1:layout_height="15.0dip" n1:scaleType="centerInside" n1:importantForAccessibility="no" n1:layout_marginStart="4.0dip" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</RelativeLayout>

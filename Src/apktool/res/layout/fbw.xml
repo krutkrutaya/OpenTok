@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.input.TuxTextView n1:ellipsize="end" n1:id="@id/top1_text_title_tv" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxLines="2" c62="sac" c66="sac" gcz="bjl" />
-    <X.1AXx n1:textColor="?a30" n1:id="@id/top1_text_view" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" c62="@id/top1_text_title_tv" c65="@id/top1_text_title_tv" c6w="0.0dip" gcz="bjq" />
-    <X.01de n1:id="@id/pyx" n1:visibility="gone" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:scaleType="centerCrop" c5d="@id/top1_text_view" c60="@id/top1_text_view" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/top1_text_hide_tag" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" c5j="@id/top1_text_view" c65="@id/top1_text_view" gcz="bka" />
-</androidx.constraintlayout.widget.ConstraintLayout>

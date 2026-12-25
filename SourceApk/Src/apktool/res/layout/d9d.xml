@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="horizontal" n1:paddingTop="8.0dip" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingVertical="8.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.09Tm n1:id="@id/k95" n1:layout_width="64.0dip" n1:layout_height="64.0dip" n1:layout_marginTop="6.0dip" n1:layout_marginBottom="1.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="7.0dip">
+        <X.039t n1:layout_gravity="center" n1:id="@id/na0" n1:layout_width="56.0dip" n1:layout_height="56.0dip" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="start|top" n1:id="@id/oqt" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:layout_marginTop="45.0dip" n1:layout_marginStart="45.0dip" gdn="@raw/icon_color_like_circle_inbox" gdq="24.0dip" ge3="24.0dip" />
+    </X.09Tm>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?fa" n1:ellipsize="end" n1:layout_gravity="center_vertical" n1:id="@id/tv_name" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="2.0dip" n1:maxLines="1" gcz="bjs" />
+</LinearLayout>

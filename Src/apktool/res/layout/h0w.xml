@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<X.0365 n1:background="@drawable/en2" n1:layout_width="fill_parent" n1:layout_height="140.0dip" n1:layoutDirection="ltr" fp5="24.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.01de n1:layout_gravity="center_horizontal" n1:id="@id/pze" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" />
-    <X.030i n1:textSize="28.0dip" n1:textColor="?f9a" n1:ellipsize="end" n1:gravity="start|center" n1:id="@id/tv_live_goal_mini" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_marginTop="@dimen/vv" n1:layout_marginBottom="@dimen/vv" n1:maxLines="4" n1:textDirection="locale" n1:layout_marginStart="@dimen/vv" bdf="28.0dip" bdg="10.0dip" bdj="uniform" c5d="sac" c5k="@id/lfa" c62="sac" c66="sac" />
-    <View n1:id="@id/lfa" n1:visibility="invisible" n1:layout_width="1.0dip" n1:layout_height="fill_parent" n1:layout_marginStart="@dimen/vv" c5d="sac" c5j="sac" c62="sac" c66="sac" />
-</X.0365>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.129B n1:background="?a11" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <include n1:id="@id/ljs" n1:layout_width="fill_parent" n1:layout_height="68.0dip" c5e="@id/gp2" c5j="sac" c62="sac" c66="sac" layout="@layout/eib" />
+    <include n1:id="@id/gp2" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5e="@id/ki_" c5j="sac" c62="sac" c65="@id/ljs" c69="1.0" layout="@layout/ei_" />
+    <include n1:id="@id/ki_" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" c65="@id/gp2" layout="@layout/eia" />
+    <include n1:id="@id/z0w" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/ljs" layout="@layout/eig" />
+</X.129B>

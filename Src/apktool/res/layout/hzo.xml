@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.0354 n1:id="@id/m6f" n1:layout_width="70.0dip" n1:layout_height="70.0dip" n1:scaleType="centerCrop" c5d="sac" c62="sac" c66="sac" g_f="8.0dip" />
-    <com.bytedance.tux.input.TuxTextView n1:ellipsize="end" n1:id="@id/title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="2" n1:layout_marginStart="16.0dip" c5e="@id/zh4" c5k="@id/use_btn" c5s="0.0" c61="@id/m6f" c66="sac" gcz="bjs" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?f8r" n1:id="@id/zh4" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" c5d="sac" c5k="@id/use_btn" c5s="0.0" c62="@id/title" c65="@id/title" gcz="bk_" />
-    <X.0367 n1:textColor="?cce" n1:id="@id/use_btn" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="@dimen/vl" bky="true" c5d="sac" c5j="sac" c66="sac" style="@style/a97" />
-</androidx.constraintlayout.widget.ConstraintLayout>

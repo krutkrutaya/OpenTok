@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.032a n1:id="@id/rxy" n1:layout_width="0.0dip" n1:layout_height="120.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5j="sac" c62="sac" c66="sac" fx5="@android:drawable/ic_menu_report_image" />
-    <View n1:id="@id/view3" n1:background="@drawable/d7i" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5j="@id/rxy" c62="@id/rxy" c65="@id/rxy" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/rxx" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="12.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginRight="42.0dip" n1:layout_marginBottom="12.0dip" n1:maxLines="1" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="42.0dip" c5d="@id/view3" c5j="@id/view3" c62="@id/view3" c66="@id/view3" gcz="bk_" />
-    <com.bytedance.tux.icon.TuxIconView n1:id="@id/qse" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginRight="12.0dip" n1:layout_marginEnd="12.0dip" c5d="@id/view3" c5j="@id/view3" c66="@id/view3" gdn="@raw/icon_chevron_right_offset_ltr" ggv="?a32" />
-</androidx.constraintlayout.widget.ConstraintLayout>

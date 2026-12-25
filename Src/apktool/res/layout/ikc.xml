@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/foh" n1:background="@drawable/e9r" n1:focusable="true" n1:visibility="gone" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="54.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.0329 n1:textColor="@color/au" n1:ellipsize="end" n1:gravity="center_vertical" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:lines="2" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="66.0dip" c5d="sac" c62="sac" c66="sac" fq3="true" style="@style/a_l" />
-    <ImageView n1:layout_width="56.0dip" n1:layout_height="46.0dip" n1:src="@drawable/ese" n1:scaleType="fitXY" n1:layout_marginEnd="6.0dip" c5d="sac" c5j="sac" c66="sac" />
-</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,211 @@
+package com.ss.lyrax.core.video;
+
+import X.02y4;
+import com.bytedance.mt.protector.impl.string2number.CastIntegerProtector;
+import java.util.ArrayList;
+
+/* loaded from: D:\OpenTok\work\dex\classes25.dex */
+public class LyraxVideoLocalStats {
+    public final int LIZ;
+    public final float LIZIZ;
+    public final int LIZJ;
+    public final double LIZLLL;
+    public final double LJ;
+    public final double LJFF;
+    public final double LJI;
+    public final int LJII;
+    public final int LJIIIIZZ;
+    public final float LJIIIZ;
+    public final int LJIIJ;
+    public final int LJIIJJI;
+    public final int LJIIL;
+    public final int LJIILIIL;
+    public final int LJIILJJIL;
+    public final int LJIILL;
+    public final int LJIILLIIL;
+    public final int LJIIZILJ;
+    public final boolean LJIJ;
+    public final int LJIJI;
+    public final boolean LJIJJ;
+    public final int LJIJJLI;
+    public final int LJIL;
+    public final String LJJ;
+    public final int LJJI;
+    public final int LJJIFFI;
+    public final int LJJII;
+    public final int LJJIII;
+    public final String LJJIIJ;
+    public final int LJJIIJZLJL;
+    public final int LJJIIZ;
+    public final int LJJIIZI;
+    public final int LJJIJ;
+    public final ArrayList<Integer> LJJIJIIJI;
+    public final ArrayList<Integer> LJJIJIIJIL;
+    public final ArrayList<Integer> LJJIJIL;
+    public final ArrayList<Integer> LJJIJL;
+
+    public LyraxVideoLocalStats() {
+        new ArrayList();
+        this.LJJIJIIJI = new ArrayList<>();
+        this.LJJIJIIJIL = new ArrayList<>();
+        this.LJJIJIL = new ArrayList<>();
+        this.LJJIJL = new ArrayList<>();
+    }
+
+    public LyraxVideoLocalStats(int i, float f, int i2, double d, double d2, double d3, double d4, int i3, int i4, float f2, int i5, int i6, int i7, int i8, int i9, int i10, int i11, int i12, boolean z, int i13, int i14, int i15, String str, int i16, int i17, int i18, int i19, String str2, int i20, int i21, int i22, int i23, ArrayList<Integer> arrayList) {
+        new ArrayList();
+        this.LJJIJIIJI = new ArrayList<>();
+        this.LJJIJIIJIL = new ArrayList<>();
+        this.LJJIJIL = new ArrayList<>();
+        this.LJJIJL = new ArrayList<>();
+        this.LIZIZ = f;
+        this.LIZLLL = d;
+        this.LJ = d2;
+        this.LJFF = d3;
+        this.LJI = d4;
+        this.LJIIIZ = f2;
+        this.LJIIJ = i5;
+        this.LJIIJJI = i6;
+        this.LJIILJJIL = i9;
+        this.LJIILL = i10;
+        this.LJIILLIIL = i11;
+        this.LJIIZILJ = i12;
+        this.LJIJ = z;
+        this.LJIJI = i13;
+        this.LJIJJ = this.LJIJJ;
+        this.LJIJJLI = i14;
+        this.LJIL = i15;
+        this.LJJ = str;
+        this.LIZJ = i2;
+        this.LIZ = i;
+        this.LJII = i3;
+        this.LJIIIIZZ = i4;
+        this.LJIIL = i7;
+        this.LJIILIIL = i8;
+        this.LJJI = i16;
+        this.LJJIFFI = i17;
+        this.LJJII = i18;
+        this.LJJIII = i19;
+        this.LJJIIJ = str2;
+        this.LJJIIJZLJL = i20;
+        this.LJJIIZ = i21;
+        this.LJJIIZI = i22;
+        this.LJJIJ = i23;
+        for (String str3 : str.split("\\+")) {
+            if (!str3.isEmpty()) {
+                String[] strArrSplit = str3.split("x");
+                if (strArrSplit.length == 4) {
+                    this.LJJIJIIJI.add(Integer.valueOf(CastIntegerProtector.parseInt(strArrSplit[0])));
+                    this.LJJIJIIJIL.add(Integer.valueOf(CastIntegerProtector.parseInt(strArrSplit[1])));
+                    this.LJJIJIL.add(Integer.valueOf(CastIntegerProtector.parseInt(strArrSplit[2])));
+                    this.LJJIJL.add(Integer.valueOf(CastIntegerProtector.parseInt(strArrSplit[3])));
+                }
+            }
+        }
+    }
+
+    public final String toString() {
+        StringBuilder sbLIZ = 02y4.LIZ();
+        sbLIZ.append("LyraxVideoLocalStats{bandwidth='");
+        sbLIZ.append(this.LIZ);
+        sbLIZ.append('\'');
+        sbLIZ.append(", sentKBitrate='");
+        sbLIZ.append(this.LIZIZ);
+        sbLIZ.append('\'');
+        sbLIZ.append(", mediaSentKbitrate='");
+        sbLIZ.append(this.LIZJ);
+        sbLIZ.append('\'');
+        sbLIZ.append(", inputFrameRate='");
+        sbLIZ.append(this.LIZLLL);
+        sbLIZ.append('\'');
+        sbLIZ.append(", sentFrameRate='");
+        sbLIZ.append(this.LJ);
+        sbLIZ.append('\'');
+        sbLIZ.append(", encoderOutputFrameRate='");
+        sbLIZ.append(this.LJFF);
+        sbLIZ.append('\'');
+        sbLIZ.append(", rendererOutputFrameRate='");
+        sbLIZ.append(this.LJI);
+        sbLIZ.append('\'');
+        sbLIZ.append(", framesDroppedByEncoder='");
+        sbLIZ.append(this.LJII);
+        sbLIZ.append('\'');
+        sbLIZ.append(", framesDroppedByPacer='");
+        sbLIZ.append(this.LJIIIIZZ);
+        sbLIZ.append('\'');
+        sbLIZ.append(", videoLossRate='");
+        sbLIZ.append(this.LJIIIZ);
+        sbLIZ.append('\'');
+        sbLIZ.append(", rtt='");
+        sbLIZ.append(this.LJIIJ);
+        sbLIZ.append('\'');
+        sbLIZ.append(", encodedBitrate='");
+        sbLIZ.append(this.LJIIJJI);
+        sbLIZ.append('\'');
+        sbLIZ.append(", encodeTargetFps='");
+        sbLIZ.append(this.LJIIL);
+        sbLIZ.append('\'');
+        sbLIZ.append(", encodeTargetBps='");
+        sbLIZ.append(this.LJIILIIL);
+        sbLIZ.append('\'');
+        sbLIZ.append(", encodedFrameWidth='");
+        sbLIZ.append(this.LJIILJJIL);
+        sbLIZ.append('\'');
+        sbLIZ.append(", encodedFrameHeight='");
+        sbLIZ.append(this.LJIILL);
+        sbLIZ.append('\'');
+        sbLIZ.append(", encodedFrameCount='");
+        sbLIZ.append(this.LJIILLIIL);
+        sbLIZ.append('\'');
+        sbLIZ.append(", codecType='");
+        sbLIZ.append(this.LJIIZILJ);
+        sbLIZ.append('\'');
+        sbLIZ.append(", isHardwareCodec='");
+        sbLIZ.append(this.LJIJ);
+        sbLIZ.append('\'');
+        sbLIZ.append(", codecEventCode='");
+        sbLIZ.append(this.LJIJI);
+        sbLIZ.append('\'');
+        sbLIZ.append(", isScreen='");
+        sbLIZ.append(this.LJIJJ);
+        sbLIZ.append('\'');
+        sbLIZ.append(", jitter='");
+        sbLIZ.append(this.LJIJJLI);
+        sbLIZ.append('\'');
+        sbLIZ.append(", videoDenoiseMode");
+        sbLIZ.append(this.LJIL);
+        sbLIZ.append('\'');
+        sbLIZ.append(", simEncInfo=");
+        sbLIZ.append(this.LJJ);
+        sbLIZ.append('\'');
+        sbLIZ.append(", codecElapsePerFrame='");
+        sbLIZ.append(this.LJJI);
+        sbLIZ.append('\'');
+        sbLIZ.append(", dataSizeIncrement='");
+        sbLIZ.append(this.LJJIFFI);
+        sbLIZ.append('\'');
+        sbLIZ.append(", dataSize='");
+        sbLIZ.append(this.LJJII);
+        sbLIZ.append('\'');
+        sbLIZ.append(", totalSentBitrate='");
+        sbLIZ.append(this.LJJIII);
+        sbLIZ.append('\'');
+        sbLIZ.append(", pubProfile='");
+        sbLIZ.append(this.LJJIIJ);
+        sbLIZ.append('\'');
+        sbLIZ.append(", networkQuality='");
+        sbLIZ.append(this.LJJIIJZLJL);
+        sbLIZ.append('\'');
+        sbLIZ.append(", txQuality='");
+        sbLIZ.append(this.LJJIIZ);
+        sbLIZ.append('\'');
+        sbLIZ.append(", videoSceneType='");
+        sbLIZ.append(this.LJJIIZI);
+        sbLIZ.append('\'');
+        sbLIZ.append(", netSendElapse='");
+        sbLIZ.append(this.LJJIJ);
+        sbLIZ.append('\'');
+        sbLIZ.append('}');
+        return 02y4.LIZIZ(sbLIZ);
+    }
+}

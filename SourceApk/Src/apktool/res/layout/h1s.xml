@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/s57" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:background="@drawable/e48" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <FrameLayout n1:id="@id/kbp" n1:layout_width="fill_parent" n1:layout_height="52.0dip" c66="sac">
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="start|center" n1:id="@id/nas" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginStart="16.0dip" bzt="?d86" c0a="?f8i" />
+            <X.030i n1:textSize="17.0sp" n1:textColor="?f8i" n1:ellipsize="end" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/tv_title" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:text="@null" n1:maxLines="1" n1:lineSpacingExtra="3.0sp" n1:layout_marginStart="52.0dip" n1:layout_marginEnd="52.0dip" bdf="17.0sp" bdg="13.0sp" bdi="4.0sp" bdj="uniform" bxt="e04" />
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="end|center" n1:id="@id/nu9" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginEnd="16.0dip" bzt="?ekd" c0a="?f8i" />
+        </FrameLayout>
+        <View n1:id="@id/view_shadow" n1:background="?f3m" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_below="@id/kbp" c65="@id/kbp" />
+        <LinearLayout n1:orientation="vertical" n1:id="@id/vg_content" n1:paddingTop="8.0dip" n1:paddingBottom="28.0dip" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_below="@id/view_shadow" c65="@id/view_shadow">
+            <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/vg_every_one" n1:paddingTop="10.0dip" n1:paddingBottom="10.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip">
+                <X.0329 n1:textSize="15.0sp" n1:textColor="?f8i" n1:ellipsize="end" n1:id="@id/tv_every_one_distribute_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:layout_centerVertical="true" n1:textAlignment="viewStart" n1:layout_marginEnd="12.0dip" n1:layout_alignParentStart="true" c5d="sac" c5k="@id/ve0" c62="sac" c66="sac" c68="s6t" />
+                <X.17QQ n1:id="@id/ve0" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:checked="false" c5d="sac" c5j="sac" c66="sac" style="@style/a_3" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/vg_follower" n1:paddingTop="10.0dip" n1:paddingBottom="10.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip">
+                <X.0329 n1:textSize="15.0sp" n1:textColor="?f8i" n1:ellipsize="end" n1:id="@id/tv_follower_distribute_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:layout_centerVertical="true" n1:textAlignment="viewStart" n1:layout_marginEnd="12.0dip" n1:layout_alignParentStart="true" c5e="@id/tv_follower_distribute_tips" c5k="@id/ve1" c62="sac" c66="sac" c68="s6t" />
+                <X.0329 n1:textSize="13.0sp" n1:textColor="?f8p" n1:id="@id/tv_follower_distribute_tips" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="5.0dip" n1:text="@null" n1:maxLines="2" n1:layout_centerVertical="true" n1:textAlignment="viewStart" c5d="sac" c5k="@id/ve1" c62="@id/tv_follower_distribute_title" c65="@id/tv_follower_distribute_title" />
+                <X.17QQ n1:id="@id/ve1" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:checked="false" c5d="@id/tv_follower_distribute_title" c5j="sac" c66="@id/tv_follower_distribute_title" style="@style/a_3" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/vg_no_one" n1:paddingTop="10.0dip" n1:paddingBottom="10.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip">
+                <X.0329 n1:textSize="15.0sp" n1:textColor="?f8i" n1:ellipsize="end" n1:id="@id/tv_no_one" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:layout_centerVertical="true" n1:textAlignment="viewStart" n1:layout_alignParentStart="true" c5e="@id/tv_no_one_distribute_tips" c5k="@id/ve4" c62="sac" c66="sac" c68="s6t" />
+                <X.0329 n1:textSize="13.0sp" n1:textColor="?f8p" n1:id="@id/tv_no_one_distribute_tips" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="5.0dip" n1:text="@null" n1:maxLines="2" n1:layout_centerVertical="true" n1:textAlignment="viewStart" c5d="sac" c5k="@id/ve4" c62="@id/tv_no_one" c65="@id/tv_no_one" />
+                <X.17QQ n1:id="@id/ve4" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:checked="false" c5d="@id/tv_no_one" c5j="sac" c66="@id/tv_no_one" style="@style/a_3" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </LinearLayout>
+        <X.034a n1:id="@id/pur" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="@id/vg_content" c5j="sac" c62="sac" c66="@id/vg_content" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

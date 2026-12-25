@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="?cb" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/c82" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c66="sac" />
+    <X.07ZM n1:id="@id/pts" n1:layout_width="36.0dip" n1:layout_height="36.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <ScrollView n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c65="@id/c82">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:paddingBottom="100.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/c7x" n1:paddingTop="10.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5e="@id/y2b" gcz="bkc" />
+            <androidx.recyclerview.widget.RecyclerView n1:id="@id/y2b" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginTop="15.0dip" c65="@id/c7x" />
+            <RelativeLayout n1:id="@id/y1s" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="5.0dip" n1:layout_marginBottom="10.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5e="@id/yu2" c65="@id/y2b">
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/y1t" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_centerInParent="true" n1:layout_centerHorizontal="true" n1:layout_centerVertical="true" gcz="bke" />
+                <com.bytedance.tux.icon.TuxIconView n1:id="@id/y1r" n1:layout_width="18.0dip" n1:layout_height="14.0dip" n1:layout_centerVertical="true" n1:paddingStart="6.0dip" n1:layout_toEndOf="@id/y1t" gdn="@raw/icon_chevron_down_fill" ggv="?a30" />
+            </RelativeLayout>
+            <View n1:id="@id/ytx" n1:background="?od" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_alignParentBottom="true" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c65="@id/y1s" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/yu2" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5e="@id/ln2" c65="@id/ytx" gcz="bka" />
+            <androidx.recyclerview.widget.RecyclerView n1:id="@id/ln2" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c65="@id/yu2" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

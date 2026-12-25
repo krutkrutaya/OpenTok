@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/toolbar_icon_root" n1:clipChildren="false" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:layout_marginStart="0.0dip" n1:layout_marginEnd="0.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <ImageView n1:id="@id/toolbar_icon_view" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:src="@drawable/fim" c5d="sac" c5j="sac" c62="sac" c66="sac" />
-</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,87 @@
+.class public final LX/04u5;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic LL:LX/04uZ;
+
+
+# direct methods
+.method public constructor <init>(LX/04uZ;)V
+    .locals 0
+
+    iput-object p1, p0, LX/04u5;->LL:LX/04uZ;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 3
+
+    const-string v2, "AbsSchduler@adf6.getInflateFunc$func$1$1"
+
+    invoke-static {v2}, LX/02xm;->LIZ(Ljava/lang/String;)V
+
+    :try_start_0
+    iget-object v0, p0, LX/04u5;->LL:LX/04uZ;
+
+    iget-object v0, v0, LX/04uZ;->LLJJIJIIJIL:Lkotlin/jvm/functions/Function0;
+
+    invoke-interface {v0}, Lkotlin/jvm/functions/Function0;->invoke()Ljava/lang/Object;
+
+    invoke-static {}, LX/00fM;->t3()Ljava/lang/Thread;
+
+    move-result-object v0
+
+    sget-object v1, LX/04G7;->LIZLLL:Ljava/util/concurrent/ConcurrentHashMap;
+
+    invoke-virtual {v0}, Ljava/lang/Thread;->getName()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v1, v0}, Ljava/util/concurrent/ConcurrentHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    if-nez v1, :cond_0
+
+    invoke-static {}, Lkotlin/jvm/internal/Intrinsics;->LJIILIIL()V
+
+    :cond_0
+    check-cast v1, LX/04GA;
+
+    iget-object v0, p0, LX/04u5;->LL:LX/04uZ;
+
+    iget-object v0, v0, LX/04uZ;->LL:Landroid/content/Context;
+
+    invoke-virtual {v1, v0}, LX/04GA;->LIZ(Landroid/content/Context;)V
+
+    goto :goto_0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    :catchall_0
+    move-exception v1
+
+    invoke-static {v1}, LX/08pR;->LIZ(Ljava/lang/Throwable;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    throw v1
+
+    :cond_1
+    :goto_0
+    invoke-static {v2}, LX/02xm;->LIZIZ(Ljava/lang/String;)V
+
+    return-void
+.end method

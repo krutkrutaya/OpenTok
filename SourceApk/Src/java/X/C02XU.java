@@ -1,0 +1,58 @@
+package X;
+
+/* renamed from: X.02XU, reason: invalid class name */
+/* loaded from: D:\OpenTok\work\dex\classes.dex */
+public final class C02XU extends AnonymousClass0283 {
+    public static final C02XU DEFAULT_INSTANCE;
+    public static volatile InterfaceC140600hO PARSER;
+    public InterfaceC151600jA values_ = AnonymousClass0282.LLJJJ;
+
+    static {
+        C02XU c02xu = new C02XU();
+        DEFAULT_INSTANCE = c02xu;
+        AnonymousClass0283.LJII(C02XU.class, c02xu);
+    }
+
+    @Override // X.AnonymousClass0283
+    public final Object LJ(int i) {
+        InterfaceC140600hO c5292027c;
+        if (i == 0) {
+            throw null;
+        }
+        int i2 = i - 1;
+        if (i2 == 0) {
+            return (byte) 1;
+        }
+        if (i2 == 2) {
+            return new C143400hq(DEFAULT_INSTANCE, "\u0000\u0001\u0000\u0000\u0001\u0001\u0001\u0000\u0001\u0000\u0001\u001b", new Object[]{"values_", C596902Xd.class});
+        }
+        if (i2 == 3) {
+            return new C02XU();
+        }
+        if (i2 == 4) {
+            return new AbstractC415201ka() { // from class: X.028F
+                {
+                    C02XU c02xu = C02XU.DEFAULT_INSTANCE;
+                }
+            };
+        }
+        if (i2 == 5) {
+            return DEFAULT_INSTANCE;
+        }
+        if (i2 != 6) {
+            throw null;
+        }
+        InterfaceC140600hO interfaceC140600hO = PARSER;
+        if (interfaceC140600hO != null) {
+            return interfaceC140600hO;
+        }
+        synchronized (C02XU.class) {
+            c5292027c = PARSER;
+            if (c5292027c == null) {
+                c5292027c = new C5292027c();
+                PARSER = c5292027c;
+            }
+        }
+        return c5292027c;
+    }
+}

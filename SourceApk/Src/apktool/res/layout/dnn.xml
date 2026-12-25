@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <LinearLayout n1:gravity="center_horizontal" n1:layout_gravity="center" n1:orientation="vertical" n1:id="@id/text_ai_smart_inline_container" n1:layout_width="wrap_content" n1:layout_height="wrap_content"
+      xmlns:n1="http://schemas.android.com/apk/res/android">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:id="@id/text_ai_smart_inline_status" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="2" gcz="bjo" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a0s" n1:gravity="center|top" n1:id="@id/text_ai_smart_inline_cancel" n1:paddingTop="12.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="-8.0dip" n1:minWidth="44.0dip" n1:minHeight="44.0dip" n1:text="@null" n1:maxLines="1" gcz="bka" />
+    </LinearLayout>
+</merge>

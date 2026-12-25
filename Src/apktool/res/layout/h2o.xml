@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_gravity="center" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
-        <X.038L n1:id="@id/nox" n1:layout_width="210.0dip" n1:layout_height="198.0dip" c5j="sac" c62="sac" c66="sac" />
-        <X.030i n1:textSize="24.0sp" n1:textColor="?c9l" n1:gravity="center" n1:id="@id/tv_live_studio_preview_page_title" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginRight="32.0dip" n1:text="@null" n1:layout_marginHorizontal="32.0dip" c65="@id/nox" fq3="true" style="@style/a_a" />
-        <X.030i n1:textColor="?c9l" n1:gravity="center" n1:id="@id/tv_live_studio_preview_page_sub_title" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginRight="32.0dip" n1:text="@null" n1:layout_marginHorizontal="32.0dip" c65="@id/tv_live_studio_preview_page_title" fq3="true" style="@style/a_v" />
-    </androidx.constraintlayout.widget.ConstraintLayout>
-</FrameLayout>

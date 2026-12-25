@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <RelativeLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/m06" n1:padding="10.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="6.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginBottom="4.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_chevron_left_offset_ltr" gdq="24.0dip" ge3="24.0dip" ggv="?a30" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_title" n1:visibility="invisible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Select an error" n1:layout_centerHorizontal="true" n1:layout_centerVertical="true" gcz="bjl" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/m0u" n1:padding="10.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:layout_alignParentTop="true" n1:importantForAccessibility="no" n1:layout_marginEnd="6.0dip" n1:layout_alignParentEnd="true" gdn="@raw/icon_x_mark_small" gdq="24.0dip" ge3="24.0dip" ggv="?a30" />
+    </RelativeLayout>
+    <androidx.recyclerview.widget.RecyclerView n1:id="@id/vo7" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_below="@id/c2p" />
+    <X.031L n1:enabled="false" n1:id="@id/zhm" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="12.0dip" n1:text="Submit" bpb="@dimen/vi" gc9="o7y" gca="ufs" ggv="?a1g" />
+</LinearLayout>

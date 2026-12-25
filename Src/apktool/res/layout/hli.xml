@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<merge xmlns="">
-    <X.01de n1:id="@id/ybu" n1:layout_width="wrap_content" n1:layout_height="190.0dip" c5e="@id/yby" c5j="sac" c62="sac" c66="sac" c68="s6t" fc2="false"
-      xmlns:n1="http://schemas.android.com/apk/res/android" />
-    <X.030i n2:textSize="24.0sp" n2:textColor="@color/bd" n2:gravity="center" n2:id="@id/yby" n2:layout_width="0.0dip" n2:layout_height="wrap_content" n2:layout_marginTop="37.0dip" n2:text="@null" bxt="qcv" c5d="sac" c5j="sac" c62="sac" c65="@id/ybu" c68="s6t"
-      xmlns:n2="http://schemas.android.com/apk/res/android" />
-</merge>

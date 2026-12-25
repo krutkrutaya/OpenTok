@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<merge n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <androidx.recyclerview.widget.RecyclerView n1:id="@id/x18" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
-    <X.05hh n1:id="@id/x42" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" gec="k2n" />
-</merge>

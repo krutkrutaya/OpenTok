@@ -1,0 +1,25 @@
+package X;
+
+@09Vr(c = "com.ss.android.ugc.aweme.autocaption.refactor.CaptionDisplayStateController$3$invokeSuspend$$inlined$map$1$2", f = "CaptionDisplayStateController.kt", l = {223}, m = "emit")
+/* renamed from: X.0D5t, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes7.dex */
+public final class C115730D5t extends 03z6 {
+    public /* synthetic */ Object LL;
+    public int LLJJIJI;
+    public final /* synthetic */ C98270CaF LLJJIJIIJIL;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C115730D5t(C98270CaF c98270CaF, 03z4 r2) {
+        super(r2);
+        this.LLJJIJIIJIL = c98270CaF;
+    }
+
+    public final Object invokeSuspend(Object obj) {
+        C751802xm.LIZ("CaptionDisplayStateController@662c.<init>$3$invokeSuspend$$inlined$map$1$2$1");
+        this.LL = obj;
+        this.LLJJIJI |= Integer.MIN_VALUE;
+        Object objEmit = this.LLJJIJIIJIL.emit(null, this);
+        C751802xm.LIZIZ("CaptionDisplayStateController@662c.<init>$3$invokeSuspend$$inlined$map$1$2$1");
+        return objEmit;
+    }
+}

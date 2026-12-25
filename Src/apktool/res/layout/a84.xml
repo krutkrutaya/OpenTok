@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<X.0cf4 n1:id="@id/iny" n1:layout_width="fill_parent" n1:layout_height="wrap_content" fnv="w97" gkb="56.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.widget.RadiusLayout n1:layout_gravity="center_vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" bpb="@dimen/d7">
-        <X.1Ho1 n1:id="@id/uly" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
-    </com.bytedance.tux.widget.RadiusLayout>
-    <View n1:layout_gravity="start|center" n1:id="@id/ff2" n1:background="@drawable/a_y" n1:visibility="gone" n1:layout_width="70.0dip" n1:layout_height="70.0dip" />
-    <View n1:layout_gravity="start|center" n1:id="@id/ff3" n1:background="@drawable/a_y" n1:visibility="gone" n1:layout_width="70.0dip" n1:layout_height="70.0dip" />
-</X.0cf4>

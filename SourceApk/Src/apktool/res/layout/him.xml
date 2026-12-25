@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.tux.widget.RadiusLayout n1:id="@id/mwy" n1:layout_width="fill_parent" n1:layout_height="fill_parent" bpb="12.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/mwx" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginBottom="@dimen/vn" n1:layout_marginStart="@dimen/w5" n1:layout_marginEnd="@dimen/w5">
+        <X.0354 n1:id="@id/mww" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5d="sac" c5j="sac" c62="sac" c66="sac" g_f="@dimen/vi" />
+        <X.0cDP n1:id="@id/wor" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5j="sac" c62="sac" c66="sac" />
+        <X.0354 n1:id="@id/dyb" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5d="sac" c5j="sac" c62="sac" c66="sac" g_f="@dimen/vr" />
+        <com.bytedance.android.livesdk.comp.impl.pcs.business.growth.decoration.components.richtext.RichTextPreviewView n1:id="@id/he2" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5j="sac" c62="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.bytedance.tux.widget.RadiusLayout>

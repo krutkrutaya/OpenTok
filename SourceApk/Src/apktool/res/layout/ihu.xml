@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.02Ko n1:layout_width="0.0dip" n1:layout_height="wrap_content" c59="true" c5e="@id/ttlive_viewerWishMobile_btn_startWithTemplates" c5j="sac" c62="sac" c66="sac">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:paddingBottom="32.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <X.0353 n1:id="@id/viewer_wishes_intro_img" n1:layout_width="0.0dip" n1:layout_height="230.0dip" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="24.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginHorizontal="32.0dip" bc0="k28" c5j="sac" c62="sac" c66="sac" />
+            <X.030i n1:textSize="28.0dip" n1:textColor="?fan" n1:id="@id/viewer_wishes_intro_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="36.0dip" n1:layout_marginRight="36.0dip" n1:text="@null" n1:textAlignment="center" n1:layout_marginHorizontal="36.0dip" c5j="sac" c62="sac" c65="@id/viewer_wishes_intro_img" style="@style/rr" />
+            <X.030i n1:textColor="?fan" n1:gravity="center" n1:id="@id/ttlive_viewerWishMobile_inTroPanel_desc" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="36.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginRight="36.0dip" n1:text="@null" n1:textAlignment="center" n1:layout_marginHorizontal="36.0dip" c5j="sac" c62="sac" c65="@id/viewer_wishes_intro_title" style="@style/s2" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </X.02Ko>
+    <X.0367 n1:id="@id/ttlive_viewerWishMobile_btn_startWithTemplates" n1:layout_width="0.0dip" n1:layout_height="48.0dip" n1:layout_marginLeft="32.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginBottom="@dimen/bc_" n1:text="@null" n1:layout_marginHorizontal="32.0dip" c5d="sac" c5j="sac" c62="sac" style="@style/a8t" />
+</androidx.constraintlayout.widget.ConstraintLayout>

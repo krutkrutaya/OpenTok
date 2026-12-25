@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<merge n1:id="@id/pjh" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <FrameLayout n1:id="@id/dii" n1:layout_width="fill_parent" n1:layout_height="165.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="8.0dip">
-        <X.0awW n1:layout_gravity="top" n1:id="@id/viewpager" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
-        <View n1:id="@id/yzf" n1:layout_width="fill_parent" n1:layout_height="0.0dip" />
-        <X.11rE n1:layout_gravity="center|bottom" n1:id="@id/i2p" n1:paddingBottom="4.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c1c="5.0dip" c1e="5.0dip" c1i="0.34" />
-    </FrameLayout>
-</merge>

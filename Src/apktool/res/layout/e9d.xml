@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:background="@drawable/cth" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:layout_marginBottom="8.0dip" n1:paddingStart="16.0dip" n1:paddingEnd="12.0dip" n1:layout_marginStart="3.0dip" n1:layout_marginEnd="3.0dip" n1:paddingVertical="12.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.icon.TuxIconView n1:id="@id/rb8" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" c62="sac" c66="sac" gdn="@raw/icon_location_north_east_fill" ggv="?a30" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/rb9" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="8.0dip" c61="@id/rb8" c66="sac" c6v="0.0dip" gcz="bjs" />
-    <com.bytedance.tux.icon.TuxIconView n1:id="@id/rb6" n1:layout_width="@dimen/vl" n1:layout_height="@dimen/vl" n1:importantForAccessibility="no" c5j="sac" c66="sac" gdn="@raw/icon_x_mark" ggv="?a33" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/rb7" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" c5j="sac" c5s="0.0" c62="@id/rb9" c65="@id/rb9" gcz="bkc" />
-</androidx.constraintlayout.widget.ConstraintLayout>

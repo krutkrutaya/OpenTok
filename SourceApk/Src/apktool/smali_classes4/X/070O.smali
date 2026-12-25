@@ -1,0 +1,60 @@
+.class public final LX/070O;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# direct methods
+.method public static final LIZ()Lcom/bytedance/pumbaa/hybrid/governance/api/lifecycle/IHybridLifecycleService;
+    .locals 2
+
+    invoke-static {}, Lcom/ss/android/ugc/aweme/framework/services/ServiceManager;->get()Lcom/ss/android/ugc/aweme/framework/services/ServiceManager;
+
+    const-class v1, Lcom/bytedance/pumbaa/hybrid/governance/api/lifecycle/IHybridLifecycleService;
+
+    const/4 v0, 0x0
+
+    invoke-static {v1, v0, v0}, Lcom/ss/android/ugc/aweme/framework/services/SpiInlineHelper;->getServiceFromMap(Ljava/lang/Class;ZZ)Ljava/lang/Object;
+
+    move-result-object v0
+
+    if-nez v0, :cond_1
+
+    sget-object v0, Lcom/bytedance/pumbaa/hybrid/governance/api/lifecycle/HybridLifecycleServiceImpl;->LJFF:Lcom/bytedance/pumbaa/hybrid/governance/api/lifecycle/HybridLifecycleServiceImpl;
+
+    if-nez v0, :cond_1
+
+    const-class v1, Lcom/bytedance/pumbaa/hybrid/governance/api/lifecycle/HybridLifecycleServiceImpl;
+
+    monitor-enter v1
+
+    :try_start_0
+    sget-object v0, Lcom/bytedance/pumbaa/hybrid/governance/api/lifecycle/HybridLifecycleServiceImpl;->LJFF:Lcom/bytedance/pumbaa/hybrid/governance/api/lifecycle/HybridLifecycleServiceImpl;
+
+    if-nez v0, :cond_0
+
+    new-instance v0, Lcom/bytedance/pumbaa/hybrid/governance/api/lifecycle/HybridLifecycleServiceImpl;
+
+    invoke-direct {v0}, Lcom/bytedance/pumbaa/hybrid/governance/api/lifecycle/HybridLifecycleServiceImpl;-><init>()V
+
+    sput-object v0, Lcom/bytedance/pumbaa/hybrid/governance/api/lifecycle/HybridLifecycleServiceImpl;->LJFF:Lcom/bytedance/pumbaa/hybrid/governance/api/lifecycle/HybridLifecycleServiceImpl;
+
+    goto :goto_0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    :catchall_0
+    move-exception v0
+
+    monitor-exit v1
+
+    throw v0
+
+    :cond_0
+    :goto_0
+    monitor-exit v1
+
+    :cond_1
+    check-cast v0, Lcom/bytedance/pumbaa/hybrid/governance/api/lifecycle/IHybridLifecycleService;
+
+    return-object v0
+.end method

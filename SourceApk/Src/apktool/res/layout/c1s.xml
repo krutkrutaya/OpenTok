@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/yxv" n1:background="@drawable/bl8" n1:paddingLeft="12.0dip" n1:paddingRight="12.0dip" n1:layout_width="wrap_content" n1:layout_height="34.0dip" n1:maxWidth="150.0dip" n1:minWidth="70.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:layout_gravity="center" n1:orientation="horizontal" n1:id="@id/vky" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/vl_" n1:layout_width="24.0dip" n1:layout_height="24.0dip" gdn="@raw/icon_video_fill" ggv="?f6" />
+        <X.039s n1:id="@id/vt0" n1:background="@drawable/blg" n1:visibility="gone" n1:layout_width="24.0dip" n1:layout_height="24.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:id="@id/vn1" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="4.0dip" n1:text="@null" n1:lines="1" n1:layout_marginStart="4.0dip" gcz="bka" />
+    </LinearLayout>
+</FrameLayout>

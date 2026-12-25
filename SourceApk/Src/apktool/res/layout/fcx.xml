@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tv_search_word" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Search:" c5d="sac" c5k="@id/tv_search_input" c5t="s6t" c62="sac" gcz="bjs" ggv="?a30" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?bq" n1:ellipsize="end" n1:id="@id/tv_search_input" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="@dimen/w5" c5_="true" c5d="sac" c5k="@id/m51" c5s="0.0" c61="@id/tv_search_word" gcz="bjs" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/m51" n1:layout_width="9.0dip" n1:layout_height="9.0dip" c5j="sac" c61="@id/tv_search_input" c66="sac" gdn="@raw/icon_magnifying_glass_fill" ggv="?bq" />
+</androidx.constraintlayout.widget.ConstraintLayout>

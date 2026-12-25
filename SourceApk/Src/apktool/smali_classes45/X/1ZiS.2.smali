@@ -1,0 +1,113 @@
+.class public final LX/1ZiS;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LX/0Cn2;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "LX/0Cn2<",
+        "LX/0DAx;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final LIZ:LX/1ZiS;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, LX/1ZiS;
+
+    invoke-direct {v0}, LX/1ZiS;-><init>()V
+
+    sput-object v0, LX/1ZiS;->LIZ:LX/1ZiS;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final LIZ(LX/0CnC;)V
+    .locals 3
+
+    iget-object v1, p1, LX/0CnC;->LIZIZ:Ljava/lang/Object;
+
+    move-object v0, v1
+
+    check-cast v0, LX/0DAx;
+
+    iget-object v0, v0, LX/0DAx;->LJI:Lcom/ss/android/ugc/aweme/report/OutreachFlowReportItem;
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    check-cast v1, LX/0DAx;
+
+    iget-object v1, v1, LX/0DAx;->LJFF:Lcom/ss/android/ugc/aweme/report/ClickReportInfo;
+
+    if-nez v1, :cond_1
+
+    return-void
+
+    :cond_1
+    iget-object v0, v0, Lcom/ss/android/ugc/aweme/report/OutreachFlowReportItem;->clickReportInfo:Ljava/util/List;
+
+    invoke-interface {v0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    sget-object v0, LX/0Qkd;->Companion:LX/0Qke;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    sget-object v0, LX/0Qkd;->instance:LX/0Qkd;
+
+    invoke-virtual {v0}, LX/0Qkd;->getCache()Ljava/util/Map;
+
+    move-result-object v0
+
+    new-instance v1, Ljava/util/concurrent/CopyOnWriteArrayList;
+
+    invoke-interface {v0}, Ljava/util/Map;->values()Ljava/util/Collection;
+
+    move-result-object v0
+
+    invoke-direct {v1, v0}, Ljava/util/concurrent/CopyOnWriteArrayList;-><init>(Ljava/util/Collection;)V
+
+    sget-object v0, LX/0DB2;->LIZ:Lcom/bytedance/bpea/transmit/delegate/BPEAHandler;
+
+    new-instance v2, Lkotlin/jvm/internal/AwS533S0100000_43_I1;
+
+    const/16 v0, 0x13c
+
+    invoke-direct {v2, v1, v0}, Lkotlin/jvm/internal/AwS533S0100000_43_I1;-><init>(Ljava/util/concurrent/CopyOnWriteArrayList;I)V
+
+    sget-object v1, LX/0DB2;->LIZ:Lcom/bytedance/bpea/transmit/delegate/BPEAHandler;
+
+    new-instance v0, LX/0DBB;
+
+    invoke-direct {v0, v2}, LX/0DBB;-><init>(Lkotlin/jvm/functions/Function0;)V
+
+    invoke-static {v1, v0}, LX/00fM;->LJJLJ(Landroid/os/Handler;Ljava/lang/Runnable;)Z
+
+    invoke-virtual {p1}, LX/0CnC;->LIZ()V
+
+    return-void
+.end method

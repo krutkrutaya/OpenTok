@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:id="@id/qq6" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.032Z n1:id="@id/h01" n1:layout_width="64.0dip" n1:layout_height="85.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="8.0dip" n1:layout_marginStart="16.0dip" bw5="@color/b5" fn6="@color/b5" frv="2.0dip" />
+    <RelativeLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="12.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginRight="56.0dip" n1:layout_centerVertical="true" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="56.0dip" n1:layout_toEndOf="@id/h01">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/qpz" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxLines="3" gcz="bjq" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="@color/d6" n1:id="@id/qq4" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:layout_below="@id/qpz" gcz="bkc" />
+    </RelativeLayout>
+    <ImageView n1:id="@id/nnc" n1:visibility="visible" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:src="@drawable/ch6" n1:scaleType="center" n1:layout_centerVertical="true" n1:layout_marginEnd="16.0dip" n1:layout_alignParentEnd="true" />
+</RelativeLayout>

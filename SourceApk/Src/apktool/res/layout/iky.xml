@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:id="@id/rjv" n1:layout_width="fill_parent" n1:layout_height="48.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/oma" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="12.0dip">
+        <ImageView n1:layout_gravity="center" n1:id="@id/omp" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:src="@drawable/cmd" n1:scaleType="fitXY" n1:layout_marginStart="0.0dip" />
+    </FrameLayout>
+    <X.030i n1:textColor="?ch6" n1:ellipsize="marquee" n1:id="@id/kw3" n1:focusable="true" n1:focusableInTouchMode="true" n1:fadingEdgeLength="22.0dip" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:singleLine="true" n1:layout_weight="1.0" n1:marqueeRepeatLimit="marquee_forever" n1:requiresFadingEdge="horizontal" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip" style="@style/a_y" />
+</LinearLayout>

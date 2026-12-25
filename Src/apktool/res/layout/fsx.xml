@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="36.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <ImageView n1:id="@id/nze" n1:background="@drawable/ayb" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:scaleType="centerInside" n1:contentDescription="task icon" c62="sac" c66="sac" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center" n1:id="@id/tv_task_go" n1:background="@drawable/ay_" n1:layout_width="48.0dip" n1:layout_height="24.0dip" n1:maxLines="1" n1:paddingStart="4.0dip" n1:paddingEnd="4.0dip" c5d="sac" c5j="sac" c66="sac" gcz="bkh" gey="10.0dip" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/tv_task_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:singleLine="true" n1:layout_marginStart="10.0dip" n1:layout_marginEnd="10.0dip" c5k="@id/tv_task_go" c61="@id/nze" c66="sac" gcz="bka" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/tv_task_description" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:singleLine="true" n1:layout_marginStart="10.0dip" n1:layout_marginEnd="10.0dip" c5d="sac" c5k="@id/tv_task_go" c61="@id/nze" gcz="bkg" />
-</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.02Ko n1:id="@id/m9v" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:fillViewport="true">
+        <LinearLayout n1:orientation="vertical" n1:id="@id/m9t" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <X.032S n1:id="@id/m9s" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:nestedScrollingEnabled="false" />
+            <RelativeLayout n1:id="@id/visible_index_header" n1:paddingTop="8.0dip" n1:paddingBottom="8.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingVertical="8.0dip">
+                <com.bytedance.tux.input.TuxTextView n1:id="@id/visible_index_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_alignParentStart="true" gcz="bke" />
+                <com.bytedance.tux.input.TuxTextView n1:id="@id/visible_index_action" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_alignParentEnd="true" gcz="bke" />
+            </RelativeLayout>
+            <com.bytedance.tux.input.TuxTextView n1:id="@id/lna" n1:paddingTop="8.0dip" n1:paddingBottom="8.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingVertical="8.0dip" gcz="bke" />
+        </LinearLayout>
+    </X.02Ko>
+    <X.05hh n1:id="@id/m99" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <X.034B n1:layout_gravity="center" n1:id="@id/l7a" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" n1:layout_marginBottom="20.0dip" n1:layout_marginVertical="20.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/m9u" />
+</FrameLayout>

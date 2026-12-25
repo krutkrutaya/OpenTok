@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/oeg" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/q_c" n1:layout_width="4.0dip" n1:layout_height="fill_parent" c5d="sac" c5w="sac" c60="sac" c66="sac" />
+    <View n1:id="@id/q_b" n1:layout_width="fill_parent" n1:layout_height="4.0dip" c5d="sac" c5w="sac" c60="sac" c66="sac" />
+    <View n1:id="@id/q_d" n1:background="@drawable/e56" n1:visibility="visible" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5s="0.0" c5w="sac" c5z="@id/q_c" c66="sac" c67="0.0" />
+    <View n1:id="@id/q_e" n1:background="@drawable/e56" n1:visibility="visible" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5s="1.0" c5x="@id/q_c" c60="sac" c66="sac" c67="1.0" />
+    <X.15wF n1:id="@id/user_info_self" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5e="@id/q_b" c5w="sac" c5z="@id/q_c" c66="sac" />
+    <X.15wF n1:id="@id/user_info_rival_one" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5e="@id/q_b" c5s="0.0" c5x="@id/q_c" c60="sac" c66="sac" />
+    <X.15wF n1:id="@id/user_info_rival_two" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5w="sac" c5z="@id/q_c" c65="@id/q_b" />
+    <X.15wF n1:id="@id/user_info_rival_three" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5x="@id/q_c" c60="sac" c65="@id/q_b" />
+    <X.0353 n1:id="@id/stn" n1:layout_width="46.0dip" n1:layout_height="46.0dip" bbz="@drawable/f9c" c5d="sac" c5w="sac" c60="sac" c66="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

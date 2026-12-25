@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout n1:id="@id/sif" n1:background="@drawable/awn" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/sis" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:text="@null" n1:layout_alignParentTop="true" n1:layout_centerHorizontal="true" gcz="bjl" />
-    <com.bytedance.tux.icon.TuxIconView n1:id="@id/shr" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="14.0dip" n1:layout_marginRight="16.0dip" n1:layout_alignParentTop="true" n1:layout_marginEnd="16.0dip" n1:layout_alignParentEnd="true" gdn="@raw/icon_x_mark_small" ggv="?a30" />
-    <View n1:id="@id/hxk" n1:background="?oa" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_marginTop="16.0dip" n1:layout_below="@id/sis" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/shw" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginBottom="110.0dip" n1:text="@null" n1:layout_below="@id/hxk" n1:layout_centerHorizontal="true" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" gcz="bjq" />
-</RelativeLayout>

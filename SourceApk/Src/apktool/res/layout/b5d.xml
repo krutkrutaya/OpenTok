@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:paddingLeft="16.0dip" n1:paddingTop="8.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/user_rights_top" n1:layout_width="fill_parent" n1:layout_height="@dimen/vl" c5j="sac" c62="sac" c66="sac">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/wb8" n1:layout_width="16.0dip" n1:layout_height="fill_parent" c62="sac" c66="sac" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/title" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_marginStart="@dimen/w5" n1:layout_marginEnd="@dimen/wb" c5k="@id/wb6" c61="@id/wb8" c66="@id/wb8" gcz="bka" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/wb6" n1:layout_width="8.0dip" n1:layout_height="fill_parent" n1:importantForAccessibility="no" c5j="sac" gdn="@raw/icon_chevron_right_slim_thin_ltr" ggv="?a30" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.recyclerview.widget.RecyclerView n1:orientation="horizontal" n1:id="@id/user_rights_item_list" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="23.0dip" c4y="androidx.recyclerview.widget.LinearLayoutManager" c65="@id/user_rights_top" fqe="false" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:paddingLeft="12.0dip" n1:paddingRight="12.0dip" n1:layout_width="fill_parent" n1:layout_height="40.0dip" n1:paddingHorizontal="12.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a31" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/ze8" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:text="A shot Christmas trip to LA" n1:maxLines="1" n1:layout_weight="1.0" gcz="bjq" />
+    <FrameLayout n1:layout_gravity="center_vertical" n1:id="@id/ze_" n1:layout_width="15.0dip" n1:layout_height="20.0dip" n1:layout_marginStart="4.0dip">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/ze9" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/ze6" n1:layout_width="6.0dip" n1:layout_height="6.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_play_fill" ggv="?a0p" />
+        <X.039x n1:layout_gravity="center" n1:id="@id/ze7" n1:visibility="gone" n1:layout_width="8.0dip" n1:layout_height="8.0dip" gc3="i2e" />
+    </FrameLayout>
+</LinearLayout>

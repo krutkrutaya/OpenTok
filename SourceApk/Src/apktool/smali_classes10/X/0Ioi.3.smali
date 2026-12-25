@@ -1,0 +1,59 @@
+.class public final LX/0Ioi;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroidx/lifecycle/Observer;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "Landroidx/lifecycle/Observer;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic LL:LX/0IoV;
+
+
+# direct methods
+.method public constructor <init>(LX/0IoV;)V
+    .locals 0
+
+    iput-object p1, p0, LX/0Ioi;->LL:LX/0IoV;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onChanged(Ljava/lang/Object;)V
+    .locals 2
+
+    iget-object v0, p0, LX/0Ioi;->LL:LX/0IoV;
+
+    iget-object v0, v0, LX/0IoV;->LJ:LX/02zH;
+
+    invoke-interface {v0}, LX/02zH;->getValue()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/ss/android/ugc/aweme/feed/adapter/widget/masklayer/subscribe/SubscribeMaskLayerVM;
+
+    if-eqz v1, :cond_0
+
+    const/4 v0, 0x0
+
+    invoke-virtual {v1, v0}, Lcom/ss/android/ugc/aweme/feed/adapter/widget/masklayer/subscribe/SubscribeMaskLayerVM;->Ka3(Z)V
+
+    :cond_0
+    return-void
+.end method

@@ -1,0 +1,44 @@
+.class public final LX/1TRK;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# static fields
+.field public static final LIZ:Lcom/ss/android/ugc/aweme/ecommerce/image/EcomImageXSceneData;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 5
+
+    new-instance v0, LX/1TRK;
+
+    new-instance v4, Lcom/ss/android/ugc/aweme/ecommerce/image/EcomImageXSceneData;
+
+    const/4 v3, 0x1
+
+    invoke-direct {v4, v3}, Lcom/ss/android/ugc/aweme/ecommerce/image/EcomImageXSceneData;-><init>(Z)V
+
+    invoke-static {}, Lzu4/m;->LJIIIZ()Lzu4/m;
+
+    move-result-object v2
+
+    const-string v1, "ecom_imagex_scene"
+
+    const-class v0, Lcom/ss/android/ugc/aweme/ecommerce/image/EcomImageXSceneData;
+
+    invoke-virtual {v2, v0, v4, v1, v3}, Lzu4/m;->LJIJI(Ljava/lang/Class;Ljava/lang/Object;Ljava/lang/String;Z)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/ss/android/ugc/aweme/ecommerce/image/EcomImageXSceneData;
+
+    if-eqz v0, :cond_0
+
+    move-object v4, v0
+
+    :cond_0
+    sput-object v4, LX/1TRK;->LIZ:Lcom/ss/android/ugc/aweme/ecommerce/image/EcomImageXSceneData;
+
+    return-void
+.end method

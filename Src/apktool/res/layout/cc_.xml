@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:paddingLeft="12.0dip" n1:paddingTop="8.0dip" n1:paddingRight="12.0dip" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="12.0dip" n1:paddingVertical="8.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <androidx.constraintlayout.widget.ConstraintLayout n1:background="@drawable/bqk" n1:paddingLeft="9.0dip" n1:paddingRight="9.0dip" n1:layout_width="wrap_content" n1:layout_height="32.0dip" n1:paddingHorizontal="9.0dip">
-        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/nnq" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c62="sac" c66="sac" />
-        <com.bytedance.tux.input.TuxTextView n1:textColor="?a22" n1:ellipsize="end" n1:id="@id/tv_message" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="5.0dip" c5_="true" c5d="sac" c5k="@id/nvp" c61="@id/nnq" c66="sac" gcz="bkc" />
-        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/nvp" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c66="sac" />
-    </androidx.constraintlayout.widget.ConstraintLayout>
-</FrameLayout>

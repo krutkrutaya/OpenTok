@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<X.1O2x n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/so7" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
-        <X.1O2s n1:id="@id/so5" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
-    </androidx.constraintlayout.widget.ConstraintLayout>
-</X.1O2x>

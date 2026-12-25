@@ -1,0 +1,100 @@
+.class public final LX/1W7x;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LX/1W83;
+
+
+# instance fields
+.field public final synthetic LIZ:Lcom/bytedance/ies/xelement/reveal/LynxRevealView;
+
+
+# direct methods
+.method public constructor <init>(Lcom/bytedance/ies/xelement/reveal/LynxRevealView;)V
+    .locals 0
+
+    iput-object p1, p0, LX/1W7x;->LIZ:Lcom/bytedance/ies/xelement/reveal/LynxRevealView;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final LIZ()V
+    .locals 4
+
+    iget-object v1, p0, LX/1W7x;->LIZ:Lcom/bytedance/ies/xelement/reveal/LynxRevealView;
+
+    iget-boolean v0, v1, Lcom/bytedance/ies/xelement/reveal/LynxRevealView;->LLJJIJI:Z
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    iget-object v0, v1, Lcom/lynx/tasm/behavior/ui/LynxBaseUI;->mContext:Lbj7/u;
+
+    iget-object v3, v0, Lbj7/u;->LLJJJJ:LX/0Ec3;
+
+    new-instance v2, LX/0JRn;
+
+    invoke-virtual {v1}, Lcom/lynx/tasm/behavior/ui/LynxBaseUI;->getSign()I
+
+    move-result v0
+
+    const-string v1, "state"
+
+    invoke-direct {v2, v0, v1}, LX/0JRn;-><init>(ILjava/lang/String;)V
+
+    const-string v0, "opened"
+
+    invoke-virtual {v2, v0, v1}, LX/0D28;->LIZIZ(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {v3, v2}, LX/0Cro;->LIZIZ(LX/0D28;)V
+
+    return-void
+.end method
+
+.method public final LIZIZ()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final LLJLILLLLZIIL()V
+    .locals 4
+
+    iget-object v1, p0, LX/1W7x;->LIZ:Lcom/bytedance/ies/xelement/reveal/LynxRevealView;
+
+    iget-boolean v0, v1, Lcom/bytedance/ies/xelement/reveal/LynxRevealView;->LLJJIJI:Z
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    iget-object v0, v1, Lcom/lynx/tasm/behavior/ui/LynxBaseUI;->mContext:Lbj7/u;
+
+    iget-object v3, v0, Lbj7/u;->LLJJJJ:LX/0Ec3;
+
+    new-instance v2, LX/0JRn;
+
+    invoke-virtual {v1}, Lcom/lynx/tasm/behavior/ui/LynxBaseUI;->getSign()I
+
+    move-result v0
+
+    const-string v1, "state"
+
+    invoke-direct {v2, v0, v1}, LX/0JRn;-><init>(ILjava/lang/String;)V
+
+    const-string v0, "closed"
+
+    invoke-virtual {v2, v0, v1}, LX/0D28;->LIZIZ(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {v3, v2}, LX/0Cro;->LIZIZ(LX/0D28;)V
+
+    return-void
+.end method

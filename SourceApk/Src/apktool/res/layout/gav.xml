@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="wrap_content" n1:layout_height="52.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:layout_gravity="center_vertical" n1:orientation="vertical" n1:id="@id/cb6" n1:background="?a0p" n1:layout_width="wrap_content" n1:layout_height="36.0dip" n1:layout_marginStart="12.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a0g" n1:id="@id/cb9" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="40.0dip" gcz="bk9" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?ayr" n1:id="@id/cb8" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="40.0dip" gcz="bkv" />
+    </LinearLayout>
+    <ImageView n1:id="@id/cb7" n1:layout_width="37.0dip" n1:layout_height="24.0dip" n1:src="@drawable/c9f" n1:contentDescription="ai feature new tag" />
+</FrameLayout>

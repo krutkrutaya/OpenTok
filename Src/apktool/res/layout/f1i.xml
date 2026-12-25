@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<merge n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.1RYl n1:id="@id/rlg" n1:layout_width="fill_parent" n1:layout_height="wrap_content" bfn="true" bfq="200.0dip" c53="@null" />
-</merge>

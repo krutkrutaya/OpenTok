@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<X.0cfk n1:id="@id/j_7" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:layoutDirection="locale" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:gravity="end|center" n1:layout_gravity="end" n1:id="@id/j_8" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:layout_marginTop="6.0dip" n1:maxLines="1" n1:textDirection="locale" n1:layout_marginEnd="8.0dip" n1:letterSpacing="0.004" gcz="bjl" />
-</X.0cfk>

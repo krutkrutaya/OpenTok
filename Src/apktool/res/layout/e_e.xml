@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <RelativeLayout n1:orientation="vertical" n1:id="@id/rnx" n1:padding="10.0dip" n1:layout_width="fill_parent" n1:layout_height="64.0dip">
-        <ImageView n1:id="@id/mhr" n1:layout_width="60.0dip" n1:layout_height="50.0dip" n1:scaleType="centerCrop" n1:layout_alignParentLeft="true" n1:layout_alignParentTop="true" />
-        <TextView n1:textSize="15.0dip" n1:textColor="@color/qk" n1:ellipsize="end" n1:id="@id/title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="10.0dip" n1:maxLines="1" n1:includeFontPadding="false" n1:layout_toRightOf="@id/mhr" n1:layout_alignTop="@id/mhr" />
-        <TextView n1:textSize="14.0dip" n1:textColor="@color/qj" n1:ellipsize="end" n1:id="@id/desc" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxLines="1" n1:includeFontPadding="false" n1:layout_below="@id/title" n1:layout_alignLeft="@id/title" />
-    </RelativeLayout>
-</FrameLayout>

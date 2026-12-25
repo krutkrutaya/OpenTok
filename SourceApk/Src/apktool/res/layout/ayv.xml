@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.033K n1:id="@id/msz" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="@dimen/vl" n1:paddingEnd="@dimen/vl" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:paddingTop="@dimen/vl" n1:paddingBottom="@dimen/vl" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tvDeliveryTitle" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginEnd="@dimen/wb" c5e="@id/tvDeliverDesc" c5k="@id/lvw" c62="sac" c66="sac" c68="s6t" gcz="bjs" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/tvDeliverDesc" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/w5" n1:maxLines="2" c5d="sac" c5j="@id/tvDeliveryTitle" c62="@id/tvDeliveryTitle" c65="@id/tvDeliveryTitle" gcz="bkc" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/lvw" n1:layout_width="@dimen/vr" n1:layout_height="@dimen/vr" n1:layout_marginTop="6.0dip" n1:importantForAccessibility="no" c5d="sac" c5j="sac" c66="sac" gdn="@raw/icon_chevron_right_ltr" ggv="?a33" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</X.033K>

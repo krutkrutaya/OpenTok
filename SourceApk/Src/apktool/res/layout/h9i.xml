@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="59.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/view_top_divider" n1:background="?f_1" n1:layout_width="0.0dip" n1:layout_height="0.5dip" n1:layout_marginTop="12.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5j="sac" c62="sac" c66="sac" />
+    <X.030i n1:textColor="?fan" n1:ellipsize="end" n1:id="@id/tv_section_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" n1:layout_marginBottom="8.0dip" n1:maxLines="1" n1:textAlignment="viewStart" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="8.0dip" c5d="sac" c5k="@id/pod" c62="sac" c65="@id/view_top_divider" c6s="16.0dip" style="@style/a_k" />
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/pod" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="16.0dip" c5d="@id/tv_section_title" c5j="sac" c66="@id/tv_section_title">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/nv6" n1:layout_width="13.0dip" n1:layout_height="13.0dip" bzt="?ctk" c0a="?faq" />
+        <X.030i n1:textColor="?faq" n1:id="@id/tv_refresh_text" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:layout_marginStart="2.0dip" style="@style/aa0" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

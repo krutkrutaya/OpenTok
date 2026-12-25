@@ -1,0 +1,24 @@
+package X;
+
+import com.bytedance.android.livesdk.livesetting.linkmic.FunKitPanelHeightRatioSetting;
+import com.bytedance.sdk.xbridge.registry.core.model.idl.XBaseModel;
+import com.ss.android.ugc.aweme.search.lynx.core.communicate.jsbridge.FollowStatusChangeMethod;
+
+/* renamed from: X.0EZF, reason: invalid class name */
+/* loaded from: D:\OpenTok\work\dex\classes8.dex */
+public interface C0EZF extends XBaseModel {
+    @0BEz(option = {1, 2, 3, 4, 5, 6, FunKitPanelHeightRatioSetting.STYLE_7})
+    @0BEd(isEnum = true, isGetter = true, keyPath = "day", required = true)
+    Number getDay();
+
+    @0BEd(isGetter = true, keyPath = "screen_time_limit", required = true)
+    Number getScreenTimeLimit();
+
+    @0BEz(option = {0, 1})
+    @0BEd(isEnum = true, isGetter = true, keyPath = "screen_time_setting_type", required = true)
+    Number getScreenTimeSettingType();
+
+    @0BEz(option = {0, 1})
+    @0BEd(isEnum = true, isGetter = true, keyPath = FollowStatusChangeMethod.PARAM_FOLLOW_STATUS, required = true)
+    Number getStatus();
+}

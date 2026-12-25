@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/wcl" n1:background="?ek" n1:paddingTop="24.5dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030O n1:id="@id/nhs" n1:padding="8.0dip" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:layout_marginLeft="12.0dip" n1:scaleType="centerCrop" n1:contentDescription="@null" n1:layout_marginStart="12.0dip" c62="sac" c66="sac" />
+    <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" c66="sac">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/jcb" n1:layout_width="130.0dip" n1:layout_height="96.0dip" n1:contentDescription="retry_error" ggv="?aq3" />
+        <com.bytedance.tux.input.TuxTextView n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginBottom="16.0dip" n1:text="@null" n1:layout_marginVertical="16.0dip" gcz="bjw" />
+        <X.031L n1:id="@id/el9" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:text="@null" gc9="o7y" gca="x7g" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

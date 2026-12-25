@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/go7" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0Aj1 n1:id="@id/ttlive_game_dual_device_position_tab" n1:layout_width="fill_parent" n1:layout_height="46.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" g1_="@color/a0u" g1p="@color/a0u" g1t="@style/alu" g1u="@color/a6d" />
+    <androidx.viewpager.widget.ViewPager n1:id="@id/ttlive_game_dual_device_position_vp" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+</LinearLayout>

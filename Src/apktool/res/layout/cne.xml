@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/vtw" n1:layout_width="@dimen/sw" n1:layout_height="@dimen/sw" />
-    <com.bytedance.tux.input.TuxTextView n1:gravity="center" n1:id="@id/vtx" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="@dimen/su" n1:layout_marginTop="@dimen/vl" n1:layout_marginRight="@dimen/su" n1:layout_marginHorizontal="@dimen/su" gcz="bk0" />
-    <com.bytedance.tux.input.TuxTextView n1:gravity="center" n1:id="@id/vtv" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="@dimen/su" n1:layout_marginTop="@dimen/vl" n1:layout_marginRight="@dimen/su" n1:layout_marginBottom="@dimen/sv" n1:layout_marginHorizontal="@dimen/su" gcz="bjv" />
-    <X.031L n1:gravity="bottom" n1:layout_gravity="bottom" n1:id="@id/vtu" n1:layout_width="fill_parent" n1:layout_height="@dimen/w4" n1:layout_marginLeft="@dimen/su" n1:layout_marginTop="@dimen/vl" n1:layout_marginRight="@dimen/su" n1:layout_marginBottom="@dimen/vv" n1:layout_marginHorizontal="@dimen/su" />
-</LinearLayout>

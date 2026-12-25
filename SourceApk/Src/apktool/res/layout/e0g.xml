@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/pv_" n1:background="?es" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:alpha="0.0" />
+    <X.08Q8 n1:id="@id/pvh" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/pvc" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <FrameLayout n1:id="@id/pvj" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5j="sac" c62="sac" c66="sac" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/pv9" n1:focusable="false" n1:layout_width="44.0dip" n1:layout_height="44.0dip" n1:importantForAccessibility="no" c62="sac" c66="sac" gdn="@raw/icon_x_mark" ggv="?f6" style="@style/am6" />
+        <X.11O4 n1:id="@id/pve" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="@id/pv9" c5j="sac" c62="sac" c66="@id/pv9" />
+        <X.0c2D n1:id="@id/pvb" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" c66="sac" c67="0.9" />
+        <FrameLayout n1:id="@id/pva" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" />
+        <FrameLayout n1:id="@id/pvf" n1:focusable="false" n1:clickable="false" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:importantForAccessibility="no" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

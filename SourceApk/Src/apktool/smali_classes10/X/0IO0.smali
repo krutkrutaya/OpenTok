@@ -1,0 +1,54 @@
+.class public final LX/0IO0;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/util/concurrent/Callable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<V:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "Ljava/util/concurrent/Callable;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic LL:LX/0Hn6;
+
+
+# direct methods
+.method public constructor <init>(LX/0Hn6;)V
+    .locals 0
+
+    iput-object p1, p0, LX/0IO0;->LL:LX/0Hn6;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final call()Ljava/lang/Object;
+    .locals 2
+
+    const-string v1, "PhotoSplitLoadStrategy@b534.triggerPreload$1$1"
+
+    invoke-static {v1}, LX/02xm;->LIZ(Ljava/lang/String;)V
+
+    iget-object v0, p0, LX/0IO0;->LL:LX/0Hn6;
+
+    invoke-interface {v0}, Ljava/lang/Runnable;->run()V
+
+    sget-object v0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    invoke-static {v1}, LX/02xm;->LIZIZ(Ljava/lang/String;)V
+
+    return-object v0
+.end method

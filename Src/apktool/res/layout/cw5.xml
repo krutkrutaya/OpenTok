@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<com.bytedance.tux.skeleton.TuxSkeletonLayout n1:id="@id/xta" n1:layout_width="fill_parent" n1:layout_height="fill_parent" gfy="?cl" gg0="#1a161823" gg2="5" gg3="vertical" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.02Ko n1:layout_width="fill_parent" n1:layout_height="wrap_content">
-        <androidx.recyclerview.widget.RecyclerView n1:id="@id/xt_" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
-    </X.02Ko>
-    <X.05hh n1:id="@id/xtb" n1:layout_width="fill_parent" n1:layout_height="fill_parent" gec="k2n" />
-</com.bytedance.tux.skeleton.TuxSkeletonLayout>

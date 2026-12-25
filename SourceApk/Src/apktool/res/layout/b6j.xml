@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:background="?a0z" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/us_osp_user_trust_panel_title_layout_variant" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c66="sac">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/us_osp_user_trust_panel_title_variant" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bjs" />
+        <com.bytedance.tux.icon.TuxIconView n1:gravity="center" n1:layout_gravity="center_vertical" n1:id="@id/us_osp_user_trust_panel_title_right_arrow" n1:layout_width="8.0dip" n1:layout_height="15.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="2.0dip" gdn="@raw/icon_chevron_right_slim_thin_ltr" ggv="?a30" />
+    </LinearLayout>
+    <X.0348 n1:id="@id/us_osp_user_trust_flowlayout" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" bwt="olu" bwv="3" c62="@id/us_osp_user_trust_panel_title_layout_variant" c65="@id/us_osp_user_trust_panel_title_layout_variant" />
+    <View n1:background="?a1d" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_marginTop="16.0dip" c62="sac" c65="@id/us_osp_user_trust_flowlayout" />
+</merge>

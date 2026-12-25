@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center" n1:layout_gravity="center" n1:orientation="horizontal" n1:id="@id/mp7" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030b n1:layout_gravity="center" n1:id="@id/mp8" n1:layout_width="26.0dip" n1:layout_height="26.0dip" n1:layout_marginLeft="6.0dip" n1:layout_marginStart="6.0dip" bc0="ff9" fn7="ff9" />
+    <X.0323 n1:textSize="14.0dip" n1:textColor="@color/a_d" n1:gravity="center_vertical" n1:layout_gravity="center_vertical" n1:id="@id/mp9" n1:paddingTop="6.0dip" n1:paddingBottom="6.0dip" n1:layout_width="wrap_content" n1:layout_height="32.0dip" n1:layout_marginLeft="4.0dip" n1:layout_marginRight="10.0dip" n1:shadowColor="@color/fc" n1:shadowDx="0.0" n1:shadowDy="1.0" n1:shadowRadius="2.0" n1:fontFamily="PingFangSC-Medium" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="10.0dip" />
+</LinearLayout>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/s7d" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/zpq" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/pur" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:fitsSystemWindows="true" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/title_bar" n1:layout_width="fill_parent" n1:layout_height="52.0dip" c66="sac" />
+    </FrameLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/widget_container" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:elevation="2.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a22" n1:id="@id/title" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="8.0dip" n1:text="" n1:layout_marginStart="32.0dip" c5e="@id/mnd" c62="sac" gcz="bk0" />
+        <LinearLayout n1:gravity="center" n1:orientation="horizontal" n1:id="@id/mnd" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="65.0dip" n1:layout_marginStart="32.0dip" c5d="sac" c62="sac">
+            <View n1:background="@drawable/bga" n1:layout_width="36.0dip" n1:layout_height="6.0dip" />
+            <Space n1:layout_width="8.0dip" n1:layout_height="0.0dip" />
+            <View n1:background="@drawable/bgb" n1:layout_width="6.0dip" n1:layout_height="6.0dip" />
+            <Space n1:layout_width="8.0dip" n1:layout_height="0.0dip" />
+            <View n1:background="@drawable/bgb" n1:layout_width="6.0dip" n1:layout_height="6.0dip" />
+        </LinearLayout>
+        <FrameLayout n1:id="@id/f0i" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="70.0dip" n1:layout_marginEnd="35.0dip" c5d="sac" c5j="sac">
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/qsj" n1:visibility="visible" n1:layout_width="35.0dip" n1:layout_height="35.0dip" n1:contentDescription="see more" gdn="@raw/icon_ellipsis_vertical" ggv="?a0p" />
+        </FrameLayout>
+        <ViewStub n1:id="@id/white_noise_timer" n1:layout="@layout/bwl" n1:layout_width="304.0dip" n1:layout_height="248.0dip" n1:layout_marginBottom="70.0dip" c5d="sac" c5j="sac" c62="sac" />
+        <com.bytedance.tux.status.loading.TuxSpinner n1:id="@id/ps9" n1:visibility="gone" n1:layout_width="27.5dip" n1:layout_height="27.5dip" c5d="sac" c5j="sac" c62="sac" c66="sac" gdn="@raw/icon_spinner_normal" geh="@string/wz8" ggv="?a30" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

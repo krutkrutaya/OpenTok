@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/s_e" n1:background="@drawable/bcq" n1:paddingTop="8.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.10lD n1:id="@id/wq3" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5e="@id/xqi" c66="sac">
+        <LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/xqe" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <LinearLayout n1:gravity="center_horizontal" n1:layout_gravity="bottom" n1:orientation="vertical" n1:id="@id/xqd" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                <LinearLayout n1:layout_gravity="center" n1:orientation="vertical" n1:id="@id/xpn" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+                <View n1:id="@id/e9l" n1:background="?cl" n1:layout_width="fill_parent" n1:layout_height="8.0dip" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="start" n1:id="@id/xqb" n1:background="?cj" n1:paddingTop="20.0dip" n1:paddingBottom="4.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:paddingStart="16.0dip" n1:paddingEnd="0.0dip" gcz="bke" />
+                <FrameLayout n1:id="@id/tip_layout" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+                <androidx.recyclerview.widget.RecyclerView n1:orientation="vertical" n1:id="@id/vns" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c53="@null" />
+            </LinearLayout>
+            <LinearLayout n1:orientation="vertical" n1:id="@id/hwg" n1:background="@drawable/ar_" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        </LinearLayout>
+    </X.10lD>
+    <LinearLayout n1:orientation="vertical" n1:id="@id/xdx" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="-8.0dip" n1:alpha="0.0" c66="sac">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/xdw" n1:background="@drawable/bcq" n1:paddingBottom="7.0dip" n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:text="@null" gcz="bjl" />
+        <View n1:background="?oa" n1:layout_width="fill_parent" n1:layout_height="0.5px" n1:layout_alignParentBottom="true" />
+    </LinearLayout>
+    <LinearLayout n1:orientation="vertical" n1:id="@id/xqi" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac">
+        <View n1:id="@id/xr5" n1:background="?od" n1:layout_width="fill_parent" n1:layout_height="1.0px" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

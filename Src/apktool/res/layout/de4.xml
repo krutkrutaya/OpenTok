@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:orientation="horizontal" n1:background="@drawable/chj" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="12.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/j0y" n1:visibility="gone" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:layout_marginStart="16.0dip" c5d="sac" c62="sac" c66="sac" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/text" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip" c5d="@id/myu" c5k="@id/myu" c61="@id/j0y" c66="@id/myu" c6v="16.0dip" />
-    <ImageView n1:id="@id/myu" n1:background="@drawable/chm" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="14.0dip" n1:layout_marginBottom="14.0dip" n1:contentDescription="Interest checkbox" n1:layout_marginEnd="16.0dip" c5d="sac" c5j="sac" c66="sac" />
-</androidx.constraintlayout.widget.ConstraintLayout>

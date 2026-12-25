@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:id="@id/wfv" n1:layout_width="150.0dip" n1:layout_height="284.0dip" n1:layout_marginBottom="8.0dip" c5i="0.75" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/video_player_container" n1:layout_width="fill_parent" n1:layout_height="200.0dip" c5j="sac" c62="sac" c66="sac" />
+    <FrameLayout n1:id="@id/video_time_container" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="@id/video_player_container" c5j="@id/video_player_container" c62="@id/video_player_container" />
+    <FrameLayout n1:id="@id/video_bottom_container" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5j="sac" c62="sac" c65="@id/video_player_container" />
+    <FrameLayout n1:id="@id/video_shoot_container" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="@id/video_player_container" c5j="@id/video_player_container" c62="@id/video_player_container" />
+    <FrameLayout n1:id="@id/video_like_count_container" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="@id/video_player_container" c5j="@id/video_player_container" c62="@id/video_player_container" c66="@id/video_player_container" />
+    <FrameLayout n1:id="@id/video_tag_container" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5j="@id/video_player_container" c62="@id/video_player_container" c66="@id/video_player_container" />
+</androidx.constraintlayout.widget.ConstraintLayout>

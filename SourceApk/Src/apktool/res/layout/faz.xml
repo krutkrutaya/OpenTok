@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ss.android.ugc.aweme.base.widget.FixedRatioFrameLayout n1:id="@id/wxg" n1:layout_width="0.0dip" n1:layout_height="0.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/wx1" n1:background="@drawable/d7u" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:importantForAccessibility="no" />
+    <FrameLayout n1:id="@id/wxf" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/wxm" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/wwx" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <X.05ms n1:layout_gravity="bottom" n1:id="@id/wx3" n1:layout_width="fill_parent" n1:layout_height="0.0dip" gc4="0.0" gcv="0.3" gfs="#ff000000" gft="osr" gg7="vertical" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_gravity="bottom" n1:id="@id/wxa" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <FrameLayout n1:id="@id/wx0" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="8.0dip" n1:layout_marginStart="10.0dip" c5e="@id/wxc" c62="sac" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:id="@id/zlp" n1:paddingTop="4.0dip" n1:paddingBottom="4.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="8.0dip" n1:maxLines="2" n1:paddingStart="6.0dip" n1:paddingEnd="6.0dip" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip" c59="true" c5_="true" c5e="@id/zlq" c5j="sac" c62="sac" gcz="bke" gey="15.0dip" />
+        <X.01Y7 n1:id="@id/wx_" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" boi="wxc,wx9" />
+        <FrameLayout n1:id="@id/wxc" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="8.0dip" n1:layout_marginStart="8.0dip" c5_="true" c5d="sac" c5k="@id/wx9" c5s="0.0" c5t="s6t" c62="sac" />
+        <FrameLayout n1:id="@id/wx9" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="8.0dip" n1:layout_marginEnd="6.0dip" c5e="@id/wwy" c5k="@id/zlq" c61="@id/wxc" />
+        <X.032r n1:id="@id/zlq" n1:visibility="gone" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginBottom="8.0dip" n1:layout_marginStart="12.0dip" bg2="rq8" bg3="@raw/icon_closed_caption" bg5="?f6" bg6="@raw/icon_show_caption" bg8="?f6" c5d="sac" c5k="@id/wx2" />
+        <FrameLayout n1:id="@id/wx2" n1:paddingTop="3.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minWidth="36.0dip" n1:minHeight="36.0dip" n1:paddingStart="3.0dip" c5e="@id/wwy" c5j="sac" />
+        <FrameLayout n1:id="@id/wwy" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <FrameLayout n1:id="@id/wxe" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/wwz" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</com.ss.android.ugc.aweme.base.widget.FixedRatioFrameLayout>

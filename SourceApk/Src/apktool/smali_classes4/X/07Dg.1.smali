@@ -1,0 +1,65 @@
+.class public final LX/07Dg;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/ss/android/ugc/aweme/ctx2video/api/InspirationCardService;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "a"
+.end annotation
+
+
+# static fields
+.field public static final synthetic LIZ:LX/07Dg;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, LX/07Dg;
+
+    invoke-direct {v0}, LX/07Dg;-><init>()V
+
+    sput-object v0, LX/07Dg;->LIZ:LX/07Dg;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static LIZ()Lcom/ss/android/ugc/aweme/ctx2video/api/InspirationCardService;
+    .locals 1
+
+    invoke-static {}, LX/06Yl;->LIZ()Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    const/4 v0, 0x0
+
+    return-object v0
+
+    :cond_0
+    const-class v0, Lcom/ss/android/ugc/aweme/ctx2video/api/InspirationCardService;
+
+    invoke-static {v0}, Lcom/ss/android/ugc/aweme/framework/services/PluggableExtentionKt;->pluggableSpiForReal(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/ss/android/ugc/aweme/ctx2video/api/InspirationCardService;
+
+    return-object v0
+.end method

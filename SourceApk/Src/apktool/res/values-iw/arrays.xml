@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="u">
+        <item>פופולרי</item>
+        <item>העדכני ביותר</item>
+        <item>...</item>
+        <item>...</item>
+        <item>...</item>
+    </string-array>
+    <string-array name="af">
+        <item>ינואר</item>
+        <item>"פבר'"</item>
+        <item>מרץ</item>
+        <item>אפריל</item>
+        <item>מאי</item>
+        <item>יוני</item>
+        <item>יולי</item>
+        <item>"אוג'"</item>
+        <item>"ספט'"</item>
+        <item>"אוק'"</item>
+        <item>"נוב'"</item>
+        <item>"דצמ'"</item>
+    </string-array>
+</resources>

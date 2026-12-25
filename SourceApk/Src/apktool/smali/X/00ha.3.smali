@@ -1,0 +1,31 @@
+.class public final synthetic LX/00ha;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# direct methods
+.method public static synthetic LIZ(Lsun/misc/Unsafe;LX/0287;JLjava/lang/Object;Ljava/lang/Object;)Z
+    .locals 1
+
+    :cond_0
+    invoke-virtual/range {p0 .. p5}, Lsun/misc/Unsafe;->compareAndSwapObject(Ljava/lang/Object;JLjava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_1
+    invoke-virtual {p0, p1, p2, p3}, Lsun/misc/Unsafe;->getObject(Ljava/lang/Object;J)Ljava/lang/Object;
+
+    move-result-object v0
+
+    if-eq v0, p4, :cond_0
+
+    const/4 v0, 0x0
+
+    return v0
+.end method

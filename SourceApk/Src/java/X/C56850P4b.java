@@ -1,0 +1,26 @@
+package X;
+
+import com.bytedance.android.live.iap.service.IapService;
+import kotlin.jvm.internal.Intrinsics;
+
+/* renamed from: X.0P4b, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes13.dex */
+public final class C56850P4b {
+    public static String LIZ() {
+        String billingCountryCode = 04jJ.LIZJ(IapService.class).getBillingCountryCode();
+        if (billingCountryCode.length() == 0) {
+            billingCountryCode = (String) 0HDk.ga.LIZIZ();
+            if (billingCountryCode == null) {
+                return "";
+            }
+        } else {
+            0AFA r1 = 0HDk.ga;
+            Object objLIZIZ = r1.LIZIZ();
+            if (!Intrinsics.LJI(objLIZIZ != null ? objLIZIZ : "", billingCountryCode)) {
+                r1.LJFF(billingCountryCode);
+                return billingCountryCode;
+            }
+        }
+        return billingCountryCode;
+    }
+}

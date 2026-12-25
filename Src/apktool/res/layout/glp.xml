@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.03G6 n1:id="@id/hg6" n1:layout_width="fill_parent" n1:layout_height="56.0dip" n1:minHeight="56.0dip" b8l="@android:color/transparent" b8n="?f_0" gga="false" ggb="false" ggc="rjn" gge="true" ggf="text" />
-    <androidx.viewpager2.widget.ViewPager2 n1:id="@id/hfr" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" n1:overScrollMode="never" />
-</LinearLayout>

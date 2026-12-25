@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:background="?a0t" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <FrameLayout n1:id="@id/ex3" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
-    <FrameLayout n1:id="@id/ewy" n1:visibility="gone" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
-        <X.034B n1:layout_gravity="center" n1:id="@id/ewz" n1:layout_width="wrap_content" n1:layout_height="wrap_content" geh="@null" />
-    </FrameLayout>
-</FrameLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:background="@drawable/bhg" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:layout_width="fill_parent" n1:layout_height="166.0dip">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/ux8" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerInside" />
+    </FrameLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/uxq" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="20.0dip" n1:layout_marginTop="20.0dip" n1:layout_marginRight="20.0dip" n1:textAlignment="center" n1:layout_marginHorizontal="20.0dip" gcz="bjh" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/uwx" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="20.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginRight="20.0dip" n1:textAlignment="center" n1:layout_marginHorizontal="20.0dip" gcz="bjq" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/uwy" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="20.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginRight="20.0dip" n1:textAlignment="center" n1:layout_marginHorizontal="20.0dip" gcz="bjq" />
+    <View n1:background="?oa" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_marginTop="20.0dip" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center" n1:id="@id/rsr" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="12.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginRight="12.0dip" n1:layout_marginBottom="12.0dip" n1:text="@null" n1:maxLines="1" n1:layout_marginHorizontal="12.0dip" n1:layout_marginVertical="12.0dip" gcz="bjs" />
+</LinearLayout>

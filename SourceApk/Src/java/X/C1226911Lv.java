@@ -1,0 +1,10 @@
+package X;
+
+/* renamed from: X.11Lv, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes30.dex */
+public final class C1226911Lv extends C11LV {
+    @Override // X.C11LV
+    public final String LIZ() {
+        return "5";
+    }
+}

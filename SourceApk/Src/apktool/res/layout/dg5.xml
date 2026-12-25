@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_gravity="bottom" n1:id="@id/fnr" n1:background="@drawable/a_j" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="@color/cy" n1:id="@id/tv_anchor_select_panel_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:text="@null" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5j="sac" c62="sac" c66="sac" gcz="bjl" />
+    <ImageView n1:id="@id/n_3" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:scaleType="centerCrop" n1:layout_marginEnd="16.0dip" c5d="@id/tv_anchor_select_panel_title" c5j="sac" c66="@id/tv_anchor_select_panel_title" fx5="@drawable/bzl" />
+    <View n1:id="@id/v_iv_anchor_select_panel_divide" n1:background="@color/bv" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_marginTop="16.0dip" c5j="sac" c62="sac" c65="@id/tv_anchor_select_panel_title" />
+    <androidx.recyclerview.widget.RecyclerView n1:id="@id/wi7" n1:paddingTop="7.5dip" n1:paddingBottom="7.5dip" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c59="true" c5j="sac" c62="sac" c65="@id/v_iv_anchor_select_panel_divide" c67="0.0" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:id="@id/nbd" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="fitEnd" n1:alpha="0.8" />
+    <X.0329 n1:textColor="?g_d" n1:id="@id/tv_time" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" n1:layout_marginStart="19.0dip" c5j="sac" c62="sac" c66="sac" style="@style/aa5" />
+    <X.0329 n1:id="@id/tv_content" n1:layout_width="235.0dip" n1:layout_height="40.0dip" n1:maxLines="2" n1:layout_marginStart="19.0dip" n1:lineHeight="20.0dip" bdf="15.0sp" bdg="10.0sp" bdi="2.0sp" bdj="uniform" c62="sac" c65="@id/tv_time" style="@style/aa_" />
+</androidx.constraintlayout.widget.ConstraintLayout>

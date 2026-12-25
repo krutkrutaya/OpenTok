@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <ImageView n1:id="@id/r3m" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:scaleType="centerCrop" n1:importantForAccessibility="no" c5d="sac" c62="sac" c66="sac"
+      xmlns:n1="http://schemas.android.com/apk/res/android" />
+    <X.030i n2:textSize="13.0sp" n2:textColor="?f6" n2:ellipsize="end" n2:gravity="start|center" n2:id="@id/r3q" n2:layout_width="0.0dip" n2:layout_height="wrap_content" n2:singleLine="true" n2:includeFontPadding="false" n2:textAlignment="viewStart" n2:layout_marginStart="8.0dip" n2:layout_marginEnd="8.0dip" c5e="@id/r3p" c5k="@id/r3k" c61="@id/r3m" c66="sac" c68="s6t"
+      xmlns:n2="http://schemas.android.com/apk/res/android" />
+    <LinearLayout n3:gravity="start|center" n3:orientation="horizontal" n3:id="@id/r3p" n3:layout_width="0.0dip" n3:layout_height="wrap_content" n3:layout_marginTop="2.0dip" n3:textAlignment="viewStart" n3:layout_marginStart="8.0dip" n3:layout_marginEnd="8.0dip" c5d="sac" c5k="@id/r3k" c61="@id/r3m" c65="@id/r3q"
+      xmlns:n3="http://schemas.android.com/apk/res/android">
+        <X.030i n3:textSize="11.0sp" n3:textColor="?f8" n3:ellipsize="end" n3:gravity="start|center" n3:id="@id/r3n" n3:layout_width="wrap_content" n3:layout_height="wrap_content" n3:maxWidth="150.0dip" n3:singleLine="true" n3:includeFontPadding="false" n3:textAlignment="viewStart" />
+        <View n3:id="@id/r3l" n3:background="?f8" n3:layout_width="1.0dip" n3:layout_height="8.0dip" n3:alpha="0.5" n3:layout_marginStart="4.0dip" n3:layout_marginEnd="4.0dip" />
+        <X.030i n3:textSize="11.0sp" n3:textColor="?f8" n3:ellipsize="end" n3:gravity="start|center" n3:id="@id/r3j" n3:layout_width="0.0dip" n3:layout_height="wrap_content" n3:singleLine="true" n3:includeFontPadding="false" n3:layout_weight="1.0" n3:textAlignment="viewStart" />
+    </LinearLayout>
+    <X.0385 n4:id="@id/r3k" n4:layout_width="16.0dip" n4:layout_height="16.0dip" n4:src="@drawable/dys" n4:scaleType="centerInside" c5d="sac" c5j="sac" c66="sac"
+      xmlns:n4="http://schemas.android.com/apk/res/android" />
+</merge>

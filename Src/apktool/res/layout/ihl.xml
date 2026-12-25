@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.0353 n1:id="@id/t5k" n1:visibility="invisible" n1:layout_width="64.0dip" n1:layout_height="64.0dip" c5j="sac" c62="sac" c66="sac" frc="true" />
-    <X.0TsP n1:id="@id/voice_wave_with_dress" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="@id/t5k" c5j="@id/t5k" c62="@id/t5k" c66="@id/t5k" />
-    <FrameLayout n1:id="@id/iw3" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac">
-        <X.0353 n1:id="@id/rwj" n1:visibility="invisible" n1:layout_width="116.0dip" n1:layout_height="116.0dip" />
-    </FrameLayout>
-</androidx.constraintlayout.widget.ConstraintLayout>

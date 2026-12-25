@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="?a0z" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/r9c" n1:layout_width="fill_parent" n1:layout_height="wrap_content" b5q="?a0z" c66="sac" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:id="@id/g12" n1:background="@drawable/bv1" n1:paddingLeft="16.0dip" n1:paddingTop="14.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="14.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginHorizontal="16.0dip" n1:paddingHorizontal="16.0dip" n1:paddingVertical="14.0dip" c5j="sac" c62="sac" c65="@id/r9c">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?vd" n1:id="@id/tv_content_name" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" c62="sac" c66="sac" gcz="bju" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tv_name_limit" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5j="sac" c66="sac" gcz="bkc" />
+        <X.0311 n1:textColor="?a30" n1:textColorHint="?a38" n1:gravity="start|center" n1:id="@id/je9" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:minHeight="32.0dip" n1:hint="@null" n1:maxLines="1" n1:lineSpacingExtra="5.0dip" n1:inputType="text" n1:imeOptions="actionDone" n1:textAlignment="viewStart" n1:paddingEnd="32.0dip" c62="sac" c65="@id/tv_content_name" gcz="bk_" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/ndd" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" c5d="@id/je9" c5j="sac" c66="@id/je9" gdn="@raw/icon_x_mark_circle_fill" ggv="?a38" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a34" n1:id="@id/tv_name_hint" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="4.0dip" c62="sac" c65="@id/je9" gcz="bkc" />
+        <X.032S n1:id="@id/vjr" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" c5j="sac" c62="sac" c65="@id/je9" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/g13" n1:background="@drawable/bv1" n1:paddingTop="6.0dip" n1:paddingBottom="6.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginHorizontal="16.0dip" n1:paddingVertical="6.0dip" c5j="sac" c62="sac" c65="@id/g12">
+        <X.0mb1 n1:id="@id/n0z" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/g15" n1:paddingLeft="16.0dip" n1:paddingTop="12.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="16.0dip" n1:paddingVertical="12.0dip">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?vd" n1:id="@id/tv_make_public" n1:paddingTop="4.0dip" n1:paddingBottom="4.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:labelFor="@id/ugn" n1:paddingVertical="4.0dip" c62="sac" c66="sac" gcz="bju" />
+            <X.03A0 n1:id="@id/ugn" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5j="sac" c66="sac" gg_="bjy" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?vm" n1:paddingTop="2.0dip" n1:paddingBottom="4.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:text="@null" c62="sac" c65="@id/tv_make_public" gcz="bk_" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+    <X.031L n1:enabled="false" n1:id="@id/wmr" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="12.0dip" n1:layout_marginHorizontal="16.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/g13" gc5="true" gc9="o7y" />
+</androidx.constraintlayout.widget.ConstraintLayout>

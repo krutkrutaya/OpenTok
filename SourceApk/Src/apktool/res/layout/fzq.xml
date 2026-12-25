@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="21.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?flc" n1:id="@id/it9" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="16.0dip" style="@style/lc" />
+    <HorizontalScrollView n1:id="@id/topic_hashtag_container" n1:scrollbars="none" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:overScrollMode="never" c5j="sac" c62="sac" c65="@id/it9">
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/fbr" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+    </HorizontalScrollView>
+</LinearLayout>

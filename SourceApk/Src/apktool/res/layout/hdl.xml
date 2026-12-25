@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:paddingTop="20.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="14.0dip" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?fan" n1:ellipsize="end" n1:gravity="center" n1:id="@id/tv_message_title" n1:paddingLeft="20.0dip" n1:paddingRight="20.0dip" n1:paddingBottom="20.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxLines="1" n1:paddingHorizontal="20.0dip" gcz="bjw" />
+    <LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/tap_to_send_container" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="@dimen/vl" n1:layout_marginRight="@dimen/vl" n1:layout_marginHorizontal="@dimen/vl">
+        <View n1:id="@id/hy7" n1:background="?f_0" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?faq" n1:id="@id/tv_tap_to_send" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:text="@null" gcz="bkc" />
+    </LinearLayout>
+    <LinearLayout n1:orientation="vertical" n1:id="@id/po8" n1:paddingLeft="16.0dip" n1:paddingTop="10.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="16.0dip" />
+</LinearLayout>

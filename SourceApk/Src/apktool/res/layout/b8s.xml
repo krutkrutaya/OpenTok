@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/gbp" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="@dimen/vl" n1:paddingEnd="@dimen/vl" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="horizontal" n1:paddingTop="@dimen/wc" n1:paddingBottom="@dimen/wc" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.tux.input.TuxTextView n1:layout_gravity="center_vertical" n1:id="@id/gbr" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_weight="1.0" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/gbo" n1:paddingTop="@dimen/wb" n1:paddingBottom="@dimen/wb" n1:layout_width="16.0dip" n1:layout_height="32.0dip" n1:scaleType="fitCenter" n1:layout_weight="0.0" n1:importantForAccessibility="no" gdn="@raw/icon_chevron_right_offset_ltr" ggv="?a33" />
+    </LinearLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:paddingTop="@dimen/wb" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="@dimen/vr">
+        <X.032S n1:orientation="horizontal" n1:id="@id/gbq" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c4y="androidx.recyclerview.widget.LinearLayoutManager" c5d="sac" c62="sac" c66="sac" />
+        <View n1:id="@id/gbl" n1:focusable="true" n1:clickable="true" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="@id/gbq" c5j="sac" c61="@id/gbq" c66="@id/gbq" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

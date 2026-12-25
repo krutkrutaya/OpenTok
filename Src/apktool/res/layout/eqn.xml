@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:id="@id/tw9" n1:paddingTop="16.0dip" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/tw8" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
-        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/title_tv" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginEnd="16.0dip" c5_="true" c5d="sac" c5k="@id/tv_view_all" c62="sac" c66="sac" gcz="bjl" />
-        <X.033F n1:id="@id/tv_view_all" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="@id/title_tv" c5j="sac" c61="@id/title_tv" c66="@id/title_tv" fd6="rjn" fd7="View all" />
-    </androidx.constraintlayout.widget.ConstraintLayout>
-</FrameLayout>

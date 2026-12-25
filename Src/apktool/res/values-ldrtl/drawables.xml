@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <item type="drawable" name="cq2">@drawable/cq1</item>
-    <item type="drawable" name="cq3">@drawable/cq4</item>
-</resources>

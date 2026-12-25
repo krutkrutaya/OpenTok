@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="8.0dip" n1:layout_marginRight="8.0dip" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.0iqX n1:layout_gravity="center_vertical" n1:id="@id/rcg" n1:visibility="invisible" n1:layout_width="8.0dip" n1:layout_height="8.0dip" n1:layout_marginEnd="5.0dip" />
-    <ImageView n1:layout_gravity="center" n1:id="@id/m2p" n1:layout_width="14.0dip" n1:layout_height="14.0dip" />
-    <X.030i n1:textColor="?cce" n1:layout_gravity="bottom" n1:id="@id/text_tv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="4.0dip" style="@style/s1" />
-    <View n1:id="@id/vot" n1:background="@drawable/es_" n1:visibility="gone" n1:layout_width="6.0dip" n1:layout_height="6.0dip" n1:layout_marginStart="-3.0dip" />
-</LinearLayout>

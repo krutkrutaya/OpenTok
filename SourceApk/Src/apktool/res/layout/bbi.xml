@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/n7m" n1:background="?a1f" n1:layout_width="fill_parent" n1:layout_height="fill_parent"
+      xmlns:n1="http://schemas.android.com/apk/res/android" />
+    <com.bytedance.tux.icon.TuxIconView n2:layout_gravity="start|top" n2:id="@id/n8j" n2:background="@drawable/bag" n2:layout_width="20.0dip" n2:layout_height="20.0dip" n2:layout_marginTop="8.0dip" n2:contentDescription="null" n2:layout_marginStart="8.0dip" gdn="@raw/icon_play_fill" gdq="12.0dip" ge3="12.0dip" ggv="?a0p"
+      xmlns:n2="http://schemas.android.com/apk/res/android" />
+    <View n3:layout_gravity="bottom" n3:background="@drawable/baf" n3:layout_width="fill_parent" n3:layout_height="40.0dip"
+      xmlns:n3="http://schemas.android.com/apk/res/android" />
+    <LinearLayout n4:layout_gravity="bottom" n4:orientation="horizontal" n4:id="@id/pfl" n4:layout_width="fill_parent" n4:layout_height="16.0dip" n4:layout_marginLeft="8.0dip" n4:layout_marginRight="8.0dip" n4:layout_marginBottom="8.0dip" n4:layout_marginHorizontal="8.0dip"
+      xmlns:n4="http://schemas.android.com/apk/res/android">
+        <X.039t n4:id="@id/n73" n4:layout_width="16.0dip" n4:layout_height="16.0dip" gbo="y5d" />
+        <com.bytedance.tux.input.TuxTextView n4:textColor="?a0p" n4:ellipsize="end" n4:id="@id/tvAuthorName" n4:layout_width="wrap_content" n4:layout_height="wrap_content" n4:maxLines="1" n4:layout_marginStart="4.0dip" gcz="bkh" />
+    </LinearLayout>
+</merge>

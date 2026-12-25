@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<com.ss.android.ugc.aweme.feed.ui.StoryTag n1:gravity="center_vertical" n1:id="@id/z9u" n1:background="@color/da" n1:paddingLeft="5.0dip" n1:paddingRight="5.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="22.0dip" n1:layout_marginEnd="8.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/z9t" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:layout_marginEnd="2.0dip" gdn="@raw/icon_story_star" ggv="?f6" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:layout_gravity="center_vertical" n1:id="@id/z8o" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bkh" />
-</com.ss.android.ugc.aweme.feed.ui.StoryTag>

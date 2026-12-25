@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0353 n1:id="@id/chp" n1:layout_width="62.0dip" n1:layout_height="100.0dip" bc0="k2b" c5d="@id/cht" c5j="@id/cht" c62="@id/cht" c66="@id/cht" frv="12.0dip" />
+    <View n1:id="@id/cht" n1:layout_width="70.0dip" n1:layout_height="108.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <LinearLayout n1:gravity="center" n1:orientation="horizontal" n1:id="@id/chr" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginBottom="12.0dip" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip" c5d="@id/chp" c5j="@id/chp" c62="@id/chp">
+        <View n1:id="@id/chu" n1:background="@drawable/dnr" n1:visibility="gone" n1:layout_width="4.0dip" n1:layout_height="4.0dip" n1:layout_marginEnd="2.0dip" />
+        <X.0329 n1:textColor="?f9a" n1:ellipsize="end" n1:gravity="center" n1:id="@id/chq" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" bdf="11.0sp" bdg="9.0sp" bdi="1.0sp" bdj="uniform" style="@style/aa7" />
+    </LinearLayout>
+    <View n1:id="@id/chs" n1:background="@drawable/exz" n1:visibility="gone" n1:layout_width="8.0dip" n1:layout_height="8.0dip" n1:layout_marginTop="2.0dip" n1:layout_marginEnd="2.0dip" c5j="@id/chp" c66="@id/chp" />
+</androidx.constraintlayout.widget.ConstraintLayout>

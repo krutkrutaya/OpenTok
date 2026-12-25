@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/htd" n1:focusable="true" n1:focusableInTouchMode="true" n1:clipChildren="false" n1:layout_width="wrap_content" n1:layout_height="48.0dip" n1:importantForAccessibility="yes" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/ht2" n1:focusable="false" n1:focusableInTouchMode="false" n1:clipChildren="false" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:importantForAccessibility="noHideDescendants" style="@style/acr">
+        <X.0coe n1:layout_gravity="center" n1:id="@id/hsx" n1:focusable="false" n1:focusableInTouchMode="false" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:scaleType="centerInside" n1:contentDescription="@null" />
+    </FrameLayout>
+    <com.bytedance.tux.input.TuxTextView n1:id="@id/ht3" n1:focusable="false" n1:focusableInTouchMode="false" n1:importantForAccessibility="no" n1:layout_marginStart="4.0dip" gcz="bke" style="@style/acu" />
+    <com.bytedance.tux.input.TuxTextView n1:id="@id/ht_" n1:focusable="false" n1:focusableInTouchMode="false" n1:visibility="gone" n1:text="Like" n1:importantForAccessibility="no" n1:layout_marginStart="5.0dip" gcz="bke" style="@style/acu" />
+</LinearLayout>

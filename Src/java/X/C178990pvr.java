@@ -1,8 +1,0 @@
-package X;
-
-import com.google.gson.reflect.TypeToken;
-
-/* renamed from: X.0pvr, reason: invalid class name and case insensitive filesystem */
-/* loaded from: D:\OpenTok\work\dex\classes25.dex */
-public final class C178990pvr extends TypeToken<Boolean> {
-}

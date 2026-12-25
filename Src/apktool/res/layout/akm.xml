@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<com.bytedance.tux.widget.RadiusLayout n1:id="@id/g59" n1:background="?a2w" n1:paddingTop="4.0dip" n1:paddingBottom="4.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" bpb="8.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <RelativeLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
-        <X.035u n1:id="@id/g58" n1:layout_width="fill_parent" n1:layout_height="wrap_content" fr_="?a2w" />
-        <View n1:id="@id/htz" n1:visibility="gone" n1:clickable="true" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_alignTop="@id/g58" n1:layout_alignBottom="@id/g58" n1:layout_alignStart="@id/g58" n1:layout_alignEnd="@id/g58" />
-    </RelativeLayout>
-</com.bytedance.tux.widget.RadiusLayout>

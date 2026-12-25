@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:orientation="horizontal" n1:id="@id/oup" n1:background="@drawable/e05" n1:layout_width="fill_parent" n1:layout_height="52.0dip"
+      xmlns:n1="http://schemas.android.com/apk/res/android">
+        <X.030i n1:textColor="?f8i" n1:ellipsize="end" n1:id="@id/tv_new_invite_panel_title" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxWidth="303.0dip" n1:text="@null" n1:maxLines="1" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" bdf="17.0sp" bdg="12.0sp" bdj="uniform" c5d="sac" c5k="@id/wb0" c62="sac" c66="sac" style="@style/a_h" />
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/obh" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="22.0dip" n1:layout_marginStart="16.0dip" c5d="sac" c62="sac" c66="sac">
+            <X.030i n1:textColor="?fan" n1:ellipsize="end" n1:id="@id/tv_invite_panel_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" bdf="17.0sp" bdg="12.0sp" bdj="uniform" c5_="true" c5d="sac" c5k="@id/nn8" c62="sac" c66="sac" style="@style/a_i" />
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/nn8" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginStart="2.0dip" bzt="?d8v" c0a="?fav" c5d="sac" c5j="sac" c61="@id/tv_invite_panel_title" c66="sac" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <ViewStub n1:id="@id/oty" n1:layout="@layout/h1w" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="16.0dip" c5d="sac" c62="sac" c66="sac" />
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/wb0" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c66="sac">
+            <FrameLayout n1:id="@id/hv6" n1:padding="8.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5k="@id/jjz" c66="sac" />
+            <FrameLayout n1:id="@id/jjz" n1:paddingTop="8.0dip" n1:paddingBottom="8.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:paddingStart="8.0dip" n1:paddingEnd="16.0dip" c5d="sac" c5j="sac" c66="sac" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.0385 n2:id="@id/view_split_line" n2:background="?c9l" n2:visibility="visible" n2:layout_width="fill_parent" n2:layout_height="0.5dip" n2:src="?f_0" c65="@id/oup"
+      xmlns:n2="http://schemas.android.com/apk/res/android" />
+</merge>

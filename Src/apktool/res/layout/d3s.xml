@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:id="@id/mq8" n1:paddingLeft="48.0dip" n1:paddingTop="20.0dip" n1:paddingRight="48.0dip" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/rlp" n1:paddingLeft="12.0dip" n1:paddingTop="4.0dip" n1:paddingRight="12.0dip" n1:paddingBottom="4.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:paddingHorizontal="12.0dip" n1:paddingVertical="4.0dip" gcz="bkg" />
-</FrameLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:layout_width="103.0dip" n1:layout_height="103.0dip">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/workbench_card_middle_banner_image" n1:layout_width="103.0dip" n1:layout_height="103.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:ellipsize="end" n1:id="@id/workbench_card_middle_banner_tag" n1:background="@drawable/amp" n1:paddingLeft="6.0dip" n1:paddingTop="2.0dip" n1:paddingRight="6.0dip" n1:paddingBottom="2.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="79.0dip" n1:maxWidth="91.0dip" n1:maxLines="1" n1:layout_marginStart="6.0dip" n1:paddingHorizontal="6.0dip" n1:paddingVertical="2.0dip" gcz="bkr" />
+    </FrameLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="start" n1:layout_gravity="start" n1:id="@id/workbench_card_middle_banner_price" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:maxWidth="103.0dip" n1:maxLines="1" gcz="bkh" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a3_" n1:ellipsize="end" n1:gravity="start" n1:layout_gravity="start" n1:id="@id/workbench_card_middle_banner_price_earn" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxWidth="103.0dip" n1:maxLines="2" n1:textDirection="locale" gcz="bkh" />
+</LinearLayout>

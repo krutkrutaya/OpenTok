@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<merge n1:id="@id/qbc" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.00DK n1:orientation="horizontal" n1:id="@id/lfa" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5l="16.0dip" />
-    <include n1:id="@id/qap" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" c5e="@id/qau" c5w="sac" c66="@id/lfa" c68="s6t" layout="@layout/e1g" />
-    <include n1:id="@id/qau" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" c5d="sac" c5w="@id/qap" c60="@id/qap" c65="@id/qap" c68="s6t" layout="@layout/e1j" />
-    <X.1WHh n1:id="@id/qaq" n1:layout_width="@dimen/aan" n1:layout_height="@dimen/aan" n1:layout_marginStart="@dimen/qj" c61="@id/qap" c66="sac" />
-</merge>

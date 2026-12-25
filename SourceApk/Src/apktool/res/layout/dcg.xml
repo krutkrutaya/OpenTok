@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/shp" n1:layout_width="40.0dip" n1:layout_height="40.0dip" c5d="sac" c62="sac" c66="sac"
+      xmlns:n1="http://schemas.android.com/apk/res/android" />
+    <com.bytedance.tux.input.TuxTextView n2:textColor="?a30" n2:ellipsize="end" n2:id="@id/siv" n2:layout_width="0.0dip" n2:layout_height="wrap_content" n2:layout_marginStart="12.0dip" n2:layout_marginEnd="12.0dip" c5e="@id/si1" c5k="@id/si3" c5x="@id/shp" c5z="@id/si3" c61="@id/shp" c66="sac" c68="s6t" gcz="bjs"
+      xmlns:n2="http://schemas.android.com/apk/res/android" />
+    <com.bytedance.tux.input.TuxTextView n3:textColor="?a33" n3:ellipsize="end" n3:id="@id/si1" n3:layout_width="0.0dip" n3:layout_height="wrap_content" c5d="sac" c5j="@id/siv" c5s="0.0" c5w="@id/siv" c5z="@id/si3" c62="@id/siv" c65="@id/siv" c67="0.0"
+      xmlns:n3="http://schemas.android.com/apk/res/android" />
+    <com.bytedance.tux.icon.TuxIconView n4:id="@id/shs" n4:layout_width="24.0dip" n4:layout_height="24.0dip" c5d="sac" c5j="sac" c60="sac" c66="sac" gdn="@raw/icon_x_mark_small" ggv="?a38"
+      xmlns:n4="http://schemas.android.com/apk/res/android" />
+    <X.031L n5:textColor="?f6" n5:ellipsize="end" n5:gravity="center" n5:id="@id/si3" n5:paddingTop="6.0dip" n5:paddingBottom="6.0dip" n5:layout_width="88.0dip" n5:layout_height="28.0dip" n5:text="@null" n5:maxLines="1" n5:textAllCaps="false" n5:layout_marginEnd="8.0dip" c5d="sac" c5k="@id/shs" c66="sac" gc9="tiny" gca="ufs" style="@style/aeg"
+      xmlns:n5="http://schemas.android.com/apk/res/android" />
+</merge>

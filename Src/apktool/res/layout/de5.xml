@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:orientation="horizontal" n1:background="@drawable/chh" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="9.0dip" n1:layout_marginEnd="12.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/text" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="2" n1:layout_marginStart="18.0dip" n1:layout_marginEnd="8.0dip" c5d="@id/bqv" c5k="@id/bqv" c62="sac" c66="@id/bqv" gcz="bjs" />
-    <com.bytedance.tux.icon.TuxIconView n1:id="@id/bqv" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="14.0dip" n1:layout_marginBottom="14.0dip" n1:contentDescription="Add Button" n1:layout_marginEnd="18.0dip" c5d="sac" c5j="sac" c66="sac" gdn="@raw/icon_plus_fill" ggv="?a30" />
-    <X.01de n1:id="@id/tick_lottie_view" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:tint="?a30" c5d="@id/bqv" c5j="@id/bqv" c62="@id/bqv" c66="@id/bqv" fc2="false" fc_="interest_select_tick_show.json" />
-</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,330 @@
+.class public final LX/12lJ;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LX/12h9;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "LX/12h9<",
+        "Ljava/util/List<",
+        "+",
+        "LX/12fW;",
+        ">;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final LIZ:LX/03gQ;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "LX/03gQ<",
+            "LX/12fA<",
+            "+",
+            "Ljava/util/List<",
+            "LX/12fW;",
+            ">;>;>;"
+        }
+    .end annotation
+.end field
+
+.field public final LIZIZ:LX/02zH;
+
+.field public final LIZJ:LX/02zH;
+
+
+# direct methods
+.method public constructor <init>(LX/03gQ;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "LX/03gQ<",
+            "+",
+            "LX/12fA<",
+            "+",
+            "Ljava/util/List<",
+            "LX/12fW;",
+            ">;>;>;)V"
+        }
+    .end annotation
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LX/12lJ;->LIZ:LX/03gQ;
+
+    const/16 v0, 0xe8
+
+    invoke-static {v0}, Lkotlin/jvm/internal/AFwS157S0000000_27_I1;->get$arr$(I)Lkotlin/jvm/internal/AFwS157S0000000_27_I1;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/02zF;->LIZJ(Lkotlin/jvm/functions/Function0;)LX/02zH;
+
+    move-result-object v0
+
+    iput-object v0, p0, LX/12lJ;->LIZIZ:LX/02zH;
+
+    const/16 v0, 0x288
+
+    invoke-static {v0}, Lkotlin/jvm/internal/AFwS158S0000000_28_I1;->get$arr$(I)Lkotlin/jvm/internal/AFwS158S0000000_28_I1;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/02zF;->LIZJ(Lkotlin/jvm/functions/Function0;)LX/02zH;
+
+    move-result-object v0
+
+    iput-object v0, p0, LX/12lJ;->LIZJ:LX/02zH;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final LIZ()I
+    .locals 3
+
+    iget-object v0, p0, LX/12lJ;->LIZ:LX/03gQ;
+
+    invoke-interface {v0}, LX/03gQ;->getValue()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, LX/12fA;
+
+    instance-of v0, v2, LX/0eto;
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_0
+
+    return v1
+
+    :cond_0
+    check-cast v2, LX/0eto;
+
+    iget-object v0, v2, LX/0eto;->LIZIZ:Ljava/lang/Object;
+
+    check-cast v0, Ljava/util/List;
+
+    invoke-static {v0}, LX/03SI;->LJJLIIIIJ(Ljava/util/List;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, LX/12fW;
+
+    if-eqz v0, :cond_1
+
+    iget v1, v0, LX/12fW;->LJ:I
+
+    :cond_1
+    return v1
+.end method
+
+.method public final LIZIZ()Ljava/lang/Integer;
+    .locals 2
+
+    iget-object v0, p0, LX/12lJ;->LIZ:LX/03gQ;
+
+    invoke-interface {v0}, LX/03gQ;->getValue()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, LX/12fA;
+
+    instance-of v0, v1, LX/0eto;
+
+    if-nez v0, :cond_0
+
+    const/4 v0, 0x1
+
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v0
+
+    return-object v0
+
+    :cond_0
+    check-cast v1, LX/0eto;
+
+    iget-object v0, v1, LX/0eto;->LIZIZ:Ljava/lang/Object;
+
+    check-cast v0, Ljava/util/List;
+
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
+    move-result v0
+
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final LIZJ()Ljava/lang/String;
+    .locals 3
+
+    sget-object v2, LX/12h4;->Companion:LX/12h3;
+
+    iget-object v0, p0, LX/12lJ;->LIZ:LX/03gQ;
+
+    invoke-interface {v0}, LX/03gQ;->getValue()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, LX/12fA;
+
+    iget-object v0, p0, LX/12lJ;->LIZIZ:LX/02zH;
+
+    invoke-interface {v0}, LX/02zH;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/String;
+
+    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {v1, v0}, LX/12h3;->LIZ(LX/12fA;Ljava/lang/String;)LX/12h4;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, LX/12h4;->getParam()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public final LIZLLL(Landroid/content/Context;Z)V
+    .locals 24
+
+    move-object/from16 v1, p0
+
+    iget-object v0, v1, LX/12lJ;->LIZ:LX/03gQ;
+
+    invoke-interface {v0}, LX/03gQ;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    instance-of v0, v0, LX/0etp;
+
+    if-eqz v0, :cond_1
+
+    sget-object v2, LX/0PfK;->START_REGENERATE:LX/0PfK;
+
+    const-string v6, "imagine_studio_upgrade_image"
+
+    :goto_0
+    iget-object v0, v1, LX/12lJ;->LIZJ:LX/02zH;
+
+    invoke-interface {v0}, LX/02zH;->getValue()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/ss/android/ugc/ur/socialavatar/ISocialAvatarService;
+
+    if-eqz v1, :cond_0
+
+    new-instance v3, LX/0eVU;
+
+    const-string v5, "click_imagine_studio_generate"
+
+    const/4 v7, 0x0
+
+    const/4 v10, 0x0
+
+    const/4 v14, 0x1
+
+    const v23, 0x7faf8
+
+    move-object v0, v3
+
+    move/from16 v12, p2
+
+    move-object/from16 v4, p1
+
+    move-object v8, v7
+
+    move-object v9, v7
+
+    move v11, v10
+
+    move-object v13, v7
+
+    move-object v15, v7
+
+    move-object/from16 v16, v7
+
+    move-object/from16 v17, v7
+
+    move-object/from16 v18, v7
+
+    move-object/from16 v19, v7
+
+    move-object/from16 v20, v7
+
+    move-object/from16 v21, v7
+
+    move-object/from16 v22, v7
+
+    invoke-direct/range {v3 .. v23}, LX/0eVU;-><init>(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Landroid/content/Intent;Landroid/content/Intent;IZZLX/0cxU;ZLX/0eVX;LX/0Y9P;LX/0eRV;Lcom/ss/android/ugc/aweme/socialavatar/saas/closet/ClosetRecipeSource;Landroid/graphics/Rect;Lcom/ss/android/ugc/aweme/socialavatar/saas/closet/ClosetHeroCrop;LX/0eTd;LX/0eQs;I)V
+
+    invoke-interface {v1, v0, v2, v7}, Lcom/ss/android/ugc/ur/socialavatar/ISocialAvatarService;->LJIIIZ(LX/0eVU;LX/0PfK;Lkotlin/jvm/functions/Function0;)V
+
+    :cond_0
+    return-void
+
+    :cond_1
+    sget-object v2, LX/0PfK;->IDLE:LX/0PfK;
+
+    const-string v6, "imagine_studio"
+
+    goto :goto_0
+.end method
+
+.method public final LJ()Ljava/lang/Integer;
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public final LJFF()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final getState()LX/03gQ;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "LX/03gQ<",
+            "LX/12fA<",
+            "+",
+            "Ljava/util/List<",
+            "LX/12fW;",
+            ">;>;>;"
+        }
+    .end annotation
+
+    iget-object v0, p0, LX/12lJ;->LIZ:LX/03gQ;
+
+    return-object v0
+.end method

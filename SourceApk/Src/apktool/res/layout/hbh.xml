@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/s53" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/xvh" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_margin="1.0dip" />
+    <X.0354 n1:id="@id/nh5" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_margin="4.0dip" g_f="8.0dip" giv="1.0" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_gravity="start|bottom" n1:id="@id/znh" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="2.0dip" n1:layout_marginStart="@dimen/vx">
+        <View n1:id="@id/white_circle" n1:background="@drawable/dvp" n1:layout_width="24.0dip" n1:layout_height="24.0dip" c62="sac" c66="sac" />
+        <X.0353 n1:id="@id/zng" n1:layout_width="@dimen/vr" n1:layout_height="@dimen/vr" n1:layout_marginTop="2.0dip" n1:layout_marginStart="2.0dip" bw5="@drawable/erv" bw6="ff9" c62="sac" c66="sac" fn6="@drawable/erw" frc="true" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

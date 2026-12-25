@@ -1,0 +1,34 @@
+.class public final Lcom/ss/android/ugc/aweme/feed/model/search/OLEPACStruct;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/io/Serializable;
+
+
+# instance fields
+.field public final title:Ljava/lang/String;
+    .annotation runtime LX/03EW;
+        value = "title"
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getTitle()Ljava/lang/String;
+    .locals 1
+
+    iget-object v0, p0, Lcom/ss/android/ugc/aweme/feed/model/search/OLEPACStruct;->title:Ljava/lang/String;
+
+    return-object v0
+.end method

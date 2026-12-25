@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/r2_" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="8.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/r29" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="12.0dip" c5d="sac" c5k="@id/r2a" c62="sac" c66="sac">
+        <com.ss.android.ugc.aweme.views.RoundedFrameLayout n1:background="?a1f" n1:layout_width="48.0dip" n1:layout_height="48.0dip" frx="8.0dip">
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_calendar_star_fill" gdq="28.0dip" ge3="28.0dip" ggv="?a30" />
+        </com.ss.android.ugc.aweme.views.RoundedFrameLayout>
+        <LinearLayout n1:orientation="vertical" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:layout_marginStart="12.0dip">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/r2c" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxLines="1" n1:textDirection="locale" n1:textAlignment="viewStart" gcz="bkc" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/r2b" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:maxLines="1" n1:textDirection="locale" n1:textAlignment="viewStart" gcz="bjs" />
+        </LinearLayout>
+    </LinearLayout>
+    <X.031L n1:id="@id/r2a" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="16.0dip" c5d="sac" c5j="sac" c66="sac" gc9="ydc" gca="ufs" />
+</androidx.constraintlayout.widget.ConstraintLayout>

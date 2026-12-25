@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:background="?cl" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="12.0dip" n1:layout_marginStart="1.0dip" n1:layout_marginEnd="1.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.030b n1:layout_gravity="center" n1:id="@id/mh_" n1:background="@drawable/boq" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:scaleType="fitCenter" bc0="k28" />
-    <X.0bwd n1:id="@id/deg" n1:layout_width="48.0dip" n1:layout_height="48.0dip" />
-    <X.030b n1:layout_gravity="center" n1:id="@id/mf0" n1:background="@drawable/cvx" n1:visibility="gone" n1:layout_width="14.0dip" n1:layout_height="13.0dip" n1:scaleType="fitXY" />
-</FrameLayout>

@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:orientation="horizontal" n1:id="@id/hl7" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.0954 n1:orientation="vertical" n1:id="@id/hmo" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?f8" n1:layout_gravity="bottom" n1:id="@id/tv_toggle" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" gcz="bke" />
-</LinearLayout>

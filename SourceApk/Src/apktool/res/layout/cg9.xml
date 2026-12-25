@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0cf1 n1:id="@id/zdd" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="44.0dip" g0a="APKTOOL_DUPLICATE_id_0x7f0a89b2|e21">
+        <X.0awd n1:id="@id/zb9" n1:paddingTop="14.0dip" n1:paddingBottom="32.0dip" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:overScrollMode="never" />
+    </X.0cf1>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:gravity="center" n1:id="@id/yc3" n1:visibility="gone" n1:layout_width="53.0dip" n1:layout_height="33.0dip" n1:alpha="0.0" gcz="bjw" />
+    <FrameLayout n1:layout_gravity="bottom" n1:id="@id/e34" n1:layout_width="fill_parent" n1:layout_height="44.0dip" />
+</FrameLayout>

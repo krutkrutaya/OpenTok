@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="18.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/verified_badge" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="fill_parent" c5j="sac" c62="sac">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/verified_icon" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:importantForAccessibility="no" c0a="?fau" c5d="sac" c62="sac" c66="sac" />
+        <X.030i n1:textColor="?fau" n1:ellipsize="end" n1:gravity="start|center" n1:id="@id/verified_title" n1:layout_width="0.0dip" n1:layout_height="18.0dip" n1:maxLines="1" n1:includeFontPadding="false" n1:layout_marginStart="2.0dip" c5j="sac" c61="@id/verified_icon" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

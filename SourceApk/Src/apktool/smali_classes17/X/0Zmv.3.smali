@@ -1,0 +1,252 @@
+.class public final LX/0Zmv;
+.super LX/03z8;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function2;
+
+
+# annotations
+.annotation runtime LX/09Vr;
+    c = "com.ss.android.ugc.aweme.socialavatar.closet.share.ClosetDownloadComposer$loadProfileQr$2$1"
+    f = "ClosetDownloadComposer.kt"
+    l = {
+        0x146
+    }
+    m = "invokeSuspend"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LX/03z8;",
+        "Lkotlin/jvm/functions/Function2<",
+        "LX/033M;",
+        "LX/03z4<",
+        "-",
+        "Landroid/graphics/Bitmap;",
+        ">;",
+        "Ljava/lang/Object;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public LL:Ljava/lang/Object;
+
+.field public LLJJIJI:I
+
+.field public final synthetic LLJJIJIIJIL:Landroid/content/Context;
+
+.field public final synthetic LLJJIJIL:I
+
+
+# direct methods
+.method public constructor <init>(ILandroid/content/Context;LX/03z4;)V
+    .locals 1
+
+    iput-object p2, p0, LX/0Zmv;->LLJJIJIIJIL:Landroid/content/Context;
+
+    iput p1, p0, LX/0Zmv;->LLJJIJIL:I
+
+    const/4 v0, 0x2
+
+    invoke-direct {p0, v0, p3}, LX/03z8;-><init>(ILX/03z4;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final create(Ljava/lang/Object;LX/03z4;)LX/03z4;
+    .locals 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Object;",
+            "LX/03z4<",
+            "*>;)",
+            "LX/03z4<",
+            "Lkotlin/Unit;",
+            ">;"
+        }
+    .end annotation
+
+    new-instance v2, LX/0Zmv;
+
+    iget-object v1, p0, LX/0Zmv;->LLJJIJIIJIL:Landroid/content/Context;
+
+    iget v0, p0, LX/0Zmv;->LLJJIJIL:I
+
+    invoke-direct {v2, v0, v1, p2}, LX/0Zmv;-><init>(ILandroid/content/Context;LX/03z4;)V
+
+    return-object v2
+.end method
+
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
+
+    check-cast p2, LX/03z4;
+
+    invoke-virtual {p0, p1, p2}, Lh3s/a;->create(Ljava/lang/Object;LX/03z4;)LX/03z4;
+
+    move-result-object v1
+
+    check-cast v1, Lh3s/a;
+
+    sget-object v0, Lkotlin/Unit;->LIZ:Lkotlin/Unit;
+
+    invoke-virtual {v1, v0}, Lh3s/a;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 14
+
+    const-string v7, "ClosetDownloadComposer@6086.loadProfileQr$2$1"
+
+    invoke-static {v7}, LX/02xm;->LIZ(Ljava/lang/String;)V
+
+    invoke-static {}, LX/042Q;->LJFF()Ljava/lang/Object;
+
+    move-result-object v3
+
+    iget v0, p0, LX/0Zmv;->LLJJIJI:I
+
+    const/4 v1, 0x1
+
+    if-eqz v0, :cond_1
+
+    if-ne v0, v1, :cond_4
+
+    invoke-static {p1}, LX/042g;->LIZIZ(Ljava/lang/Object;)V
+
+    :cond_0
+    invoke-static {v7}, LX/02xm;->LIZIZ(Ljava/lang/String;)V
+
+    return-object p1
+
+    :cond_1
+    invoke-static {p1}, LX/042g;->LIZIZ(Ljava/lang/Object;)V
+
+    iget-object v2, p0, LX/0Zmv;->LLJJIJIIJIL:Landroid/content/Context;
+
+    iget v6, p0, LX/0Zmv;->LLJJIJIL:I
+
+    iput-object v2, p0, LX/0Zmv;->LL:Ljava/lang/Object;
+
+    iput v1, p0, LX/0Zmv;->LLJJIJI:I
+
+    new-instance v5, LX/046g;
+
+    invoke-static {p0}, LX/040y;->LIZLLL(LX/03z4;)LX/03z4;
+
+    move-result-object v0
+
+    invoke-direct {v5, v1, v0}, LX/046g;-><init>(ILX/03z4;)V
+
+    invoke-virtual {v5}, LX/046g;->LJJ()V
+
+    const-class v8, Lcom/ss/android/ugc/aweme/profile/qrcode/IProfileQrCodeSupportService;
+
+    const/4 v9, 0x0
+
+    const/16 v12, 0xe
+
+    const/4 v13, 0x0
+
+    move v10, v9
+
+    move v11, v9
+
+    invoke-static/range {v8 .. v13}, Lcom/ss/android/ugc/aweme/framework/services/PluggableExtentionKt;->pluggableSpi$default(Ljava/lang/Class;ZZZILjava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/ss/android/ugc/aweme/profile/qrcode/IProfileQrCodeSupportService;
+
+    invoke-static {}, LX/03j7;->LJFF()Lcom/ss/android/ugc/aweme/IAccountUserService;
+
+    move-result-object v0
+
+    check-cast v0, LX/03zI;
+
+    invoke-virtual {v0}, LX/03zI;->getCurUserId()Ljava/lang/String;
+
+    move-result-object v4
+
+    if-eqz v1, :cond_3
+
+    if-eqz v4, :cond_3
+
+    invoke-static {v4}, Lkotlin/text/c0;->LJJJJJ(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_3
+
+    invoke-interface {v1, v2}, Lcom/ss/android/ugc/aweme/profile/qrcode/IProfileQrCodeSupportService;->LIZIZ(Landroid/content/Context;)LX/0MGD;
+
+    move-result-object v2
+
+    new-instance v1, Lkotlin/jvm/internal/AwS84S0201000_16_I1;
+
+    const/4 v0, 0x0
+
+    invoke-direct {v1, v5, v2, v6, v0}, Lkotlin/jvm/internal/AwS84S0201000_16_I1;-><init>(LX/046g;LX/0MGC;II)V
+
+    invoke-virtual {v2, v1}, LX/0MGD;->setOnLoadResult(Lkotlin/jvm/functions/Function1;)V
+
+    new-instance v1, Lkotlin/jvm/internal/AwS537S0100000_16_I1;
+
+    const/16 v0, 0x25
+
+    invoke-direct {v1, v2, v0}, Lkotlin/jvm/internal/AwS537S0100000_16_I1;-><init>(LX/0MGC;I)V
+
+    invoke-virtual {v5, v1}, LX/046g;->LJIJ(Lkotlin/jvm/functions/Function1;)V
+
+    const/4 v1, 0x4
+
+    const-string v0, "sa_closet_page"
+
+    invoke-virtual {v2, v1, v4, v0}, LX/0MGD;->LJIIIZ(ILjava/lang/String;Ljava/lang/String;)V
+
+    :goto_0
+    invoke-virtual {v5}, LX/046g;->LJIJJLI()Ljava/lang/Object;
+
+    move-result-object p1
+
+    invoke-static {}, LX/042Q;->LJFF()Ljava/lang/Object;
+
+    move-result-object v0
+
+    if-ne p1, v0, :cond_2
+
+    invoke-static {p0}, LX/0412;->LIZJ(LX/03z4;)V
+
+    :cond_2
+    if-ne p1, v3, :cond_0
+
+    invoke-static {v7}, LX/02xm;->LIZIZ(Ljava/lang/String;)V
+
+    return-object v3
+
+    :cond_3
+    invoke-static {v13}, LX/030D;->constructor-impl(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {v5, v13}, LX/046g;->resumeWith(Ljava/lang/Object;)V
+
+    goto :goto_0
+
+    :cond_4
+    new-instance v1, Ljava/lang/IllegalStateException;
+
+    const-string v0, "call to \'resume\' before \'invoke\' with coroutine"
+
+    invoke-direct {v1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+.end method

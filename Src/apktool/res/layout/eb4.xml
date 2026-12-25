@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout n1:id="@id/sew" n1:background="@drawable/cw9" n1:padding="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/sex" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:layout_centerVertical="true" n1:layout_marginStart="8.0dip" n1:layout_alignParentEnd="true" c6v="0.0dip" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?gv" n1:id="@id/sey" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_centerVertical="true" n1:layout_toStartOf="@id/sex" n1:layout_alignParentStart="true" gcz="bkc" />
-</RelativeLayout>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:id="@id/khi" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0">
+        <X.030i n1:textSize="20.0sp" n1:textColor="@color/be" n1:gravity="center_horizontal" n1:id="@id/kh7" n1:layout_width="fill_parent" n1:layout_height="wrap_content" bxt="qcv" fq3="true" />
+        <X.030v n1:textSize="12.0sp" n1:textColor="@color/be" n1:gravity="center_horizontal" n1:id="@id/khm" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="1.0dip" n1:text="@null" />
+    </LinearLayout>
+    <LinearLayout n1:orientation="vertical" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0">
+        <X.030i n1:textSize="20.0sp" n1:textColor="@color/be" n1:gravity="center_horizontal" n1:id="@id/kgm" n1:layout_width="fill_parent" n1:layout_height="wrap_content" bxt="qcv" fq3="true" />
+        <X.030i n1:textSize="12.0sp" n1:textColor="@color/be" n1:gravity="center_horizontal" n1:id="@id/kh2" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="1.0dip" n1:text="@null" />
+    </LinearLayout>
+    <LinearLayout n1:orientation="vertical" n1:id="@id/zit" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0">
+        <X.030i n1:textSize="20.0sp" n1:textColor="@color/be" n1:gravity="center_horizontal" n1:id="@id/zis" n1:layout_width="fill_parent" n1:layout_height="wrap_content" bxt="qcv" fq3="true" />
+        <X.030i n1:textSize="12.0sp" n1:textColor="@color/be" n1:gravity="center_horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="1.0dip" n1:text="@null" />
+    </LinearLayout>
+    <LinearLayout n1:orientation="vertical" n1:id="@id/or9" n1:visibility="visible" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0">
+        <X.030i n1:textSize="20.0sp" n1:textColor="@color/be" n1:gravity="center_horizontal" n1:id="@id/or8" n1:layout_width="fill_parent" n1:layout_height="wrap_content" bxt="qcv" fq3="true" />
+        <X.030i n1:textSize="12.0sp" n1:textColor="@color/be" n1:gravity="center_horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="1.0dip" n1:text="@null" />
+    </LinearLayout>
+</LinearLayout>

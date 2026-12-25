@@ -1,0 +1,53 @@
+.class public final LX/1SAl;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LX/0ORR;
+
+
+# instance fields
+.field public final synthetic LIZ:LX/046Z;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "LX/046Z<",
+            "LX/0OTF;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(LX/046g;)V
+    .locals 0
+
+    iput-object p1, p0, LX/1SAl;->LIZ:LX/046Z;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final LIZ(LX/0OTF;)V
+    .locals 1
+
+    iget-object v0, p0, LX/1SAl;->LIZ:LX/046Z;
+
+    invoke-interface {v0}, LX/046Z;->isActive()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, p0, LX/1SAl;->LIZ:LX/046Z;
+
+    invoke-static {p1}, LX/030D;->constructor-impl(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-interface {v0, p1}, LX/03z4;->resumeWith(Ljava/lang/Object;)V
+
+    :cond_0
+    return-void
+.end method

@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <FrameLayout n1:id="@id/c0p" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="52.0dip">
-        <X.033d n1:textSize="13.0sp" n1:textStyle="bold" n1:textColor="?f6" n1:layout_gravity="center" n1:id="@id/xc4" n1:paddingLeft="6.0dip" n1:paddingTop="3.0dip" n1:paddingRight="6.0dip" n1:paddingBottom="3.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:alpha="0.0" />
-    </FrameLayout>
-    <X.1T6d n1:id="@id/videoEditView" n1:layout_width="fill_parent" n1:layout_height="wrap_content" bqp="72.0dip" bqq="4.0dip" c7w="36.0dip" />
-    <X.033d n1:textSize="10.0dip" n1:gravity="center" n1:layout_gravity="center_horizontal" n1:id="@id/yb9" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" n1:text="ddd" n1:shadowColor="?pz" n1:shadowRadius="2.0" c29="false" />
-</LinearLayout>

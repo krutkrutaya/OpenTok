@@ -1,0 +1,171 @@
+.class public final LX/0lq9;
+.super LX/03z8;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function2;
+
+
+# annotations
+.annotation runtime LX/09Vr;
+    c = "com.ss.android.ugc.feed.platform.cell.interact.bottom.bar.PlayListStandardBannerAssem$onPlayNextClick$1$1$1"
+    f = "PlayListStandardBannerAssem.kt"
+    l = {}
+    m = "invokeSuspend"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LX/03z8;",
+        "Lkotlin/jvm/functions/Function2<",
+        "LX/033M;",
+        "LX/03z4<",
+        "-",
+        "Lkotlin/Unit;",
+        ">;",
+        "Ljava/lang/Object;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic LL:Lcom/ss/android/ugc/feed/platform/cell/interact/bottom/bar/PlayListStandardBannerAssem;
+
+
+# direct methods
+.method public constructor <init>(Lcom/ss/android/ugc/feed/platform/cell/interact/bottom/bar/PlayListStandardBannerAssem;LX/03z4;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/ss/android/ugc/feed/platform/cell/interact/bottom/bar/PlayListStandardBannerAssem;",
+            "LX/03z4<",
+            "-",
+            "LX/0lq9;",
+            ">;)V"
+        }
+    .end annotation
+
+    iput-object p1, p0, LX/0lq9;->LL:Lcom/ss/android/ugc/feed/platform/cell/interact/bottom/bar/PlayListStandardBannerAssem;
+
+    const/4 v0, 0x2
+
+    invoke-direct {p0, v0, p2}, LX/03z8;-><init>(ILX/03z4;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final create(Ljava/lang/Object;LX/03z4;)LX/03z4;
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Object;",
+            "LX/03z4<",
+            "*>;)",
+            "LX/03z4<",
+            "Lkotlin/Unit;",
+            ">;"
+        }
+    .end annotation
+
+    new-instance v1, LX/0lq9;
+
+    iget-object v0, p0, LX/0lq9;->LL:Lcom/ss/android/ugc/feed/platform/cell/interact/bottom/bar/PlayListStandardBannerAssem;
+
+    invoke-direct {v1, v0, p2}, LX/0lq9;-><init>(Lcom/ss/android/ugc/feed/platform/cell/interact/bottom/bar/PlayListStandardBannerAssem;LX/03z4;)V
+
+    return-object v1
+.end method
+
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
+
+    check-cast p2, LX/03z4;
+
+    invoke-virtual {p0, p1, p2}, Lh3s/a;->create(Ljava/lang/Object;LX/03z4;)LX/03z4;
+
+    move-result-object v1
+
+    check-cast v1, Lh3s/a;
+
+    sget-object v0, Lkotlin/Unit;->LIZ:Lkotlin/Unit;
+
+    invoke-virtual {v1, v0}, Lh3s/a;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 8
+
+    const-string v1, "PlayListStandardBannerAssem@d21e.onPlayNextClick$1$1$1"
+
+    invoke-static {v1}, LX/02xm;->LIZ(Ljava/lang/String;)V
+
+    invoke-static {}, LX/042Q;->LJFF()Ljava/lang/Object;
+
+    invoke-static {p1}, LX/042g;->LIZIZ(Ljava/lang/Object;)V
+
+    iget-object v0, p0, LX/0lq9;->LL:Lcom/ss/android/ugc/feed/platform/cell/interact/bottom/bar/PlayListStandardBannerAssem;
+
+    invoke-virtual {v0}, LX/03e4;->getContext()Landroid/content/Context;
+
+    move-result-object v3
+
+    iget-object v0, p0, LX/0lq9;->LL:Lcom/ss/android/ugc/feed/platform/cell/interact/bottom/bar/PlayListStandardBannerAssem;
+
+    iget-boolean v0, v0, Lcom/ss/android/ugc/feed/platform/cell/interact/bottom/bar/PlayListStandardBannerAssem;->LLLIIIL:Z
+
+    if-eqz v0, :cond_0
+
+    if-eqz v3, :cond_0
+
+    invoke-static {}, Lcom/ss/android/ugc/aweme/framework/services/ServiceManager;->get()Lcom/ss/android/ugc/aweme/framework/services/ServiceManager;
+
+    invoke-static {}, Lcom/ss/android/ugc/aweme/mix/services/PlaylistRouterService;->LIZIZ()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Lcom/ss/android/ugc/aweme/mix/services/IPlaylistRouterService;
+
+    iget-object v0, p0, LX/0lq9;->LL:Lcom/ss/android/ugc/feed/platform/cell/interact/bottom/bar/PlayListStandardBannerAssem;
+
+    invoke-static {v0}, LX/08fg;->LIZ(Lcom/bytedance/assem/arch/reused/ReusedAssem;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/ss/android/ugc/aweme/feed/model/VideoItemParams;
+
+    invoke-virtual {v0}, Lcom/ss/android/ugc/aweme/feed/model/VideoItemParams;->getAweme()Lcom/ss/android/ugc/aweme/feed/model/Aweme;
+
+    move-result-object v4
+
+    iget-object v0, p0, LX/0lq9;->LL:Lcom/ss/android/ugc/feed/platform/cell/interact/bottom/bar/PlayListStandardBannerAssem;
+
+    invoke-static {v0}, LX/08fg;->LIZ(Lcom/bytedance/assem/arch/reused/ReusedAssem;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/ss/android/ugc/aweme/feed/model/VideoItemParams;
+
+    iget-object v5, v0, Lcom/ss/android/ugc/aweme/feed/model/VideoItemParams;->mEventType:Ljava/lang/String;
+
+    const/4 v6, 0x1
+
+    const/4 v7, 0x0
+
+    invoke-interface/range {v2 .. v7}, Lcom/ss/android/ugc/aweme/mix/services/IPlaylistRouterService;->LIZ(Landroid/content/Context;Lcom/ss/android/ugc/aweme/feed/model/Aweme;Ljava/lang/String;ZZ)V
+
+    :cond_0
+    sget-object v0, Lkotlin/Unit;->LIZ:Lkotlin/Unit;
+
+    invoke-static {v1}, LX/02xm;->LIZIZ(Ljava/lang/String;)V
+
+    return-object v0
+.end method

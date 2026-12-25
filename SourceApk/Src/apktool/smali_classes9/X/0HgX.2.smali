@@ -1,0 +1,137 @@
+.class public final LX/0HgX;
+.super LX/03z8;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function2;
+
+
+# annotations
+.annotation runtime LX/09Vr;
+    c = "com.bytedance.ies.im.core.bridge.init.queryexp.QueryExpManager$2"
+    f = "QueryExpManager.kt"
+    l = {}
+    m = "invokeSuspend"
+.end annotation
+
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/bytedance/ies/im/core/bridge/init/queryexp/QueryExpManager;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LX/03z8;",
+        "Lkotlin/jvm/functions/Function2<",
+        "LX/033M;",
+        "LX/03z4<",
+        "-",
+        "Lkotlin/Unit;",
+        ">;",
+        "Ljava/lang/Object;",
+        ">;"
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>(LX/03z4;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "LX/03z4<",
+            "-",
+            "LX/0HgX;",
+            ">;)V"
+        }
+    .end annotation
+
+    const/4 v0, 0x2
+
+    invoke-direct {p0, v0, p1}, LX/03z8;-><init>(ILX/03z4;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final create(Ljava/lang/Object;LX/03z4;)LX/03z4;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Object;",
+            "LX/03z4<",
+            "*>;)",
+            "LX/03z4<",
+            "Lkotlin/Unit;",
+            ">;"
+        }
+    .end annotation
+
+    new-instance v0, LX/0HgX;
+
+    invoke-direct {v0, p2}, LX/0HgX;-><init>(LX/03z4;)V
+
+    return-object v0
+.end method
+
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
+
+    check-cast p2, LX/03z4;
+
+    new-instance v1, LX/0HgX;
+
+    invoke-direct {v1, p2}, LX/0HgX;-><init>(LX/03z4;)V
+
+    sget-object v0, Lkotlin/Unit;->LIZ:Lkotlin/Unit;
+
+    invoke-virtual {v1, v0}, Lh3s/a;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 3
+
+    const-string v2, "QueryExpManager@84cc.<init>$2"
+
+    invoke-static {v2}, LX/02xm;->LIZ(Ljava/lang/String;)V
+
+    invoke-static {}, LX/042Q;->LJFF()Ljava/lang/Object;
+
+    invoke-static {p1}, LX/042g;->LIZIZ(Ljava/lang/Object;)V
+
+    sget-object v0, Lcom/ss/android/ugc/aweme/im/saas/host/api/feature/friends/FriendsFeature;->LIZ:LX/0HXB;
+
+    invoke-virtual {v0}, LX/0HXB;->LIZ()Lcom/ss/android/ugc/aweme/im/saas/host/api/feature/friends/FriendsFeature;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {v0}, Lcom/ss/android/ugc/aweme/im/saas/host/api/feature/friends/FriendsFeature;->getRelationObservable()Lcom/ss/android/ugc/aweme/common/EventLiveData;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    sget-object v0, LX/0HXD;->LL:LX/0HXD;
+
+    invoke-virtual {v1, v0}, Landroidx/lifecycle/LiveData;->observeForever(Landroidx/lifecycle/Observer;)V
+
+    :cond_0
+    sget-object v0, Lkotlin/Unit;->LIZ:Lkotlin/Unit;
+
+    invoke-static {v2}, LX/02xm;->LIZIZ(Ljava/lang/String;)V
+
+    return-object v0
+.end method

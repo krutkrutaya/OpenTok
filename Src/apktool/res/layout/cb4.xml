@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="124.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/iko" n1:layout_width="108.0dip" n1:layout_height="108.0dip" n1:layout_marginTop="@dimen/yn" c62="sac" c66="sac">
-        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/ikp" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:cropToPadding="true" c5d="sac" c5j="sac" c62="sac" c66="sac" frv="@dimen/wb" />
-    </androidx.constraintlayout.widget.ConstraintLayout>
-    <X.1NxN n1:textColor="?a30" n1:ellipsize="end" n1:layout_gravity="start" n1:id="@id/ikl" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:textAlignment="viewStart" n1:layout_marginStart="8.0dip" c5j="sac" c61="@id/iko" c66="@id/iko" c6v="8.0dip" fbz="13.0dip" gcz="bkc" />
-    <LinearLayout n1:orientation="horizontal" n1:id="@id/ikr" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vx" c5_="true" c5j="sac" c5s="0.0" c62="@id/ikl" c65="@id/ikl" c67="0.0" />
-</androidx.constraintlayout.widget.ConstraintLayout>

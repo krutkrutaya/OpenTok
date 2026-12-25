@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:theme="@style/yz" n1:id="@id/f9y" n1:layout_width="162.0dip" n1:layout_height="161.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <FrameLayout n1:id="@id/k7a" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5j="sac" c62="sac" c66="sac" />
-    <X.00DK n1:orientation="horizontal" n1:id="@id/mia" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5e="@id/tv_card_title" c5j="sac" c5l="67.0dip" c62="sac" c66="sac" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center" n1:id="@id/tv_card_title" n1:paddingLeft="12.0dip" n1:paddingRight="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:maxLines="1" n1:textDirection="locale" n1:layoutDirection="inherit" n1:paddingHorizontal="12.0dip" c5j="sac" c62="sac" c65="@id/mia" gcz="bjp" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/eb4" n1:background="@drawable/co1" n1:paddingTop="5.5dip" n1:paddingBottom="5.5dip" n1:layout_width="74.0dip" n1:layout_height="28.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginBottom="20.0dip" n1:textDirection="locale" n1:layoutDirection="inherit" n1:paddingVertical="5.5dip" c5j="sac" c62="sac" c65="@id/tv_card_title" gcz="bke" />
-</androidx.constraintlayout.widget.ConstraintLayout>

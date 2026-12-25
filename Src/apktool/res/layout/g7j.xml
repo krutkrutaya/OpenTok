@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/tako_assem_title_bar_root" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:layout_width="fill_parent" n1:layout_height="@dimen/apw" n1:animateLayoutChanges="true" n1:paddingHorizontal="16.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.icon.TuxIconView n1:id="@id/tako_title_left" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:importantForAccessibility="no" c5d="sac" c62="sac" c66="sac" gdn="@raw/icon_chevron_left_offset_ltr" gdq="24.0dip" ge3="24.0dip" ggv="?a30" />
-    <androidx.appcompat.widget.LinearLayoutCompat n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/pqg" n1:layout_width="wrap_content" n1:layout_height="fill_parent" c5e="@id/xe5" c5j="sac" c62="sac" c66="sac">
-        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/tako_title_icon" n1:layout_width="26.0dip" n1:layout_height="26.0dip" />
-        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/tako_title_content" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="4.0dip" gcz="bjl" />
-    </androidx.appcompat.widget.LinearLayoutCompat>
-</androidx.constraintlayout.widget.ConstraintLayout>

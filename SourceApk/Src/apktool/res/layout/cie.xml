@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="bottom" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/rya" n1:focusable="true" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    <RelativeLayout n1:gravity="center_vertical" n1:layout_gravity="bottom" n1:id="@id/wdp" n1:background="@color/f_" n1:focusable="true" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="60.0dip">
+        <ImageView n1:textSize="14.0sp" n1:id="@id/ns0" n1:layout_width="45.0dip" n1:layout_height="45.0dip" n1:src="@drawable/bsp" n1:scaleType="centerInside" n1:layout_centerVertical="true" n1:layout_marginEnd="20.0dip" n1:layout_alignParentEnd="true" />
+        <TextView n1:textSize="14.0sp" n1:textColor="@color/gj" n1:id="@id/tv_panel_name" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_centerInParent="true" n1:layout_centerVertical="true" />
+        <RelativeLayout n1:id="@id/w0i" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_centerVertical="true" n1:layout_marginStart="16.0dip">
+            <ImageView n1:id="@id/ns1" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:src="@drawable/bss" n1:layout_centerVertical="true" />
+            <TextView n1:textSize="14.0sp" n1:textColor="@color/gj" n1:id="@id/tv_reset" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_centerVertical="true" n1:layout_marginStart="7.0dip" n1:layout_toEndOf="@id/ns1" />
+        </RelativeLayout>
+    </RelativeLayout>
+</LinearLayout>

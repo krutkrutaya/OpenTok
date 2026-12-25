@@ -1,0 +1,43 @@
+.class public final LX/17A1;
+.super LX/0MRP;
+.source "SourceFile"
+
+
+# instance fields
+.field public final synthetic LIZ:Lcom/bytedance/android/livesdk/microom/MicRoomUserInfoWidget;
+
+
+# direct methods
+.method public constructor <init>(Lcom/bytedance/android/livesdk/microom/MicRoomUserInfoWidget;)V
+    .locals 0
+
+    iput-object p1, p0, LX/17A1;->LIZ:Lcom/bytedance/android/livesdk/microom/MicRoomUserInfoWidget;
+
+    invoke-direct {p0}, LX/0MRP;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final LJ(Z)V
+    .locals 2
+
+    iget-object v0, p0, LX/17A1;->LIZ:Lcom/bytedance/android/livesdk/microom/MicRoomUserInfoWidget;
+
+    iget-object v1, v0, Lcom/bytedance/android/livesdk/microom/MicRoomUserInfoWidget;->LLJJLIIIJLLLLLLLZ:Landroid/widget/ImageView;
+
+    if-eqz p1, :cond_0
+
+    const/4 v0, 0x0
+
+    :goto_0
+    invoke-static {v0, v1}, LX/060E;->LJIILL(ILandroid/view/View;)V
+
+    return-void
+
+    :cond_0
+    const/16 v0, 0x8
+
+    goto :goto_0
+.end method

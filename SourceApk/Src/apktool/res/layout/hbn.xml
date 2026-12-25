@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:clipChildren="false" n1:layout_width="@dimen/azz" n1:layout_height="@dimen/azy" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ViewStub n1:id="@id/omy" n1:layout="@layout/id4" n1:inflatedId="@id/omx" n1:layout_width="18.0dip" n1:layout_height="14.0dip" n1:layout_marginTop="6.0dip" c62="sac" c66="sac" />
+    <ImageView n1:id="@id/omw" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="13.0dip" n1:layout_marginTop="10.0dip" n1:scaleType="fitXY" c62="sac" c66="sac" />
+    <X.0353 n1:id="@id/re4" n1:layout_width="56.0dip" n1:layout_height="56.0dip" n1:layout_marginTop="14.0dip" c5w="sac" c60="sac" c66="sac" c68="s6t" />
+    <X.036H n1:id="@id/q_6" n1:visibility="gone" n1:layout_width="56.0dip" n1:layout_height="56.0dip" n1:layout_marginTop="14.0dip" c5w="sac" c60="sac" c66="sac" c68="s6t" />
+    <X.030i n1:textSize="10.0dip" n1:textColor="?ccg" n1:ellipsize="end" n1:gravity="center" n1:id="@id/re5" n1:layout_width="wrap_content" n1:layout_height="12.0dip" n1:layout_marginTop="6.0dip" n1:maxLines="1" n1:includeFontPadding="false" n1:textAlignment="center" c5w="sac" c60="sac" c65="@id/re4" fq3="true" />
+    <X.0353 n1:id="@id/pwk" n1:visibility="gone" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:layout_marginTop="6.0dip" n1:src="@drawable/f5n" n1:layout_marginEnd="2.0dip" c5k="@id/re5" c65="@id/re4" />
+    <X.030i n1:textColor="?c9l" n1:ellipsize="end" n1:gravity="center" n1:id="@id/kzx" n1:background="@drawable/dy9" n1:paddingLeft="4.0dip" n1:paddingRight="4.0dip" n1:layout_width="wrap_content" n1:layout_height="14.0dip" n1:layout_marginTop="2.0dip" n1:layout_marginBottom="6.0dip" n1:maxWidth="86.0dip" n1:text="@null" n1:maxLines="1" n1:autoSizeTextType="uniform" n1:autoSizeMinTextSize="9.0dip" n1:paddingHorizontal="4.0dip" n1:autoSizeMaxTextSize="10.0dip" c5d="sac" c5w="sac" c60="sac" c65="@id/re5" style="@style/so" />
+</androidx.constraintlayout.widget.ConstraintLayout>

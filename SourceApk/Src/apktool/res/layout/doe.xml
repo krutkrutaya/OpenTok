@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:id="@id/wdj" n1:background="@drawable/br3" n1:paddingTop="20.0dip" n1:paddingBottom="20.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:scaleType="centerCrop" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/nen" n1:layout_width="48.0dip" n1:layout_height="62.0dip" n1:scaleType="centerCrop" n1:layout_alignParentTop="true" n1:layout_alignParentStart="true" frv="2.0dip" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="@color/cy" n1:id="@id/tv_tips" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="" n1:layout_centerVertical="true" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="60.0dip" n1:layout_toEndOf="@id/nen" gcz="bkc" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/ndg" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_centerVertical="true" n1:layout_alignParentEnd="true" gdn="@raw/icon_x_mark" ggv="?a30" />
+    <ImageView n1:id="@id/video_retry" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:src="@drawable/d5z" n1:scaleType="fitXY" n1:layout_centerVertical="true" n1:layout_marginEnd="12.0dip" n1:layout_toStartOf="@id/ndg" />
+</RelativeLayout>

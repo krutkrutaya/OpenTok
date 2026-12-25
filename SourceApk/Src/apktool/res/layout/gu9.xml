@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:background="@drawable/ek6" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="@dimen/w5" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textColor="?fap" n1:id="@id/ro_" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vi" n1:layout_marginBottom="@dimen/vi" n1:layout_marginStart="@dimen/vl" n1:layout_marginEnd="@dimen/vl" style="@style/a_v" />
+</LinearLayout>

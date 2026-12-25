@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/tjw" n1:padding="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/tjv" n1:layout_width="24.0dip" n1:layout_height="24.0dip" c62="sac" c66="sac" frv="@dimen/d6" />
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/tjz" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip" c5e="@id/tjx" c5j="sac" c61="@id/tjv" c66="sac">
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/tk0" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:layout_marginEnd="8.0dip">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a31" n1:ellipsize="end" n1:id="@id/tjy" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:singleLine="true" gcz="bka" />
+        </LinearLayout>
+        <LinearLayout n1:gravity="end|center" n1:orientation="horizontal" n1:id="@id/tju" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/tjt" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="2.0dip" gdq="12.0dip" ge3="12.0dip" ggv="?a32" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/tjs" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:singleLine="true" gcz="bkc" />
+        </LinearLayout>
+    </LinearLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/tjx" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxLines="1" n1:singleLine="true" c5d="sac" c5j="@id/tjz" c62="@id/tjz" c65="@id/tjz" gcz="bkc" />
+</androidx.constraintlayout.widget.ConstraintLayout>

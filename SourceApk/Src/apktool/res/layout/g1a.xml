@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/tako_assem_chat_list_root" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/tako_space_stub" n1:background="@null" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5j="sac" c62="sac" c66="sac" />
+    <X.032S n1:id="@id/tako_card_list" n1:background="?a0z" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/tako_space_stub" />
+    <FrameLayout n1:id="@id/rtw" n1:background="?a0t" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/tako_space_stub" />
+    <View n1:id="@id/f_4" n1:background="@drawable/dhv" n1:layout_width="fill_parent" n1:layout_height="20.0dip" c5d="@id/tako_card_list" c5j="@id/tako_card_list" c62="@id/tako_card_list" />
+    <X.10Ps n1:id="@id/tako_card_list_cover" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5d="@id/tako_card_list" c5j="@id/tako_card_list" c62="@id/tako_card_list" c66="@id/tako_card_list" />
+    <X.0Jtw n1:id="@id/tako_bot_switch_view" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5d="@id/tako_card_list" c5j="@id/tako_card_list" c62="@id/tako_card_list" c66="@id/tako_card_list" />
+    <FrameLayout n1:id="@id/tako_answer_now_container" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="18.0dip" c5d="sac" c5j="sac" c62="sac">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/tako_answer_now" n1:background="@drawable/dha" n1:paddingLeft="12.0dip" n1:paddingRight="12.0dip" n1:layout_width="wrap_content" n1:layout_height="36.0dip" n1:text="@null" n1:paddingHorizontal="12.0dip" gcz="bk_" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

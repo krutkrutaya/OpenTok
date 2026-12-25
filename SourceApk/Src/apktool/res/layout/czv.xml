@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:paddingTop="12.0dip" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:layout_gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/u0u" n1:padding="12.0dip" n1:layout_width="260.0dip" n1:layout_height="wrap_content">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center_horizontal" n1:id="@id/u22" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:textAlignment="center" n1:breakStrategy="high_quality" n1:hyphenationFrequency="none" gcz="bjl" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="center_horizontal" n1:id="@id/u2r" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:text="Single choice" n1:textAlignment="center" n1:breakStrategy="high_quality" n1:hyphenationFrequency="none" gcz="bkg" />
+        <LinearLayout n1:orientation="vertical" n1:id="@id/u1z" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="center" n1:id="@id/u2s" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:minHeight="27.0dip" n1:text="@null" gcz="bjs" />
+    </LinearLayout>
+    <FrameLayout n1:layout_gravity="center|top" n1:paddingTop="12.0dip" n1:layout_width="260.0dip" n1:layout_height="wrap_content" n1:paddingEnd="12.0dip">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|top" n1:id="@id/u0t" n1:padding="4.0dip" n1:visibility="gone" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:contentDescription="close the poll result card" gdn="@raw/icon_x_mark_fill_small" ggv="?a38" />
+    </FrameLayout>
+</FrameLayout>

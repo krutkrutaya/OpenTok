@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:layout_width="138.0dip" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <LinearLayout n1:orientation="vertical" n1:id="@id/widget_background" n1:padding="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
-        <X.030i n1:gravity="start" n1:id="@id/sxh" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" style="@style/a_x" />
-        <X.030i n1:gravity="start" n1:layout_gravity="bottom" n1:id="@id/sxg" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" style="@style/a_v" />
-    </LinearLayout>
-</FrameLayout>

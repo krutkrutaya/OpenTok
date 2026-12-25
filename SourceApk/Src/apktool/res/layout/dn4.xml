@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ss.android.ugc.aweme.shortvideo.widget.TabHost n1:layout_gravity="center|bottom" n1:id="@id/yu4" n1:layout_width="fill_parent" n1:layout_height="54.0dip" n1:layout_marginBottom="155.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:layout_gravity="center" n1:id="@id/yu1" n1:background="@drawable/ae9" n1:visibility="visible" n1:layout_width="44.0dip" n1:layout_height="28.0dip" />
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <X.0cf4 n1:gravity="center" n1:orientation="horizontal" n1:id="@id/yu0" n1:layout_width="fill_parent" n1:layout_height="fill_parent" fnv="olu">
+            <X.0ahE n1:gravity="center" n1:orientation="horizontal" n1:id="@id/gl6" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        </X.0cf4>
+    </LinearLayout>
+</com.ss.android.ugc.aweme.shortvideo.widget.TabHost>

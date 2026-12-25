@@ -1,9 +1,0 @@
-package X;
-
-import com.ss.android.ugc.aweme.shortvideo.CreateBaseAwemeResponse;
-
-/* renamed from: X.1XqM, reason: invalid class name */
-/* loaded from: D:\OpenTok\work\dex\classes45.dex */
-public interface C1XqM extends C1Xq0<CreateBaseAwemeResponse> {
-    boolean LIZJ();
-}

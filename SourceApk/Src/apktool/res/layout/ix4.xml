@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:paddingLeft="@dimen/vl" n1:paddingTop="@dimen/vi" n1:paddingRight="@dimen/vl" n1:paddingBottom="@dimen/vi" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="@dimen/vl" n1:paddingVertical="@dimen/vi" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.status.loading.TuxSpinner n1:id="@id/yq1" n1:layout_width="@dimen/vr" n1:layout_height="@dimen/vr" c5k="@id/tv_loading" c62="sac" c66="sac" ggv="?a30" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_loading" n1:layout_width="@dimen/vd" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:layout_marginStart="@dimen/w9" n1:layout_marginEnd="@dimen/vl" c5d="@id/yq1" c5k="@id/pr4" c5s="1.0" c61="@id/yq1" c66="@id/yq1" gcz="bjs" />
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/pr4" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="@id/fd5" c5j="sac" c61="@id/tv_loading" c66="@id/fd5">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/o1t" n1:layout_width="@dimen/vr" n1:layout_height="@dimen/vr" n1:contentDescription="@null" gdn="@raw/icon_speaker_2_ltr" gdq="@dimen/vr" ge3="@dimen/vr" ggv="?a30" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_volume" n1:layout_width="@dimen/vd" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:layout_weight="1.0" n1:layout_marginStart="@dimen/wb" gcz="bjs" />
+    </LinearLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/tv_loading_desc" n1:layout_width="@dimen/vd" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vr" n1:maxLines="1" c5d="sac" c5j="sac" c62="sac" c65="@id/pr4" gcz="bkc" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/viewer_area_container" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <X.1Nif n1:layout_gravity="center" n1:id="@id/gby" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        <X.1NiF n1:layout_gravity="center" n1:id="@id/id8" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="65.0dip" n1:layout_marginStart="@dimen/vl" />
+        <FrameLayout n1:layout_gravity="start|bottom" n1:id="@id/eoc" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginStart="@dimen/vl" n1:clipToOutline="true">
+            <X.1HnL n1:id="@id/eom" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+        </FrameLayout>
+        <X.1Nl6 n1:layout_gravity="start|bottom" n1:id="@id/jzr" n1:visibility="gone" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="24.0dip" n1:layout_marginStart="16.0dip" />
+        <X.033u n1:layout_gravity="start|bottom" n1:id="@id/h5o" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="24.0dip" n1:layout_marginStart="16.0dip" />
+        <X.035N n1:layout_gravity="end|bottom" n1:id="@id/try_on_entrance" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="24.0dip" n1:layout_marginEnd="16.0dip" />
+        <X.036Z n1:layout_gravity="end|bottom" n1:id="@id/video_control_button" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginBottom="16.0dip" n1:layout_marginEnd="16.0dip" bi7="?ev" c0h="20.0dip" c0i="7.0dip" c0j="@raw/icon_play_fill" c0k="?f6" c0l="20.0dip" />
+        <X.0bpd n1:layout_gravity="center|bottom" n1:id="@id/mqa" n1:paddingTop="@dimen/wb" n1:paddingBottom="@dimen/wb" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+        <X.0kFM n1:layout_gravity="end|top" n1:id="@id/eot" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="@dimen/vl" />
+    </FrameLayout>
+    <X.05LT n1:layout_gravity="center" n1:id="@id/gbz" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="12.0dip" />
+    <FrameLayout n1:id="@id/gc5" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    <X.0PP2 n1:layout_gravity="center" n1:id="@id/mnd" n1:paddingTop="@dimen/wb" n1:paddingBottom="@dimen/wb" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+</LinearLayout>

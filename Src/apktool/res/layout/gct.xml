@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<merge n1:theme="@style/ka" n1:gravity="center_vertical" n1:orientation="horizontal" n1:background="#fffdb300" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.icon.TuxIconView n1:layout_width="12.0dip" n1:layout_height="12.0dip" gdn="@raw/icon_color_coin_small" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?ju" n1:id="@id/tv_increase_points" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="2.0dip" gcz="?kd" />
-</merge>

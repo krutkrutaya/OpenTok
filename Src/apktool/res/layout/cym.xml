@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:paddingStart="12.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <View n1:id="@id/wzx" n1:background="@drawable/cei" n1:layout_width="8.0dip" n1:layout_height="8.0dip" n1:importantForAccessibility="no" c5d="sac" c62="sac" c66="sac" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/m__" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minWidth="40.0dip" n1:paddingStart="6.0dip" c5d="sac" c61="@id/wzx" c66="sac" gcz="bjs" />
-    <X.0BAq n1:textColor="?a33" n1:id="@id/zs1" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Slide to cancel" n1:paddingStart="37.5dip" c5d="sac" c5j="sac" c5s="0.0" c61="@id/m__" c66="sac" gcz="bjq" gdt="16.0dip" ge1="@raw/icon_chevron_left_offset_ltr" ge6="16.0dip" ggy="?a33" />
-</androidx.constraintlayout.widget.ConstraintLayout>

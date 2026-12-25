@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:layout_gravity="bottom" n1:id="@id/video_template_slot_bottom_container" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <RelativeLayout n1:layout_gravity="bottom" n1:id="@id/video_template_slot_bottom_inner_container" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
-        <X.0bT4 n1:id="@id/template_mixed_view" n1:layout_width="fill_parent" n1:layout_height="@dimen/q6" c5j="sac" c62="sac" c66="sac" />
-    </RelativeLayout>
-</FrameLayout>

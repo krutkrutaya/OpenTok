@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.0354 n1:id="@id/uab" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5d="sac" c5j="sac" c62="sac" c66="sac" g_f="@dimen/vi" />
-    <X.0cDP n1:id="@id/wor" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5j="sac" c62="sac" c66="sac" />
-    <X.0354 n1:id="@id/ubu" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5d="sac" c5j="sac" c62="sac" c66="sac" g_f="@dimen/vr" />
-    <com.bytedance.android.livesdk.comp.impl.pcs.business.growth.decoration.components.richtext.RichTextPreviewView n1:id="@id/ue1" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5j="sac" c62="sac" c66="sac" />
-    <X.031L n1:gravity="center" n1:id="@id/use_button" n1:layout_width="0.0dip" n1:layout_height="28.0dip" n1:layout_marginBottom="12.0dip" n1:text="@null" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" c5d="sac" c5j="sac" c62="sac" gc5="true" gc6="true" gc9="tiny" />
-</androidx.constraintlayout.widget.ConstraintLayout>

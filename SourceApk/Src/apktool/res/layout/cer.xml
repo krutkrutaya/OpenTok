@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0vQK n1:id="@id/icj" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/view_full_bg" n1:background="?c1" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5e="sac" c66="sac" />
+    <FrameLayout n1:id="@id/knj" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c66="sac" />
+    <FrameLayout n1:id="@id/czl" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c66="sac" />
+    <FrameLayout n1:id="@id/ich" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c66="sac" />
+    <FrameLayout n1:id="@id/j_w" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c66="sac" />
+    <ViewStub n1:id="@id/irc" n1:layout="@layout/ach" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c62="sac" c66="sac" />
+    <ViewStub n1:id="@id/zcs" n1:layout="@layout/iyj" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ViewStub n1:id="@id/zbw" n1:layout="@layout/iyi" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/knw" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/z4r" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/voice_clone_panel_container" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5d="sac" />
+    <FrameLayout n1:id="@id/z5j" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</X.0vQK>

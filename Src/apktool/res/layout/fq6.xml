@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<com.ss.android.ugc.aweme.views.RoundingCornerLayout n1:id="@id/yg1" n1:layout_width="162.0dip" n1:layout_height="216.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/yg2" n1:background="?c_" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" />
-    <View n1:layout_gravity="bottom" n1:background="@drawable/cbl" n1:layout_width="fill_parent" n1:layout_height="52.0dip" />
-    <X.031L n1:textColor="?fa" n1:layout_gravity="bottom" n1:id="@id/yg3" n1:focusable="false" n1:clickable="false" n1:layout_width="fill_parent" n1:layout_height="28.0dip" n1:layout_marginBottom="12.0dip" n1:text="@null" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" gc9="rjb" gca="rjb" gcz="bka" />
-    <include layout="@layout/fq8" />
-    <X.0bu7 n1:id="@id/yg0" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
-</com.ss.android.ugc.aweme.views.RoundingCornerLayout>

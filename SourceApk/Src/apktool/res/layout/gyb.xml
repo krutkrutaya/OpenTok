@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:gravity="center" n1:layout_width="50.0dip" n1:layout_height="50.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/me_" n1:layout_width="48.0dip" n1:layout_height="48.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac">
+        <X.0353 n1:id="@id/mdu" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:src="@drawable/elq" n1:scaleType="fitXY" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+        <X.0zBc n1:id="@id/ys9" n1:visibility="gone" n1:layout_width="48.0dip" n1:layout_height="48.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <ViewStub n1:id="@id/ixr" n1:visibility="gone" n1:layout="@layout/gxr" n1:layout_width="42.0dip" n1:layout_height="wrap_content" c5d="@id/me_" c5j="@id/me_" c62="@id/me_" />
+    <View n1:id="@id/x9p" n1:background="@drawable/el7" n1:visibility="gone" n1:layout_width="50.0dip" n1:layout_height="50.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <View n1:id="@id/i2e" n1:background="@drawable/es_" n1:visibility="gone" n1:layout_width="6.0dip" n1:layout_height="6.0dip" c5j="@id/me_" c66="@id/me_" />
+    <ImageView n1:id="@id/i39" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:src="@drawable/elw" c5d="@id/me_" c5j="@id/me_" />
+    <X.10Pt n1:id="@id/ps9" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="@id/me_" c5j="@id/me_" c62="@id/me_" c66="@id/me_" g8m="4.0dip" g8n="16.0dip" />
+    <ViewStub n1:id="@id/k0a" n1:visibility="gone" n1:layout="@layout/gxm" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:layout_marginTop="-2.0dip" n1:layout_marginStart="-2.0dip" c62="@id/me_" c66="@id/me_" />
+    <ViewStub n1:id="@id/x5u" n1:visibility="gone" n1:layout="@layout/gxm" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:layout_marginTop="-2.0dip" n1:layout_marginStart="6.0dip" c62="@id/me_" c66="@id/me_" />
+    <ViewStub n1:id="@id/third_avatar_container_stub" n1:visibility="gone" n1:layout="@layout/gxm" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:layout_marginTop="-2.0dip" n1:layout_marginStart="14.0dip" c62="@id/me_" c66="@id/me_" />
+    <ViewStub n1:id="@id/dv8" n1:visibility="gone" n1:layout="@layout/gxp" n1:layout_width="0.0dip" n1:layout_height="fill_parent" c5j="sac" c62="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ss.android.ugc.aweme.base.widget.FixedRatioFrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:foreground="@drawable/d3_" bxz="k2u" gjp="0.7326" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/ep1" n1:layout_width="fill_parent" n1:layout_height="fill_parent" fn6="@color/ap" fn7="ff9" />
+    <View n1:layout_gravity="bottom" n1:background="@drawable/d4z" n1:layout_width="fill_parent" n1:layout_height="50.0dip" />
+    <LinearLayout n1:gravity="center_vertical" n1:layout_gravity="start|bottom" n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="16.0dip" n1:layout_marginBottom="7.0dip" n1:layout_marginStart="8.0dip">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_play_small" ggv="?ajb" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:id="@id/ep6" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="2.0dip" gcz="bke" />
+    </LinearLayout>
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|bottom" n1:id="@id/ep7" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginBottom="7.0dip" n1:layout_marginEnd="8.0dip" ggv="?ajb" />
+    <include layout="@layout/evj" />
+</com.ss.android.ugc.aweme.base.widget.FixedRatioFrameLayout>

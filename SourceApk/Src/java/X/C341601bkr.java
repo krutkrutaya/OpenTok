@@ -1,0 +1,26 @@
+package X;
+
+import com.bytedance.android.livesdk.comp.linkcore.link_mic_sdk_android.LinkMicCrossLinker;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function1;
+
+/* renamed from: X.1bkr, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes46.dex */
+public final class C341601bkr extends 02zD implements Function1<LinkMicCrossLinker, Unit> {
+    public final /* synthetic */ int LL;
+    public final /* synthetic */ boolean LLJJIJI;
+    public final /* synthetic */ String LLJJIJIIJIL;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C341601bkr(int i, boolean z, String str) {
+        super(1);
+        this.LL = i;
+        this.LLJJIJI = z;
+        this.LLJJIJIIJIL = str;
+    }
+
+    public final Object invoke(Object obj) {
+        ((LinkMicCrossLinker) obj).LJJJJZ(this.LL, this.LLJJIJIIJIL, this.LLJJIJI);
+        return Unit.LIZ;
+    }
+}

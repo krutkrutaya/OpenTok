@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:background="?a0g" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/k40" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:theme="@style/yz" n1:layout_gravity="bottom" n1:id="@id/sy0" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="107.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:layout_gravity="start|bottom" n1:id="@id/tv_clear_mode_playable_sponsored" n1:paddingLeft="4.0dip" n1:paddingTop="1.5dip" n1:paddingRight="4.0dip" n1:paddingBottom="1.5dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="8.0dip" n1:layout_marginStart="12.0dip" n1:paddingHorizontal="4.0dip" n1:paddingVertical="1.5dip" gcz="bks" />
+    </FrameLayout>
+    <X.05hh n1:theme="@style/yz" n1:id="@id/szy" n1:background="?a0g" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" b8d="@integer/ap" b8f="@integer/cb" b8i="?a0p" gec="luy" />
+</FrameLayout>

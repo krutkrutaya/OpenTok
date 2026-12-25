@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/w64" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="@dimen/ri" n1:paddingEnd="@dimen/ri" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <include n1:id="@id/w5m" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5k="@id/tiny_review_image" c62="sac" c66="sac" layout="@layout/bcp" />
-    <include n1:id="@id/gou" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" c5k="@id/tiny_review_image" c62="sac" c65="@id/w5m" layout="@layout/bcn" />
-    <include n1:id="@id/tiny_review_image" n1:visibility="gone" n1:layout_width="68.0dip" n1:layout_height="68.0dip" n1:layout_marginStart="6.0dip" c5j="sac" c66="sac" layout="@layout/bcd" />
-    <X.01Y5 n1:id="@id/dju" n1:layout_width="wrap_content" n1:layout_height="wrap_content" bf4="e21" boi="gou,tiny_review_image" />
-    <include n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" c5j="sac" c62="sac" c65="@id/dju" layout="@layout/bcg" />
-</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/fp6" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5d="sac" c5j="sac" c62="sac" c66="sac" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/v_gradient" n1:layout_width="fill_parent" n1:layout_height="326.0dip" c5d="sac" c5j="sac" c62="sac" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginBottom="16.0dip" n1:text="@null" n1:layout_marginHorizontal="32.0dip" c5e="@id/fny" c5j="sac" c62="sac" gcz="bjs" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/fny" n1:background="@drawable/bcb" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:layout_marginLeft="32.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginBottom="34.0dip" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" n1:layout_marginHorizontal="32.0dip" c5e="@id/ppy" c5j="sac" c62="sac">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?fa" n1:gravity="center" n1:id="@id/edv" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:text="@null" c5d="sac" c5j="sac" c62="sac" c66="sac" gcz="bjs" ggv="?fa" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.appcompat.widget.LinearLayoutCompat n1:orientation="horizontal" n1:id="@id/ppy" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="16.0dip" c5d="sac" c5j="sac" c62="sac">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f9" n1:layout_gravity="center_vertical" n1:id="@id/tv_swipe_up" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bkg" />
+        <X.01de n1:layout_gravity="center_vertical" n1:id="@id/pyr" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginStart="2.0dip" fc_="arrow_double_up_tux_lottie.json" />
+    </androidx.appcompat.widget.LinearLayoutCompat>
+</androidx.constraintlayout.widget.ConstraintLayout>

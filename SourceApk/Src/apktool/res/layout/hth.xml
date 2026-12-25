@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="123.0dip" n1:layout_height="180.0dip" n1:layout_marginTop="6.0dip" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="4.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0btX n1:id="@id/t3q" n1:visibility="gone" n1:layout_width="120.0dip" n1:layout_height="120.0dip" c5d="sac" c5j="sac" c62="sac" frv="6.0dip" />
+    <View n1:id="@id/t3r" n1:background="@drawable/e6u" n1:layout_width="120.0dip" n1:layout_height="8.0dip" c5d="sac" c5j="sac" c62="sac" />
+    <X.0353 n1:id="@id/t3s" n1:layout_width="123.0dip" n1:layout_height="164.0dip" c5j="sac" c62="sac" c66="sac" frv="12.0dip" />
+    <X.0buL n1:id="@id/t3u" n1:layout_width="123.0dip" n1:layout_height="110.0dip" c5d="@id/t3s" c5j="sac" c62="sac" />
+    <X.030i n1:textColor="?f_n" n1:ellipsize="end" n1:id="@id/t3v" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="44.0dip" n1:maxLines="2" n1:textAlignment="viewStart" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" c5d="@id/t3s" c5j="sac" c62="sac" style="@style/a_w" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/t3w" n1:background="@drawable/f_m" n1:layout_width="wrap_content" n1:layout_height="24.0dip" n1:layout_marginBottom="12.0dip" n1:paddingStart="12.0dip" n1:paddingEnd="12.0dip" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" c5d="@id/t3s" c5j="sac" c5s="0.0" c62="sac" c6a="95.0dip" style="@style/aa3">
+        <X.030i n1:textColor="?f_n" n1:ellipsize="end" n1:id="@id/t3x" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" c5d="sac" c5j="sac" c62="sac" c66="sac" style="@style/aa3" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/t3t" n1:background="@drawable/e99" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="17.0dip" n1:layout_marginTop="10.0dip" n1:layout_marginStart="10.0dip" n1:layout_marginEnd="10.0dip" c5j="sac" c5s="0.0" c62="sac" c66="sac" c6a="100.0dip">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_width="10.0dip" n1:layout_height="10.0dip" n1:layout_marginStart="4.0dip" bzt="?d9l" c0a="?f_n" c5d="sac" c62="sac" c66="sac" />
+        <X.030i n1:textColor="?f_n" n1:ellipsize="end" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:layout_marginStart="15.0dip" n1:layout_marginEnd="6.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" c6a="82.0dip" style="@style/aa_" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

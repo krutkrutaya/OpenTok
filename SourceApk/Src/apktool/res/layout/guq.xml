@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0hZx n1:id="@id/zef" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="62.0dip" c5j="sac" c62="sac" c66="sac" frw="top_only" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.00DK n1:orientation="horizontal" n1:id="@id/lfa" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5l="50.0dip" />
+    <X.0354 n1:id="@id/zee" n1:layout_width="fill_parent" n1:layout_height="50.0dip" bc0="ff9" c5e="@id/lfa" c5j="sac" c62="sac" c66="sac" gaf="8.0dip" gax="8.0dip" />
+    <X.030i n1:textColor="?f8i" n1:id="@id/zek" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="24.0dip" c5_="true" c5e="@id/lfa" c5k="@id/zei" c5s="0.0" c5t="s6t" c62="sac" c66="sac" c67="0.5" style="@style/a_k" />
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/zei" n1:layout_width="10.0dip" n1:layout_height="10.0dip" bzt="?d8g" c0a="?f8i" c5d="@id/zek" c5k="@id/zej" c5s="0.0" c5t="s6t" c61="@id/zek" c66="@id/zek" />
+    <X.0354 n1:id="@id/zej" n1:layout_width="130.0dip" n1:layout_height="50.0dip" c5j="sac" c66="sac" gax="8.0dip" />
+</X.0hZx>

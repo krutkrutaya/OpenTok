@@ -1,0 +1,69 @@
+.class public final LX/15c4;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LX/0MFj;
+
+
+# instance fields
+.field public final synthetic LIZ:LX/15bk;
+
+.field public final synthetic LIZIZ:LX/15f7;
+
+.field public final synthetic LIZJ:LX/0SdS;
+
+
+# direct methods
+.method public constructor <init>(LX/0SdS;LX/15f7;LX/15cD;)V
+    .locals 0
+
+    iput-object p3, p0, LX/15c4;->LIZ:LX/15bk;
+
+    iput-object p2, p0, LX/15c4;->LIZIZ:LX/15f7;
+
+    iput-object p1, p0, LX/15c4;->LIZJ:LX/0SdS;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onShow()V
+    .locals 2
+
+    const/4 v0, 0x1
+
+    sput-boolean v0, LX/15cF;->LIZ:Z
+
+    sget-object v0, LX/15l4;->GIFT_GUIDE_INTERACTIVE_GIFT_TAB:LX/15l4;
+
+    invoke-virtual {v0}, LX/15l4;->getValue()Ljava/lang/String;
+
+    move-result-object v0
+
+    sput-object v0, LX/15cF;->LIZJ:Ljava/lang/String;
+
+    iget-object v1, p0, LX/15c4;->LIZ:LX/15bk;
+
+    if-eqz v1, :cond_0
+
+    iget-object v0, p0, LX/15c4;->LIZIZ:LX/15f7;
+
+    invoke-interface {v1, v0}, LX/15bk;->LIZIZ(LX/15f7;)V
+
+    :cond_0
+    iget-object v0, p0, LX/15c4;->LIZJ:LX/0SdS;
+
+    invoke-virtual {v0}, LX/0SdS;->getKey()Ljava/lang/String;
+
+    move-result-object v1
+
+    const/16 v0, 0x11
+
+    invoke-static {v0, v1}, LX/15bw;->LIZIZ(ILjava/lang/String;)V
+
+    return-void
+.end method

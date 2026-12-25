@@ -1,5 +1,0 @@
-package tikcast.api.eco;
-
-/* loaded from: D:\OpenTok\work\dex\classes47.dex */
-public final class GetQuestionnaireContentRequest {
-}

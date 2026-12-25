@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/ogh" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/eol" n1:background="@drawable/cuc" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:translationY="5.0dip" n1:layout_marginEnd="18.0dip" c5e="@id/jzw" c5j="@id/jzw">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?oy" n1:id="@id/eoo" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="12.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginRight="12.0dip" n1:layout_marginBottom="12.0dip" n1:maxWidth="165.0dip" n1:text="@null" n1:layout_marginHorizontal="12.0dip" n1:layout_marginVertical="12.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" gcz="bke" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <ImageView n1:id="@id/eo6" n1:layout_width="21.0dip" n1:layout_height="8.0dip" n1:src="@drawable/cud" n1:tint="?ox" n1:contentDescription="bubble arrow" n1:translationY="5.0dip" n1:layout_marginEnd="20.0dip" c5j="@id/eol" c65="@id/eol" />
+    <X.01de n1:id="@id/jzw" n1:layout_width="100.0dip" n1:layout_height="100.0dip" n1:layout_marginTop="100.0dip" n1:translationX="5.0dip" n1:layout_marginEnd="0.0dip" c5j="sac" c66="sac" fc2="true" fcc="true" fce="@raw/tux_lottie_common_ug_authorization_guidance" />
+</androidx.constraintlayout.widget.ConstraintLayout>

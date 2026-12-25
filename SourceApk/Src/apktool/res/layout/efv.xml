@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/fhm" n1:layout_width="305.0dip" n1:layout_height="wrap_content" n1:paddingEnd="8.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/thg" n1:layout_width="92.0dip" n1:layout_height="92.0dip" bc0="ff9" c62="sac" c66="sac" fn6="?a1f" frv="@dimen/d6" fry="?a1e" fs0="0.5dip" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a31" n1:ellipsize="end" n1:gravity="start" n1:id="@id/tkg" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="14.0dip" n1:maxLines="1" n1:textDirection="locale" n1:layout_marginStart="12.0dip" c5_="true" c5j="sac" c61="@id/thg" c66="@id/thg" gcz="bka" />
+    <FrameLayout n1:id="@id/fhn" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:layout_marginStart="12.0dip" c5_="true" c5j="sac" c61="@id/thg" c65="@id/tkg">
+        <include n1:layout_width="wrap_content" n1:layout_height="wrap_content" layout="@layout/efw" />
+    </FrameLayout>
+    <X.035Q n1:id="@id/vck" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="16.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginStart="12.0dip" c61="@id/thg" c65="@id/fhn" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:gravity="start" n1:id="@id/vcv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="4.0dip" c5d="@id/vck" c61="@id/vck" c66="@id/vck" gcz="bkc" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:gravity="start" n1:id="@id/vd2" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="4.0dip" c5d="@id/vcv" c61="@id/vcv" c66="@id/vcv" gcz="bkc" />
+</androidx.constraintlayout.widget.ConstraintLayout>

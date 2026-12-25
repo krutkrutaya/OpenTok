@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/imy" n1:layout_width="74.0dip" n1:layout_height="74.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/in0" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:contentDescription="product image" c5d="sac" c5j="sac" c62="sac" c66="sac" />
-    <X.1OFd n1:id="@id/imq" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:scaleType="fitCenter" c5d="sac" c5j="sac" c62="sac" />
-    <X.1D8f n1:id="@id/in_" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" />
-</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.01de n1:id="@id/vaa" n1:visibility="gone" n1:layout_width="120.0dip" n1:layout_height="75.0dip" c5j="sac" c62="sac" c66="sac" />
-</LinearLayout>

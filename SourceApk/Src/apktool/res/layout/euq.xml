@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:fillViewport="true" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <View n1:id="@id/yzf" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c66="sac" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/ndg" n1:visibility="gone" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="23.0dip" n1:layout_marginEnd="23.0dip" c5j="sac" c66="sac" gdn="@raw/icon_x_mark" ggv="?a30" />
+            <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/r9c" n1:background="?cb" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="@dimen/bdc" c65="@id/yzf" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/cfx" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="170.0dip" bc0="k28" />
+        <com.bytedance.tux.input.TuxTextView n1:gravity="center" n1:id="@id/cfy" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="18.0dip" n1:text="@null" c65="@id/cfx" gcz="bje" />
+        <com.bytedance.tux.input.TuxTextView n1:gravity="center" n1:id="@id/cfv" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" gcz="bjm" />
+        <View n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="80.0dip" />
+        <LinearLayout n1:gravity="center" n1:layout_gravity="center|bottom" n1:orientation="vertical" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0">
+            <ViewStub n1:id="@id/xb4" n1:layout="@layout/eus" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:id="@id/h18" n1:background="@drawable/d20" n1:layout_width="fill_parent" n1:layout_height="@dimen/w6" n1:layout_marginTop="12.0dip" n1:text="Create" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" gcz="bjw" gey="16.0dip" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:gravity="center" n1:id="@id/cfw" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vj" n1:layout_marginBottom="10.0dip" gcz="bk_" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

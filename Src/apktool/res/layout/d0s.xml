@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/znr" n1:layout_width="fill_parent" n1:layout_height="0.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <LinearLayout n1:gravity="top" n1:orientation="horizontal" n1:id="@id/zns" n1:paddingTop="4.0dip" n1:paddingBottom="4.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:paddingStart="16.0dip" n1:paddingEnd="8.0dip" n1:paddingVertical="4.0dip">
-        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="center" n1:id="@id/znu" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:minHeight="24.0dip" n1:text="@null" n1:layout_weight="1.0" gcz="bkc" />
-        <com.bytedance.tux.icon.TuxIconView n1:id="@id/fvd" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:contentDescription="@null" gdn="@raw/icon_x_mark_small" ggv="?a33" />
-    </LinearLayout>
-    <androidx.recyclerview.widget.RecyclerView n1:layout_gravity="center" n1:orientation="horizontal" n1:id="@id/znt" n1:paddingBottom="4.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" />
-</LinearLayout>

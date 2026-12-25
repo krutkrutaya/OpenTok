@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<X.1QSe n1:background="?c2o" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:foreground="?ftn" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <TextView n1:textSize="14.0sp" n1:textColor="?bj1" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/lq3" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@string/ncb" n1:drawableTop="@drawable/c3z" n1:drawablePadding="8.0dip" />
-</X.1QSe>

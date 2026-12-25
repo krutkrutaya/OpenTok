@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/gl6" n1:paddingTop="16.0dip" n1:paddingBottom="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tvTitle" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:singleLine="true" n1:accessibilityHeading="true" c66="sac" gcz="bjw" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tvDesc" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" c65="@id/tvTitle" gcz="bkc" />
-</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,17 @@
+package X;
+
+import kotlin.Unit;
+import kotlin.jvm.functions.Function1;
+
+/* renamed from: X.16hS, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes32.dex */
+public final class C1931416hS extends 02zD implements Function1<Boolean, Unit> {
+    public C1931416hS() {
+        super(1);
+    }
+
+    public final /* bridge */ /* synthetic */ Object invoke(Object obj) {
+        ((Boolean) obj).booleanValue();
+        return Unit.LIZ;
+    }
+}

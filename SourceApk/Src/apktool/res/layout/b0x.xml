@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:background="@drawable/b4u" n1:layout_width="fill_parent" n1:layout_height="68.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:gravity="center" n1:id="@id/om6" n1:background="@drawable/b6y" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="12.0dip" n1:layout_weight="1.0" c5k="@id/w9v" />
+    <View n1:gravity="center" n1:id="@id/w9v" n1:background="@drawable/b6x" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="12.0dip" n1:layout_weight="1.0" n1:layout_marginStart="8.0dip" c5j="sac" />
+</LinearLayout>

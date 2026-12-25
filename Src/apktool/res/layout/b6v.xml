@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/r9c" n1:layout_width="fill_parent" n1:layout_height="fill_parent" b5s="?p9" b5t="@integer/aa" />
-    <LinearLayout n1:orientation="vertical" n1:id="@id/pn9" n1:padding="16.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_centerInParent="true" c55="50%" c56="50%">
-        <X.01de n1:layout_gravity="center" n1:id="@id/q1v" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:layout_margin="2.0dip" fcc="true" />
-        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center_horizontal" n1:layout_gravity="center_horizontal" n1:id="@id/tv_loading_message" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxWidth="228.0dip" n1:text="@null" n1:textAlignment="center" gcz="bjs" />
-    </LinearLayout>
-</RelativeLayout>

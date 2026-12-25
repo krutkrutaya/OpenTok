@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:orientation="vertical" n1:background="@drawable/ar3" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
-        <ImageView n1:id="@id/fu7" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="14.0dip" n1:src="@drawable/ce1" n1:layout_marginEnd="16.0dip" c5j="sac" c66="sac" />
-    </androidx.constraintlayout.widget.ConstraintLayout>
-</LinearLayout>

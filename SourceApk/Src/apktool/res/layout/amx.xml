@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0yvv n1:id="@id/wfw" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <FrameLayout n1:id="@id/ks7" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <X.0cLz n1:id="@id/kog" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" />
+        </FrameLayout>
+        <LinearLayout n1:orientation="vertical" n1:id="@id/gqa" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <FrameLayout n1:id="@id/gnq" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+            <LinearLayout n1:orientation="horizontal" n1:id="@id/mvb" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <FrameLayout n1:layout_gravity="center_vertical" n1:id="@id/gmo" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="16.0dip" />
+                <FrameLayout n1:layout_gravity="center_vertical" n1:id="@id/gmf" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="8.0dip" n1:minHeight="28.0dip" n1:layout_weight="1.0" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" />
+                <FrameLayout n1:layout_gravity="center_vertical" n1:id="@id/gn9" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="16.0dip" />
+            </LinearLayout>
+            <FrameLayout n1:id="@id/gle" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        </LinearLayout>
+    </FrameLayout>
+    <FrameLayout n1:layout_gravity="bottom" n1:id="@id/gn0" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    <FrameLayout n1:layout_gravity="bottom" n1:id="@id/go1" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+</X.0yvv>

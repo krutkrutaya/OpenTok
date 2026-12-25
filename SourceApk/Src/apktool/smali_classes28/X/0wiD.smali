@@ -1,0 +1,34 @@
+.class public abstract LX/0wiD;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LX/0whl;
+
+
+# instance fields
+.field public final LIZ:Lkotlin/jvm/functions/Function1;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lkotlin/jvm/functions/Function1<",
+            "LX/0wha<",
+            "*>;",
+            "Lkotlin/Unit;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(I)V
+    .locals 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, LX/0wiD;->LIZ:Lkotlin/jvm/functions/Function1;
+
+    return-void
+.end method

@@ -1,3 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/md6" n1:visibility="gone" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:contentDescription="retry_button" gdn="@raw/icon_arrow_clockwise" gdq="20.0dip" ge3="20.0dip" ggv="?a32" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android" />

@@ -1,0 +1,40 @@
+.class public final LX/0nGm;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LX/03CI;
+
+
+# static fields
+.field public static final LIZ:LX/0nGm;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, LX/0nGm;
+
+    invoke-direct {v0}, LX/0nGm;-><init>()V
+
+    sput-object v0, LX/0nGm;->LIZ:LX/0nGm;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 0
+
+    return-void
+.end method

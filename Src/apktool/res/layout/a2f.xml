@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<X.02I3 n1:id="@id/hdq" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <include layout="@layout/a2c" />
-    <X.005F n1:gravity="top" n1:id="@id/bou" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_alignParentTop="true" n1:touchscreenBlocksFocus="true" style="?bay">
-        <X.01VJ n1:id="@id/bop" n1:layout_width="fill_parent" n1:layout_height="wrap_content" fgp="@null" style="?g6z" />
-        <X.01Uw n1:theme="?bbm" n1:id="@id/bqa" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" style="?bbl" />
-    </X.005F>
-</X.02I3>

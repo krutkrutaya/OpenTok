@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/nar" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:alpha="0.0" />
-    <com.ss.android.ugc.aweme.story.feed.immersive.abroll.StoryAbRollProgressButton n1:id="@id/tv_progress" n1:layout_width="wrap_content" n1:layout_height="48.0dip" n1:layout_marginBottom="24.0dip" n1:paddingStart="14.0dip" n1:paddingEnd="14.0dip" c5d="sac" c5j="sac" c62="sac" />
-</androidx.constraintlayout.widget.ConstraintLayout>

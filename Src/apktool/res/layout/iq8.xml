@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:background="?a0t" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <include n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_margin="8.0dip" layout="@layout/isg" />
-</FrameLayout>

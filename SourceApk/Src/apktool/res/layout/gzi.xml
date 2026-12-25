@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0hZx n1:id="@id/zeh" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" frw="cl1" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0354 n1:id="@id/zee" n1:layout_width="0.0dip" n1:layout_height="0.0dip" bc0="ff9" c5d="sac" c5j="sac" c62="sac" c66="sac" g_f="8.0dip" />
+    <X.030i n1:textColor="?f8i" n1:id="@id/zel" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:includeFontPadding="false" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="8.0dip" c5_="true" c5k="@id/zej" c5s="0.0" c62="sac" c66="sac" style="@style/a_h" />
+    <X.030i n1:textColor="?f8i" n1:ellipsize="end" n1:id="@id/zeg" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" n1:layout_marginBottom="12.0dip" n1:maxLines="2" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="8.0dip" c5_="true" c5d="sac" c5k="@id/zej" c5s="0.0" c62="sac" c65="@id/zel" style="@style/a_y" />
+    <X.0354 n1:id="@id/zej" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c66="sac" c6c="0.3" />
+</X.0hZx>

@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:orientation="vertical" n1:id="@id/ipp" n1:background="?a2o" n1:paddingBottom="20.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/title_bar" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
-    <X.1SFW n1:id="@id/mtr" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="22.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginHorizontal="16.0dip" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tv_journalist_legal" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginRight="16.0dip" n1:paddingEnd="4.0dip" n1:layout_marginHorizontal="16.0dip" />
-</LinearLayout>

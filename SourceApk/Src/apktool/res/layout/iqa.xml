@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:background="?a2o" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:padding="@dimen/bd3" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/ucp_checkout_order_summary_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="14.0dip" n1:text="@null" style="@style/a0y" />
+        <LinearLayout n1:orientation="vertical" n1:id="@id/ucp_checkout_order_summary_rows" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        <LinearLayout n1:orientation="vertical" n1:id="@id/ucp_checkout_order_summary_skeleton" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="12.0dip">
+                <View n1:background="@drawable/fov" n1:layout_width="80.0dip" n1:layout_height="14.0dip" />
+                <Space n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" />
+                <View n1:background="@drawable/fov" n1:layout_width="60.0dip" n1:layout_height="14.0dip" />
+            </LinearLayout>
+            <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="12.0dip">
+                <View n1:background="@drawable/fov" n1:layout_width="70.0dip" n1:layout_height="14.0dip" />
+                <Space n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" />
+                <View n1:background="@drawable/fov" n1:layout_width="50.0dip" n1:layout_height="14.0dip" />
+            </LinearLayout>
+            <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="16.0dip">
+                <View n1:background="@drawable/fov" n1:layout_width="60.0dip" n1:layout_height="14.0dip" />
+                <Space n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" />
+                <View n1:background="@drawable/fov" n1:layout_width="40.0dip" n1:layout_height="14.0dip" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <View n1:background="?a1e" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" />
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/ucp_checkout_order_total_container" n1:paddingTop="16.0dip" n1:paddingBottom="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_weight="1.0" style="@style/a0y" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/ucp_checkout_order_total_value" n1:layout_width="wrap_content" n1:layout_height="wrap_content" style="@style/a0y" />
+    </LinearLayout>
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/ucp_checkout_order_total_skeleton" n1:paddingTop="16.0dip" n1:paddingBottom="16.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip">
+        <View n1:background="@drawable/fov" n1:layout_width="90.0dip" n1:layout_height="20.0dip" />
+        <Space n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" />
+        <View n1:background="@drawable/fov" n1:layout_width="80.0dip" n1:layout_height="20.0dip" />
+    </LinearLayout>
+</LinearLayout>

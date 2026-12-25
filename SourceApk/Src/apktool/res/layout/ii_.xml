@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="@dimen/ayp" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0353 n1:id="@id/n80" n1:layout_width="@dimen/ays" n1:layout_height="@dimen/ayo" n1:scaleType="centerCrop" n1:paddingEnd="@dimen/ayr" n1:layout_marginStart="@dimen/ayq" c5d="sac" c62="sac" c66="sac" />
+    <X.030i n1:textSize="8.0dip" n1:textColor="?cft" n1:ellipsize="end" n1:gravity="center" n1:id="@id/tvGiftScore" n1:background="@drawable/fma" n1:layout_width="wrap_content" n1:layout_height="11.0dip" n1:minWidth="17.0dip" n1:maxLines="1" n1:paddingStart="@dimen/vx" n1:paddingEnd="@dimen/vx" c5d="@id/n80" c5j="@id/n80" c62="@id/n80" style="@style/sk" />
+    <X.030i n1:textSize="10.0dip" n1:textColor="?cft" n1:ellipsize="end" n1:gravity="start|center" n1:id="@id/tvGiftWishes" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:maxLines="2" n1:textAlignment="viewStart" n1:layout_marginEnd="@dimen/aym" c5d="sac" c5j="sac" c61="@id/n80" c66="sac" style="@style/sk" />
+    <X.030i n1:textSize="@dimen/vf" n1:textColor="?f_n" n1:gravity="center_vertical" n1:id="@id/krz" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:paddingEnd="@dimen/vf" c5d="sac" c5j="sac" c61="@id/tvGiftWishes" c66="sac" />
+    <View n1:id="@id/q9m" n1:background="?f_1" n1:visibility="visible" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:alpha="0.0" c5d="sac" c5j="sac" c5r="1.0" c5w="sac" c66="sac" c6c="1.0" />
+</androidx.constraintlayout.widget.ConstraintLayout>

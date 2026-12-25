@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:id="@id/p1i" n1:background="@drawable/doj" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:visibility="gone" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="75.0dip" n1:paddingHorizontal="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textColor="?faq" n1:gravity="start|top" n1:id="@id/p1z" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vl" n1:text="@null" n1:lines="1" n1:layout_alignParentTop="true" n1:layout_toStartOf="@id/p1q" n1:layout_alignParentStart="true" fq3="true" style="@style/a_y" />
+    <X.030i n1:textColor="?fan" n1:gravity="start|bottom" n1:id="@id/p1k" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="@dimen/vl" n1:lines="1" n1:layout_alignParentBottom="true" n1:layout_marginEnd="@dimen/vi" n1:layout_toStartOf="@id/p1q" n1:layout_alignParentStart="true" style="@style/a_h" />
+    <X.030i n1:textColor="?f_n" n1:gravity="center" n1:id="@id/p1q" n1:background="@drawable/dol" n1:paddingLeft="@dimen/vf" n1:paddingRight="@dimen/vf" n1:layout_width="wrap_content" n1:layout_height="32.0dip" n1:maxWidth="@dimen/ve" n1:minWidth="84.0dip" n1:text="@null" n1:lines="1" n1:layout_centerVertical="true" n1:layout_alignParentEnd="true" n1:paddingHorizontal="@dimen/vf" style="@style/a_l" />
+</RelativeLayout>

@@ -1,0 +1,73 @@
+.class public final LX/1QS8;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LX/06Lk;
+
+
+# static fields
+.field public static final LIZIZ:LX/1QS8;
+
+
+# instance fields
+.field public final synthetic LIZ:LX/06Lk;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, LX/1QS8;
+
+    invoke-direct {v0}, LX/1QS8;-><init>()V
+
+    sput-object v0, LX/1QS8;->LIZIZ:LX/1QS8;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const-string v0, "https://search.tiktokv.com"
+
+    invoke-static {v0}, LX/06Uh;->LIZIZ(Ljava/lang/String;)LX/06Ko;
+
+    move-result-object v0
+
+    check-cast v0, LX/06Kr;
+
+    invoke-virtual {v0}, LX/06Kr;->build()Lcom/bytedance/ies/ugc/aweme/network/TTRetrofit;
+
+    move-result-object v0
+
+    iput-object v0, p0, LX/1QS8;->LIZ:LX/06Lk;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final create(Ljava/lang/Class;)Ljava/lang/Object;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
+            ">(",
+            "Ljava/lang/Class<",
+            "TT;>;)TT;"
+        }
+    .end annotation
+
+    iget-object v0, p0, LX/1QS8;->LIZ:LX/06Lk;
+
+    invoke-interface {v0, p1}, LX/06Lk;->create(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    return-object v0
+.end method

@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="106.0dip" n1:layout_height="wrap_content" n1:maxWidth="106.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <ImageView n1:theme="@style/yl" n1:id="@id/tbn" n1:layout_width="80.0dip" n1:layout_height="80.0dip" n1:src="@drawable/cyg" n1:scaleType="fitXY" n1:contentDescription="@null" c5j="sac" c62="sac" c66="sac" />
-    <ImageView n1:id="@id/tbp" n1:visibility="visible" n1:layout_width="12.0dip" n1:layout_height="6.0dip" n1:layout_marginTop="59.0dip" n1:src="@drawable/cyh" n1:scaleType="centerCrop" n1:contentDescription="@null" c5j="@id/tbl" c62="@id/tbl" c66="@id/tbl" />
-    <ImageView n1:theme="@style/yl" n1:id="@id/tbl" n1:background="@drawable/cyf" n1:layout_width="60.0dip" n1:layout_height="60.0dip" n1:contentDescription="@null" c5d="@id/tbn" c5j="@id/tbn" c62="@id/tbn" c66="@id/tbn" />
-    <ImageView n1:layout_gravity="center" n1:id="@id/tbm" n1:visibility="visible" n1:layout_width="56.0dip" n1:layout_height="56.0dip" n1:scaleType="centerCrop" c5d="@id/tbl" c5j="@id/tbl" c62="@id/tbl" c66="@id/tbl" />
-    <X.0cfZ n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center" n1:id="@id/tbo" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxLines="2" c5j="sac" c62="sac" c65="@id/tbp" g08="?cb" g09="1.0dip" gcz="bjs" />
-</androidx.constraintlayout.widget.ConstraintLayout>

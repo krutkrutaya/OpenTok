@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:gravity="start|center" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.17ev n1:layout_gravity="start|center" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <X.037n n1:layout_gravity="center" n1:background="@drawable/dpp" n1:padding="1.0dip" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:src="@drawable/drj" fn6="@drawable/erw" frc="true" />
+    </X.17ev>
+    <X.17ev n1:layout_gravity="start|center" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <X.037n n1:layout_gravity="center" n1:background="@drawable/dpp" n1:padding="1.0dip" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:src="@drawable/drj" fn6="@drawable/erw" frc="true" />
+    </X.17ev>
+    <X.17ev n1:layout_gravity="start|center" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <X.037n n1:layout_gravity="center" n1:background="@drawable/dpp" n1:padding="1.0dip" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:src="@drawable/drj" fn6="@drawable/erw" frc="true" />
+    </X.17ev>
+    <X.17ev n1:layout_gravity="start|center" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <X.037n n1:layout_gravity="center" n1:background="@drawable/dpp" n1:padding="1.0dip" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:src="@drawable/drj" fn6="@drawable/erw" frc="true" />
+    </X.17ev>
+    <X.030i n1:textColor="?cce" n1:ellipsize="end" n1:layout_gravity="start|center" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="0" n1:maxLines="1" n1:includeFontPadding="false" style="@style/aa3" />
+    <X.030i n1:textColor="?cce" n1:ellipsize="end" n1:layout_gravity="start|center" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="0" n1:maxLines="1" n1:includeFontPadding="false" style="@style/aa3" />
+    <X.030i n1:textColor="?cce" n1:ellipsize="end" n1:layout_gravity="start|center" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="0" n1:maxLines="1" n1:includeFontPadding="false" style="@style/aa3" />
+    <X.030i n1:textColor="?cce" n1:ellipsize="end" n1:layout_gravity="start|center" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="0" n1:maxLines="1" n1:includeFontPadding="false" style="@style/aa3" />
+</FrameLayout>

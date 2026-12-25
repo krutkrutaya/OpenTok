@@ -1,7 +1,0 @@
-package X;
-
-/* renamed from: X.05xm, reason: invalid class name and case insensitive filesystem */
-/* loaded from: D:\OpenTok\work\dex\classes4.dex */
-public final class C056005xm {
-    public static final 02zH LIZ = 02zF.LIZJ(new C056205xo());
-}

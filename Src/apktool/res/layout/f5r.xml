@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:layout_gravity="bottom" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.0nby n1:id="@id/irf" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="@dimen/ah7" by6="true" fri="@dimen/j0" ft0="true" g7g="true">
-        <LinearLayout n1:orientation="vertical" n1:id="@id/top_videoedit_view" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
-    </X.0nby>
-</FrameLayout>

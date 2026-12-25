@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center" n1:id="@id/psb" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5d="sac" c5j="sac" c62="sac" c66="sac">
+        <X.01de n1:layout_gravity="center" n1:id="@id/pyn" n1:layout_width="30.0dip" n1:layout_height="30.0dip" n1:layout_marginTop="0.0dip" fc2="false" fcc="true" />
+    </LinearLayout>
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/jbw" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:paddingStart="70.0dip" n1:paddingEnd="70.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac">
+        <ImageView n1:id="@id/jbu" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:src="@drawable/brh" n1:scaleType="centerCrop" />
+        <TextView n1:textSize="14.0dip" n1:textColor="@color/a00" n1:gravity="center_vertical" n1:layout_gravity="center_vertical" n1:id="@id/jbx" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="10.0dip" />
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView n1:id="@id/w1a" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

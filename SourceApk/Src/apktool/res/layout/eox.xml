@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="horizontal" n1:id="@id/tta" n1:background="?a0n" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="start|top" n1:id="@id/tt_" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="10.0dip" n1:layout_marginBottom="11.0dip" n1:layout_marginStart="12.0dip" gdn="@raw/icon_map_pin_fill" ggv="?f6" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:layout_gravity="center_vertical" n1:id="@id/ttb" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:layout_marginBottom="10.0dip" n1:maxLines="2" n1:layout_weight="1.0" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="8.0dip" gcz="bkh" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/tf2" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="24.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:layout_gravity="left|center" n1:id="@id/tf3" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:layout_marginBottom="10.0dip" n1:maxLines="1" c5_="true" c5d="sac" c5k="@id/tf0" c5s="0.0" c5t="s6t" c62="sac" c66="sac" gcz="bkb" />
+        <FrameLayout n1:id="@id/tf0" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:layout_marginStart="2.0dip" c5d="sac" c5j="sac" c61="@id/tf3" c66="sac">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a36" n1:ellipsize="end" n1:layout_gravity="center_vertical" n1:id="@id/tf1" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:layout_marginBottom="10.0dip" n1:text="@null" n1:maxLines="1" gcz="bke" />
+        </FrameLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <FrameLayout n1:layout_gravity="end" n1:id="@id/tt9" n1:layout_width="wrap_content" n1:layout_height="fill_parent">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/tt8" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="10.5dip" n1:layout_marginEnd="12.0dip" gdn="@raw/icon_x_mark" ggv="?f6" />
+    </FrameLayout>
+</LinearLayout>

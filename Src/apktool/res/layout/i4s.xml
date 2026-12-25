@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/wge" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5s="0.0" c62="sac" c66="sac">
-        <X.17QP n1:textAppearance="@style/sn" n1:textColor="?f9a" n1:id="@id/APKTOOL_DUPLICATE_id_0x7f0a82d5" n1:paddingLeft="4.0dip" n1:paddingTop="2.0dip" n1:paddingRight="4.0dip" n1:paddingBottom="2.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="17.0dip" n1:startColor="?f35" n1:endColor="?f36" n1:layout_marginEnd="8.0dip" n1:paddingHorizontal="4.0dip" n1:paddingVertical="2.0dip" byk="top_start_bottom_end" fp5="4.0dip" />
-        <X.0Scv n1:textColor="@color/bd" n1:ellipsize="marquee" n1:gravity="center_vertical" n1:layout_gravity="center_vertical" n1:id="@id/title" n1:focusable="true" n1:focusableInTouchMode="true" n1:fadingEdge="horizontal" n1:fadingEdgeLength="30.0dip" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:singleLine="true" n1:includeFontPadding="false" n1:layout_weight="1.0" n1:marqueeRepeatLimit="2" n1:requiresFadingEdge="horizontal" n1:textAlignment="viewStart" fq3="true" style="@style/a_d" />
-        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/qf7" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:layout_marginTop="2.0dip" n1:layout_marginStart="4.0dip" bzt="@drawable/ffi" />
-    </LinearLayout>
-</androidx.constraintlayout.widget.ConstraintLayout>

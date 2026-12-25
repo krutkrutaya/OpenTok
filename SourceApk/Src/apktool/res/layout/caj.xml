@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView n1:id="@id/hav" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_margin="6.0dip" bj2="?a11" bj3="8.0dip" bj4="0.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="12.0dip" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/n84" n1:layout_width="154.0dip" n1:layout_height="204.0dip" bc0="k28" />
+        <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="28.0dip" n1:layout_marginTop="12.0dip">
+            <X.031L n1:gravity="center" n1:id="@id/ech" n1:layout_width="0.0dip" n1:layout_height="28.0dip" n1:text="@null" n1:layout_weight="1.0" gc9="ydc" />
+            <androidx.cardview.widget.CardView n1:id="@id/eci" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:layout_marginStart="8.0dip" bj2="?c6" bj3="5.0dip" bj4="0.0dip">
+                <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/n8q" n1:layout_width="16.0dip" n1:layout_height="16.0dip" gdn="@raw/icon_trash_bin" ggv="?a30" />
+            </androidx.cardview.widget.CardView>
+        </LinearLayout>
+    </LinearLayout>
+    <include layout="@layout/car" />
+</androidx.cardview.widget.CardView>

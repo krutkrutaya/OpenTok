@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:background="?c9o" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="45.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:paddingHorizontal="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textColor="?f8i" n1:id="@id/iva" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="8.0dip" n1:text="@null" c62="sac" c66="sac" style="@style/a_a" />
+    <X.030i n1:textColor="?f8r" n1:id="@id/iv9" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:text="@null" c62="sac" c65="@id/iva" style="@style/a_y" />
+    <X.030i n1:textColor="?f8r" n1:id="@id/icb" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:text="@null" c65="@id/iv9" style="@style/a_y" />
+    <X.0353 n1:id="@id/icc" n1:layout_width="fill_parent" n1:layout_height="183.0dip" n1:layout_marginTop="8.0dip" c5j="sac" c62="sac" c65="@id/icb" frv="8.0dip" />
+    <include n1:layout_width="128.0dip" n1:layout_height="160.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginEnd="20.0dip" c5j="@id/icc" c66="@id/icc" layout="@layout/ioh" />
+    <X.030i n1:textColor="?f8r" n1:id="@id/c8b" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:text="@null" c62="sac" c65="@id/icc" style="@style/a_y" />
+    <X.0353 n1:id="@id/c8c" n1:layout_width="fill_parent" n1:layout_height="229.0dip" n1:layout_marginTop="8.0dip" c5j="sac" c62="sac" c65="@id/c8b" frv="8.0dip" />
+    <include n1:layout_width="296.0dip" n1:layout_height="118.0dip" n1:layout_marginBottom="11.0dip" c5d="@id/c8c" c5j="@id/c8c" c62="@id/c8c" layout="@layout/i95" />
+    <X.030i n1:textColor="?f8r" n1:id="@id/dn8" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:text="@null" c62="sac" c65="@id/c8c" style="@style/a_y" />
+    <X.0353 n1:id="@id/dn9" n1:layout_width="fill_parent" n1:layout_height="145.0dip" n1:layout_marginTop="8.0dip" c5j="sac" c62="sac" c65="@id/dn8" frv="8.0dip" />
+    <include n1:layout_width="212.0dip" n1:layout_height="29.0dip" n1:layout_marginTop="45.0dip" n1:layout_marginStart="5.0dip" c62="@id/dn9" c66="@id/dn9" layout="@layout/i96" />
+</androidx.constraintlayout.widget.ConstraintLayout>

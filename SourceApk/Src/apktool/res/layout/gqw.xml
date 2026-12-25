@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/ogh" n1:background="@null" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:orientation="horizontal" n1:id="@id/title_container" n1:background="@drawable/e05" n1:layout_width="fill_parent" n1:layout_height="52.0dip">
+        <X.030i n1:textSize="17.0sp" n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/tv_title_container_title" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:lineSpacingExtra="3.0sp" n1:layout_marginStart="92.0dip" n1:layout_marginEnd="92.0dip" bdf="17.0sp" bdg="13.0sp" bdi="4.0sp" bdj="uniform" bxt="e04" c5d="sac" c62="sac" c66="sac" />
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="end|center" n1:id="@id/lxj" n1:visibility="gone" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginEnd="22.0dip" bzt="?dqu" c0a="?a30" c5d="sac" c5k="@id/ei4" c66="sac" c6s="16.0dip" />
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="end|center" n1:id="@id/ei4" n1:visibility="gone" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginEnd="16.0dip" bzt="?e1w" c0a="?f8i" c5d="sac" c5j="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <FrameLayout n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <View n1:id="@id/view_shadow" n1:background="?oa" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+    </FrameLayout>
+    <X.034a n1:layout_gravity="center" n1:id="@id/prt" n1:background="?cb" n1:padding="6.0dip" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+    <X.034Y n1:id="@id/vo3" n1:background="?c9l" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+    <LinearLayout n1:orientation="vertical" n1:background="?c9o" n1:paddingBottom="33.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <View n1:id="@id/vzh" n1:background="?oa" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+        <X.030i n1:textColor="?fan" n1:ellipsize="end" n1:gravity="center" n1:id="@id/ttlive_mg_pre_approved_ahead_desc" n1:paddingTop="@dimen/wb" n1:paddingBottom="@dimen/wb" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginRight="16.0dip" n1:maxLines="1" n1:layout_marginHorizontal="16.0dip" n1:paddingVertical="@dimen/wb" style="@style/rz" />
+        <X.030i n1:textSize="14.0sp" n1:textColor="?faq" n1:gravity="center" n1:id="@id/w4r" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" style="@style/a_m" />
+        <X.030i n1:textSize="14.0sp" n1:textColor="?faq" n1:ellipsize="end" n1:gravity="center" n1:id="@id/ttlive_mg_max_apply_count_desc" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginRight="16.0dip" n1:text="@null" n1:maxLines="2" n1:layout_marginHorizontal="16.0dip" bdj="uniform" style="@style/a_m" />
+        <X.0367 n1:id="@id/vzi" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="44.0dip" n1:layout_marginTop="13.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5d="sac" c5j="sac" c60="sac" c66="sac" fp5="@dimen/wb" style="@style/a8l" />
+        <X.030i n1:textSize="16.0sp" n1:textColor="?fan" n1:ellipsize="end" n1:gravity="center" n1:id="@id/z7m" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="18.0dip" n1:layout_marginRight="16.0dip" n1:text="@null" n1:maxLines="1" n1:layout_marginHorizontal="16.0dip" bdj="uniform" style="@style/a_o" />
+    </LinearLayout>
+</LinearLayout>

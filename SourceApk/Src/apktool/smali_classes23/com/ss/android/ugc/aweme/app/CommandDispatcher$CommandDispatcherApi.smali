@@ -1,0 +1,46 @@
+.class public interface abstract Lcom/ss/android/ugc/aweme/app/CommandDispatcher$CommandDispatcherApi;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/ss/android/ugc/aweme/app/CommandDispatcher;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "CommandDispatcherApi"
+.end annotation
+
+
+# virtual methods
+.method public abstract doPost(Ljava/lang/String;Ljava/util/Map;)Lcom/google/common/util/concurrent/ListenableFuture;
+    .param p1    # Ljava/lang/String;
+        .annotation runtime LX/06vA;
+        .end annotation
+    .end param
+    .param p2    # Ljava/util/Map;
+        .annotation runtime LX/06vN;
+        .end annotation
+    .end param
+    .annotation runtime LX/06qn;
+    .end annotation
+
+    .annotation runtime LX/06ts;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            ">;)",
+            "Lcom/google/common/util/concurrent/ListenableFuture<",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+.end method

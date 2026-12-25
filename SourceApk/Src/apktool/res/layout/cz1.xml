@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:paddingBottom="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:id="@id/usa" n1:paddingLeft="36.0dip" n1:paddingRight="36.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="36.0dip" c5j="sac" c62="sac" c66="sac">
+        <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:id="@id/us_" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+            <FrameLayout n1:layout_width="72.0dip" n1:layout_height="82.0dip" n1:layout_marginTop="20.0dip">
+                <X.039t n1:layout_gravity="center|top" n1:id="@id/umj" n1:focusable="false" n1:layout_width="72.0dip" n1:layout_height="72.0dip" gbo="y5m" />
+                <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center|bottom" n1:id="@id/unz" n1:visibility="gone" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:contentDescription="follow" />
+            </FrameLayout>
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/uq5" n1:focusable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:maxLines="1" gcz="bjh" />
+            <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:id="@id/url" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+    <FrameLayout n1:id="@id/vrz" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginHorizontal="16.0dip" c5j="sac" c62="sac" c65="@id/usa">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/mco" n1:paddingTop="1.0dip" n1:paddingBottom="1.0dip" n1:focusable="false" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="3.0dip" n1:maxLines="2" n1:paddingVertical="1.0dip" gcz="bk_" />
+    </FrameLayout>
+    <FrameLayout n1:id="@id/usv" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5j="sac" c62="sac" c65="@id/vrz" />
+    <FrameLayout n1:id="@id/unh" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="12.0dip" n1:layout_marginTop="14.0dip" n1:layout_marginRight="12.0dip" n1:layout_marginHorizontal="12.0dip" c5j="sac" c62="sac" c65="@id/usa" />
+    <FrameLayout n1:id="@id/ung" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="12.0dip" n1:layout_marginTop="14.0dip" n1:layout_marginRight="12.0dip" n1:layout_marginHorizontal="12.0dip" c5j="sac" c62="sac" c65="@id/unh" />
+    <com.ss.android.ugc.aweme.relation.follow.ui.RelationButton n1:id="@id/vrm" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c66="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

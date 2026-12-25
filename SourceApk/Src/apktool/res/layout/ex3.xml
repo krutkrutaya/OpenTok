@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:background="?cb" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/r9c" n1:layout_width="fill_parent" n1:layout_height="44.0dip" c66="sac" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/lm2" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="30.0dip" n1:text="@null" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c62="sac" c65="@id/r9c" gcz="bje" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/d04" n1:paddingTop="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" c62="sac" c65="@id/lm2" gcz="bjq" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/lmm" n1:paddingTop="12.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" c62="sac" c65="@id/d04" gcz="bjq" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/tv_edit_hint" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" c5e="@id/xkq" c62="sac" c65="@id/lmm" gcz="bjq" />
+        <include n1:id="@id/xkq" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c62="sac" c65="@id/tv_edit_hint" layout="@layout/eyo" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.recyclerview.widget.RecyclerView n1:layout_gravity="bottom" n1:id="@id/xkr" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+</FrameLayout>

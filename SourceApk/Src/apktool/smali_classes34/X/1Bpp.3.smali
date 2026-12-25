@@ -1,0 +1,27 @@
+.class public interface abstract LX/1Bpp;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# virtual methods
+.method public abstract LIZ(LX/063i;LX/03z4;)Ljava/lang/Object;
+    .param p1    # LX/063i;
+        .annotation runtime LX/0Bok;
+        .end annotation
+    .end param
+    .annotation runtime LX/06wS;
+        value = "/aweme/v1/search/ecom_rec/history_words/"
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "LX/063i;",
+            "LX/03z4<",
+            "-",
+            "Ljava/lang/String;",
+            ">;)",
+            "Ljava/lang/Object;"
+        }
+    .end annotation
+.end method

@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="30.0dip" n1:layout_height="30.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.icon.TuxIconView n1:theme="@style/yz" n1:id="@id/nma" n1:layout_width="28.0dip" n1:layout_height="28.0dip" c62="sac" c66="sac" />
-    <X.03Iu n1:id="@id/ps9" n1:visibility="gone" n1:layout_width="28.0dip" n1:layout_height="28.0dip" c62="sac" c66="sac" />
-    <com.bytedance.tux.status.loading.TuxSpinner n1:id="@id/yt5" n1:visibility="gone" n1:layout_width="28.0dip" n1:layout_height="28.0dip" c62="sac" c66="sac" gdn="@raw/icon_spinner_normal" ggv="?f6" />
-    <com.bytedance.tux.icon.TuxIconView n1:id="@id/uik" n1:visibility="gone" n1:layout_width="30.0dip" n1:layout_height="30.0dip" n1:layout_marginBottom="2.0dip" n1:contentDescription="@null" n1:layout_marginEnd="2.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" gdn="@raw/icon_color_right_bottom_checkbox" />
-</androidx.constraintlayout.widget.ConstraintLayout>

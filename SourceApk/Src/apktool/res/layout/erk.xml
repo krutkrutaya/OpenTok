@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.10j0 n1:orientation="vertical" n1:paddingLeft="16.0dip" n1:paddingTop="12.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="12.0dip" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="16.0dip" n1:paddingVertical="12.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="top" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <X.03GZ n1:layout_width="32.0dip" n1:layout_height="32.0dip" gfv="32.0dip" gg1="999.0dip" gg4="32.0dip" />
+        <LinearLayout n1:orientation="vertical" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:layout_marginStart="8.0dip">
+            <X.03GZ n1:layout_width="78.0dip" n1:layout_height="12.0dip" n1:layout_marginTop="2.0dip" gfv="12.0dip" gg1="4.0dip" gg4="78.0dip" />
+            <X.03GZ n1:layout_width="150.0dip" n1:layout_height="12.0dip" n1:layout_marginTop="4.0dip" gfv="12.0dip" gg1="4.0dip" gg4="150.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+    <X.03GZ n1:layout_width="fill_parent" n1:layout_height="12.0dip" n1:layout_marginTop="12.0dip" gfv="12.0dip" gg1="4.0dip" gg4="q_q" />
+    <X.03GZ n1:layout_width="fill_parent" n1:layout_height="12.0dip" n1:layout_marginTop="8.0dip" gfv="12.0dip" gg1="4.0dip" gg4="q_q" />
+    <FrameLayout n1:clipChildren="true" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:paddingStart="16.0dip" n1:layout_marginStart="-16.0dip" n1:layout_marginEnd="-16.0dip">
+        <LinearLayout n1:gravity="start" n1:layout_gravity="start" n1:orientation="horizontal" n1:clipChildren="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+            <X.03GZ n1:id="@id/txq" n1:layout_width="0.0dip" n1:layout_height="0.0dip" gg1="12.0dip" />
+            <X.03GZ n1:id="@id/txr" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_marginStart="8.0dip" gg1="12.0dip" />
+            <X.03GZ n1:id="@id/txs" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_marginStart="8.0dip" gg1="12.0dip" />
+        </LinearLayout>
+    </FrameLayout>
+</X.10j0>

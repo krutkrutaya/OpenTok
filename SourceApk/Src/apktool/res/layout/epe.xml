@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="@drawable/cyy" n1:paddingTop="@dimen/vf" n1:paddingBottom="@dimen/vf" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="@dimen/vi" n1:paddingEnd="@dimen/vi" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/tv_review_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="@dimen/w5" n1:maxLines="1" c5_="true" c5e="@id/tv_review_desc" c5j="@id/djl" c5s="0.0" c5t="s6t" c62="sac" c66="sac" c68="s6t" gcz="bjs" gey="11.0dip" />
+    <X.0BAq n1:textColor="?a32" n1:ellipsize="end" n1:id="@id/tv_review_desc" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vp" n1:maxLines="2" n1:layout_marginEnd="@dimen/w5" c5_="true" c5d="sac" c5j="@id/djl" c5s="0.0" c5t="s6t" c62="sac" c65="@id/tv_review_title" gcz="bkc" gey="11.0dip" />
+    <X.01Y5 n1:id="@id/djl" n1:layout_width="wrap_content" n1:layout_height="wrap_content" bf4="ywk" boi="m3g" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/m3g" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:importantForAccessibility="no" c5d="sac" c5j="sac" c66="sac" gdn="@raw/icon_chevron_right_offset_ltr" ggv="?a32" />
+</androidx.constraintlayout.widget.ConstraintLayout>

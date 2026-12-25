@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:gravity="start|center" n1:layout_width="wrap_content" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textSize="11.0dip" n1:textColor="?cce" n1:id="@id/take_the_stage_text_now_performing" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:includeFontPadding="false" c5e="@id/take_the_stage_text_performer_name" c62="sac" c66="sac" c68="s6t" style="@style/a_x" />
+    <X.030i n1:textSize="11.0dip" n1:textColor="?cce" n1:id="@id/text_perform_time" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:includeFontPadding="false" n1:layout_marginStart="4.0dip" c5b="@id/take_the_stage_text_now_performing" c61="@id/take_the_stage_text_now_performing" style="@style/a_x" />
+    <X.030i n1:textSize="15.0dip" n1:textColor="?cce" n1:ellipsize="end" n1:id="@id/take_the_stage_text_performer_name" n1:layout_width="0.0dip" n1:layout_height="20.0dip" n1:layout_marginTop="2.0dip" n1:singleLine="true" n1:includeFontPadding="false" bdf="15.0dip" bdg="12.0dip" bdj="uniform" c5_="true" c5d="sac" c62="sac" c65="@id/take_the_stage_text_now_performing" c6a="300.0dip" style="@style/a_k" />
+    <View n1:id="@id/view_performer_follow" n1:background="@drawable/f31" n1:visibility="gone" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:layout_marginStart="4.0dip" c5d="@id/take_the_stage_text_performer_name" c61="@id/take_the_stage_text_performer_name" c66="@id/take_the_stage_text_performer_name" />
+</androidx.constraintlayout.widget.ConstraintLayout>

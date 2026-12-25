@@ -1,0 +1,44 @@
+package X;
+
+import android.content.SharedPreferences;
+
+/* renamed from: X.0Kvh, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes11.dex */
+public final class C76620Kvh {
+    public boolean LIZ;
+    public SharedPreferences LIZIZ;
+    public SharedPreferences.Editor LIZJ;
+
+    public final Object LIZ(String str) {
+        SharedPreferences sharedPreferences = this.LIZIZ;
+        return sharedPreferences != null ? sharedPreferences.getString(str, "") : "";
+    }
+
+    public final void LIZIZ(Object obj, String str, boolean z) {
+        synchronized (this) {
+            if (this.LIZJ == null) {
+                this.LIZJ = this.LIZIZ.edit();
+            }
+        }
+        if (obj instanceof String) {
+            this.LIZJ.putString(str, (String) obj);
+        } else if (obj instanceof Integer) {
+            this.LIZJ.putInt(str, ((Integer) obj).intValue());
+        } else if (obj instanceof Boolean) {
+            this.LIZJ.putBoolean(str, ((Boolean) obj).booleanValue());
+        } else if (obj instanceof Float) {
+            this.LIZJ.putFloat(str, ((Float) obj).floatValue());
+        } else if (obj instanceof Long) {
+            this.LIZJ.putLong(str, ((Long) obj).longValue());
+        } else if (obj == null) {
+            return;
+        } else {
+            this.LIZJ.putString(str, obj.toString());
+        }
+        if (z) {
+            this.LIZJ.apply();
+        } else {
+            this.LIZJ.commit();
+        }
+    }
+}

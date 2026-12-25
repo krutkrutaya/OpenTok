@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:layout_width="fill_parent" n1:layout_height="204.0dip">
+        <ScrollView n1:layout_gravity="center" n1:scrollbars="none" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <X.10Xz n1:layout_gravity="center_horizontal" n1:id="@id/k3_" n1:layout_width="164.0dip" n1:layout_height="wrap_content" g0e="@layout/cap" />
+        </ScrollView>
+    </FrameLayout>
+    <ScrollView n1:scrollbars="none" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="20.0dip">
+        <androidx.cardview.widget.CardView n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" bj2="?a11" bj3="8.0dip" bj4="0.0dip">
+            <LinearLayout n1:orientation="vertical" n1:paddingTop="20.0dip" n1:paddingBottom="20.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip">
+                <X.1D1W n1:textColor="?a30" n1:layout_gravity="start|center" n1:id="@id/jds" n1:layout_width="fill_parent" n1:layout_height="48.0dip" gcz="bjq" />
+                <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="48.0dip">
+                    <X.1D1W n1:textColor="?a30" n1:id="@id/jdl" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="5.0" gcz="bjq" />
+                    <X.1D1W n1:textColor="?a30" n1:id="@id/jd8" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="8.0" n1:layout_marginStart="32.0dip" gcz="bjq" />
+                </LinearLayout>
+                <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="48.0dip">
+                    <X.1D1W n1:textColor="?a30" n1:id="@id/jdm" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="5.0" gcz="bjq" />
+                    <X.1D1W n1:textColor="?a30" n1:id="@id/jd9" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="8.0" n1:layout_marginStart="32.0dip" gcz="bjq" />
+                </LinearLayout>
+                <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="48.0dip">
+                    <X.1D1W n1:textColor="?a30" n1:id="@id/jdn" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="5.0" gcz="bjq" />
+                    <X.1D1W n1:textColor="?a30" n1:id="@id/jd_" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="8.0" n1:layout_marginStart="32.0dip" gcz="bjq" />
+                </LinearLayout>
+                <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="48.0dip">
+                    <X.1D1W n1:textColor="?a30" n1:id="@id/jdo" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="5.0" gcz="bjq" />
+                    <X.1D1W n1:textColor="?a30" n1:id="@id/jda" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="8.0" n1:layout_marginStart="32.0dip" gcz="bjq" />
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+    </ScrollView>
+</LinearLayout>

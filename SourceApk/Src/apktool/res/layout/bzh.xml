@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/upload_preview" n1:background="@color/b7" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:layout_gravity="center" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <VideoView n1:layout_gravity="center" n1:id="@id/video_view" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    </LinearLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="@color/bf" n1:layout_gravity="start|top" n1:id="@id/upload_cancel" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" n1:text="@string/fs2" n1:layout_marginStart="30.0dip" gcz="bji" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="@color/bf" n1:layout_gravity="end|top" n1:id="@id/upload_confirm" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" n1:text="@null" n1:layout_marginEnd="30.0dip" gcz="bji" />
+</FrameLayout>

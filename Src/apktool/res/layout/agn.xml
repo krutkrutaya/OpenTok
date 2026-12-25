@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:paddingTop="19.0dip" n1:paddingBottom="19.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingVertical="19.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/hqo" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="" c5d="sac" c62="sac" c66="sac" gcz="bjq" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?vi" n1:id="@id/n24" n1:background="@drawable/ain" n1:paddingLeft="5.0dip" n1:paddingTop="1.0dip" n1:paddingRight="5.0dip" n1:paddingBottom="1.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="15.0dip" n1:paddingHorizontal="5.0dip" n1:paddingVertical="1.0dip" c5d="sac" c61="@id/hqo" c66="sac" gcz="bkh" />
-    <com.bytedance.tux.icon.TuxIconView n1:id="@id/trash_bin" n1:layout_width="18.0dip" n1:layout_height="20.879974dip" n1:layout_marginEnd="15.0dip" c5d="sac" c5j="sac" c66="sac" gdn="@raw/icon_trash_bin" ggv="?o9" />
-</androidx.constraintlayout.widget.ConstraintLayout>

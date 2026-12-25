@@ -1,0 +1,107 @@
+package com.ss.android.ugc.aweme.notice.repo.list.bean;
+
+import X.03EW;
+import X.C753602y4;
+import com.ss.android.ugc.aweme.base.api.BaseResponse;
+import com.ss.android.ugc.aweme.feed.model.LogPbBean;
+import java.util.List;
+import kotlin.jvm.internal.Intrinsics;
+
+/* loaded from: D:\OpenTok\work\dex\classes37.dex */
+public final class InboxSearchResponse extends BaseResponse {
+
+    @03EW("cursor")
+    public final String cursor;
+
+    @03EW("has_more")
+    public final Integer has_more;
+
+    @03EW("log_pb")
+    public final LogPbBean lobPb;
+
+    @03EW("notice_list")
+    public List<? extends MusNotice> notices;
+
+    @03EW("total")
+    public final Integer total;
+
+    public InboxSearchResponse() {
+        this(null, null, 0, null, null);
+    }
+
+    public InboxSearchResponse(List<? extends MusNotice> list, String str, Integer num, Integer num2, LogPbBean logPbBean) {
+        this.notices = list;
+        this.cursor = str;
+        this.total = num;
+        this.has_more = num2;
+        this.lobPb = logPbBean;
+    }
+
+    public final InboxSearchResponse copy(List<? extends MusNotice> list, String str, Integer num, Integer num2, LogPbBean logPbBean) {
+        return new InboxSearchResponse(list, str, num, num2, logPbBean);
+    }
+
+    public boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof InboxSearchResponse)) {
+            return false;
+        }
+        InboxSearchResponse inboxSearchResponse = (InboxSearchResponse) obj;
+        return Intrinsics.LJI(this.notices, inboxSearchResponse.notices) && Intrinsics.LJI(this.cursor, inboxSearchResponse.cursor) && Intrinsics.LJI(this.total, inboxSearchResponse.total) && Intrinsics.LJI(this.has_more, inboxSearchResponse.has_more) && Intrinsics.LJI(this.lobPb, inboxSearchResponse.lobPb);
+    }
+
+    public final String getCursor() {
+        return this.cursor;
+    }
+
+    public final Integer getHas_more() {
+        return this.has_more;
+    }
+
+    public final LogPbBean getLobPb() {
+        return this.lobPb;
+    }
+
+    public final List<MusNotice> getNotices() {
+        return this.notices;
+    }
+
+    public final Integer getTotal() {
+        return this.total;
+    }
+
+    public int hashCode() {
+        List<? extends MusNotice> list = this.notices;
+        int iHashCode = (list == null ? 0 : list.hashCode()) * 31;
+        String str = this.cursor;
+        int iHashCode2 = (iHashCode + (str == null ? 0 : str.hashCode())) * 31;
+        Integer num = this.total;
+        int iHashCode3 = (iHashCode2 + (num == null ? 0 : num.hashCode())) * 31;
+        Integer num2 = this.has_more;
+        int iHashCode4 = (iHashCode3 + (num2 == null ? 0 : num2.hashCode())) * 31;
+        LogPbBean logPbBean = this.lobPb;
+        return iHashCode4 + (logPbBean != null ? logPbBean.hashCode() : 0);
+    }
+
+    public final void setNotices(List<? extends MusNotice> list) {
+        this.notices = list;
+    }
+
+    public String toString() {
+        StringBuilder sbLIZ = C753602y4.LIZ();
+        sbLIZ.append("InboxSearchResponse(notices=");
+        sbLIZ.append(this.notices);
+        sbLIZ.append(", cursor=");
+        sbLIZ.append(this.cursor);
+        sbLIZ.append(", total=");
+        sbLIZ.append(this.total);
+        sbLIZ.append(", has_more=");
+        sbLIZ.append(this.has_more);
+        sbLIZ.append(", lobPb=");
+        sbLIZ.append(this.lobPb);
+        sbLIZ.append(')');
+        return C753602y4.LIZIZ(sbLIZ);
+    }
+}

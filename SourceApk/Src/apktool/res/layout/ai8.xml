@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/tux_icon" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="1.5dip" n1:importantForAccessibility="no" c62="sac" c66="sac" gdn="@raw/icon_info_circle" gdq="12.0dip" ge3="12.0dip" ggv="?f8" />
+    <X.10qk n1:textColor="?f8" n1:id="@id/tv_content" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:textAlignment="viewStart" n1:layout_marginStart="2.0dip" c5_="true" c5j="sac" c5s="0.0" c61="@id/tux_icon" c66="sac" gcz="bkh" />
+</merge>

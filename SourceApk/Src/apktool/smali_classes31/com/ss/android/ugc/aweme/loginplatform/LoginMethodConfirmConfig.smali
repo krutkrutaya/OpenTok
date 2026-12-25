@@ -1,0 +1,57 @@
+.class public final Lcom/ss/android/ugc/aweme/loginplatform/LoginMethodConfirmConfig;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field public final body:Ljava/lang/String;
+    .annotation runtime LX/03EW;
+        value = "body"
+    .end annotation
+.end field
+
+.field public final cancelBtnText:Ljava/lang/String;
+    .annotation runtime LX/03EW;
+        value = "cancel_btn_text"
+    .end annotation
+.end field
+
+.field public final okBtnText:Ljava/lang/String;
+    .annotation runtime LX/03EW;
+        value = "ok_btn_text"
+    .end annotation
+.end field
+
+.field public final title:Ljava/lang/String;
+    .annotation runtime LX/03EW;
+        value = "title"
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    invoke-direct {p0, v0, v0, v0, v0}, Lcom/ss/android/ugc/aweme/loginplatform/LoginMethodConfirmConfig;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/ss/android/ugc/aweme/loginplatform/LoginMethodConfirmConfig;->title:Ljava/lang/String;
+
+    iput-object p2, p0, Lcom/ss/android/ugc/aweme/loginplatform/LoginMethodConfirmConfig;->body:Ljava/lang/String;
+
+    iput-object p3, p0, Lcom/ss/android/ugc/aweme/loginplatform/LoginMethodConfirmConfig;->okBtnText:Ljava/lang/String;
+
+    iput-object p4, p0, Lcom/ss/android/ugc/aweme/loginplatform/LoginMethodConfirmConfig;->cancelBtnText:Ljava/lang/String;
+
+    return-void
+.end method

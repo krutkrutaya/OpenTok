@@ -1,0 +1,104 @@
+.class public final Lni/shikatu/okhttp3/internal/platform/android/BouncyCastleSocketAdapter$Companion$factory$1;
+.super Ljava/lang/Object;
+.source "BouncyCastleSocketAdapter.kt"
+
+# interfaces
+.implements Lni/shikatu/okhttp3/internal/platform/android/DeferredSocketAdapter$Factory;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lni/shikatu/okhttp3/internal/platform/android/BouncyCastleSocketAdapter;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation runtime Lni/shikatu/kotlin/Metadata;
+    d1 = {
+        "\u0000\u001d\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000*\u0001\u0000\u0008\n\u0018\u00002\u00020\u0001J\u0010\u0010\u0002\u001a\u00020\u00032\u0006\u0010\u0004\u001a\u00020\u0005H\u0016J\u0010\u0010\u0006\u001a\u00020\u00072\u0006\u0010\u0004\u001a\u00020\u0005H\u0016\u00a8\u0006\u0008"
+    }
+    d2 = {
+        "ni/shikatu/okhttp3/internal/platform/android/BouncyCastleSocketAdapter$Companion$factory$1",
+        "Lni/shikatu/okhttp3/internal/platform/android/DeferredSocketAdapter$Factory;",
+        "matchesSocket",
+        "",
+        "sslSocket",
+        "Ljavax/net/ssl/SSLSocket;",
+        "create",
+        "Lni/shikatu/okhttp3/internal/platform/android/SocketAdapter;",
+        "okhttp"
+    }
+    k = 0x1
+    mv = {
+        0x2,
+        0x2,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# direct methods
+.method constructor <init>()V
+    .locals 0
+
+    .line 60
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public create(Ljavax/net/ssl/SSLSocket;)Lni/shikatu/okhttp3/internal/platform/android/SocketAdapter;
+    .locals 1
+    .param p1, "sslSocket"    # Ljavax/net/ssl/SSLSocket;
+
+    const-string v0, "sslSocket"
+
+    invoke-static {p1, v0}, Lni/shikatu/kotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 63
+    new-instance v0, Lni/shikatu/okhttp3/internal/platform/android/BouncyCastleSocketAdapter;
+
+    invoke-direct {v0}, Lni/shikatu/okhttp3/internal/platform/android/BouncyCastleSocketAdapter;-><init>()V
+
+    check-cast v0, Lni/shikatu/okhttp3/internal/platform/android/SocketAdapter;
+
+    return-object v0
+.end method
+
+.method public matchesSocket(Ljavax/net/ssl/SSLSocket;)Z
+    .locals 1
+    .param p1, "sslSocket"    # Ljavax/net/ssl/SSLSocket;
+
+    const-string v0, "sslSocket"
+
+    invoke-static {p1, v0}, Lni/shikatu/kotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 61
+    sget-object v0, Lni/shikatu/okhttp3/internal/platform/android/BouncyCastleSocketAdapter;->Companion:Lni/shikatu/okhttp3/internal/platform/android/BouncyCastleSocketAdapter$Companion;
+
+    invoke-virtual {v0}, Lni/shikatu/okhttp3/internal/platform/android/BouncyCastleSocketAdapter$Companion;->isSupported()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    instance-of v0, p1, Lorg/bouncycastle/jsse/BCSSLSocket;
+
+    if-eqz v0, :cond_0
+
+    const/4 v0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    :goto_0
+    return v0
+.end method

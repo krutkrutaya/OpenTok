@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:id="@id/tv_post_type" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="22.0dip" n1:alpha="0.35" n1:layout_marginStart="22.0dip" gcz="bke" />
-    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end" n1:id="@id/lwp" n1:background="@drawable/aq_" n1:visibility="gone" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:layout_marginTop="16.0dip" n1:contentDescription="@null" n1:layout_marginEnd="16.0dip" gdn="@raw/icon_pen_fill" gdq="20.0dip" ge3="20.0dip" ggv="?a0p" />
-</FrameLayout>

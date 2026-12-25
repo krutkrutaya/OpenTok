@@ -1,3 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|top" n1:id="@id/i65" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="6.0dip" n1:layout_alignParentTop="true" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="6.0dip" n1:layout_alignParentEnd="true" c5j="sac" c66="sac" gdn="@raw/icon_templates_cards_fill" gdw="true" ggv="?f6" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android" />

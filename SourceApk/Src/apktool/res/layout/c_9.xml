@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.tux.skeleton.TuxSkeletonLayout n1:orientation="vertical" n1:background="?a0t" n1:layout_width="fill_parent" n1:layout_height="fill_parent" gfw="true" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <X.03GZ n1:layout_width="fill_parent" n1:layout_height="17.0dip" n1:layout_marginLeft="@dimen/vl" n1:layout_marginTop="8.5dip" n1:layout_marginRight="@dimen/vl" n1:layout_marginBottom="8.5dip" n1:layout_marginHorizontal="@dimen/vl" n1:layout_marginVertical="8.5dip" gfv="17.0dip" gfw="true" gfy="?a1f" gg1="@dimen/d9" gg4="q_q" />
+        <X.03GZ n1:layout_width="fill_parent" n1:layout_height="63.0dip" n1:layout_marginLeft="@dimen/vl" n1:layout_marginTop="8.0dip" n1:layout_marginRight="@dimen/vl" n1:layout_marginBottom="16.0dip" n1:layout_marginHorizontal="@dimen/vl" gfv="63.0dip" gfw="true" gfy="?a1f" gg1="@dimen/d6" gg4="q_q" />
+        <X.03GZ n1:layout_width="139.0dip" n1:layout_height="22.0dip" n1:layout_marginLeft="@dimen/vl" n1:layout_marginTop="8.0dip" n1:layout_marginRight="@dimen/vl" n1:layout_marginBottom="8.0dip" n1:layout_marginHorizontal="@dimen/vl" n1:layout_marginVertical="8.0dip" gfv="22.0dip" gfw="true" gfy="?a1f" gg1="@dimen/d9" gg4="139.0dip" />
+        <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginLeft="8.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginRight="8.0dip" n1:layout_weight="1.0" n1:layout_marginHorizontal="8.0dip">
+            <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <include n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginRight="@dimen/w5" n1:layout_weight="1.0" layout="@layout/c_8" />
+                <include n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginRight="@dimen/w5" n1:layout_weight="1.0" layout="@layout/c_8" />
+            </LinearLayout>
+            <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <include n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginRight="@dimen/w5" n1:layout_weight="1.0" layout="@layout/c_8" />
+                <include n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginRight="@dimen/w5" n1:layout_weight="1.0" layout="@layout/c_8" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</com.bytedance.tux.skeleton.TuxSkeletonLayout>

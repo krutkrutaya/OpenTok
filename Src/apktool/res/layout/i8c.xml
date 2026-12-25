@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:orientation="horizontal" n1:id="@id/wfw" n1:background="@drawable/edk" n1:layout_width="fill_parent" n1:layout_height="66.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <androidx.recyclerview.widget.RecyclerView n1:layout_gravity="center_vertical" n1:id="@id/oak" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginStart="9.0dip" />
-</LinearLayout>

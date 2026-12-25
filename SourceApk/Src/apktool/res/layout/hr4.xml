@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/k4b" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layoutDirection="ltr" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1JRi n1:layout_gravity="center_vertical" n1:id="@id/q_y" n1:layout_width="fill_parent" n1:layout_height="24.0dip" />
+    <X.0353 n1:layout_gravity="start|center" n1:id="@id/q_w" n1:visibility="gone" n1:layout_width="37.0dip" n1:layout_height="16.0dip" n1:scaleType="fitXY" />
+    <X.0353 n1:layout_gravity="start|center" n1:id="@id/q_x" n1:visibility="gone" n1:layout_width="37.0dip" n1:layout_height="16.0dip" n1:scaleType="fitXY" />
+    <X.01de n1:layout_gravity="start|center" n1:id="@id/q_u" n1:visibility="gone" n1:layout_width="185.0dip" n1:layout_height="61.0dip" n1:layout_marginTop="1.0dip" />
+    <X.01de n1:layout_gravity="start|center" n1:id="@id/q_v" n1:visibility="gone" n1:layout_width="185.0dip" n1:layout_height="61.0dip" n1:layout_marginTop="1.0dip" />
+    <FrameLayout n1:layout_gravity="center_vertical" n1:id="@id/q_2" n1:visibility="gone" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="16.0dip" />
+    <FrameLayout n1:layout_gravity="center_vertical" n1:id="@id/q_3" n1:visibility="gone" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="16.0dip" />
+    <FrameLayout n1:layout_gravity="center_vertical" n1:id="@id/wave_animation_container" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="16.0dip" />
+    <X.0353 n1:id="@id/q9w" n1:visibility="gone" n1:layout_width="50.0dip" n1:layout_height="fill_parent" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_gravity="start|center" n1:id="@id/j8g" n1:visibility="gone" n1:clipChildren="true" n1:clipToPadding="true" n1:layout_width="wrap_content" n1:layout_height="30.0dip">
+        <X.03AA n1:id="@id/j8b" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="30.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_gravity="end|center" n1:id="@id/j8f" n1:visibility="gone" n1:clipChildren="true" n1:clipToPadding="true" n1:layout_width="wrap_content" n1:layout_height="30.0dip">
+        <X.03AA n1:id="@id/j8a" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="30.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+        <X.03AA n1:id="@id/j8d" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="30.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.03AA n1:id="@id/j8e" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="30.0dip" />
+    <FrameLayout n1:layout_gravity="center_vertical" n1:id="@id/j7s" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <X.01de n1:layout_gravity="center" n1:id="@id/j7_" n1:visibility="gone" n1:layout_width="72.0dip" n1:layout_height="36.0dip" />
+        <X.01de n1:layout_gravity="center" n1:id="@id/j7u" n1:visibility="gone" n1:layout_width="30.0dip" n1:layout_height="30.0dip" />
+        <X.01de n1:layout_gravity="center" n1:id="@id/j7a" n1:visibility="gone" n1:layout_width="72.0dip" n1:layout_height="36.0dip" />
+        <X.01de n1:layout_gravity="center" n1:id="@id/j7v" n1:visibility="gone" n1:layout_width="30.0dip" n1:layout_height="30.0dip" />
+    </FrameLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_gravity="end|center" n1:id="@id/k25" n1:visibility="gone" n1:clipChildren="true" n1:clipToPadding="true" n1:layout_width="wrap_content" n1:layout_height="16.0dip">
+        <X.03AA n1:layout_gravity="center" n1:id="@id/k26" n1:layout_width="wrap_content" n1:layout_height="20.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.0353 n1:layout_gravity="start|center" n1:id="@id/q9y" n1:visibility="visible" n1:layout_width="25.0dip" n1:layout_height="40.0dip" n1:layout_marginBottom="1.0dip" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_gravity="end|center" n1:id="@id/x7e" n1:visibility="gone" n1:clipChildren="true" n1:clipToPadding="true" n1:layout_width="wrap_content" n1:layout_height="16.0dip">
+        <X.03AA n1:layout_gravity="center" n1:id="@id/x7f" n1:layout_width="wrap_content" n1:layout_height="20.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.0353 n1:layout_gravity="start|center" n1:id="@id/qa_" n1:visibility="visible" n1:layout_width="25.0dip" n1:layout_height="40.0dip" n1:layout_marginBottom="1.0dip" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_gravity="end|center" n1:id="@id/third_wind_animation" n1:visibility="gone" n1:clipChildren="true" n1:clipToPadding="true" n1:layout_width="wrap_content" n1:layout_height="16.0dip">
+        <X.03AA n1:layout_gravity="center" n1:id="@id/third_wind_animation_content" n1:layout_width="wrap_content" n1:layout_height="20.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.0353 n1:layout_gravity="start|center" n1:id="@id/qae" n1:visibility="visible" n1:layout_width="25.0dip" n1:layout_height="40.0dip" n1:layout_marginBottom="1.0dip" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_gravity="end|center" n1:id="@id/kjd" n1:visibility="gone" n1:clipChildren="true" n1:clipToPadding="true" n1:layout_width="wrap_content" n1:layout_height="16.0dip">
+        <X.03AA n1:layout_gravity="center" n1:id="@id/kje" n1:layout_width="wrap_content" n1:layout_height="20.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/pme" n1:visibility="gone" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:baselineAligned="false">
+        <X.0353 n1:id="@id/omn" n1:background="@drawable/epi" n1:padding="4.0dip" n1:visibility="gone" n1:layout_width="24.0dip" n1:layout_height="24.0dip" c5d="sac" c62="sac" c66="sac" />
+        <X.036H n1:id="@id/kxb" n1:visibility="gone" n1:layout_width="24.0dip" n1:layout_height="24.0dip" c5d="@id/omn" c5w="@id/omn" c60="@id/omn" c66="@id/omn" />
+        <View n1:id="@id/kxf" n1:background="@drawable/epk" n1:visibility="gone" n1:layout_width="24.0dip" n1:layout_height="24.0dip" c5d="@id/kxb" c5w="@id/kxb" c60="@id/kxb" c66="@id/kxb" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?g9k" n1:gravity="center_vertical" n1:layout_gravity="bottom" n1:id="@id/qa7" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:text="@null" c61="@id/omn" c66="sac" gcz="bjp" />
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/qa9" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="2.0dip" c5d="sac" c61="@id/qa7" c66="sac">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?g9k" n1:gravity="center_vertical" n1:layout_gravity="bottom" n1:id="@id/rxk" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:text="@null" c5d="sac" c5k="@id/wpe" c62="sac" c66="sac" gcz="bkf" />
+            <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/wpe" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5k="@id/fvu" c61="@id/rxk" c66="sac">
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?g9k" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/qa8" n1:visibility="visible" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:maxLines="1" c5d="sac" c5k="@id/on7" c62="sac" c66="sac" gcz="bkf" />
+                <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/omd" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="fill_parent" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?g9m" n1:gravity="center" n1:id="@id/on7" n1:visibility="gone" n1:layout_width="10.0dip" n1:layout_height="fill_parent" n1:layout_marginStart="@dimen/vd" n1:layout_marginEnd="@dimen/vd" c5d="sac" c5k="@id/oml" c61="@id/qa8" c66="sac" gcz="bkf" />
+                <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/oml" n1:visibility="gone" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="@dimen/vl" n1:layout_height="@dimen/vl" n1:layout_marginStart="@dimen/vd" n1:layout_marginEnd="@dimen/vd" c5d="sac" c61="@id/on7" c66="sac">
+                    <X.0353 n1:gravity="center" n1:id="@id/omi" n1:visibility="gone" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+                    <X.03AA n1:gravity="center" n1:id="@id/omj" n1:visibility="gone" n1:layout_width="36.0dip" n1:layout_height="36.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?g9k" n1:gravity="center_vertical" n1:id="@id/omk" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:maxLines="1" n1:alpha="0.0" c5d="sac" c61="@id/on7" c66="sac" gcz="bkf" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?g9k" n1:gravity="center_vertical" n1:layout_gravity="bottom" n1:id="@id/fvu" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:text="@null" c61="@id/wpe" c66="sac" gcz="bkf" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <FrameLayout n1:id="@id/q_1" n1:visibility="gone" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="24.0dip" n1:layout_marginStart="4.0dip" c5d="sac" c61="@id/qa9" c66="sac">
+            <androidx.constraintlayout.widget.ConstraintLayout n1:layout_gravity="start|center" n1:id="@id/q_0" n1:paddingTop="2.0dip" n1:paddingBottom="2.0dip" n1:visibility="gone" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minHeight="18.0dip">
+                <X.01de n1:id="@id/q_5" n1:visibility="gone" n1:layout_width="161.0dip" n1:layout_height="73.0dip" c5d="sac" c62="sac" c66="sac" />
+                <X.0353 n1:id="@id/q9z" n1:visibility="gone" n1:layout_width="14.0dip" n1:layout_height="14.0dip" c5d="sac" c62="sac" c66="sac" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?g9k" n1:gravity="center_vertical" n1:id="@id/q_4" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="2.0dip" c5d="sac" c5j="sac" c61="@id/q9z" c66="sac" c6v="0.0dip" gcz="bkf" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </FrameLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout n1:gravity="right|center" n1:layout_gravity="right|center" n1:orientation="horizontal" n1:id="@id/qa5" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="@dimen/vi">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:gravity="left" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c66="sac">
+            <LinearLayout n1:gravity="center" n1:layout_gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/w_9" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="18.0dip" n1:baselineAligned="false" c5d="sac" c5k="@id/w_c" c62="sac" c66="sac" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?g9k" n1:ellipsize="end" n1:gravity="center" n1:layout_gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/tv_right_match_score_text" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="18.0dip" n1:baselineAligned="false" n1:maxLines="1" c5d="sac" c5k="@id/wa_" c5s="0.0" c5t="s6t" c62="sac" c66="sac" gcz="bkf" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?g9m" n1:gravity="center" n1:id="@id/wa_" n1:visibility="gone" n1:layout_width="10.0dip" n1:layout_height="18.0dip" n1:layout_marginStart="@dimen/vd" n1:layout_marginEnd="@dimen/vd" c5d="sac" c5k="@id/w_c" c61="@id/tv_right_match_score_text" c66="sac" gcz="bkf" />
+            <X.0353 n1:gravity="center" n1:id="@id/w_c" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" c5d="sac" c5j="sac" c61="@id/wa_" c66="sac" />
+            <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/w_f" n1:visibility="gone" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="16.0dip" n1:layout_height="16.0dip" c5d="@id/w_c" c5j="@id/w_c" c62="@id/w_c" c66="@id/w_c">
+                <X.03AA n1:gravity="center" n1:id="@id/w_d" n1:visibility="gone" n1:layout_width="36.0dip" n1:layout_height="36.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?g9k" n1:gravity="center_vertical" n1:id="@id/w_e" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="18.0dip" n1:maxLines="1" n1:alpha="0.0" c5d="sac" c5j="sac" c5s="1.0" c61="@id/wa_" c66="sac" gcz="bkf" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <X.0353 n1:id="@id/w_k" n1:background="@drawable/epg" n1:padding="4.0dip" n1:visibility="gone" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginStart="2.0dip" />
+    </LinearLayout>
+    <FrameLayout n1:layout_gravity="center_vertical" n1:id="@id/q_j" n1:visibility="gone" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="34.0dip" />
+</FrameLayout>

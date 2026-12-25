@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:paddingLeft="@dimen/ayl" n1:paddingRight="@dimen/ayl" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="@dimen/ayl" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.0353 n1:id="@id/n80" n1:layout_width="@dimen/ays" n1:layout_height="@dimen/ayo" n1:scaleType="centerCrop" n1:paddingEnd="@dimen/ayr" c5k="@id/tvGiftWishes" c62="sac" c66="sac" />
-    <X.030i n1:textSize="10.0dip" n1:textColor="?cft" n1:ellipsize="end" n1:gravity="start|center" n1:id="@id/tvGiftWishes" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:maxLines="2" n1:textAlignment="viewStart" n1:layout_marginEnd="@dimen/ayl" c5d="@id/n80" c5j="sac" c61="@id/n80" c66="@id/n80" style="@style/sk" />
-    <View n1:theme="@style/a07" n1:id="@id/hxq" n1:background="?f9z" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="@dimen/ayj" n1:layout_marginLeft="@dimen/ayl" n1:layout_marginTop="@dimen/ayk" n1:layout_marginRight="@dimen/ayl" n1:layout_marginHorizontal="@dimen/ayl" c5j="sac" c62="sac" c65="@id/n80" />
-</androidx.constraintlayout.widget.ConstraintLayout>

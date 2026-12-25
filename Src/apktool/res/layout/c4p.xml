@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.032Z n1:id="@id/i88" n1:background="@drawable/bvx" n1:layout_width="fill_parent" n1:layout_height="0.0dip" bc0="ff9" c5i="114:152" c5j="sac" c62="sac" c66="sac" fn6="@drawable/awy" fn7="ffb" frv="@dimen/d6" />
-    <View n1:background="@drawable/bg6" n1:layout_width="0.0dip" n1:layout_height="36.0dip" c5d="@id/i88" c5j="@id/i88" c62="@id/i88" />
-    <com.bytedance.tux.icon.TuxIconView n1:id="@id/swj" n1:layout_width="10.0dip" n1:layout_height="10.0dip" n1:layout_marginBottom="4.0dip" n1:contentDescription="just_watched_icon" n1:layout_marginStart="4.0dip" c5d="@id/i88" c62="@id/i88" ggv="?f6" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a22" n1:id="@id/i87" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="2.0dip" c5d="@id/swj" c61="@id/swj" c66="@id/swj" gcz="bks" />
-</androidx.constraintlayout.widget.ConstraintLayout>

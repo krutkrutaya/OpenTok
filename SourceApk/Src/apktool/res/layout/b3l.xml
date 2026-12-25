@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:background="@drawable/b4q" n1:paddingTop="@dimen/vj" n1:paddingBottom="@dimen/vj" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/tax_icon_container" n1:background="@drawable/b8r" n1:layout_width="58.0dip" n1:layout_height="58.0dip" n1:layout_marginStart="@dimen/vi" c5d="sac" c62="sac" c66="sac">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/tax_icon" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:importantForAccessibility="no" c5d="sac" c5j="sac" c62="sac" c66="sac" gdn="@raw/icon_number_square" ggv="?a30" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/tax_container" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="@dimen/vf" n1:layout_marginEnd="@dimen/vi" c5d="sac" c5k="@id/tax_action_start" c61="@id/tax_icon_container" c66="sac">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tax_main_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginRight="@dimen/vl" c62="sac" c66="sac" gcz="bjl" />
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/tax_value_item" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vf" n1:layout_marginBottom="@dimen/w5" c5j="sac" c62="sac" c65="@id/tax_main_title">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tax_value_text" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginEnd="@dimen/vl" c5j="sac" c62="sac" c66="sac" gcz="bk_" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tax_sub_title" n1:paddingBottom="8.0dip" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" c5j="sac" c62="sac" c65="@id/tax_main_title" gcz="bk_" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.01Y5 n1:id="@id/tax_action_start" n1:layout_width="wrap_content" n1:layout_height="wrap_content" bf3="false" bf4="ywk" boi="tax_arrow,tax_button" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/tax_arrow" n1:visibility="gone" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="@dimen/vl" c5d="sac" c5j="sac" c66="sac" gdn="@raw/icon_chevron_right_ltr" ggv="?a30" />
+    <X.031L n1:id="@id/tax_button" n1:layout_width="80.0dip" n1:layout_height="32.0dip" n1:textAlignment="center" n1:layout_marginEnd="@dimen/vi" c5d="sac" c5j="sac" c66="sac" gc5="false" gc9="ydc" />
+</androidx.constraintlayout.widget.ConstraintLayout>

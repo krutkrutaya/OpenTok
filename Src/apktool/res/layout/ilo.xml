@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:gravity="end|center" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="15.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <ImageView n1:id="@id/yzv" n1:layout_width="8.0dip" n1:layout_height="8.0dip" n1:src="@drawable/eyt" n1:scaleType="fitXY" />
-    <X.030i n1:textColor="@color/a1x" n1:id="@id/z0r" n1:layout_width="wrap_content" n1:layout_height="15.0dip" n1:layout_marginLeft="4.0dip" n1:layout_marginRight="8.0dip" n1:text="@null" n1:includeFontPadding="false" n1:shadowColor="@color/a51" n1:shadowRadius="1.0" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="8.0dip" style="@style/si" />
-</LinearLayout>

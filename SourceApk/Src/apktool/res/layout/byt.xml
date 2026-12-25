@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.tux.skeleton.TuxSkeletonLayout n1:id="@id/wr_" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="16.0dip" n1:layout_marginHorizontal="16.0dip" n1:layout_marginVertical="16.0dip" gfw="true" gg1="2.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <X.031t n1:id="@id/title_skeleton" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c62="sac" c66="sac" gfw="true" gfx="40%" />
+        <include n1:id="@id/y7a" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" layout="@layout/by1" />
+        <include n1:id="@id/y7b" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" layout="@layout/by1" />
+    </LinearLayout>
+</com.bytedance.tux.skeleton.TuxSkeletonLayout>

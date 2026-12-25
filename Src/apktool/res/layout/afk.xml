@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginBottom="4.0dip" n1:layout_marginHorizontal="32.0dip" n1:layout_marginVertical="4.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.input.TuxTextView n1:id="@id/unbind_bullet" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:drawablePadding="8.0dip" n1:drawableStart="@drawable/aij" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/unbind_tv_detail" n1:layout_width="fill_parent" n1:layout_height="wrap_content" gcz="bk_" />
-</LinearLayout>

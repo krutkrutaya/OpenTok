@@ -1,0 +1,165 @@
+.class public abstract LX/0Bzy;
+.super LX/0B1w;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        LX/0Ef6;,
+        LX/0EfC;,
+        LX/0EfK;
+    }
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LX/0B1w<",
+        "LX/0EfC;",
+        "LX/0EfK;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final LLJJIJI:Ljava/util/Map;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/Object;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# instance fields
+.field public final LL:LX/0BDp;
+
+.field public final name:Ljava/lang/String;
+    .annotation runtime LX/0Ctl;
+        name = "iapForSubscriptionV2"
+        params = {
+            "action",
+            "track_info",
+            "subscribe_type",
+            "to_uid",
+            "product_id",
+            "sku_name",
+            "offer_id",
+            "offer_token",
+            "iap_id",
+            "need_open_onboarding",
+            "order_source",
+            "package_id",
+            "allow_cache",
+            "scene",
+            "from_id",
+            "anchor_name",
+            "extra_log_pb",
+            "create_contract_intent",
+            "sub_circle"
+        }
+        results = {
+            "get_sku_response",
+            "package_id",
+            "pay_status",
+            "pay_message",
+            "detail_code",
+            "message",
+            "currencyCode"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 3
+
+    new-instance v2, Lkotlin/Pair;
+
+    const-string v1, "TicketID"
+
+    const-string v0, "34323"
+
+    invoke-direct {v2, v1, v0}, Lkotlin/Pair;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    invoke-static {v2}, LX/02y8;->LJ(Lkotlin/Pair;)Ljava/util/Map;
+
+    move-result-object v0
+
+    sput-object v0, LX/0Bzy;->LLJJIJI:Ljava/util/Map;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    invoke-direct {p0}, LX/0B1w;-><init>()V
+
+    const-string v0, "iapForSubscriptionV2"
+
+    iput-object v0, p0, LX/0Bzy;->name:Ljava/lang/String;
+
+    sget-object v0, LX/0BDp;->PROTECT:LX/0BDp;
+
+    iput-object v0, p0, LX/0Bzy;->LL:LX/0BDp;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getAccess()LX/0BDp;
+    .locals 1
+
+    iget-object v0, p0, LX/0Bzy;->LL:LX/0BDp;
+
+    return-object v0
+.end method
+
+.method public final getName()Ljava/lang/String;
+    .locals 1
+
+    iget-object v0, p0, LX/0Bzy;->name:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final provideParamModel()Ljava/lang/Class;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/lang/Class<",
+            "+",
+            "LX/0EfC;",
+            ">;"
+        }
+    .end annotation
+
+    const-class v0, LX/0EfC;
+
+    return-object v0
+.end method
+
+.method public final provideResultModel()Ljava/lang/Class;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/lang/Class<",
+            "+",
+            "LX/0EfK;",
+            ">;"
+        }
+    .end annotation
+
+    const-class v0, LX/0EfK;
+
+    return-object v0
+.end method

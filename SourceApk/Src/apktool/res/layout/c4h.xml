@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:background="@drawable/aq2" n1:padding="5.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_margin="12.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:layout_gravity="center_vertical" n1:id="@id/lyr" n1:layout_width="58.0dip" n1:layout_height="53.0dip" n1:src="@drawable/c8n" n1:contentDescription="icon_migrate_warning" />
+    <LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="4.0dip" n1:layout_weight="1.0">
+        <com.bytedance.tux.input.TuxTextView n1:gravity="left" n1:layout_gravity="center_vertical" n1:id="@id/title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" gcz="bjs" />
+        <com.bytedance.tux.input.TuxTextView n1:gravity="left" n1:id="@id/desc" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="1.0dip" n1:layout_marginBottom="8.0dip" g53="?a33" gcz="bkc" />
+    </LinearLayout>
+    <X.031L n1:id="@id/qkm" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="4.0dip" n1:text="@null" c5j="sac" c62="sac" c65="@id/desc" gc9="tiny" gca="ufs" />
+</LinearLayout>

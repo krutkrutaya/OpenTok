@@ -1,0 +1,52 @@
+.class public final Lcom/ss/android/ugc/profile/business/sidebar/reddot/SideBarSellerHubCellBusinessProvider;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/ss/android/ugc/aweme/sidebar/spi/IProfileSidebarCellBusinessProvider;
+
+
+# instance fields
+.field public final LIZ:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const-string v0, "content_section_cell_seller_hub"
+
+    iput-object v0, p0, Lcom/ss/android/ugc/profile/business/sidebar/reddot/SideBarSellerHubCellBusinessProvider;->LIZ:Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final LIZ(Lcom/google/gson/n;)Z
+    .locals 1
+
+    invoke-static {}, Lcom/ss/android/ugc/profile/platform/ab/TiktokSellerProfileRedDotSettings;->LIZ()Z
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final LIZIZ()Z
+    .locals 1
+
+    const/4 v0, 0x1
+
+    return v0
+.end method
+
+.method public final LJIIZILJ()Ljava/lang/String;
+    .locals 1
+
+    iget-object v0, p0, Lcom/ss/android/ugc/profile/business/sidebar/reddot/SideBarSellerHubCellBusinessProvider;->LIZ:Ljava/lang/String;
+
+    return-object v0
+.end method

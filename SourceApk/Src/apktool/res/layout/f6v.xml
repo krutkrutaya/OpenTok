@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:theme="@style/yz" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ScrollView n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginBottom="120.0dip" n1:layout_alignParentBottom="true">
+        <RelativeLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <ImageView n1:id="@id/cay" n1:layout_width="358.0dip" n1:layout_height="147.0dip" n1:layout_marginTop="36.0dip" n1:layout_alignParentTop="true" n1:layout_centerHorizontal="true" n1:contentDescription="agreement_title_image" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/cax" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:maxWidth="300.0dip" n1:text="@null" n1:maxLines="1" n1:layout_below="@id/cay" n1:layout_centerHorizontal="true" gcz="bk1" gey="3.0dip" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/hnn" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="36.0dip" n1:text="@null" n1:layout_below="@id/cax" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" gcz="bjq" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/hno" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" n1:text="@null" n1:layout_below="@id/hnn" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" gcz="bjq" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/cao" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" n1:layout_below="@id/hno" n1:contentDescription="agreement_icon1" n1:layout_marginStart="32.0dip" gdn="@raw/icon_human_soundwave_fill" gdq="24.0dip" ge3="24.0dip" ggv="?a30" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/cau" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_alignTop="@id/cao" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="32.0dip" n1:layout_toEndOf="@id/cao" gcz="bjq" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/cap" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" n1:layout_below="@id/cau" n1:contentDescription="agreement_icon2" n1:layout_marginStart="32.0dip" gdn="@raw/icon_lock_large_fill" gdq="24.0dip" ge3="24.0dip" ggv="?a30" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/cav" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_alignTop="@id/cap" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="32.0dip" n1:layout_toEndOf="@id/cap" gcz="bjq" />
+        </RelativeLayout>
+    </ScrollView>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/car" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="85.0dip" n1:text="@null" n1:maxLines="1" n1:layout_alignParentBottom="true" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" gcz="bjq" gey="3.0dip" />
+    <X.031L n1:id="@id/gs0" n1:layout_width="326.0dip" n1:layout_height="48.0dip" n1:layout_marginBottom="21.0dip" n1:text="@null" n1:layout_alignParentBottom="true" n1:layout_centerHorizontal="true" />
+</RelativeLayout>

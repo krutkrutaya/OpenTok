@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/lkg" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="223.0dip" n1:scaleType="centerCrop" bc0="ff9" c5j="sac" c62="sac" c66="sac" fn6="?es" fn7="ff9" />
+    <X.05ms n1:id="@id/lkm" n1:layout_width="fill_parent" n1:layout_height="120.0dip" c5j="sac" c62="sac" c66="sac" gc4="0.3" gcv="0.0" gfs="?es" gft="osr" />
+    <X.05ms n1:id="@id/lkh" n1:layout_width="fill_parent" n1:layout_height="90.0dip" n1:layout_marginTop="133.0dip" c5j="sac" c62="sac" c66="sac" gc4="0.0" gcv="0.3" gfs="?es" gft="osr" />
+    <com.bytedance.tux.widget.RadiusLayout n1:id="@id/ll5" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="24.0dip" bpd="@dimen/d3" bpf="@dimen/d3" c5d="sac" c5j="sac" c62="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

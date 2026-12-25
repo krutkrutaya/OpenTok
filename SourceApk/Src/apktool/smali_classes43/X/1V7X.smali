@@ -1,0 +1,349 @@
+.class public final LX/1V7X;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field public final LIZ:I
+
+.field public final LIZIZ:I
+
+.field public final LIZJ:I
+
+.field public final LIZLLL:I
+
+.field public final LJ:I
+
+.field public final LJFF:I
+
+.field public final LJI:I
+
+.field public final LJII:I
+
+.field public final LJIIIIZZ:I
+
+.field public final LJIIIZ:I
+
+
+# direct methods
+.method public constructor <init>(I)V
+    .locals 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const v0, 0x7f0103ea
+
+    iput v0, p0, LX/1V7X;->LIZ:I
+
+    const v0, 0x7f111c1d
+
+    iput v0, p0, LX/1V7X;->LIZIZ:I
+
+    const v0, 0x7f111c1e
+
+    iput v0, p0, LX/1V7X;->LIZJ:I
+
+    const v0, 0x7f010c5b
+
+    iput v0, p0, LX/1V7X;->LIZLLL:I
+
+    const v0, 0x7f1123ee
+
+    iput v0, p0, LX/1V7X;->LJ:I
+
+    const v0, 0x7f0103c0
+
+    iput v0, p0, LX/1V7X;->LJFF:I
+
+    const v0, 0x7f010836
+
+    iput v0, p0, LX/1V7X;->LJI:I
+
+    const v0, 0x7f112440
+
+    iput v0, p0, LX/1V7X;->LJII:I
+
+    iput p1, p0, LX/1V7X;->LJIIIIZZ:I
+
+    const v0, 0x7f115a6a
+
+    iput v0, p0, LX/1V7X;->LJIIIZ:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
+
+    const/4 v3, 0x1
+
+    if-ne p0, p1, :cond_0
+
+    return v3
+
+    :cond_0
+    instance-of v0, p1, LX/1V7X;
+
+    const/4 v2, 0x0
+
+    if-nez v0, :cond_1
+
+    return v2
+
+    :cond_1
+    check-cast p1, LX/1V7X;
+
+    iget v1, p0, LX/1V7X;->LIZ:I
+
+    iget v0, p1, LX/1V7X;->LIZ:I
+
+    if-eq v1, v0, :cond_2
+
+    return v2
+
+    :cond_2
+    iget v1, p0, LX/1V7X;->LIZIZ:I
+
+    iget v0, p1, LX/1V7X;->LIZIZ:I
+
+    if-eq v1, v0, :cond_3
+
+    return v2
+
+    :cond_3
+    iget v1, p0, LX/1V7X;->LIZJ:I
+
+    iget v0, p1, LX/1V7X;->LIZJ:I
+
+    if-eq v1, v0, :cond_4
+
+    return v2
+
+    :cond_4
+    iget v1, p0, LX/1V7X;->LIZLLL:I
+
+    iget v0, p1, LX/1V7X;->LIZLLL:I
+
+    if-eq v1, v0, :cond_5
+
+    return v2
+
+    :cond_5
+    iget v1, p0, LX/1V7X;->LJ:I
+
+    iget v0, p1, LX/1V7X;->LJ:I
+
+    if-eq v1, v0, :cond_6
+
+    return v2
+
+    :cond_6
+    iget v1, p0, LX/1V7X;->LJFF:I
+
+    iget v0, p1, LX/1V7X;->LJFF:I
+
+    if-eq v1, v0, :cond_7
+
+    return v2
+
+    :cond_7
+    iget v1, p0, LX/1V7X;->LJI:I
+
+    iget v0, p1, LX/1V7X;->LJI:I
+
+    if-eq v1, v0, :cond_8
+
+    return v2
+
+    :cond_8
+    iget v1, p0, LX/1V7X;->LJII:I
+
+    iget v0, p1, LX/1V7X;->LJII:I
+
+    if-eq v1, v0, :cond_9
+
+    return v2
+
+    :cond_9
+    iget v1, p0, LX/1V7X;->LJIIIIZZ:I
+
+    iget v0, p1, LX/1V7X;->LJIIIIZZ:I
+
+    if-eq v1, v0, :cond_a
+
+    return v2
+
+    :cond_a
+    iget v1, p0, LX/1V7X;->LJIIIZ:I
+
+    iget v0, p1, LX/1V7X;->LJIIIZ:I
+
+    if-eq v1, v0, :cond_b
+
+    return v2
+
+    :cond_b
+    return v3
+.end method
+
+.method public final hashCode()I
+    .locals 2
+
+    iget v0, p0, LX/1V7X;->LIZ:I
+
+    mul-int/lit8 v1, v0, 0x1f
+
+    iget v0, p0, LX/1V7X;->LIZIZ:I
+
+    add-int/2addr v1, v0
+
+    mul-int/lit8 v1, v1, 0x1f
+
+    iget v0, p0, LX/1V7X;->LIZJ:I
+
+    add-int/2addr v1, v0
+
+    mul-int/lit8 v1, v1, 0x1f
+
+    iget v0, p0, LX/1V7X;->LIZLLL:I
+
+    add-int/2addr v1, v0
+
+    mul-int/lit8 v1, v1, 0x1f
+
+    iget v0, p0, LX/1V7X;->LJ:I
+
+    add-int/2addr v1, v0
+
+    mul-int/lit8 v1, v1, 0x1f
+
+    iget v0, p0, LX/1V7X;->LJFF:I
+
+    add-int/2addr v1, v0
+
+    mul-int/lit8 v1, v1, 0x1f
+
+    iget v0, p0, LX/1V7X;->LJI:I
+
+    add-int/2addr v1, v0
+
+    mul-int/lit8 v1, v1, 0x1f
+
+    iget v0, p0, LX/1V7X;->LJII:I
+
+    add-int/2addr v1, v0
+
+    mul-int/lit8 v1, v1, 0x1f
+
+    iget v0, p0, LX/1V7X;->LJIIIIZZ:I
+
+    add-int/2addr v1, v0
+
+    mul-int/lit8 v1, v1, 0x1f
+
+    iget v0, p0, LX/1V7X;->LJIIIZ:I
+
+    add-int/2addr v1, v0
+
+    return v1
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    invoke-static {}, LX/02y4;->LIZ()Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    const-string v0, "FeedBottomBarResources(autoScrollIcon="
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v0, p0, LX/1V7X;->LIZ:I
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v0, ", autoScrollTextOff="
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v0, p0, LX/1V7X;->LIZIZ:I
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v0, ", autoScrollTextOn="
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v0, p0, LX/1V7X;->LIZJ:I
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v0, ", captionsIcon="
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v0, p0, LX/1V7X;->LIZLLL:I
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v0, ", captionsText="
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v0, p0, LX/1V7X;->LJ:I
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v0, ", clearModeIconOn="
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v0, p0, LX/1V7X;->LJFF:I
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v0, ", clearModeIconOff="
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v0, p0, LX/1V7X;->LJI:I
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v0, ", clearModeTextOn="
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v0, p0, LX/1V7X;->LJII:I
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v0, ", clearModeTextOff="
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v0, p0, LX/1V7X;->LJIIIIZZ:I
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v0, ", speedText="
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v0, p0, LX/1V7X;->LJIIIZ:I
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const/16 v0, 0x29
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-static {v1}, LX/02y4;->LIZIZ(Ljava/lang/StringBuilder;)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

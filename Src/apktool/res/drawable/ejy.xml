@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<animated-selector
-  xmlns:android="http://schemas.android.com/apk/res/android">
-    <item android:state_checked="true" android:id="@id/ttlive_radio_button_checked" android:drawable="@drawable/ejz" />
-    <item android:id="@id/ttlive_radio_button_unchecked" android:drawable="@drawable/ek1" />
-    <transition android:drawable="@drawable/ek0" android:toId="@id/ttlive_radio_button_unchecked" android:fromId="@id/ttlive_radio_button_checked" />
-    <transition android:drawable="@drawable/ek2" android:toId="@id/ttlive_radio_button_checked" android:fromId="@id/ttlive_radio_button_unchecked" />
-</animated-selector>

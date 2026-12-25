@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<merge n1:gravity="center" n1:layout_gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/cgx" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:layout_marginBottom="10.0dip" n1:layout_marginVertical="10.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.lighten.loader.SmartImageView n1:layout_gravity="center" n1:id="@id/cgy" n1:layout_width="220.0dip" n1:layout_height="88.0dip" n1:contentDescription="@null" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center|top" n1:id="@id/cgu" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="64.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginRight="64.0dip" n1:text="@null" n1:layout_marginHorizontal="64.0dip" gcz="@integer/r" />
-    <X.031L n1:id="@id/cgv" n1:paddingLeft="14.0dip" n1:paddingTop="6.0dip" n1:paddingRight="14.0dip" n1:paddingBottom="6.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:text="@null" n1:paddingHorizontal="14.0dip" n1:paddingVertical="6.0dip" gc9="ydc" />
-</merge>

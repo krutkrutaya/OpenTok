@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/rw3" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0353 n1:id="@id/rwa" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:scaleType="fitXY" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <X.0353 n1:id="@id/rw8" n1:layout_width="60.0dip" n1:layout_height="60.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <X.0TsP n1:id="@id/voice_wave_with_dress" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="@id/rw8" c5j="@id/rw8" c62="@id/rw8" c66="@id/rw8" />
+    <X.0353 n1:id="@id/rwj" n1:visibility="invisible" n1:layout_width="64.0dip" n1:layout_height="64.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <X.030i n1:textColor="?g9k" n1:gravity="center" n1:id="@id/tv_count_down" n1:background="@drawable/fc0" n1:visibility="gone" n1:layout_width="60.0dip" n1:layout_height="60.0dip" c5d="@id/rw8" c5w="@id/rw8" c60="@id/rw8" c66="@id/rw8" style="@style/a_b" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:paddingLeft="@dimen/vl" n1:paddingTop="@dimen/vi" n1:paddingRight="@dimen/vl" n1:paddingBottom="@dimen/vi" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:paddingHorizontal="@dimen/vl" n1:paddingVertical="@dimen/vi" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0367 n1:textColor="?cce" n1:id="@id/l3i" n1:background="@drawable/e9b" n1:layout_width="fill_parent" n1:layout_height="48.0dip" style="@style/a_o" />
+    <X.0367 n1:textColor="?fan" n1:id="@id/view_more_playbooks" n1:layout_width="fill_parent" n1:layout_height="@dimen/w4" n1:layout_marginTop="4.0dip" style="@style/a_o" />
+</LinearLayout>

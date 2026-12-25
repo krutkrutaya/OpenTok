@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0385 n1:id="@id/uv4" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginTop="16.0dip" n1:scaleType="fitCenter" n1:layout_marginStart="16.0dip" c62="sac" c66="sac" />
+    <X.0385 n1:id="@id/uu3" n1:layout_width="20.0dip" n1:layout_height="40.0dip" n1:scaleType="fitCenter" c5j="@id/uv4" c62="@id/uv4" c65="@id/uv4" />
+    <X.0385 n1:id="@id/uv5" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:scaleType="fitCenter" c62="@id/uv4" c65="@id/uu3" />
+    <X.030i n1:textSize="15.0dip" n1:id="@id/task_step_1_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:lines="1" n1:layout_alignParentTop="true" n1:layout_marginStart="4.0dip" c61="@id/uv4" c66="@id/uv4" />
+    <X.030i n1:textSize="12.0dip" n1:ellipsize="end" n1:id="@id/task_step_1_sub_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:lines="2" c5k="@id/w8e" c62="@id/task_step_1_title" c65="@id/task_step_1_title" />
+    <X.030i n1:textSize="15.0dip" n1:id="@id/task_step_2_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:lines="1" n1:layout_alignParentTop="true" n1:layout_marginStart="4.0dip" c61="@id/uv5" c66="@id/uv5" />
+    <X.030i n1:textSize="12.0dip" n1:ellipsize="end" n1:id="@id/task_step_2_sub_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:lines="2" c5k="@id/w8e" c62="@id/task_step_2_title" c65="@id/task_step_2_title" />
+    <X.0385 n1:id="@id/w8e" n1:layout_width="160.0dip" n1:layout_height="160.0dip" n1:scaleType="centerCrop" n1:translationY="-39.0dip" c5j="sac" c66="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

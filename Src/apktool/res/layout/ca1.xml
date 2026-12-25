@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:orientation="horizontal" n1:layout_width="154.0dip" n1:layout_height="28.0dip" n1:layout_marginTop="12.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.031L n1:gravity="center" n1:id="@id/ech" n1:layout_width="0.0dip" n1:layout_height="28.0dip" n1:text="@null" n1:layout_weight="1.0" gc5="true" gc9="ydc" />
-    <androidx.cardview.widget.CardView n1:id="@id/eci" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:layout_marginStart="8.0dip" bj2="?c6" bj3="5.0dip" bj4="0.0dip">
-        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/n7r" n1:layout_width="16.0dip" n1:layout_height="16.0dip" gdn="@raw/icon_pen" ggv="?a30" />
-    </androidx.cardview.widget.CardView>
-</LinearLayout>

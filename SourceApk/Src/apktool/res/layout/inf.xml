@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:background="@color/da" n1:paddingTop="25.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="40.0dip" n1:paddingEnd="40.0dip">
+        <ImageView n1:id="@id/np0" n1:layout_width="177.0dip" n1:layout_height="24.0dip" n1:src="@drawable/ehn" c5j="sac" c62="sac" />
+        <X.0353 n1:id="@id/noy" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_marginTop="16.0dip" bw5="@drawable/ehm" c5i="H,815:465" c5j="sac" c62="sac" c65="@id/np0" c6_="yuv" c6a="400.0dip" fn6="@drawable/ehm" />
+        <X.030i n1:textColor="#e5ffffff" n1:gravity="center" n1:id="@id/tv_live_studio_preview_page_title" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="15.0dip" n1:text="@null" c65="@id/noy" fq3="true" style="@style/a_h" />
+        <X.030i n1:textColor="#80ffffff" n1:gravity="center" n1:id="@id/tv_live_studio_preview_page_sub_title" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="8.0dip" n1:text="@null" c65="@id/tv_live_studio_preview_page_title" fq3="true" style="@style/a_v" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

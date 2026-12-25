@@ -1,0 +1,40 @@
+.class public final synthetic LX/00R8;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic LL:Ljava/io/InputStream;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ljava/io/InputStream;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LX/00R8;->LL:Ljava/io/InputStream;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 2
+
+    iget-object v1, p0, LX/00R8;->LL:Ljava/io/InputStream;
+
+    const-string v0, "LottieCompositionFactory@f22f.fromJsonInputStream$2L"
+
+    invoke-static {v0}, LX/02xm;->LIZ(Ljava/lang/String;)V
+
+    invoke-static {v1}, LX/01FQ;->LIZIZ(Ljava/io/Closeable;)V
+
+    invoke-static {v0}, LX/02xm;->LIZIZ(Ljava/lang/String;)V
+
+    return-void
+.end method

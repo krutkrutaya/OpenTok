@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_centerVertical="true" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.icon.TuxIconView n1:id="@id/m51" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginStart="6.0dip" c5d="sac" c62="sac" c66="sac" gdn="@raw/icon_magnifying_glass" ggv="?a30" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?vl" n1:id="@id/tv_search_input" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="18.0dip" n1:text="Search" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="8.0dip" c5d="sac" c62="sac" c66="sac" gcz="bjq" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/tv_search_input_enhance" n1:background="?cj" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="24.0dip" n1:text="Search" n1:maxLines="1" n1:paddingStart="4.0dip" n1:paddingEnd="14.0dip" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="36.0dip" c5_="true" c5d="sac" c5j="sac" c5s="0.0" c61="@id/m51" c66="sac" gcz="bjq" />
-    <com.bytedance.tux.icon.TuxIconView n1:id="@id/m52" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:layout_marginEnd="2.0dip" c5d="sac" c5j="@id/tv_search_input_enhance" c66="sac" gdn="@raw/icon_chevron_right_ltr" ggv="?a32" />
-</androidx.constraintlayout.widget.ConstraintLayout>

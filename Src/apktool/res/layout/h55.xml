@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:layout_width="52.0dip" n1:layout_height="52.0dip" n1:layout_marginRight="7.5dip" n1:layout_marginEnd="7.5dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <ImageView n1:layout_gravity="center" n1:id="@id/snf" n1:background="@drawable/elo" n1:visibility="gone" n1:layout_width="52.0dip" n1:layout_height="52.0dip" />
-    <X.0353 n1:layout_gravity="center" n1:id="@id/smk" n1:layout_width="50.0dip" n1:layout_height="50.0dip" n1:scaleType="center" frv="6.0dip" />
-</FrameLayout>

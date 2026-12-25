@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:id="@id/pon" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.0Oko n1:layout_gravity="center_horizontal" n1:id="@id/ns8" n1:layout_width="100.0dip" n1:layout_height="190.0dip" n1:layout_marginTop="20.0dip" />
-    <X.0OsH n1:layout_gravity="center_horizontal" n1:id="@id/nsi" n1:layout_width="92.0dip" n1:layout_height="156.0dip" n1:layout_marginTop="34.0dip" />
-    <ImageView n1:layout_gravity="right|bottom" n1:id="@id/nin" n1:background="@drawable/bf5" n1:layout_width="114.0dip" n1:layout_height="114.0dip" n1:layout_marginRight="20.0dip" />
-</FrameLayout>

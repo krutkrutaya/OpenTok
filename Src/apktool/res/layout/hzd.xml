@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<merge n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.0385 n1:layout_gravity="center_horizontal" n1:id="@id/text_header_empty_image" n1:layout_width="130.0dip" n1:layout_height="96.0dip" n1:layout_marginTop="96.0dip" />
-    <X.0329 n1:textSize="14.0dip" n1:textColor="?faq" n1:gravity="center" n1:layout_gravity="center_horizontal" n1:id="@id/text_header_empty_title_tv" n1:paddingTop="16.0dip" n1:paddingBottom="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="48.0dip" n1:layout_marginEnd="48.0dip" style="@style/a_v" />
-    <X.0329 n1:textSize="16.0sp" n1:textColor="?fan" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/text_header_empty_create_btn" n1:background="@drawable/ef7" n1:layout_width="120.0dip" n1:layout_height="40.0dip" n1:layout_marginTop="24.0dip" n1:text="@null" style="@style/a_o" />
-</merge>

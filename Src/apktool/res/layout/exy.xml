@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:gravity="center" n1:orientation="vertical" n1:id="@id/lce" n1:background="?a0t" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="48.0dip" n1:layout_marginBottom="24.0dip" n1:minHeight="132.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.icon.TuxIconView n1:id="@id/j4w" n1:layout_width="48.0dip" n1:layout_height="48.0dip" gdn="@raw/icon_2pt_image_stack" ggv="?a38" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/xtl" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="75.0dip" n1:layout_marginTop="10.0dip" n1:layout_marginRight="75.0dip" gcz="bjo" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="center" n1:id="@id/xtm" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="75.0dip" n1:layout_marginTop="10.0dip" n1:layout_marginRight="75.0dip" gcz="bk_" />
-    <X.031L n1:textSize="14.0sp" n1:gravity="center" n1:id="@id/upload_work" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:text="@null" gca="ufs" />
-</LinearLayout>

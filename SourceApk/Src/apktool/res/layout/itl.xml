@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:paddingTop="3.5dip" n1:paddingBottom="3.5dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="76.0dip" n1:paddingStart="10.0dip" n1:paddingEnd="16.0dip" n1:paddingVertical="3.5dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <FrameLayout n1:layout_gravity="top" n1:id="@id/k44" n1:layout_width="68.0dip" n1:layout_height="68.0dip">
+            <com.ss.android.ugc.aweme.avatar.AvatarComponentView n1:layout_gravity="center_vertical" n1:id="@id/yez" n1:visibility="gone" n1:layout_width="68.0dip" n1:layout_height="68.0dip" gbo="y5k" />
+            <X.035o n1:layout_gravity="center_vertical" n1:id="@id/das" n1:paddingLeft="4.0dip" n1:paddingTop="4.0dip" n1:paddingRight="4.0dip" n1:paddingBottom="4.0dip" n1:visibility="gone" n1:layout_width="64.0dip" n1:layout_height="64.0dip" n1:paddingHorizontal="4.0dip" n1:paddingVertical="4.0dip" />
+        </FrameLayout>
+        <LinearLayout n1:gravity="center_vertical" n1:layout_gravity="center_vertical" n1:orientation="vertical" n1:id="@id/qk0" n1:paddingTop="6.0dip" n1:paddingBottom="6.0dip" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:layout_marginStart="6.0dip" n1:layout_marginEnd="10.0dip" n1:paddingVertical="6.0dip">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/tv_name" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:singleLine="true" gcz="bjs" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/tv_unread_tip" n1:paddingTop="2.0dip" n1:paddingBottom="2.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" gcz="bkv" />
+            <com.ss.android.ugc.aweme.relation.label.RelationLabelTextView n1:textColor="?vl" n1:gravity="center_vertical" n1:id="@id/vrx" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="3.0dip" n1:maxLines="2" gcz="bkc" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tv_content" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="3.0dip" gcz="bk_" />
+        </LinearLayout>
+        <FrameLayout n1:layout_gravity="top" n1:id="@id/w_3" n1:layout_width="wrap_content" n1:layout_height="68.0dip">
+            <LinearLayout n1:layout_gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+                <X.0343 n1:layout_gravity="center_vertical" n1:id="@id/vy5" n1:visibility="gone" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:contentDescription="@null" n1:layout_marginEnd="12.0dip" />
+                <FrameLayout n1:id="@id/w9x" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+                    <com.ss.android.ugc.aweme.relation.follow.ui.RelationButton n1:layout_gravity="center_vertical" n1:id="@id/vrm" n1:layout_width="88.0dip" n1:layout_height="32.0dip" gc5="true" gc9="tiny" gca="x7g" gey="5.0dip" />
+                    <X.031L n1:layout_gravity="center_vertical" n1:id="@id/vzb" n1:visibility="gone" n1:layout_width="88.0dip" n1:layout_height="32.0dip" n1:text="@null" gc5="true" gc9="tiny" gca="x7g" gey="5.0dip" />
+                    <com.bytedance.tux.input.TuxTextView n1:gravity="center" n1:layout_gravity="center_vertical" n1:id="@id/vzc" n1:paddingLeft="12.0dip" n1:paddingRight="12.0dip" n1:visibility="gone" n1:layout_width="88.0dip" n1:layout_height="32.0dip" n1:text="@null" n1:maxLines="1" n1:paddingHorizontal="12.0dip" gcz="bka" gey="5.0dip" />
+                </FrameLayout>
+                <com.bytedance.tux.icon.TuxIconView n1:id="@id/hwe" n1:paddingLeft="10.0dip" n1:paddingTop="10.0dip" n1:paddingRight="10.0dip" n1:paddingBottom="10.0dip" n1:visibility="gone" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:contentDescription="@null" n1:layout_marginStart="12.0dip" n1:paddingHorizontal="10.0dip" n1:paddingVertical="10.0dip" gdn="@raw/icon_x_mark_small" ggv="?ve" />
+                <com.bytedance.tux.icon.TuxIconView n1:id="@id/vz2" n1:paddingLeft="10.0dip" n1:paddingTop="10.0dip" n1:paddingRight="10.0dip" n1:paddingBottom="10.0dip" n1:visibility="gone" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:contentDescription="@null" n1:layout_marginStart="12.0dip" n1:paddingHorizontal="10.0dip" n1:paddingVertical="10.0dip" gdn="@raw/icon_arrow_turn_up_right_fill" ggv="?a32" />
+            </LinearLayout>
+        </FrameLayout>
+    </LinearLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:id="@id/tv_fused_comment_block" n1:paddingLeft="8.0dip" n1:paddingTop="8.0dip" n1:paddingRight="8.0dip" n1:paddingBottom="8.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:layout_marginBottom="16.0dip" n1:maxLines="3" n1:layout_marginStart="74.0dip" n1:paddingHorizontal="8.0dip" n1:paddingVertical="8.0dip" gcz="bjq" />
+</LinearLayout>

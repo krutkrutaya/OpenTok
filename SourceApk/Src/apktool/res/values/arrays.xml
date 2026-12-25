@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="g">
+        <item>Pixel 4</item>
+        <item>Pixel 4 XL</item>
+    </string-array>
+    <string-array name="i">
+        <item>create</item>
+        <item>creating</item>
+        <item>shoot</item>
+        <item>shooting</item>
+    </string-array>
+    <array name="s" />
+    <string-array name="t">
+        <item>samsung</item>
+    </string-array>
+    <string-array name="u">
+        <item>Trending</item>
+        <item>Latest</item>
+        <item>...</item>
+        <item>...</item>
+        <item>...</item>
+    </string-array>
+    <string-array name="w">
+        <item>Pixel 4</item>
+        <item>Pixel 4 XL</item>
+    </string-array>
+    <array name="y">
+        <item>@color/rb</item>
+        <item>@color/g4</item>
+        <item>@color/jm</item>
+        <item>@color/lf</item>
+        <item>@color/lb</item>
+        <item>@color/sf</item>
+        <item>@color/mj</item>
+        <item>@color/tl</item>
+        <item>@color/fk</item>
+        <item>@color/t8</item>
+        <item>@color/mk</item>
+        <item>@color/s1</item>
+        <item>@color/up</item>
+        <item>@color/t6</item>
+        <item>@color/lm</item>
+        <item>@color/lo</item>
+        <item>@color/e6</item>
+        <item>@color/aaf</item>
+        <item>@color/li</item>
+    </array>
+    <string-array name="a0">
+        <item>following feed</item>
+        <item>my following feed</item>
+        <item>following page</item>
+        <item>my following page</item>
+        <item>following videos</item>
+        <item>my following videos</item>
+        <item>following tab</item>
+        <item>my following tab</item>
+    </string-array>
+    <string-array name="a1">
+        <item>for you feed</item>
+        <item>for you page</item>
+        <item>my for you feed</item>
+        <item>my for you page</item>
+        <item>for you tab</item>
+        <item>my for you tab</item>
+        <item>my feed</item>
+        <item>my feed page</item>
+        <item>my videos</item>
+        <item>best videos</item>
+        <item>new videos</item>
+        <item>hot videos</item>
+        <item>recommendations</item>
+        <item>my recommendations</item>
+        <item>recommended videos</item>
+    </string-array>
+    <string-array name="a2">
+        <item>SM-A50</item>
+        <item>SM-G973</item>
+        <item>SM-G975</item>
+        <item>SM-G977</item>
+        <item>SM-G770</item>
+        <item>SM-N970</item>
+        <item>SM-N971</item>
+        <item>SM-N975</item>
+        <item>SM-N976</item>
+        <item>SM-N770</item>
+        <item>SC-03L</item>
+        <item>SC-04L</item>
+        <item>SC-05L</item>
+        <item>SC-01M</item>
+        <item>SCV41</item>
+        <item>SCV42</item>
+        <item>SCV45</item>
+    </string-array>
+    <array name="a9" />
+    <string-array name="aa">
+        <item>/aweme/v1/feed/</item>
+        <item>/aweme/v1/commit/item/digg/</item>
+        <item>/aweme/v1/commit/follow/user/</item>
+        <item>/aweme/v1/aweme/post/</item>
+        <item>/aweme/v1/aweme/favorite/</item>
+        <item>/aweme/v1/general/search/</item>
+        <item>/aweme/v1/search/item/</item>
+        <item>/aweme/v2/shop/search/vertical/</item>
+        <item>/aweme/v2/follow/feed/</item>
+        <item>/aweme/v1/follow/feed/</item>
+        <item>/aweme/v1/follow/feed/recommend/</item>
+        <item>/aweme/v1/friend/feed/</item>
+    </string-array>
+    <array name="ae" />
+    <string-array name="af">
+        <item>Jan</item>
+        <item>Feb</item>
+        <item>Mar</item>
+        <item>Apr</item>
+        <item>May</item>
+        <item>Jun</item>
+        <item>Jul</item>
+        <item>Aug</item>
+        <item>Sep</item>
+        <item>Oct</item>
+        <item>Nov</item>
+        <item>Dec</item>
+    </string-array>
+    <string-array name="ak">
+        <item>@string/fwq</item>
+        <item>@string/fwr</item>
+        <item>@string/fws</item>
+        <item>@string/fwt</item>
+        <item>@string/fwu</item>
+        <item>@string/ks3</item>
+    </string-array>
+    <array name="ap">
+        <item>#e6000000</item>
+        <item>#00000000</item>
+    </array>
+    <array name="aq">
+        <item>0.8232</item>
+        <item>1</item>
+    </array>
+    <array name="ar">
+        <item>#00000000</item>
+        <item>#4d000000</item>
+        <item>#80000000</item>
+    </array>
+    <array name="as">
+        <item>#00000000</item>
+        <item>#4d000000</item>
+    </array>
+    <array name="at">
+        <item>0.0</item>
+        <item>0.5</item>
+        <item>1.0</item>
+    </array>
+    <array name="au">
+        <item>0.0</item>
+        <item>1.0</item>
+    </array>
+    <string-array name="ax">
+        <item>normal</item>
+    </string-array>
+    <string-array name="ay">
+        <item>Normal</item>
+    </string-array>
+    <array name="az">
+        <item>@drawable/bw2</item>
+    </array>
+    <array name="b0">
+        <item>#fff1f1f1</item>
+        <item>#fff5f5f5</item>
+        <item>#ffffffff</item>
+    </array>
+    <array name="b1">
+        <item>0.557</item>
+        <item>0.8121</item>
+        <item>1</item>
+    </array>
+    <array name="b_">
+        <item>@drawable/ah8</item>
+    </array>
+    <array name="bg">
+        <item>@drawable/f21</item>
+    </array>
+    <array name="bh">
+        <item>#ff3b5876</item>
+        <item>#ff3d1d49</item>
+    </array>
+    <array name="bi">
+        <item>0.0</item>
+        <item>1.0</item>
+    </array>
+    <string-array name="bj">
+        <item>@string/ttlive_live_res_composer</item>
+        <item>@string/ttlive_live_res_face_detection</item>
+        <item>@string/ttlive_live_res_beauty</item>
+        <item>@string/ttlive_live_res_reshape_composer</item>
+        <item>@string/ttlive_live_res_beauty_composer</item>
+    </string-array>
+    <array name="bk" />
+    <array name="bl">
+        <item>#00000000</item>
+        <item>#80000000</item>
+        <item>#4d000000</item>
+        <item>#66000000</item>
+    </array>
+    <array name="bm">
+        <item>#00000000</item>
+        <item>#1e000000</item>
+        <item>#4d000000</item>
+    </array>
+    <array name="bu">
+        <item>0.0</item>
+        <item>1.0</item>
+    </array>
+    <array name="bv">
+        <item>#ffffffff</item>
+        <item>#ffffffff</item>
+    </array>
+    <array name="bw">
+        <item>#14ef2114</item>
+        <item>#00ef4914</item>
+    </array>
+    <array name="bx">
+        <item>#14ff730e</item>
+        <item>#00ff650e</item>
+    </array>
+    <array name="by">
+        <item>#14ffc22a</item>
+        <item>#00ffc22a</item>
+    </array>
+    <integer-array name="bz">
+        <item>0x26F13A62</item>
+        <item>0x26F98362</item>
+        <item>0x26FEC56F</item>
+    </integer-array>
+    <array name="c0">
+        <item>0.0</item>
+        <item>0.5</item>
+        <item>1.0</item>
+    </array>
+</resources>

@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:paddingTop="16.0dip" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <TextView n1:textColor="?a33" n1:id="@id/ucp_orders_header_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" style="@style/a10" />
-</FrameLayout>

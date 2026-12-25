@@ -1,0 +1,14 @@
+package X;
+
+import java.util.Map;
+import kotlin.Pair;
+import kotlin.jvm.functions.Function1;
+import kotlin.jvm.internal.AFwS196S0000000_20_I1;
+import kotlin.jvm.internal.AFwS250S0000000_20_I1;
+
+/* renamed from: X.0jqC, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes22.dex */
+public final class C98320jqC {
+    public static final Map<String, Function1<String, InterfaceC91510jfD>> LIZ = 02y9.LJIILJJIL(new Pair[]{new Pair(EnumC91560jfI.SHIPPING_ADDRESS.getValue(), AFwS196S0000000_20_I1.get$arr$(862)), new Pair(EnumC91560jfI.BONUS_MODULE.getValue(), AFwS196S0000000_20_I1.get$arr$(870)), new Pair(EnumC91560jfI.SKU_SELECTION.getValue(), AFwS196S0000000_20_I1.get$arr$(871)), new Pair(EnumC91560jfI.SHOP_ORDERS_NEW.getValue(), AFwS196S0000000_20_I1.get$arr$(872)), new Pair(EnumC91560jfI.LOGISTICS.getValue(), AFwS196S0000000_20_I1.get$arr$(873)), new Pair(EnumC91560jfI.MEMBERSHIP.getValue(), AFwS196S0000000_20_I1.get$arr$(874)), new Pair(EnumC91560jfI.FREE_GIFT.getValue(), AFwS196S0000000_20_I1.get$arr$(875)), new Pair(EnumC91560jfI.QUANTITY.getValue(), AFwS196S0000000_20_I1.get$arr$(876)), new Pair(EnumC91560jfI.PLATFORM_PROMOTION.getValue(), AFwS196S0000000_20_I1.get$arr$(851)), new Pair(EnumC91560jfI.PAYMENT_METHODS.getValue(), AFwS196S0000000_20_I1.get$arr$(852)), new Pair(EnumC91560jfI.PRIVACY_POLICY_STATEMENT.getValue(), AFwS196S0000000_20_I1.get$arr$(853)), new Pair(EnumC91560jfI.ORDER_SUMMARY.getValue(), AFwS196S0000000_20_I1.get$arr$(854)), new Pair(EnumC91560jfI.EXTRA_FEE_HINT.getValue(), AFwS196S0000000_20_I1.get$arr$(855)), new Pair(EnumC91560jfI.EMAIL_AUTHORIZATION.getValue(), AFwS196S0000000_20_I1.get$arr$(856)), new Pair(EnumC91560jfI.ADD_NOTE_STATEMENT.getValue(), AFwS196S0000000_20_I1.get$arr$(857)), new Pair(EnumC91560jfI.PRODUCT_SAFETY_MODULE.getValue(), AFwS196S0000000_20_I1.get$arr$(858)), new Pair(EnumC91560jfI.USER_RIGHT.getValue(), AFwS196S0000000_20_I1.get$arr$(859)), new Pair(EnumC91560jfI.REFUNDABLE_SAMPLE.getValue(), AFwS196S0000000_20_I1.get$arr$(860)), new Pair(EnumC91560jfI.USER_VIRTUAL_INFO.getValue(), AFwS196S0000000_20_I1.get$arr$(861)), new Pair(EnumC91560jfI.ONE_STEP_SNS_INFO.getValue(), AFwS196S0000000_20_I1.get$arr$(863)), new Pair(EnumC91560jfI.INSURANCE_MODULE.getValue(), AFwS196S0000000_20_I1.get$arr$(864)), new Pair(EnumC91560jfI.POD_INFO.getValue(), AFwS196S0000000_20_I1.get$arr$(865)), new Pair(EnumC91560jfI.DIGITAL_DELIVERY.getValue(), AFwS196S0000000_20_I1.get$arr$(866)), new Pair(EnumC91560jfI.INELIGIBLE_ITEMS.getValue(), AFwS196S0000000_20_I1.get$arr$(867)), new Pair(EnumC91560jfI.LEGAL_GUARANTEE_MODULE.getValue(), AFwS196S0000000_20_I1.get$arr$(868)), new Pair(EnumC91560jfI.NEW_CUSTOMER_BENEFIT.getValue(), AFwS196S0000000_20_I1.get$arr$(869))});
+    public static final AFwS250S0000000_20_I1 LIZIZ = AFwS250S0000000_20_I1.get$arr$(72);
+}

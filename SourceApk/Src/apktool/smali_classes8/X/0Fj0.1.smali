@@ -1,0 +1,127 @@
+.class public final LX/0Fj0;
+.super LX/0BVM;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LX/0BVM<",
+        "Ljava/lang/Boolean;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final LIZJ:LX/0Fj0;
+
+.field public static final LIZLLL:Ljava/lang/String;
+
+.field public static final LJ:LX/039j;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, LX/0Fj0;
+
+    invoke-direct {v0}, LX/0Fj0;-><init>()V
+
+    sput-object v0, LX/0Fj0;->LIZJ:LX/0Fj0;
+
+    const-string v0, "im_public_group_fold_enabled"
+
+    sput-object v0, LX/0Fj0;->LIZLLL:Ljava/lang/String;
+
+    sget-object v0, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
+
+    invoke-static {v0}, LX/02zz;->LIZ(Ljava/lang/Class;)LX/039j;
+
+    move-result-object v0
+
+    sput-object v0, LX/0Fj0;->LJ:LX/039j;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, LX/0BVM;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final LIZIZ()Ljava/lang/Object;
+    .locals 1
+
+    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    return-object v0
+.end method
+
+.method public final LIZJ()Ljava/lang/String;
+    .locals 1
+
+    sget-object v0, LX/0Fj0;->LIZLLL:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final LIZLLL()Ljava/lang/String;
+    .locals 1
+
+    const-string v0, "PublicGroupAggregateExp"
+
+    return-object v0
+.end method
+
+.method public final LJ()Ljava/lang/Object;
+    .locals 4
+
+    invoke-static {}, Lzu4/m;->LJIIIZ()Lzu4/m;
+
+    move-result-object v3
+
+    const/16 v2, 0x7c00
+
+    const/4 v1, 0x0
+
+    const-string v0, "im_public_group_fold_enabled"
+
+    invoke-virtual {v3, v2, v0, v1, v1}, Lzu4/m;->LIZJ(ILjava/lang/String;ZZ)Z
+
+    move-result v0
+
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final LJFF()LX/039j;
+    .locals 1
+
+    sget-object v0, LX/0Fj0;->LJ:LX/039j;
+
+    return-object v0
+.end method
+
+.method public final LJI(LX/0BWl;)V
+    .locals 2
+
+    invoke-static {}, LX/03Kk;->LIZJ()LX/03Kk;
+
+    move-result-object v1
+
+    const-string v0, "im_public_group_fold_enabled"
+
+    invoke-virtual {v1, v0, p1}, LX/03Kk;->LJIIJJI(Ljava/lang/String;LX/03L7;)V
+
+    return-void
+.end method

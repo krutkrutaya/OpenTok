@@ -1,0 +1,64 @@
+package X;
+
+import com.ss.android.ugc.aweme.feed.model.Aweme;
+import h3s.a;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function2;
+
+@09Vr(c = "com.ss.android.ugc.aweme.subscription.subonlyvideos.views.SubOnlyStoryPaywallFetchProtocol$startFetching$2$1$2", f = "SubOnlyStoryPaywallFetchProtocol.kt", l = {95, 115}, m = "invokeSuspend")
+/* renamed from: X.0l3j, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes23.dex */
+public final class C79520l3j extends AbstractC252903z8 implements Function2<C033M, InterfaceC252503z4<? super Unit>, Object> {
+    public int LL;
+    public /* synthetic */ Object LLJJIJI;
+    public final /* synthetic */ 09mj LLJJIJIIJIL;
+    public final /* synthetic */ InterfaceC138103gc<Object> LLJJIJIL;
+    public final /* synthetic */ Aweme LLJJJ;
+    public final /* synthetic */ Aweme LLJJJIL;
+    public final /* synthetic */ String LLJJJJ;
+    public final /* synthetic */ String LLJJJJJIL;
+    public final /* synthetic */ String LLJJJJLIIL;
+    public final /* synthetic */ String LLJJL;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C79520l3j(09mj r2, InterfaceC138103gc<Object> interfaceC138103gc, Aweme aweme, Aweme aweme2, String str, String str2, String str3, String str4, InterfaceC252503z4<? super C79520l3j> interfaceC252503z4) {
+        super(2, interfaceC252503z4);
+        this.LLJJIJIIJIL = r2;
+        this.LLJJIJIL = interfaceC138103gc;
+        this.LLJJJ = aweme;
+        this.LLJJJIL = aweme2;
+        this.LLJJJJ = str;
+        this.LLJJJJJIL = str2;
+        this.LLJJJJLIIL = str3;
+        this.LLJJL = str4;
+    }
+
+    @Override // h3s.a
+    public final InterfaceC252503z4<Unit> create(Object obj, InterfaceC252503z4<?> interfaceC252503z4) {
+        C79520l3j c79520l3j = new C79520l3j(this.LLJJIJIIJIL, this.LLJJIJIL, this.LLJJJ, this.LLJJJIL, this.LLJJJJ, this.LLJJJJJIL, this.LLJJJJLIIL, this.LLJJL, interfaceC252503z4);
+        c79520l3j.LLJJIJI = obj;
+        return c79520l3j;
+    }
+
+    @Override // kotlin.jvm.functions.Function2
+    public final Object invoke(C033M c033m, InterfaceC252503z4<? super Unit> interfaceC252503z4) {
+        return ((a) create(c033m, interfaceC252503z4)).invokeSuspend(Unit.LIZ);
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    /* JADX WARN: Removed duplicated region for block: B:27:0x0085  */
+    /* JADX WARN: Removed duplicated region for block: B:35:0x00c4  */
+    /* JADX WARN: Type inference failed for: r1v1, types: [X.030F, java.lang.Object] */
+    @Override // h3s.a
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public final java.lang.Object invokeSuspend(java.lang.Object r19) {
+        /*
+            Method dump skipped, instructions count: 235
+            To view this dump add '--comments-level debug' option
+        */
+        throw new UnsupportedOperationException("Method not decompiled: X.C79520l3j.invokeSuspend(java.lang.Object):java.lang.Object");
+    }
+}

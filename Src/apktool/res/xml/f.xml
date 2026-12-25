@@ -1,3 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<appwidget-provider android:description="@string/xap" android:minWidth="298.0dip" android:minHeight="298.0dip" android:updatePeriodMillis="1800000" android:initialLayout="@layout/a9b" android:previewImage="@drawable/aap" android:widgetCategory="home_screen" android:targetCellWidth="4" android:targetCellHeight="4"
-  xmlns:android="http://schemas.android.com/apk/res/android" />

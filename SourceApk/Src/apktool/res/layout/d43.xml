@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:gravity="bottom" n1:layout_gravity="bottom" n1:orientation="vertical" n1:id="@id/oa_" n1:background="?cb" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:id="@id/xqg" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <FrameLayout n1:id="@id/xqh" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="96.0dip" />
+        <View n1:id="@id/orn" n1:background="?ob" n1:layout_width="fill_parent" n1:layout_height="1.0px" />
+        <RelativeLayout n1:id="@id/jdt" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <com.bytedance.tux.input.TuxTextView n1:ellipsize="end" n1:id="@id/g49" n1:paddingLeft="12.0dip" n1:paddingTop="10.0dip" n1:paddingRight="12.0dip" n1:paddingBottom="10.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginRight="16.0dip" n1:maxLines="2" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="29.0dip" n1:paddingHorizontal="12.0dip" n1:paddingVertical="10.0dip" />
+            <X.032Z n1:id="@id/nen" n1:layout_width="42.0dip" n1:layout_height="56.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_below="@id/g49" n1:layout_alignParentRight="true" n1:layout_marginEnd="16.0dip" n1:layout_alignParentEnd="true" fn6="@drawable/cbv" frv="@dimen/e7" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/m6r" n1:visibility="gone" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:layout_marginBottom="2.0dip" n1:layout_alignBottom="@id/nen" n1:contentDescription="@null" n1:layout_marginStart="2.0dip" n1:layout_alignStart="@id/nen" gdn="@raw/icon_playlist" ggv="?f6" />
+            <X.0MBy n1:scrollbarStyle="insideInset" n1:textColor="?a30" n1:textColorHint="?a33" n1:gravity="top" n1:id="@id/iqx" n1:scrollbars="vertical" n1:layout_width="fill_parent" n1:layout_height="56.0dip" n1:layout_marginTop="16.0dip" n1:hint="@null" n1:maxLines="3" n1:layout_below="@id/g49" n1:textAlignment="viewStart" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="29.0dip" n1:layout_toStartOf="@id/nen" gcz="bjq" />
+        </RelativeLayout>
+        <FrameLayout n1:id="@id/xqf" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" />
+        <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/xoo" n1:visibility="gone" n1:descendantFocusability="blocksDescendants" n1:layout_width="fill_parent" n1:layout_height="38.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip">
+            <X.039z n1:layout_gravity="start|center" n1:id="@id/xon" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:checked="false" n1:layout_marginEnd="6.0dip" gce="fmn" gcf="ydc" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:gravity="center_vertical" n1:layout_gravity="center_vertical" n1:id="@id/tv_share_and_invite" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:labelFor="@id/xon" gcz="bjq" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout n1:orientation="vertical" n1:id="@id/ogt" n1:paddingLeft="16.0dip" n1:paddingTop="8.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_below="@id/xqg" n1:paddingHorizontal="16.0dip">
+        <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/l6h" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="16.0dip">
+            <X.039z n1:id="@id/fjq" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:checked="false" n1:layout_marginEnd="8.0dip" gce="fmn" gcf="ydc" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/tv_checkbox" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minHeight="24.0dip" n1:text="@null" n1:maxLines="1" gcz="bjq" />
+        </LinearLayout>
+        <LinearLayout n1:orientation="vertical" n1:id="@id/h1f" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <X.031L n1:textStyle="bold" n1:textColor="?f6" n1:gravity="center" n1:id="@id/tv_send" n1:background="@drawable/cco" n1:layout_width="fill_parent" n1:layout_height="44.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="5.0dip" n1:text="@null" />
+            <X.031L n1:textColor="?a30" n1:id="@id/h1g" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="44.0dip" n1:layout_marginTop="@dimen/w9" n1:maxLines="1" gca="x7g" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:theme="@style/ka" n1:id="@id/q9c" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/q9b" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" n1:layout_marginStart="6.0dip" n1:layout_marginEnd="20.0dip">
+        <X.030b n1:layout_gravity="left|top" n1:id="@id/q8q" n1:layout_width="40.0dip" n1:layout_height="40.0dip" bc0="k28" bw3="0" />
+        <X.030b n1:layout_gravity="left|top" n1:id="@id/q9g" n1:layout_width="40.0dip" n1:layout_height="40.0dip" bc0="k28" bw3="0" />
+        <X.01de n1:layout_gravity="left|top" n1:id="@id/q90" n1:layout_width="40.0dip" n1:layout_height="40.0dip" />
+        <X.01de n1:layout_gravity="left|top" n1:id="@id/q9e" n1:layout_width="40.0dip" n1:layout_height="40.0dip" />
+        <X.01de n1:layout_gravity="left|top" n1:id="@id/q9l" n1:visibility="gone" n1:layout_width="40.0dip" n1:layout_height="40.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:layout_gravity="left|top" n1:id="@id/q91" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minWidth="56.0dip" n1:textAlignment="viewStart" gcz="bkh" />
+        <com.bytedance.tux.input.TuxTextView n1:gravity="center" n1:layout_gravity="left|top" n1:id="@id/q9f" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minWidth="20.0dip" gcz="bkf" />
+    </FrameLayout>
+    <ImageView n1:layout_gravity="end|top" n1:id="@id/q8v" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:src="@drawable/b1e" n1:scaleType="fitXY" n1:contentDescription="@null" />
+</FrameLayout>

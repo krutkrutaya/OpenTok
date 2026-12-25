@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/ojd" n1:paddingTop="12.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="20.0dip" n1:paddingEnd="20.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/oje" n1:background="@drawable/ep6" n1:paddingTop="6.0dip" n1:paddingBottom="6.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="6.0dip" n1:paddingEnd="16.0dip">
+        <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:background="@drawable/ep5" n1:padding="2.0dip" n1:layout_width="48.0dip" n1:layout_height="48.0dip">
+            <X.030i n1:textColor="?fax" n1:gravity="center" n1:id="@id/tv_version_update_month" n1:layout_width="44.0dip" n1:layout_height="wrap_content" n1:maxLines="1" bdf="12.0dip" bdg="9.0dip" bdi="1.0dip" bdj="uniform" style="@style/a_l" />
+            <X.030i n1:textSize="13.0dip" n1:textColor="?fan" n1:id="@id/tv_version_update_day" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" style="@style/a_d" />
+        </LinearLayout>
+        <X.030i n1:textColor="?fan" n1:ellipsize="end" n1:id="@id/tv_version_update_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="2" n1:layout_weight="1.0" n1:textAlignment="viewStart" n1:layout_marginStart="8.0dip" c8d="20.0dip" style="@style/a_l" />
+        <FrameLayout n1:id="@id/ojh" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="8.0dip">
+            <X.031L n1:textSize="15.0sp" n1:layout_gravity="end|center" n1:id="@id/enh" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="144.0dip" n1:minWidth="1.0dip" n1:layout_marginStart="-12.0dip" n1:layout_marginEnd="-12.0dip" b5d="@raw/icon_spinner_normal" gc5="true" gc9="ydc" gca="rjb" />
+        </FrameLayout>
+    </LinearLayout>
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/ojg" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <X.030i n1:textColor="?fan" n1:ellipsize="end" n1:id="@id/tv_version_update_released_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:textAlignment="viewStart" c8d="20.0dip" style="@style/a_l" />
+        <X.030i n1:textColor="?faq" n1:id="@id/tv_version_update_released_time" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:textAlignment="viewStart" n1:layout_marginStart="4.0dip" c8d="20.0dip" style="@style/a_j" />
+    </LinearLayout>
+    <X.030i n1:textColor="?faq" n1:id="@id/tv_version_update_theme" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:textAlignment="viewStart" c8d="20.0dip" style="@style/a_j" />
+    <X.1L4D n1:id="@id/ojf" n1:padding="10.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="-8.0dip" n1:layout_marginStart="-10.0dip" n1:layout_marginEnd="-10.0dip">
+        <X.030i n1:textColor="?faq" n1:id="@id/tv_version_update_content" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:textAlignment="viewStart" c8d="20.0dip" style="@style/a_j" />
+        <View n1:id="@id/version_update_content_fade" n1:visibility="gone" n1:layout_width="28.0dip" n1:layout_height="20.0dip" n1:importantForAccessibility="no" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/eng" n1:focusable="true" n1:visibility="gone" n1:clickable="true" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:contentDescription="@null" gdn="@raw/icon_arrow_triangle_up_fill_ltr" ggv="?faq" />
+    </X.1L4D>
+</LinearLayout>

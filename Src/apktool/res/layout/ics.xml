@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:clipChildren="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.030i n1:textColor="@color/a26" n1:id="@id/mxh" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
-</FrameLayout>

@@ -1,0 +1,39 @@
+.class public interface abstract LX/0DrQ;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/bytedance/sdk/xbridge/registry/core/model/idl/XBaseParamModel;
+
+
+# annotations
+.annotation runtime LX/0BE2;
+.end annotation
+
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = LX/0DTu;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "b"
+.end annotation
+
+
+# virtual methods
+.method public abstract getShoRequest()LX/0DrU;
+    .annotation runtime LX/0BEd;
+        isGetter = true
+        keyPath = "shoRequest"
+        nestedClassType = LX/0DrU;
+        required = false
+    .end annotation
+.end method
+
+.method public abstract getType()Ljava/lang/String;
+    .annotation runtime LX/0BEd;
+        isGetter = true
+        keyPath = "type"
+        required = true
+    .end annotation
+.end method

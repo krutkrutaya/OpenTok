@@ -1,0 +1,19 @@
+package com.bytedance.android.livesdk.chatroom.api;
+
+import X.03EW;
+
+/* loaded from: D:\OpenTok\work\dex\classes17.dex */
+public final class WelcomeMessage {
+
+    @03EW("audit_status")
+    public int auditStatus;
+
+    @03EW("create_time_sec")
+    public long createTimeSec;
+
+    @03EW("id")
+    public String id = "";
+
+    @03EW("content")
+    public String content = "";
+}

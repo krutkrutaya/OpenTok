@@ -1,0 +1,15 @@
+.class public final Lcom/google/android/gms/internal/tasks/zza;
+.super Lcom/bytedance/bpea/transmit/delegate/BPEAHandler;
+.source "SourceFile"
+
+
+# direct methods
+.method public constructor <init>(Landroid/os/Looper;)V
+    .locals 0
+
+    invoke-direct {p0, p1}, Lcom/bytedance/bpea/transmit/delegate/BPEAHandler;-><init>(Landroid/os/Looper;)V
+
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
+
+    return-void
+.end method

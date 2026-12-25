@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:layout_gravity="center_vertical" n1:id="@id/uhq" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="28.0dip" n1:layout_height="36.0dip" n1:layout_marginStart="4.0dip">
+        <FrameLayout n1:id="@id/uhr" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:layout_marginTop="4.0dip">
+            <X.0353 n1:id="@id/uhp" n1:layout_width="fill_parent" n1:layout_height="fill_parent" bc0="ff9" fn6="@drawable/erw" />
+            <View n1:id="@id/uhu" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="11.0dip" n1:layout_marginTop="19.0dip" />
+        </FrameLayout>
+        <X.0bz9 n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/ui1" n1:visibility="gone" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="14.0dip" n1:layout_marginTop="22.0dip">
+            <X.0cID n1:id="@id/uhw" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:layout_marginEnd="-1.0dip">
+                <X.0353 n1:id="@id/uhv" n1:layout_width="fill_parent" n1:layout_height="fill_parent" bc0="k28" />
+                <X.0353 n1:id="@id/uhx" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:alpha="0.0" bc0="k28" />
+            </X.0cID>
+            <FrameLayout n1:id="@id/uhz" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0">
+                <X.10l1 n1:textSize="9.0dip" n1:textColor="@android:color/white" n1:gravity="center" n1:id="@id/uhy" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:maxLines="1" n1:includeFontPadding="false" />
+                <X.10l1 n1:textSize="9.0dip" n1:textColor="@android:color/white" n1:gravity="center" n1:id="@id/ui0" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:maxLines="1" n1:includeFontPadding="false" />
+            </FrameLayout>
+        </X.0bz9>
+        <ImageView n1:id="@id/ui2" n1:visibility="invisible" n1:layout_width="60.0dip" n1:layout_height="60.0dip" n1:src="@drawable/ff2" n1:importantForAccessibility="no" />
+        <FrameLayout n1:layout_gravity="left|top" n1:id="@id/uhs" n1:visibility="gone" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginLeft="14.0dip" n1:layout_marginTop="18.0dip" n1:importantForAccessibility="noHideDescendants">
+            <X.1W7g n1:layout_gravity="left|top" n1:id="@id/uht" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:layout_marginLeft="-16.0dip" n1:layout_marginTop="-16.0dip" />
+        </FrameLayout>
+    </FrameLayout>
+</FrameLayout>

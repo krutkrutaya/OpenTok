@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:background="@color/w_" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <RelativeLayout n1:id="@id/title_layout" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip">
+        <TextView n1:textSize="17.0sp" n1:textColor="@color/i0" n1:gravity="center" n1:id="@id/zpe" n1:layout_width="wrap_content" n1:layout_height="32.0dip" n1:layout_marginTop="22.0dip" n1:layout_marginRight="16.0dip" n1:layout_alignParentRight="true" n1:fontFamily="PingFang SC" n1:layout_marginEnd="16.0dip" n1:layout_alignParentEnd="true" style="@style/jd" />
+    </RelativeLayout>
+    <androidx.recyclerview.widget.RecyclerView n1:textColor="#ffffffff" n1:layout_gravity="bottom" n1:id="@id/lhj" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="12.0dip" n1:layout_marginBottom="60.0dip" n1:layout_marginStart="12.0dip" />
+    <EditText n1:textSize="14.0sp" n1:textColor="#ffffffff" n1:textColorHint="#80ffffff" n1:layout_gravity="bottom" n1:id="@id/iv5" n1:background="@drawable/ayk" n1:paddingLeft="10.0dip" n1:paddingTop="8.0dip" n1:paddingRight="10.0dip" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_margin="12.0dip" n1:maxLines="1" n1:singleLine="true" n1:imeOptions="actionDone" />
+</FrameLayout>

@@ -1,6 +1,0 @@
-package com.ss.android.ugc.aweme.framework.services;
-
-/* loaded from: D:\OpenTok\work\dex\classes4.dex */
-public interface IRetrofit {
-    <T> T create(Class<T> cls);
-}

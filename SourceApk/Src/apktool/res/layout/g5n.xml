@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.032S n1:id="@id/vnu" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:overScrollMode="never" c62="sac" c66="sac" />
+    <View n1:id="@id/cy1" n1:paddingLeft="2.0dip" n1:paddingRight="2.0dip" n1:visibility="gone" n1:layout_width="21.0dip" n1:layout_height="46.0dip" n1:layout_marginBottom="36.0dip" n1:paddingHorizontal="2.0dip" c5d="@id/vnu" c62="sac" />
+    <X.0cef n1:id="@id/me3" n1:paddingBottom="10.0dip" n1:visibility="gone" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5e="@id/titleContainer" c5j="@id/cy1" />
+    <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:id="@id/titleContainer" n1:paddingLeft="24.0dip" n1:paddingRight="24.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:paddingHorizontal="24.0dip" c62="sac" c65="@id/vnu">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a31" n1:gravity="center" n1:id="@id/titleText" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="AI Image" n1:lines="1" gcz="bjg" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="center" n1:id="@id/zlh" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:text="Pick clear front photos. I'll handle the rest!" n1:maxLines="2" gcz="bk_" />
+    </LinearLayout>
+    <LinearLayout n1:gravity="center" n1:orientation="horizontal" n1:id="@id/mne" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" c5j="sac" c62="sac" c65="@id/titleContainer" />
+</androidx.constraintlayout.widget.ConstraintLayout>

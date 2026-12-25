@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<merge xmlns="">
-    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/qob" n1:layout_width="60.0dip" n1:layout_height="60.0dip" n1:scaleType="fitCenter" n1:importantForAccessibility="no"
-      xmlns:n1="http://schemas.android.com/apk/res/android" />
-    <View n2:id="@id/qo_" n2:layout_width="55.0dip" n2:layout_height="18.0dip" n2:layout_marginTop="37.0dip" n2:importantForAccessibility="no" n2:layout_marginStart="2.0dip"
-      xmlns:n2="http://schemas.android.com/apk/res/android" />
-    <com.bytedance.tux.input.TuxTextView n3:gravity="center" n3:id="@id/qoc" n3:layout_width="55.0dip" n3:layout_height="18.0dip" n3:layout_marginTop="37.0dip" n3:text="@null" n3:maxLines="1" n3:importantForAccessibility="no" n3:layout_marginStart="2.0dip" gcz="bkt"
-      xmlns:n3="http://schemas.android.com/apk/res/android" />
-</merge>

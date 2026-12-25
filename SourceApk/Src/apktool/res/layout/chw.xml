@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:splitMotionEvents="false" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/title_bar_container" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="55.0dip" />
+    <FrameLayout n1:layout_gravity="top" n1:id="@id/ucz" n1:background="?a0j" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.0dip" />
+    <FrameLayout n1:layout_gravity="bottom" n1:id="@id/e6a" n1:background="?a0j" n1:layout_width="fill_parent" n1:layout_height="0.0dip" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/gl6" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <FrameLayout n1:id="@id/g1k" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5e="@id/text_input_container" c5j="sac" c62="sac" />
+        <FrameLayout n1:id="@id/text_input_container" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5e="@id/kot" c5j="sac" c62="sac" />
+        <FrameLayout n1:id="@id/kot" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5e="@id/fc4" c5j="sac" c62="sac" />
+        <FrameLayout n1:id="@id/fc4" n1:background="?a2u" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <FrameLayout n1:id="@id/kug" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</FrameLayout>

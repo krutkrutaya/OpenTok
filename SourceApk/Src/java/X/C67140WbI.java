@@ -1,0 +1,127 @@
+package X;
+
+import android.graphics.Canvas;
+import android.graphics.Path;
+
+/* renamed from: X.0WbI, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes16.dex */
+public final class C67140WbI extends 05mx {
+    public C67140WbI() {
+        ((05mx) this).LIZJ.LJIIZILJ(25.63f, 6.13f);
+        ((05mx) this).LIZJ.LJJIFFI(1.62f, -3.24f, 0.0f);
+        ((05mx) this).LIZJ.LJJ(1.62f, 3.24f, 0.0f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJJIIZ(-4.88f, 11.26f);
+        ((05mx) this).LIZJ.LJJIJIIJI(13.28f);
+        ((05mx) this).LIZJ.LJIJJ(9.96f, -6.45f);
+        ((05mx) this).LIZJ.LJIJJ(-9.96f, -6.83f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJJIIZ(-2.17f, -1.03f);
+        ((05mx) this).LIZJ.LJIJI(0.0f, -1.3f, 1.47f, -2.08f, 2.55f, -1.34f);
+        ((05mx) this).LIZJ.LJIILL(32.6f, 22.9f);
+        ((05mx) this).LIZJ.LJIJI(0.96f, 0.66f, 0.94f, 2.08f, -0.04f, 2.7f);
+        ((05mx) this).LIZJ.LJIILL(21.1f, 33.04f);
+        ((05mx) this).LIZJ.LJIJI(-1.08f, 0.7f, -2.5f, -0.07f, -2.5f, -1.36f);
+        ((05mx) this).LIZJ.LJJIJIIJI(-15.3f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(24.0f, 43.5f);
+        ((05mx) this).LIZJ.LJJI(1.62f, 0.0f, -3.24f);
+        ((05mx) this).LIZJ.LJIL(1.62f, 0.0f, 3.24f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJJIIZ(6.2f, -36.35f);
+        ((05mx) this).LIZJ.LJJIFFI(1.62f, -3.14f, -0.84f);
+        ((05mx) this).LIZJ.LJJ(1.62f, 3.14f, 0.84f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(18.95f, 42.84f);
+        ((05mx) this).LIZJ.LJJI(1.62f, 0.84f, -3.14f);
+        ((05mx) this).LIZJ.LJIL(1.62f, -0.84f, 3.14f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJJIIZ(15.4f, -33.5f);
+        ((05mx) this).LIZJ.LJJIFFI(1.63f, -2.82f, -1.63f);
+        ((05mx) this).LIZJ.LJJ(1.63f, 2.81f, 1.62f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJJIIZ(-20.1f, 31.55f);
+        ((05mx) this).LIZJ.LJJI(1.62f, 1.63f, -2.82f);
+        ((05mx) this).LIZJ.LJIL(1.62f, -1.63f, 2.82f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(37.79f, 12.5f);
+        ((05mx) this).LIZJ.LJJIFFI(1.63f, -2.3f, -2.3f);
+        ((05mx) this).LIZJ.LJJ(1.63f, 2.3f, 2.3f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(10.2f, 37.79f);
+        ((05mx) this).LIZJ.LJJI(1.63f, 2.3f, -2.3f);
+        ((05mx) this).LIZJ.LJIL(1.63f, -2.3f, 2.3f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(40.3f, 16.47f);
+        ((05mx) this).LIZJ.LJJIFFI(1.63f, -1.62f, -2.82f);
+        ((05mx) this).LIZJ.LJJ(1.63f, 1.62f, 2.82f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(7.11f, 33.75f);
+        ((05mx) this).LIZJ.LJJI(1.63f, 2.82f, -1.63f);
+        ((05mx) this).LIZJ.LJIL(1.63f, -2.82f, 1.63f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJJIIZ(34.58f, -12.8f);
+        ((05mx) this).LIZJ.LJJIFFI(1.62f, -0.84f, -3.15f);
+        ((05mx) this).LIZJ.LJJ(1.62f, 0.84f, 3.14f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJJIIZ(-36.53f, 8.1f);
+        ((05mx) this).LIZJ.LJJI(1.63f, 3.14f, -0.84f);
+        ((05mx) this).LIZJ.LJIL(1.63f, -3.14f, 0.84f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJJIIZ(36.72f, -3.43f);
+        ((05mx) this).LIZJ.LJJIFFI(1.62f, 0.0f, -3.24f);
+        ((05mx) this).LIZJ.LJJ(1.62f, 0.0f, 3.24f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(4.5f, 24.0f);
+        ((05mx) this).LIZJ.LJJI(1.62f, 3.24f, 0.0f);
+        ((05mx) this).LIZJ.LJIL(1.62f, -3.24f, 0.0f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJJIIZ(36.35f, 6.2f);
+        ((05mx) this).LIZJ.LJJIFFI(1.62f, 0.84f, -3.14f);
+        ((05mx) this).LIZJ.LJJ(1.62f, -0.84f, 3.14f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(5.16f, 18.95f);
+        ((05mx) this).LIZJ.LJJI(1.63f, 3.14f, 0.84f);
+        ((05mx) this).LIZJ.LJIL(1.63f, -3.14f, -0.84f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJJIIZ(33.5f, 15.4f);
+        ((05mx) this).LIZJ.LJJIFFI(1.62f, 1.63f, -2.82f);
+        ((05mx) this).LIZJ.LJJ(1.62f, -1.62f, 2.81f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(7.12f, 14.24f);
+        ((05mx) this).LIZJ.LJJI(1.62f, 2.82f, 1.63f);
+        ((05mx) this).LIZJ.LJIL(1.62f, -2.82f, -1.63f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(35.5f, 37.79f);
+        ((05mx) this).LIZJ.LJJIFFI(1.63f, 2.3f, -2.3f);
+        ((05mx) this).LIZJ.LJJ(1.63f, -2.3f, 2.3f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(10.21f, 10.2f);
+        ((05mx) this).LIZJ.LJJI(1.62f, 2.3f, 2.3f);
+        ((05mx) this).LIZJ.LJIL(1.62f, -2.3f, -2.3f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(31.53f, 40.3f);
+        ((05mx) this).LIZJ.LJJIFFI(1.63f, 2.81f, -1.62f);
+        ((05mx) this).LIZJ.LJJ(1.63f, -2.81f, 1.62f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(14.25f, 7.11f);
+        ((05mx) this).LIZJ.LJJI(1.63f, 1.63f, 2.82f);
+        ((05mx) this).LIZJ.LJIL(1.63f, -1.63f, -2.82f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJJIIZ(12.8f, 34.58f);
+        ((05mx) this).LIZJ.LJJIFFI(1.63f, 3.15f, -0.84f);
+        ((05mx) this).LIZJ.LJJ(1.63f, -3.14f, 0.84f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJJIIZ(-8.1f, -36.53f);
+        ((05mx) this).LIZJ.LJJI(1.63f, 0.84f, 3.14f);
+        ((05mx) this).LIZJ.LJIL(1.63f, -0.84f, -3.14f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJJIJIL(Path.FillType.WINDING);
+        ((05mx) this).LIZ.add(((05mx) this).LIZIZ);
+    }
+
+    public final void LIZ(Canvas canvas) {
+        LIZIZ(48.0f, 48.0f, canvas);
+        canvas.drawPath(((05mx) this).LIZJ.LIZ, ((05mx) this).LIZIZ);
+    }
+}

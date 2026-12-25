@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:orientation="vertical" n1:paddingLeft="32.0dip" n1:paddingTop="40.0dip" n1:paddingRight="32.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?es" n1:id="@id/sb5" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" gcz="bjh" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/sb2" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:text="@null" gcz="bjq" />
-    <X.150k n1:id="@id/sb3" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:layout_marginTop="25.0dip" n1:maxLines="1" n1:maxLength="20" n1:inputType="textPassword" c1h="fsp" c1t="?a30" c1u="@null" />
-    <X.10Pu n1:textSize="@dimen/k2" n1:id="@id/sb4" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/k2" fdx="@dimen/k0" />
-    <X.032C n1:id="@id/sb1" n1:layout_width="fill_parent" n1:layout_height="44.0dip" n1:layout_marginTop="25.0dip" n1:text="@null" fbq="3.0dip" fbr="15.0dip" fbt="18.0dip" />
-</LinearLayout>

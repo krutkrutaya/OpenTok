@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<X.05uE n1:id="@id/xhy" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:gravity="start" n1:layout_gravity="center_vertical" n1:id="@id/tv_main_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxWidth="245.0dip" n1:maxLines="1" n1:textAlignment="viewStart" gcz="bjo" />
-</X.05uE>

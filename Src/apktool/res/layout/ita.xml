@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:orientation="vertical" n1:id="@id/vy9" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/vya" n1:paddingBottom="4.0dip" n1:layout_width="fill_parent" n1:layout_height="28.0dip">
-        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/vy_" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="16.0dip" c5d="@id/vy6" c62="sac" c66="@id/vy6" gcz="bka" />
-        <com.bytedance.tux.icon.TuxIconView n1:id="@id/vy6" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:contentDescription="@null" n1:layout_marginEnd="12.0dip" c5j="sac" gdn="@raw/icon_x_mark_small" ggv="?a30" />
-    </androidx.constraintlayout.widget.ConstraintLayout>
-    <androidx.recyclerview.widget.RecyclerView n1:id="@id/vy8" n1:paddingLeft="2.0dip" n1:paddingRight="2.0dip" n1:clipToPadding="true" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:minHeight="92.0dip" n1:paddingHorizontal="2.0dip" />
-</LinearLayout>

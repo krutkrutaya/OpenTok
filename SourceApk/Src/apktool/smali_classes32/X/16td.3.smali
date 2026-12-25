@@ -1,0 +1,99 @@
+.class public final LX/16td;
+.super LX/00IG;
+.source "SourceFile"
+
+
+# instance fields
+.field public final synthetic LL:LX/16sh;
+
+
+# direct methods
+.method public constructor <init>(LX/16sh;)V
+    .locals 0
+
+    iput-object p1, p0, LX/16td;->LL:LX/16sh;
+
+    invoke-direct {p0}, LX/00IG;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final LJJIJ(Landroidx/recyclerview/widget/RecyclerView;II)V
+    .locals 6
+
+    invoke-virtual {p1}, Landroidx/recyclerview/widget/RecyclerView;->getLayoutManager()Landroidx/recyclerview/widget/RecyclerView$LayoutManager;
+
+    move-result-object v0
+
+    check-cast v0, Landroidx/recyclerview/widget/LinearLayoutManager;
+
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getItemCount()I
+
+    move-result v1
+
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/LinearLayoutManager;->findLastVisibleItemPosition()I
+
+    move-result v0
+
+    add-int/lit8 v0, v0, 0x5
+
+    if-gt v1, v0, :cond_0
+
+    iget-object v5, p0, LX/16td;->LL:LX/16sh;
+
+    new-instance v4, LX/16vG;
+
+    invoke-direct {v4}, LX/16vG;-><init>()V
+
+    new-instance v3, LX/16te;
+
+    invoke-direct {v3, p1}, LX/16te;-><init>(Landroidx/recyclerview/widget/RecyclerView;)V
+
+    iget-boolean v0, v5, LX/16sh;->LIZIZ:Z
+
+    if-nez v0, :cond_0
+
+    iget-object v0, v5, LX/16sh;->LIZLLL:LX/16v8;
+
+    const/4 v1, 0x1
+
+    if-eqz v0, :cond_1
+
+    invoke-interface {v0}, LX/16v8;->LJI()Z
+
+    move-result v0
+
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/0H7a;->LJJIJLIJ(Ljava/lang/Boolean;)Z
+
+    move-result v0
+
+    if-ne v0, v1, :cond_1
+
+    :cond_0
+    return-void
+
+    :cond_1
+    iput-boolean v1, v5, LX/16sh;->LIZIZ:Z
+
+    iget-object v2, v5, LX/16sh;->LIZLLL:LX/16v8;
+
+    if-eqz v2, :cond_0
+
+    new-instance v1, LX/16v7;
+
+    invoke-direct {v1, v4, v5}, LX/16v7;-><init>(LX/16vG;LX/16sh;)V
+
+    new-instance v0, LX/16u6;
+
+    invoke-direct {v0, v3, v5}, LX/16u6;-><init>(LX/16te;LX/16sh;)V
+
+    invoke-interface {v2, v1, v0}, LX/16v8;->v5(Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;)V
+
+    return-void
+.end method

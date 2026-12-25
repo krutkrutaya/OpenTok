@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<X.0Aev n1:id="@id/toast_root_layout" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <LinearLayout n1:gravity="center" n1:layout_gravity="center_horizontal" n1:orientation="horizontal" n1:id="@id/tablet_toast_layout" n1:paddingLeft="16.0dip" n1:paddingTop="12.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="12.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" bpb="@dimen/d3" c55="50%" c7n="26dp">
-        <com.bytedance.tux.icon.TuxIconView n1:id="@id/m2w" n1:visibility="gone" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="0.0dip" n1:layout_marginEnd="0.0dip" c5d="sac" c62="sac" c66="sac" gdn="@raw/icon_play_fill" ggv="?jb" />
-        <com.bytedance.tux.icon.TuxIconView n1:id="@id/m4v" n1:visibility="gone" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="-2.0dip" n1:layout_marginEnd="10.0dip" c5d="sac" c61="@id/m2w" c66="sac" gdn="@raw/icon_play_fill" ggv="?a22" />
-        <X.08X6 n1:gravity="start|center" n1:layout_gravity="center_vertical" n1:id="@id/qfv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
-    </LinearLayout>
-</X.0Aev>
