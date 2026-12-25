@@ -1,0 +1,37 @@
+.class public final LX/1ULT;
+.super LX/019c;
+.source "SourceFile"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, LX/019c;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onInitializeAccessibilityNodeInfo(Landroid/view/View;LX/01D0;)V
+    .locals 3
+
+    invoke-super {p0, p1, p2}, LX/019c;->onInitializeAccessibilityNodeInfo(Landroid/view/View;LX/01D0;)V
+
+    new-instance v2, LX/01Cw;
+
+    const v0, 0x7f11731b
+
+    invoke-static {v0}, LX/0Afp;->LJIIJ(I)Ljava/lang/String;
+
+    move-result-object v1
+
+    const/16 v0, 0x10
+
+    invoke-direct {v2, v0, v1}, LX/01Cw;-><init>(ILjava/lang/CharSequence;)V
+
+    invoke-virtual {p2, v2}, LX/01D0;->LIZIZ(LX/01Cw;)V
+
+    return-void
+.end method

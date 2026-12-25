@@ -1,0 +1,25 @@
+.class public final LX/1Ryr;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# static fields
+.field public static final LIZ:Lcom/bytedance/keva/Keva;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, LX/1Ryr;
+
+    const-string v0, "im_message_request_story_keva"
+
+    invoke-static {v0}, Lcom/bytedance/keva/Keva;->getRepo(Ljava/lang/String;)Lcom/bytedance/keva/Keva;
+
+    move-result-object v0
+
+    sput-object v0, LX/1Ryr;->LIZ:Lcom/bytedance/keva/Keva;
+
+    return-void
+.end method

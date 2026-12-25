@@ -1,0 +1,161 @@
+.class public final LX/1Q9W;
+.super Landroid/content/ContextWrapper;
+.source "SourceFile"
+
+
+# static fields
+.field public static final synthetic LIZLLL:I
+
+
+# instance fields
+.field public final LIZ:Landroid/content/res/Resources;
+
+.field public final LIZIZ:LX/02zH;
+
+.field public final LIZJ:LX/02zH;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Landroid/content/res/Resources;)V
+    .locals 1
+
+    invoke-direct {p0, p1}, Landroid/content/ContextWrapper;-><init>(Landroid/content/Context;)V
+
+    iput-object p2, p0, LX/1Q9W;->LIZ:Landroid/content/res/Resources;
+
+    new-instance v0, LX/1Q9Y;
+
+    invoke-direct {v0, p0}, LX/1Q9Y;-><init>(LX/1Q9W;)V
+
+    invoke-static {v0}, LX/02zF;->LIZJ(Lkotlin/jvm/functions/Function0;)LX/02zH;
+
+    move-result-object v0
+
+    iput-object v0, p0, LX/1Q9W;->LIZIZ:LX/02zH;
+
+    new-instance v0, LX/1Q9X;
+
+    invoke-direct {v0, p0}, LX/1Q9X;-><init>(LX/1Q9W;)V
+
+    invoke-static {v0}, LX/02zF;->LIZJ(Lkotlin/jvm/functions/Function0;)LX/02zH;
+
+    move-result-object v0
+
+    iput-object v0, p0, LX/1Q9W;->LIZJ:LX/02zH;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final attachBaseContext(Landroid/content/Context;)V
+    .locals 3
+
+    sget-boolean v0, Lcom/ss/android/ugc/aweme/nxreword/manager/NxRewordManager;->LJIILIIL:Z
+
+    if-eqz v0, :cond_0
+
+    invoke-static {}, LX/02y4;->LIZ()Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    const-string v0, "attachBaseContextWrapper: "
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    new-instance v1, Ljava/lang/Throwable;
+
+    invoke-virtual {p1}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {v1, v0}, Ljava/lang/Throwable;-><init>(Ljava/lang/String;)V
+
+    invoke-static {v1}, Landroid/util/Log;->getStackTraceString(Ljava/lang/Throwable;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-static {v2}, LX/02y4;->LIZIZ(Ljava/lang/StringBuilder;)Ljava/lang/String;
+
+    new-instance v1, LX/03BA;
+
+    const/4 v0, 0x0
+
+    invoke-direct {v1, p1, v0}, LX/03BA;-><init>(Landroid/content/Context;Z)V
+
+    move-object p1, v1
+
+    :cond_0
+    invoke-super {p0, p1}, Landroid/content/ContextWrapper;->attachBaseContext(Landroid/content/Context;)V
+
+    return-void
+.end method
+
+.method public final getAssets()Landroid/content/res/AssetManager;
+    .locals 1
+
+    iget-object v0, p0, LX/1Q9W;->LIZ:Landroid/content/res/Resources;
+
+    invoke-virtual {v0}, Landroid/content/res/Resources;->getAssets()Landroid/content/res/AssetManager;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final getResources()Landroid/content/res/Resources;
+    .locals 1
+
+    iget-object v0, p0, LX/1Q9W;->LIZ:Landroid/content/res/Resources;
+
+    return-object v0
+.end method
+
+.method public final getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+    .locals 1
+
+    const-string v0, "layout_inflater"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->LJI(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, p0, LX/1Q9W;->LIZJ:LX/02zH;
+
+    invoke-interface {v0}, LX/02zH;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    return-object v0
+
+    :cond_0
+    invoke-super {p0, p1}, Landroid/content/ContextWrapper;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final getTheme()Landroid/content/res/Resources$Theme;
+    .locals 1
+
+    iget-object v0, p0, LX/1Q9W;->LIZIZ:LX/02zH;
+
+    invoke-interface {v0}, LX/02zH;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/content/res/Resources$Theme;
+
+    return-object v0
+.end method

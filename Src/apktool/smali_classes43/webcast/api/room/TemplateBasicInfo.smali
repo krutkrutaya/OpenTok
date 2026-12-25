@@ -1,0 +1,49 @@
+.class public final Lwebcast/api/room/TemplateBasicInfo;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field public createSource:Lwebcast/api/room/TemplateCreateSource;
+    .annotation runtime LX/03EW;
+        value = "create_source"
+    .end annotation
+.end field
+
+.field public sourceProvider:I
+    .annotation runtime LX/03EW;
+        value = "source_provider"
+    .end annotation
+.end field
+
+.field public templateId:Ljava/lang/String;
+    .annotation runtime LX/03EW;
+        value = "template_id"
+    .end annotation
+.end field
+
+.field public templateScope:I
+    .annotation runtime LX/03EW;
+        value = "template_scope"
+    .end annotation
+.end field
+
+.field public version:J
+    .annotation runtime LX/03EW;
+        value = "version"
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const-string v0, ""
+
+    iput-object v0, p0, Lwebcast/api/room/TemplateBasicInfo;->templateId:Ljava/lang/String;
+
+    return-void
+.end method

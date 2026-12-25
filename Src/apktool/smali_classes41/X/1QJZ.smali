@@ -1,0 +1,168 @@
+.class public final enum LX/1QJZ;
+.super Ljava/lang/Enum;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Enum<",
+        "LX/1QJZ;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final enum ACTION_CLOSE:LX/1QJZ;
+
+.field public static final enum ACTION_DUMP_END:LX/1QJZ;
+
+.field public static final enum ACTION_DUMP_START:LX/1QJZ;
+
+.field public static final enum ACTION_START:LX/1QJZ;
+
+.field public static final enum ACTION_UNKNOWN:LX/1QJZ;
+
+.field public static final Companion:LX/1QJb;
+
+.field public static final synthetic LLJJIJI:[LX/1QJZ;
+
+
+# instance fields
+.field public final LL:I
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 11
+
+    new-instance v10, LX/1QJZ;
+
+    const-string v1, "ACTION_UNKNOWN"
+
+    const/4 v9, 0x0
+
+    const/4 v0, -0x1
+
+    invoke-direct {v10, v1, v9, v0}, LX/1QJZ;-><init>(Ljava/lang/String;II)V
+
+    sput-object v10, LX/1QJZ;->ACTION_UNKNOWN:LX/1QJZ;
+
+    new-instance v8, LX/1QJZ;
+
+    const-string v0, "ACTION_START"
+
+    const/4 v7, 0x1
+
+    invoke-direct {v8, v0, v7, v9}, LX/1QJZ;-><init>(Ljava/lang/String;II)V
+
+    sput-object v8, LX/1QJZ;->ACTION_START:LX/1QJZ;
+
+    new-instance v6, LX/1QJZ;
+
+    const-string v0, "ACTION_DUMP_START"
+
+    const/4 v5, 0x2
+
+    invoke-direct {v6, v0, v5, v7}, LX/1QJZ;-><init>(Ljava/lang/String;II)V
+
+    sput-object v6, LX/1QJZ;->ACTION_DUMP_START:LX/1QJZ;
+
+    new-instance v4, LX/1QJZ;
+
+    const-string v0, "ACTION_DUMP_END"
+
+    const/4 v3, 0x3
+
+    invoke-direct {v4, v0, v3, v5}, LX/1QJZ;-><init>(Ljava/lang/String;II)V
+
+    sput-object v4, LX/1QJZ;->ACTION_DUMP_END:LX/1QJZ;
+
+    new-instance v2, LX/1QJZ;
+
+    const-string v0, "ACTION_CLOSE"
+
+    const/4 v1, 0x4
+
+    invoke-direct {v2, v0, v1, v3}, LX/1QJZ;-><init>(Ljava/lang/String;II)V
+
+    sput-object v2, LX/1QJZ;->ACTION_CLOSE:LX/1QJZ;
+
+    const/4 v0, 0x5
+
+    new-array v0, v0, [LX/1QJZ;
+
+    aput-object v10, v0, v9
+
+    aput-object v8, v0, v7
+
+    aput-object v6, v0, v5
+
+    aput-object v4, v0, v3
+
+    aput-object v2, v0, v1
+
+    sput-object v0, LX/1QJZ;->LLJJIJI:[LX/1QJZ;
+
+    new-instance v0, LX/1QJb;
+
+    invoke-direct {v0}, LX/1QJb;-><init>()V
+
+    sput-object v0, LX/1QJZ;->Companion:LX/1QJb;
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;II)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(I)V"
+        }
+    .end annotation
+
+    invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    iput p3, p0, LX/1QJZ;->LL:I
+
+    return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)LX/1QJZ;
+    .locals 1
+
+    const-class v0, LX/1QJZ;
+
+    invoke-static {v0, p0}, LX/07Xq;->LIZ(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    move-result-object v0
+
+    check-cast v0, LX/1QJZ;
+
+    return-object v0
+.end method
+
+.method public static values()[LX/1QJZ;
+    .locals 1
+
+    sget-object v0, LX/1QJZ;->LLJJIJI:[LX/1QJZ;
+
+    invoke-virtual {v0}, [Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, [LX/1QJZ;
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public final getAction()I
+    .locals 1
+
+    iget v0, p0, LX/1QJZ;->LL:I
+
+    return v0
+.end method

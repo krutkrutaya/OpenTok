@@ -1,0 +1,51 @@
+.class public final LX/1TJY;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LX/1TJT;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = LX/1TJX;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "a"
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final LIZ(LX/1TJZ;)LX/1TJj;
+    .locals 3
+
+    new-instance v2, LX/1TJX;
+
+    iget-object v1, p1, LX/1TJZ;->LIZJ:Ljava/lang/String;
+
+    iget-object v0, p1, LX/1TJZ;->LIZIZ:Ljava/util/Map;
+
+    invoke-direct {v2, v1, v0}, LX/1TJX;-><init>(Ljava/lang/String;Ljava/util/Map;)V
+
+    return-object v2
+.end method
+
+.method public final getEventName()Ljava/lang/String;
+    .locals 1
+
+    const-string v0, "im_streak_pet_logger"
+
+    return-object v0
+.end method
