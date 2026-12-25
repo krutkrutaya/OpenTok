@@ -1,0 +1,93 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+      - beta
+      - smali-full
+    tags:
+      - 'v*'
+  pull_request:
+    branches:
+      - main
+      - beta
+  workflow_dispatch:
+
+jobs:
+  repo-checks:
+    name: Repo / structure, XML, YAML, vault links
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Required files
+        run: |
+          set -e
+          for f in README.md LICENSE .gitignore CONTRIBUTING.md; do
+            test -f "$f" || { echo "::error::missing required file: $f"; exit 1; }
+          done
+          test -d Obsidian || { echo "::error::missing Obsidian/ vault"; exit 1; }
+          echo "required files OK"
+
+      - name: Validate XML resources and manifest
+        run: |
+          python3 - <<'EOF'
+          import glob, os, sys, xml.etree.ElementTree as ET
+          bad = 0
+          files = glob.glob('SourceApk/Src/apktool/res/**/*.xml', recursive=True)
+          for f in files:
+              try:
+                  ET.parse(f)
+              except Exception as e:
+                  print(f'::warning::invalid XML: {f}: {e}')
+                  bad += 1
+          print(f'XML files checked: {len(files)}, invalid: {bad}')
+          m = 'SourceApk/Src/apktool/AndroidManifest.xml'
+          if os.path.exists(m):
+              try:
+                  ET.parse(m)
+              except Exception as e:
+                  print(f'::error::invalid AndroidManifest.xml: {e}')
+                  sys.exit(1)
+              print('AndroidManifest.xml valid')
+          else:
+              print('no manifest, skipping')
+          EOF
+
+      - name: Validate YAML workflows
+        run: |
+          python3 - <<'EOF'
+          import glob, sys, yaml
+          ok = True
+          for f in sorted(glob.glob('.github/workflows/*.yml')):
+              try:
+                  yaml.safe_load(open(f, encoding='utf-8'))
+                  print(f'{f}: valid')
+              except Exception as e:
+                  print(f'{f}: INVALID: {e}')
+                  ok = False
+          sys.exit(0 if ok else 1)
+          EOF
+
+      - name: Obsidian vault link check
+        run: |
+          python3 - <<'EOF'
+          import os, re, sys
+          vault = 'Obsidian'
+          notes = []
+          for root, dirs, files in os.walk(vault):
+              dirs[:] = [d for d in dirs if d != '.obsidian']
+              notes += [os.path.join(root, fn) for fn in files if fn.endswith('.md')]
+          names = {os.path.splitext(os.path.basename(p))[0] for p in notes}
+          broken = []
+          for p in notes:
+              for m in re.finditer(r'\[\[([^\]#|]+)', open(p, encoding='utf-8').read()):
+                  t = m.group(1).strip()
+                  if t and t not in names:
+                      broken.append((p, t))
+          for p, t in broken:
+              print(f'broken link in {p}: [[{t}]]')
+          print(f'{len(notes)} notes, {len(broken)} broken links')
+          sys.exit(1 if broken else 0)
+          EOF
