@@ -11,15 +11,27 @@
 | Версия TikTok | 48.2.4 |
 | Мод | TikTokYou 5.3 |
 
-## Инвентаризация (заполняется после apktool/jadx)
+## Инвентаризация (по факту)
 
-- [ ] applicationId / package
-- [ ] versionCode / versionName
-- [ ] Список classes*.dex
-- [ ] Native библиотеки (lib/**/*.so) и их архитектуры
-- [ ] assets/ — крупные блоки
-- [ ] Штампы мода (строки TikTokYou, мод-меню, кастомные пакеты)
-- [ ] Модификации против ванили (регион РФ и т.п.)
+| Поле | Значение |
+|---|---|
+| applicationId | `com.zhiliaoapp.musically` (замена TikTok!) |
+| dex | **60** (classes.dex … classes60.dex) |
+| Native | только `arm64-v8a`, **295** библиотек |
+| resources.arsc | 26.72 МБ |
+| res-папок после apktool | 186 |
+| Крупные .so | libeffect_plugin.so 29МБ, libv8_libfull.cr.so 18.6МБ (V8), libdex_df_camera_biz.so 15.7МБ, liblyrax.so 15.4МБ |
+| Крупные dex | classes16.dex 14.4МБ, classes22.dex 9.8МБ, classes26.dex 9.7МБ |
+| Лаунчер | `com.ss.android.ugc.aweme.splash.SplashActivity` |
+| Главная | `com.ss.android.ugc.aweme.main.MainActivity` |
+| Внутреннее имя | aweme (com.ss.android.ugc.aweme.*) |
+
+## Выводы
+
+- Мод НЕ меняет applicationId → ставится заменой TikTok. Наш **clone**-вариант = сменить applicationId на свой, **orig** = оставить как есть.
+- 60 dex → полный jadx-декомпайл тяжёлый: по дексам, в фоне, heap 6G.
+- arm64-only → clone/orig собирать только под arm64.
+- Маркеров "TikTokYou" в strings.xml нет → мод-код искать grep'ом по smali (после декода).
 
 ## Методика
 
