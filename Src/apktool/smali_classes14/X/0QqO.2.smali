@@ -1,0 +1,159 @@
+.class public final LX/0QqO;
+.super LX/0QqN;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<D::",
+        "LX/0CWz;",
+        ">",
+        "LX/0QqN<",
+        "TD;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final LJ:LX/0Bqe;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "LX/0Bqe<",
+            "TD;>;"
+        }
+    .end annotation
+.end field
+
+.field public final LJFF:LX/0M5J;
+
+
+# direct methods
+.method public constructor <init>(LX/0Bqe;LX/0M5J;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "LX/0Bqe<",
+            "TD;>;",
+            "LX/0M5J;",
+            ")V"
+        }
+    .end annotation
+
+    invoke-direct {p0, p2}, LX/0QqN;-><init>(LX/0M5J;)V
+
+    iput-object p1, p0, LX/0QqO;->LJ:LX/0Bqe;
+
+    iput-object p2, p0, LX/0QqO;->LJFF:LX/0M5J;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
+
+    const/4 v3, 0x1
+
+    if-ne p0, p1, :cond_0
+
+    return v3
+
+    :cond_0
+    instance-of v0, p1, LX/0QqO;
+
+    const/4 v2, 0x0
+
+    if-nez v0, :cond_1
+
+    return v2
+
+    :cond_1
+    check-cast p1, LX/0QqO;
+
+    iget-object v1, p0, LX/0QqO;->LJ:LX/0Bqe;
+
+    iget-object v0, p1, LX/0QqO;->LJ:LX/0Bqe;
+
+    invoke-static {v1, v0}, Lkotlin/jvm/internal/Intrinsics;->LJI(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_2
+
+    return v2
+
+    :cond_2
+    iget-object v1, p0, LX/0QqO;->LJFF:LX/0M5J;
+
+    iget-object v0, p1, LX/0QqO;->LJFF:LX/0M5J;
+
+    invoke-static {v1, v0}, Lkotlin/jvm/internal/Intrinsics;->LJI(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_3
+
+    return v2
+
+    :cond_3
+    return v3
+.end method
+
+.method public final hashCode()I
+    .locals 2
+
+    iget-object v0, p0, LX/0QqO;->LJ:LX/0Bqe;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
+
+    move-result v0
+
+    mul-int/lit8 v1, v0, 0x1f
+
+    iget-object v0, p0, LX/0QqO;->LJFF:LX/0M5J;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
+
+    move-result v0
+
+    add-int/2addr v1, v0
+
+    return v1
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    invoke-static {}, LX/02y4;->LIZ()Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    const-string v0, "MotaMerge(r="
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v0, p0, LX/0QqO;->LJ:LX/0Bqe;
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v0, ", e="
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v0, p0, LX/0QqO;->LJFF:LX/0M5J;
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const/16 v0, 0x29
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-static {v1}, LX/02y4;->LIZIZ(Ljava/lang/StringBuilder;)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

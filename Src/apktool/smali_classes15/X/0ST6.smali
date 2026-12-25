@@ -1,0 +1,106 @@
+.class public final LX/0ST6;
+.super Lcom/bytedance/ies/sdk/widgets/DataChannelSceneObserver;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/bytedance/ies/sdk/widgets/DataChannelSceneObserver<",
+        "Ljava/util/List<",
+        "+",
+        "LX/0VN8;",
+        ">;",
+        "Lcom/bytedance/android/live/liveinteract/api/HostGuestListChangeEvent;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic LIZ:LX/0SSl;
+
+
+# direct methods
+.method public constructor <init>(LX/0SSl;)V
+    .locals 1
+
+    iput-object p1, p0, LX/0ST6;->LIZ:LX/0SSl;
+
+    const/4 v0, 0x1
+
+    invoke-direct {p0, v0}, Lcom/bytedance/ies/sdk/widgets/DataChannelSceneObserver;-><init>(Z)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getType()Ljava/lang/Class;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/lang/Class<",
+            "Lcom/bytedance/android/live/liveinteract/api/HostGuestListChangeEvent;",
+            ">;"
+        }
+    .end annotation
+
+    const-class v0, Lcom/bytedance/android/live/liveinteract/api/HostGuestListChangeEvent;
+
+    return-object v0
+.end method
+
+.method public final onEvent(Lcom/bytedance/ies/sdk/widgets/LayeredElementContext;Lcom/bytedance/ies/sdk/widgets/ConstraintProperty;Ljava/lang/Object;)V
+    .locals 8
+
+    const-class v0, Lcom/bytedance/android/live/liveinteract/api/IInteractService;
+
+    invoke-static {v0}, LX/04jJ;->LIZJ(Ljava/lang/Class;)LX/04jR;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/bytedance/android/live/liveinteract/api/IInteractService;
+
+    invoke-interface {v0}, Lcom/bytedance/android/live/liveinteract/api/IInteractService;->q53()Ljava/util/List;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Ljava/util/Collection;->isEmpty()Z
+
+    move-result v0
+
+    xor-int/lit8 v2, v0, 0x1
+
+    iget-object v1, p0, LX/0ST6;->LIZ:LX/0SSl;
+
+    iget-boolean v0, v1, LX/0SSl;->LLJLL:Z
+
+    if-eq v0, v2, :cond_0
+
+    iput-boolean v2, v1, LX/0SSl;->LLJLL:Z
+
+    iget-object v2, v1, LX/0SSl;->LLJJJJLIIL:LX/0SSq;
+
+    iget-object v3, v2, LX/0SSq;->LJI:LX/0S89;
+
+    if-eqz v3, :cond_0
+
+    invoke-static {}, LX/0SSl;->LJIIJ()Z
+
+    move-result v5
+
+    iget v7, v1, LX/0SSl;->LLJLILLLLZIIL:I
+
+    const/4 v4, 0x0
+
+    move v6, v4
+
+    invoke-virtual/range {v2 .. v7}, LX/0SSq;->LIZ(LX/0S89;ZZZI)Z
+
+    invoke-virtual {v1, p2}, LX/0SSl;->LJIILIIL(Lcom/bytedance/ies/sdk/widgets/ConstraintProperty;)V
+
+    :cond_0
+    return-void
+.end method

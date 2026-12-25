@@ -1,0 +1,113 @@
+.class public final Lcom/ss/android/ugc/aweme/ecommerce/dependency/pitaya/PitayaDependencyService;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/ss/android/ugc/aweme/ecommerce/saas/core/dependency/pitaya/IPitayaDependencyService;
+
+
+# static fields
+.field public static volatile synthetic spi$inst$com_ss_android_ugc_aweme_ecommerce_saas_core_dependency_pitaya_IPitayaDependencyService:Ljava/lang/Object;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static synthetic declared-synchronized spi$create$com_ss_android_ugc_aweme_ecommerce_saas_core_dependency_pitaya_IPitayaDependencyService()Ljava/lang/Object;
+    .locals 2
+
+    const-class v1, Lcom/ss/android/ugc/aweme/ecommerce/dependency/pitaya/PitayaDependencyService;
+
+    monitor-enter v1
+
+    :try_start_0
+    sget-object v0, Lcom/ss/android/ugc/aweme/ecommerce/dependency/pitaya/PitayaDependencyService;->spi$inst$com_ss_android_ugc_aweme_ecommerce_saas_core_dependency_pitaya_IPitayaDependencyService:Ljava/lang/Object;
+
+    if-nez v0, :cond_0
+
+    new-instance v0, Lcom/ss/android/ugc/aweme/ecommerce/dependency/pitaya/PitayaDependencyService;
+
+    invoke-direct {v0}, Lcom/ss/android/ugc/aweme/ecommerce/dependency/pitaya/PitayaDependencyService;-><init>()V
+
+    sput-object v0, Lcom/ss/android/ugc/aweme/ecommerce/dependency/pitaya/PitayaDependencyService;->spi$inst$com_ss_android_ugc_aweme_ecommerce_saas_core_dependency_pitaya_IPitayaDependencyService:Ljava/lang/Object;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    :cond_0
+    monitor-exit v1
+
+    return-object v0
+
+    :catchall_0
+    move-exception v0
+
+    monitor-exit v1
+
+    throw v0
+.end method
+
+.method public static synthetic spi$get$com_ss_android_ugc_aweme_ecommerce_saas_core_dependency_pitaya_IPitayaDependencyService(Z)Ljava/lang/Object;
+    .locals 2
+
+    const-class v1, Lcom/ss/android/ugc/aweme/ecommerce/saas/core/dependency/pitaya/IPitayaDependencyService;
+
+    const/4 v0, 0x0
+
+    invoke-static {v1, p0, v0}, Lcom/ss/android/ugc/aweme/framework/services/SpiInlineHelper;->getServiceFromMap(Ljava/lang/Class;ZZ)Ljava/lang/Object;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    return-object v0
+
+    :cond_0
+    invoke-static {}, Lcom/ss/android/ugc/aweme/ecommerce/dependency/pitaya/PitayaDependencyService;->spi$instance$com_ss_android_ugc_aweme_ecommerce_saas_core_dependency_pitaya_IPitayaDependencyService()Ljava/lang/Object;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public static synthetic spi$instance$com_ss_android_ugc_aweme_ecommerce_saas_core_dependency_pitaya_IPitayaDependencyService()Ljava/lang/Object;
+    .locals 1
+
+    sget-object v0, Lcom/ss/android/ugc/aweme/ecommerce/dependency/pitaya/PitayaDependencyService;->spi$inst$com_ss_android_ugc_aweme_ecommerce_saas_core_dependency_pitaya_IPitayaDependencyService:Ljava/lang/Object;
+
+    if-eqz v0, :cond_0
+
+    return-object v0
+
+    :cond_0
+    invoke-static {}, Lcom/ss/android/ugc/aweme/ecommerce/dependency/pitaya/PitayaDependencyService;->spi$create$com_ss_android_ugc_aweme_ecommerce_saas_core_dependency_pitaya_IPitayaDependencyService()Ljava/lang/Object;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public initPitaya(Ljava/lang/String;)V
+    .locals 2
+
+    sget-object v1, LX/04q3;->LIZ:LX/04q3;
+
+    const/4 v0, 0x0
+
+    invoke-virtual {v1, p1, v0, v0}, LX/04q3;->LIZLLL(Ljava/lang/String;Lcom/ss/android/ugc/aweme/pitaya/PitayaLiteModeConfig;LX/0Zl4;)Z
+
+    return-void
+.end method
+
+.method public initService()V
+    .locals 0
+
+    return-void
+.end method

@@ -1,0 +1,93 @@
+.class public final LX/0Te6;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LX/0Pd1;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final K62()Ljava/lang/String;
+    .locals 1
+
+    const-string v0, "gift_threshold_link"
+
+    return-object v0
+.end method
+
+.method public final end()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final isRunning()Z
+    .locals 5
+
+    invoke-static {}, LX/07G7;->LJ()LX/07G7;
+
+    move-result-object v0
+
+    const-wide/16 v3, 0x0
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, v0, LX/07G7;->LJJIII:Lcom/bytedance/android/livesdk/chatroom/model/multilive/MultiLiveAnchorPanelSettings;
+
+    if-eqz v0, :cond_0
+
+    iget-wide v1, v0, Lcom/bytedance/android/livesdk/chatroom/model/multilive/MultiLiveAnchorPanelSettings;->applierSortGiftScoreThreshold:J
+
+    :goto_0
+    cmp-long v0, v1, v3
+
+    if-lez v0, :cond_1
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_0
+    sget-object v1, Lcom/bytedance/ies/sdk/datachannel/DataChannelGlobal;->LLJJIJIL:Lcom/bytedance/ies/sdk/datachannel/DataChannelGlobal;
+
+    const-class v0, LX/0ASE;
+
+    invoke-virtual {v1, v0}, Lcom/bytedance/ies/sdk/datachannel/DataChannelGlobal;->fY(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/bytedance/android/livesdkapi/depend/model/live/Room;
+
+    if-eqz v0, :cond_1
+
+    iget-object v0, v0, Lcom/bytedance/android/livesdkapi/depend/model/live/Room;->multiLiveUserSettings:Lcom/bytedance/android/livesdk/model/linksetting/MultiLiveUserSettings;
+
+    if-eqz v0, :cond_1
+
+    iget-object v0, v0, Lcom/bytedance/android/livesdk/model/linksetting/MultiLiveUserSettings;->multiLiveUserApplySettings:Lcom/bytedance/android/livesdk/model/linksetting/MultiLiveUserApplySettings;
+
+    if-eqz v0, :cond_1
+
+    iget-object v0, v0, Lcom/bytedance/android/livesdk/model/linksetting/MultiLiveUserApplySettings;->multiLiveUserApplyPermission:Lcom/bytedance/android/livesdk/model/linksetting/MultiLiveUserApplyPermission;
+
+    if-eqz v0, :cond_1
+
+    iget-wide v1, v0, Lcom/bytedance/android/livesdk/model/linksetting/MultiLiveUserApplyPermission;->applierSortGiftScoreThreshold:J
+
+    goto :goto_0
+
+    :cond_1
+    const/4 v0, 0x0
+
+    return v0
+.end method

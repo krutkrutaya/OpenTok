@@ -1,0 +1,23 @@
+.class public final LX/0Pw8;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# static fields
+.field public static final LIZ:Lkotlin/text/Regex;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 2
+
+    new-instance v1, Lkotlin/text/Regex;
+
+    const-string v0, "\\s"
+
+    invoke-direct {v1, v0}, Lkotlin/text/Regex;-><init>(Ljava/lang/String;)V
+
+    sput-object v1, LX/0Pw8;->LIZ:Lkotlin/text/Regex;
+
+    return-void
+.end method

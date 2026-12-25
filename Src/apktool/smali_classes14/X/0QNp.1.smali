@@ -1,0 +1,183 @@
+.class public final LX/0QNp;
+.super LX/05mx;
+.source "SourceFile"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 8
+
+    invoke-direct {p0}, LX/05mx;-><init>()V
+
+    iget-object v2, p0, LX/05mx;->LIZJ:LX/05nN;
+
+    const v1, 0x41c7999a    # 24.95f
+
+    const v0, 0x40fae148    # 7.84f
+
+    invoke-virtual {v2, v1, v0}, LX/05nN;->LJIIZILJ(FF)V
+
+    iget-object v2, p0, LX/05mx;->LIZJ:LX/05nN;
+
+    const v1, -0x400ccccd    # -1.9f
+
+    const/4 v0, 0x0
+
+    const/high16 v5, 0x3fc00000    # 1.5f
+
+    invoke-virtual {v2, v5, v1, v0}, LX/05nN;->LJIL(FFF)V
+
+    iget-object v1, p0, LX/05mx;->LIZJ:LX/05nN;
+
+    const v3, -0x3e7f3333    # -16.1f
+
+    const v0, 0x41533333    # 13.2f
+
+    invoke-virtual {v1, v3, v0}, LX/05nN;->LJIJJ(FF)V
+
+    iget-object v1, p0, LX/05mx;->LIZJ:LX/05nN;
+
+    const v0, 0x402a3d71    # 2.66f
+
+    const v4, 0x3f733333    # 0.95f
+
+    invoke-virtual {v1, v5, v4, v0}, LX/05nN;->LJIL(FFF)V
+
+    iget-object v0, p0, LX/05mx;->LIZJ:LX/05nN;
+
+    const v6, 0x40151eb8    # 2.33f
+
+    invoke-virtual {v0, v6}, LX/05nN;->LJJIIJ(F)V
+
+    iget-object v2, p0, LX/05mx;->LIZJ:LX/05nN;
+
+    const v1, 0x3f99999a    # 1.2f
+
+    const v0, 0x41507ae1    # 13.03f
+
+    invoke-virtual {v2, v1, v0}, LX/05nN;->LJIJJ(FF)V
+
+    iget-object v2, p0, LX/05mx;->LIZJ:LX/05nN;
+
+    const v1, 0x415e6666    # 13.9f
+
+    const/high16 v0, 0x421c0000    # 39.0f
+
+    const/high16 v7, 0x40200000    # 2.5f
+
+    invoke-virtual {v2, v7, v1, v0}, LX/05nN;->LIZ(FFF)V
+
+    iget-object v0, p0, LX/05mx;->LIZJ:LX/05nN;
+
+    const v2, 0x40f2e148    # 7.59f
+
+    invoke-virtual {v0, v2}, LX/05nN;->LJJIIJ(F)V
+
+    iget-object v0, p0, LX/05mx;->LIZJ:LX/05nN;
+
+    invoke-static {v0}, LX/05rh;->jg(LX/05nN;)V
+
+    iget-object v1, p0, LX/05mx;->LIZJ:LX/05nN;
+
+    const v0, -0x3ee51eb8    # -9.68f
+
+    invoke-virtual {v1, v0}, LX/05nN;->LJJIJIIJI(F)V
+
+    iget-object v0, p0, LX/05mx;->LIZJ:LX/05nN;
+
+    invoke-static {v0}, LX/05rh;->Fb(LX/05nN;)V
+
+    iget-object v1, p0, LX/05mx;->LIZJ:LX/05nN;
+
+    const/high16 v0, 0x3f800000    # 1.0f
+
+    invoke-virtual {v1, v0}, LX/05nN;->LJJIIJ(F)V
+
+    iget-object v0, p0, LX/05mx;->LIZJ:LX/05nN;
+
+    invoke-static {v0}, LX/05rh;->Tc(LX/05nN;)V
+
+    iget-object v1, p0, LX/05mx;->LIZJ:LX/05nN;
+
+    const/high16 v0, 0x42180000    # 38.0f
+
+    invoke-virtual {v1, v0}, LX/05nN;->LJJIJLIJ(F)V
+
+    iget-object v0, p0, LX/05mx;->LIZJ:LX/05nN;
+
+    invoke-static {v0}, LX/05rh;->vh(LX/05nN;)V
+
+    iget-object v0, p0, LX/05mx;->LIZJ:LX/05nN;
+
+    invoke-virtual {v0, v2}, LX/05nN;->LJJIIJ(F)V
+
+    iget-object v2, p0, LX/05mx;->LIZJ:LX/05nN;
+
+    const v1, 0x401f5c29    # 2.49f
+
+    const v0, -0x3feeb852    # -2.27f
+
+    invoke-virtual {v2, v7, v1, v0}, LX/05nN;->LJIL(FFF)V
+
+    iget-object v2, p0, LX/05mx;->LIZJ:LX/05nN;
+
+    const v1, 0x3f9851ec    # 1.19f
+
+    const v0, -0x3eaf851f    # -13.03f
+
+    invoke-virtual {v2, v1, v0}, LX/05nN;->LJIJJ(FF)V
+
+    iget-object v0, p0, LX/05mx;->LIZJ:LX/05nN;
+
+    invoke-virtual {v0, v6}, LX/05nN;->LJJIIJ(F)V
+
+    iget-object v1, p0, LX/05mx;->LIZJ:LX/05nN;
+
+    const v0, -0x3fd5c28f    # -2.66f
+
+    invoke-virtual {v1, v5, v4, v0}, LX/05nN;->LJIL(FFF)V
+
+    iget-object v1, p0, LX/05mx;->LIZJ:LX/05nN;
+
+    const v0, -0x3eaccccd    # -13.2f
+
+    invoke-virtual {v1, v3, v0}, LX/05nN;->LJIJJ(FF)V
+
+    iget-object v0, p0, LX/05mx;->LIZJ:LX/05nN;
+
+    invoke-virtual {v0}, LX/05nN;->LJIIIZ()V
+
+    iget-object v1, p0, LX/05mx;->LIZJ:LX/05nN;
+
+    sget-object v0, Landroid/graphics/Path$FillType;->WINDING:Landroid/graphics/Path$FillType;
+
+    invoke-virtual {v1, v0}, LX/05nN;->LJJIJIL(Landroid/graphics/Path$FillType;)V
+
+    iget-object v1, p0, LX/05mx;->LIZ:Ljava/util/LinkedList;
+
+    iget-object v0, p0, LX/05mx;->LIZIZ:Landroid/graphics/Paint;
+
+    invoke-virtual {v1, v0}, Ljava/util/LinkedList;->add(Ljava/lang/Object;)Z
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final LIZ(Landroid/graphics/Canvas;)V
+    .locals 2
+
+    const/high16 v0, 0x42400000    # 48.0f
+
+    invoke-virtual {p0, v0, v0, p1}, LX/05mx;->LIZIZ(FFLandroid/graphics/Canvas;)V
+
+    iget-object v0, p0, LX/05mx;->LIZJ:LX/05nN;
+
+    iget-object v1, v0, LX/05nN;->LIZ:Landroid/graphics/Path;
+
+    iget-object v0, p0, LX/05mx;->LIZIZ:Landroid/graphics/Paint;
+
+    invoke-virtual {p1, v1, v0}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
+
+    return-void
+.end method
