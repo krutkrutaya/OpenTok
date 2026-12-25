@@ -1,0 +1,37 @@
+.class public final Lcom/bytedance/android/livesdk/chatroom/model/interact/RivalsGameTag;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field public gapTimeTag:J
+    .annotation runtime LX/03EW;
+        value = "gap_time_tag"
+    .end annotation
+.end field
+
+.field public tagDisplayText:Ljava/lang/String;
+    .annotation runtime LX/03EW;
+        value = "tag_display_text"
+    .end annotation
+.end field
+
+.field public tagId:J
+    .annotation runtime LX/03EW;
+        value = "tag_id"
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const-string v0, ""
+
+    iput-object v0, p0, Lcom/bytedance/android/livesdk/chatroom/model/interact/RivalsGameTag;->tagDisplayText:Ljava/lang/String;
+
+    return-void
+.end method

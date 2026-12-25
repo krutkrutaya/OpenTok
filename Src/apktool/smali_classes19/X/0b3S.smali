@@ -1,0 +1,102 @@
+.class public final LX/0b3S;
+.super LX/03z6;
+.source "SourceFile"
+
+
+# annotations
+.annotation runtime LX/09Vr;
+    c = "com.ss.android.ugc.aweme.shortvideo.editcut.CutOptimizedVideoChosenHandler"
+    f = "CutOptimizedVideoChosenHandler.kt"
+    l = {
+        0x924,
+        0x92d,
+        0x93a
+    }
+    m = "resizeImage$suspendImpl"
+.end annotation
+
+
+# instance fields
+.field public LL:LX/0PYq;
+
+.field public LLJJIJI:Lcom/ss/android/ugc/aweme/creative/model/CreativeInfo;
+
+.field public LLJJIJIIJIL:Ljava/lang/Object;
+
+.field public LLJJIJIL:Z
+
+.field public LLJJJ:J
+
+.field public synthetic LLJJJIL:Ljava/lang/Object;
+
+.field public final synthetic LLJJJJ:LX/0PYq;
+
+.field public LLJJJJJIL:I
+
+
+# direct methods
+.method public constructor <init>(LX/0PYq;LX/03z4;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "LX/0PYq;",
+            "LX/03z4<",
+            "-",
+            "LX/0b3S;",
+            ">;)V"
+        }
+    .end annotation
+
+    iput-object p1, p0, LX/0b3S;->LLJJJJ:LX/0PYq;
+
+    invoke-direct {p0, p2}, LX/03z6;-><init>(LX/03z4;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 12
+
+    const-string v2, "CutOptimizedVideoChosenHandler@f6e3.resizeImage$1"
+
+    invoke-static {v2}, LX/02xm;->LIZ(Ljava/lang/String;)V
+
+    iput-object p1, p0, LX/0b3S;->LLJJJIL:Ljava/lang/Object;
+
+    iget v1, p0, LX/0b3S;->LLJJJJJIL:I
+
+    const/high16 v0, -0x80000000
+
+    or-int/2addr v1, v0
+
+    iput v1, p0, LX/0b3S;->LLJJJJJIL:I
+
+    iget-object v3, p0, LX/0b3S;->LLJJJJ:LX/0PYq;
+
+    const/4 v4, 0x0
+
+    const/4 v6, 0x0
+
+    move-object v5, v4
+
+    move v7, v6
+
+    move v8, v6
+
+    move v9, v6
+
+    move v10, v6
+
+    move v11, v6
+
+    invoke-static/range {v3 .. v12}, LX/0PYq;->LJJJIL(LX/0PYq;Lcom/ss/android/ugc/aweme/creative/model/CreativeInfo;Ljava/util/List;ZZZZZZLX/03z4;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-static {v2}, LX/02xm;->LIZIZ(Ljava/lang/String;)V
+
+    return-object v0
+.end method
