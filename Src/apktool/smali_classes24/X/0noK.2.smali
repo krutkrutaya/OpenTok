@@ -1,0 +1,109 @@
+.class public final LX/0noK;
+.super LX/02zD;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function2;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LX/02zD;",
+        "Lkotlin/jvm/functions/Function2<",
+        "Ljava/util/Map<",
+        "Ljava/lang/String;",
+        "+",
+        "Ljava/lang/String;",
+        ">;",
+        "Ljava/lang/String;",
+        "Lkotlin/Unit;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic LL:Lcom/ss/android/ugc/aweme/feed/adapter/widget/localservice/LSLiveProductPreviewCardWidget;
+
+
+# direct methods
+.method public constructor <init>(Lcom/ss/android/ugc/aweme/feed/adapter/widget/localservice/LSLiveProductPreviewCardWidget;)V
+    .locals 1
+
+    iput-object p1, p0, LX/0noK;->LL:Lcom/ss/android/ugc/aweme/feed/adapter/widget/localservice/LSLiveProductPreviewCardWidget;
+
+    const/4 v0, 0x2
+
+    invoke-direct {p0, v0}, LX/02zD;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 12
+
+    check-cast p1, Ljava/util/Map;
+
+    check-cast p2, Ljava/lang/String;
+
+    iget-object v0, p0, LX/0noK;->LL:Lcom/ss/android/ugc/aweme/feed/adapter/widget/localservice/LSLiveProductPreviewCardWidget;
+
+    iget-object v0, v0, Lcom/ss/android/ugc/aweme/feed/adapter/widget/localservice/LSLiveProductPreviewCardWidget;->LLJLILLLLZIIL:LX/02zH;
+
+    invoke-interface {v0}, LX/02zH;->getValue()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/ss/android/ugc/aweme/feed/adapter/viewholdervm/FeedLiveViewHolderVM;
+
+    if-eqz v1, :cond_1
+
+    iget-object v0, p0, LX/0noK;->LL:Lcom/ss/android/ugc/aweme/feed/adapter/widget/localservice/LSLiveProductPreviewCardWidget;
+
+    iget-object v3, v0, Lcom/bytedance/android/widget/Widget;->context:Landroid/content/Context;
+
+    const/4 v9, 0x0
+
+    if-eqz p1, :cond_0
+
+    invoke-static {p2}, LX/03Tx;->LIZ(Ljava/lang/String;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    new-instance v9, LX/0noL;
+
+    const/4 v0, 0x4
+
+    invoke-direct {v9, p1, p2, v0}, LX/0noL;-><init>(Ljava/util/Map;Ljava/lang/String;I)V
+
+    :cond_0
+    const/4 v2, 0x0
+
+    const-string v4, "normal"
+
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v11
+
+    const/16 v8, 0x1d
+
+    move v5, v2
+
+    move v6, v2
+
+    move v7, v2
+
+    move v10, v2
+
+    invoke-virtual/range {v1 .. v11}, Lcom/ss/android/ugc/aweme/feed/adapter/viewholdervm/FeedLiveViewHolderVM;->Za3(ZLandroid/content/Context;Ljava/lang/String;ZZZILX/0noL;ZLjava/lang/Integer;)V
+
+    :cond_1
+    sget-object v0, Lkotlin/Unit;->LIZ:Lkotlin/Unit;
+
+    return-object v0
+.end method

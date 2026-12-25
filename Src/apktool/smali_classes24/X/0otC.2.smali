@@ -1,0 +1,131 @@
+.class public final LX/0otC;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/bytedance/ies/nle/editor_jni/INLEListenerCompile;
+
+
+# instance fields
+.field public LIZ:F
+
+.field public final synthetic LIZIZ:LX/046Z;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "LX/046Z<",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public final synthetic LIZJ:Ljava/util/concurrent/atomic/AtomicBoolean;
+
+.field public final synthetic LIZLLL:Ltz4/b;
+
+.field public final synthetic LJ:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(LX/046g;Ljava/util/concurrent/atomic/AtomicBoolean;Ltz4/b;JLjava/lang/String;)V
+    .locals 0
+
+    iput-object p1, p0, LX/0otC;->LIZIZ:LX/046Z;
+
+    iput-object p2, p0, LX/0otC;->LIZJ:Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    iput-object p3, p0, LX/0otC;->LIZLLL:Ltz4/b;
+
+    iput-object p6, p0, LX/0otC;->LJ:Ljava/lang/String;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onCompileDone()V
+    .locals 2
+
+    iget-object v1, p0, LX/0otC;->LIZJ:Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    iget-object v0, p0, LX/0otC;->LIZLLL:Ltz4/b;
+
+    invoke-static {v0, v1}, LX/0ov4;->LIZLLL(Ltz4/b;Ljava/util/concurrent/atomic/AtomicBoolean;)V
+
+    iget-object v0, p0, LX/0otC;->LIZIZ:LX/046Z;
+
+    invoke-interface {v0}, LX/046Z;->isActive()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    iget-object v1, p0, LX/0otC;->LIZIZ:LX/046Z;
+
+    iget-object v0, p0, LX/0otC;->LJ:Ljava/lang/String;
+
+    invoke-static {v0}, LX/030D;->constructor-impl(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-interface {v1, v0}, LX/03z4;->resumeWith(Ljava/lang/Object;)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public final onCompileError(IIFLjava/lang/String;)V
+    .locals 2
+
+    iget-object v1, p0, LX/0otC;->LIZJ:Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    iget-object v0, p0, LX/0otC;->LIZLLL:Ltz4/b;
+
+    invoke-static {v0, v1}, LX/0ov4;->LIZLLL(Ltz4/b;Ljava/util/concurrent/atomic/AtomicBoolean;)V
+
+    iget-object v0, p0, LX/0otC;->LIZIZ:LX/046Z;
+
+    invoke-interface {v0}, LX/046Z;->isActive()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-object v1, p0, LX/0otC;->LIZIZ:LX/046Z;
+
+    const-string v0, ""
+
+    invoke-static {v0}, LX/030D;->constructor-impl(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-interface {v1, v0}, LX/03z4;->resumeWith(Ljava/lang/Object;)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public final onCompileProgress(F)V
+    .locals 5
+
+    iget v0, p0, LX/0otC;->LIZ:F
+
+    sub-float v0, p1, v0
+
+    invoke-static {v0}, Ljava/lang/Math;->abs(F)F
+
+    move-result v0
+
+    float-to-double v3, v0
+
+    const-wide v1, 0x3fb999999999999aL    # 0.1
+
+    cmpl-double v0, v3, v1
+
+    if-lez v0, :cond_0
+
+    iput p1, p0, LX/0otC;->LIZ:F
+
+    :cond_0
+    return-void
+.end method

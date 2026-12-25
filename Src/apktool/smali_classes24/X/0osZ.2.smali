@@ -1,0 +1,43 @@
+.class public final LX/0osZ;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field public final LIZ:Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Lcom/ss/android/ugc/aweme/sticker/data/Utterance;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public final LIZIZ:Ljava/lang/String;
+
+.field public final LIZJ:Ljava/lang/Boolean;
+
+.field public final LIZLLL:Ljava/lang/String;
+
+.field public final LJ:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/lang/Boolean;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p4, p0, LX/0osZ;->LIZ:Ljava/util/List;
+
+    iput-object p1, p0, LX/0osZ;->LIZIZ:Ljava/lang/String;
+
+    iput-object p5, p0, LX/0osZ;->LIZJ:Ljava/lang/Boolean;
+
+    iput-object p2, p0, LX/0osZ;->LIZLLL:Ljava/lang/String;
+
+    iput-object p3, p0, LX/0osZ;->LJ:Ljava/lang/String;
+
+    return-void
+.end method

@@ -1,0 +1,20 @@
+.class public interface abstract LX/0oyP;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# virtual methods
+.method public abstract LLJI(La1m/a;)V
+.end method
+
+.method public abstract LLLLILI()La1m/a;
+.end method
+
+.method public abstract LLLLLLIL()Ljava/lang/String;
+.end method
+
+.method public abstract LLLZL(Lcom/ss/android/ugc/aweme/shortvideo/edit/VideoPublishEditModel;Z)LX/1982;
+.end method
+
+.method public abstract g(Ljava/lang/String;)V
+.end method
