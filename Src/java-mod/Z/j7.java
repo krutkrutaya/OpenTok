@@ -1,0 +1,139 @@
+package Z;
+
+import android.content.ComponentName;
+import android.content.Context;
+import android.content.pm.ActivityInfo;
+import android.content.pm.PackageInfo;
+import android.content.pm.PackageManager;
+import android.graphics.drawable.Drawable;
+import com.bytedance.ies.foundation.activity.BaseActivity;
+import com.vapro.vae.stringfog.StringFogRuntime;
+import java.util.ArrayList;
+import java.util.Collections;
+
+/* compiled from: r8-map-id-773bec2914d11fd89d2ff74b83fb197a7280bbe73acdc7578346f94ab351ce23 */
+/* loaded from: D:\OpenTok\work\apktool\assets\tty\bundled\classes.dex */
+public abstract class j7 {
+    public static Drawable a(BaseActivity baseActivity, i7 i7Var) {
+        if (baseActivity != null && i7Var != null) {
+            PackageManager packageManager = baseActivity.getPackageManager();
+            try {
+                return packageManager.getActivityInfo(i7Var.b, 512).loadIcon(packageManager);
+            } catch (Throwable th) {
+                try {
+                    return packageManager.getApplicationIcon(baseActivity.getPackageName());
+                } catch (Throwable th2) {
+                }
+            }
+        }
+        return null;
+    }
+
+    public static String a() {
+        String strDecrypt = y5.a().y;
+        if (strDecrypt == null) {
+            strDecrypt = StringFogRuntime.decrypt("UFo49xfI5ESt4bBHVWfX1l7Z0qsEdorr5zhSdjSOVGw=", "RezN9CKRjLTjOWSC", "aes");
+        }
+        StringFogRuntime.decrypt("bdeXrE2M2YFhnK9Ded1AE7Rt+QTgx/arc5/96xcv5PdmOqPpR7BSua44RfW5/0NT", "yw1DOSG4yDq2MFyp", "aes");
+        return (strDecrypt == null || strDecrypt.isEmpty()) ? "default" : strDecrypt;
+    }
+
+    public static String a(String str) {
+        String[] strArrSplit = str.replace('-', '_').split("_");
+        StringBuilder sb = new StringBuilder();
+        for (String str2 : strArrSplit) {
+            if (!str2.isEmpty()) {
+                if (sb.length() > 0) {
+                    sb.append(' ');
+                }
+                sb.append(Character.toUpperCase(str2.charAt(0)));
+                if (str2.length() > 1) {
+                    sb.append(str2.substring(1));
+                }
+            }
+        }
+        return sb.length() == 0 ? str : sb.toString();
+    }
+
+    public static ArrayList a(Context context) {
+        ActivityInfo[] activityInfoArr;
+        ArrayList arrayList = new ArrayList();
+        if (context == null) {
+            return arrayList;
+        }
+        try {
+            PackageManager packageManager = context.getPackageManager();
+            String packageName = context.getPackageName();
+            PackageInfo packageInfo = packageManager.getPackageInfo(packageName, 513);
+            if (packageInfo != null && (activityInfoArr = packageInfo.activities) != null) {
+                for (ActivityInfo activityInfo : activityInfoArr) {
+                    String str = activityInfo.name;
+                    if (str != null && str.startsWith("com.windukk.mod.icon.")) {
+                        arrayList.add(new i7(activityInfo.name.substring(21), new ComponentName(packageName, activityInfo.name), activityInfo.icon));
+                    }
+                }
+            }
+        } catch (Throwable th) {
+            g7.a(6, "Enumerate failed", th);
+        }
+        Collections.sort(arrayList, new h7());
+        return arrayList;
+    }
+
+    public static void a(Context context, String str) {
+        if (context == null || str == null) {
+            return;
+        }
+        ArrayList arrayListA = a(context);
+        if (arrayListA.isEmpty()) {
+            return;
+        }
+        int size = arrayListA.size();
+        int i = 0;
+        int i2 = 0;
+        while (true) {
+            if (i2 >= size) {
+                str = "default";
+                break;
+            }
+            Object obj = arrayListA.get(i2);
+            i2++;
+            if (((i7) obj).a.equals(str)) {
+                break;
+            }
+        }
+        PackageManager packageManager = context.getPackageManager();
+        int size2 = arrayListA.size();
+        int i3 = 0;
+        while (i3 < size2) {
+            Object obj2 = arrayListA.get(i3);
+            i3++;
+            i7 i7Var = (i7) obj2;
+            if (i7Var.a.equals(str)) {
+                ComponentName componentName = i7Var.b;
+                try {
+                    packageManager.setComponentEnabledSetting(componentName, 1, 1);
+                } catch (Throwable th) {
+                    g7.a(6, g7.a("setState failed for %s", new Object[]{String.valueOf(componentName)}), th);
+                }
+            }
+        }
+        int size3 = arrayListA.size();
+        while (i < size3) {
+            Object obj3 = arrayListA.get(i);
+            i++;
+            i7 i7Var2 = (i7) obj3;
+            if (!i7Var2.a.equals(str)) {
+                ComponentName componentName2 = i7Var2.b;
+                try {
+                    packageManager.setComponentEnabledSetting(componentName2, 2, 1);
+                } catch (Throwable th2) {
+                    g7.a(6, g7.a("setState failed for %s", new Object[]{String.valueOf(componentName2)}), th2);
+                }
+            }
+        }
+        ac.a().getClass();
+        StringFogRuntime.decrypt("soNX2LK3b/O6htLZS6t9oWROLzxqulMyT3zAXaJX0mQ=", "WKMX9Rizu3dQermf", "aes");
+        ac.e().b(str);
+    }
+}

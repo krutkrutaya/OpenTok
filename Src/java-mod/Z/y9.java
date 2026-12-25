@@ -1,0 +1,18 @@
+package Z;
+
+/* compiled from: r8-map-id-773bec2914d11fd89d2ff74b83fb197a7280bbe73acdc7578346f94ab351ce23 */
+/* loaded from: D:\OpenTok\work\apktool\assets\tty\bundled\classes.dex */
+public abstract class y9 {
+    public static final w7 a;
+    public static final v9 b;
+    public static final v9 c;
+    public static final v9 d;
+
+    static {
+        w7 w7Var = new w7("OFFLINE_MODE_COUNT_META", "X.1Rwx");
+        a = w7Var;
+        b = new v9(w7Var, "GET_COUNT", new String[]{"getCount"});
+        c = new v9(w7Var, "GET_MINUTES", new String[]{"getMinutes"});
+        d = new v9(w7Var, "GET_SIZE", new String[]{"getSize"});
+    }
+}
