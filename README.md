@@ -1,6 +1,6 @@
 # OpenTok
 
-Open-source reconstruction of the TikTokYou 5.3 client (based on TikTok 48.2.4), rebuilt from decompiled sources so it runs 1:1 as a regular TikTok client against TikTok's own servers — no auth bypass, no server-side hacking, same approach as open Telegram clients.
+Open-source reconstruction of the TikTokYou 5.3 client (based on TikTok 48.2.4), rebuilt from decompiled sources so it runs 1:1 as a regular TikTok client against TikTok's own servers — no auth bypass, no server-side hacking, the same approach as other open client reimplementations.
 
 ## Status
 

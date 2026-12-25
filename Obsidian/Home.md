@@ -31,7 +31,7 @@ Working knowledge base of the OpenTok project: reconstructing the TikTokYou 5.3 
 
 ## Principle
 
-We do not write a client from scratch and we do not hack auth. We open the APK down to pseudosources, reconstruct a working client that behaves like a regular TikTok client on their servers. Like open Telegram clients — except the base is the decompiled TTYou.
+We do not write a client from scratch and we do not hack auth. We open the APK down to pseudosources, reconstruct a working client that behaves like a regular TikTok client on their servers — the same approach as other open client reimplementations built from published artifacts.
 
 ## Language policy
 

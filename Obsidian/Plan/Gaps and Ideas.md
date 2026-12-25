@@ -38,7 +38,7 @@
 12. **Feature flags for our additions**: our new features behind `opentok_features` prefs + remote config, so a broken feature can be toggled off without rebuilding.
 13. **Documentation freshness**: Obsidian vault is the source of truth; add a "version matrix" note (TikTok base ↔ TTYou mod version ↔ our build).
 14. **Test accounts**: need at least one real TikTok test account (He's) for login/feed verification per release — do not store credentials in the repo.
-15. **Community/support surface**: Telegram channel placeholders already exist in ModStrings (`settings_telegram`) — replace with OpenTok's own links during rebranding.
+15. **Community/support surface**: community link placeholders already exist in ModStrings (`settings_community`, `settings_support`) — replace with OpenTok's own links during rebranding.
 16. **Translation pass**: all locales where TikTokYou mentions exist → OpenTok (values-*); verify with `grep -ri tiktokyou res/`.
 17. **Brand assets**: our own icon/label ("OpenTok") for clone builds (orig keeps TikTok branding 1:1 by definition — replacing TikTok). Decide: clone = OpenTok branding or TikTokYou-like branding (He wants screenshots indistinguishable → keep TTYou-like UI, but the *name* is OpenTok).
 

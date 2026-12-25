@@ -11,7 +11,7 @@ An open-source reconstruction of the TikTokYou 5.3 client (based on TikTok 48.2.
 ### The code
 
 - Everything under `Src/tools/` and any Kotlin/Java we author — is **ours**, MIT-licensed. See [LICENSE](LICENSE).
-- Everything under `SourceApk/Src/` — is **decompiled TikTok/TikTokYou code and assets**. It is not ours and it is not MIT. It is published for **interoperability and education only**, mirroring how open Telegram clients are built from clients' published artifacts. Any contribution that copies code from `SourceApk/Src/` into `Src/` makes that copied part subject to TikTok's terms — do not do it.
+- Everything under `SourceApk/Src/` — is **decompiled TikTok/TikTokYou code and assets**. It is not ours and it is not MIT. It is published for **interoperability and education only**, the same approach as other open client reimplementations built from published artifacts. Any contribution that copies code from `SourceApk/Src/` into `Src/` makes that copied part subject to TikTok's terms — do not do it.
 - Decompiled TikTok code under `SourceApk/Src/` must never be relicensed, claimed as original work, or stripped of attribution to its actual owner (ByteDance / TikTok Pte. Ltd.).
 
 ### The assets

@@ -73,6 +73,7 @@ The reference APK is arm64-v8a only (295 libs). The `compatible` flavors need ar
   - User disclaimer: violating TikTok ToS is the user's own risk; the project is not liable for bans
   - LICENSE (MIT) applies only to OUR code, not to decompiled TikTok content
 - [ ] Make sure the README contains no aislop and no legally risky claims ("exact copy of TikTok", "100% identical" — replace with "reconstruction based on decompiled TikTokYou")
+- [ ] **CONTRIBUTING.md legal polish**: lawyer-grade review of the contribution terms — explicit separation of our MIT code vs TikTok-derived content, contributor warranty clause ("I wrote this myself, no third-party IP"), DMCA-safe language, takedown procedure with response SLA, no community-platform mentions (no messenger links), clear statement that decompiled content is published for interoperability/education only and remains the property of its owners
 
 ## Progress rules
 - Every stage = separate commits in `Area: description` style

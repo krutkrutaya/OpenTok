@@ -30,7 +30,7 @@ The build is produced from the complete decompiled project (`smali-full` branch 
 | RemoteConfig live | server-driven feature toggles | `Z.ss` RemoteFeatureKeys + `api.ttyou.app` | source present |
 | Mod menu | settings UI with all toggles | `Z.wf` ModSettingsView, `Z.mi` SettingsCells, `Z.is` ModStrings (en/ru/uk) | source present |
 | Auth | TikTok login (SMS/email/OAuth) against TikTok servers | stock TikTok auth code, untouched | source present |
-| Legal links / community | FAQ, Telegram, support | ModStrings + `remote_config` | source present |
+| Legal links / community | FAQ, community links, support | ModStrings + `remote_config` | source present |
 
 ## Verification plan (after first CI build)
 
