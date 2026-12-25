@@ -1,0 +1,34 @@
+.class public final synthetic LX/08Wd;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroidx/lifecycle/Observer;
+
+
+# instance fields
+.field public final synthetic LL:Lcom/ss/android/ugc/aweme/feed/adapter/VideoViewCell;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/ss/android/ugc/aweme/feed/adapter/VideoViewCell;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LX/08Wd;->LL:Lcom/ss/android/ugc/aweme/feed/adapter/VideoViewCell;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onChanged(Ljava/lang/Object;)V
+    .locals 1
+
+    iget-object v0, p0, LX/08Wd;->LL:Lcom/ss/android/ugc/aweme/feed/adapter/VideoViewCell;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    return-void
+.end method
