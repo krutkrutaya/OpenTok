@@ -1,0 +1,48 @@
+.class public final LX/0zQd;
+.super LX/02zD;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function1;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LX/02zD;",
+        "Lkotlin/jvm/functions/Function1<",
+        "LX/0zQa;",
+        "Lkotlin/sequences/Sequence<",
+        "+",
+        "LX/0zQv;",
+        ">;>;"
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    const/4 v0, 0x1
+
+    invoke-direct {p0, v0}, LX/02zD;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
+
+    check-cast p1, LX/0zQa;
+
+    iget-object v1, p1, LX/0zQa;->LJI:Ljava/util/List;
+
+    new-instance v0, LX/07ZL;
+
+    invoke-direct {v0, v1}, LX/07ZL;-><init>(Ljava/lang/Iterable;)V
+
+    return-object v0
+.end method

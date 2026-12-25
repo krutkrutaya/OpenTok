@@ -1,0 +1,76 @@
+.class public final LX/0xIM;
+.super LX/0xIN;
+.source "SourceFile"
+
+# interfaces
+.implements LX/0xrs;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LX/0xIN;",
+        "LX/0xrs<",
+        "Lcom/ss/android/ugc/effectmanager/effect/model/ProviderEffect;",
+        "Lcom/ss/android/ugc/effectmanager/effect/model/ProviderEffectModel;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final LJI:I
+
+
+# direct methods
+.method public constructor <init>(Lkotlin/jvm/functions/Function0;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
+    .locals 6
+
+    sget-object v5, LX/0xIQ;->LIZ:LX/0xIP;
+
+    move-object v4, p4
+
+    move-object v3, p3
+
+    move-object v2, p2
+
+    move-object v1, p1
+
+    move-object v0, p0
+
+    invoke-direct/range {v0 .. v5}, LX/0xIN;-><init>(Lkotlin/jvm/functions/Function0;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;LX/0xIP;)V
+
+    iput p5, v0, LX/0xIM;->LJI:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final LIZ()LX/0ARe;
+    .locals 1
+
+    iget v0, p0, LX/0xIM;->LJI:I
+
+    invoke-virtual {p0, v0}, LX/0xIR;->LJIILIIL(I)LX/0ARe;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final next()LX/0ARe;
+    .locals 2
+
+    invoke-virtual {p0}, LX/0xIM;->LIZ()LX/0ARe;
+
+    move-result-object v1
+
+    sget-object v0, LX/0xI8;->LL:LX/0xI8;
+
+    invoke-virtual {v1, v0}, LX/06pK;->LJJ(LX/03CB;)LX/0ARe;
+
+    move-result-object v0
+
+    return-object v0
+.end method
