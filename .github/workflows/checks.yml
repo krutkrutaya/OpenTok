@@ -79,11 +79,15 @@ jobs:
           for root, dirs, files in os.walk(vault):
               dirs[:] = [d for d in dirs if d != '.obsidian']
               notes += [os.path.join(root, fn) for fn in files if fn.endswith('.md')]
-          names = {os.path.splitext(os.path.basename(p))[0] for p in notes}
+          names = set()
+          for p in notes:
+              rel = os.path.relpath(p, vault).replace('\\', '/')
+              names.add(os.path.splitext(rel)[0])          # Plan/Roadmap
+              names.add(os.path.splitext(os.path.basename(p))[0])  # Roadmap
           broken = []
           for p in notes:
               for m in re.finditer(r'\[\[([^\]#|]+)', open(p, encoding='utf-8').read()):
-                  t = m.group(1).strip()
+                  t = m.group(1).strip().replace('\\', '/')
                   if t and t not in names:
                       broken.append((p, t))
           for p, t in broken:
