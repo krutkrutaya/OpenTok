@@ -1,0 +1,30 @@
+.class public final LX/17n1;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LX/17mx;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final LIZ(LX/17mw;)Ljava/lang/String;
+    .locals 1
+
+    iget-object v0, p1, LX/17mw;->LIZ:Lcom/bytedance/android/livesdkapi/session/EnterRoomConfig;
+
+    iget-object v0, v0, Lcom/bytedance/android/livesdkapi/session/EnterRoomConfig;->mLogData:Lcom/bytedance/android/livesdkapi/session/EnterRoomConfig$LogData;
+
+    iget-object v0, v0, Lcom/bytedance/android/livesdkapi/session/EnterRoomConfig$LogData;->toplivePosition:Ljava/lang/String;
+
+    return-object v0
+.end method

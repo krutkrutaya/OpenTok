@@ -1,0 +1,87 @@
+.class public final LX/14BC;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LX/04AW;
+
+
+# instance fields
+.field public final synthetic LIZIZ:LX/14BA;
+
+
+# direct methods
+.method public constructor <init>(LX/14BA;)V
+    .locals 0
+
+    iput-object p1, p0, LX/14BC;->LIZIZ:LX/14BA;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final LIZ()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final LIZIZ(Ljava/lang/String;LX/14gW;)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final LIZLLL(Lcom/ss/android/ugc/aweme/pns/universalpopup/core/model/UniversalPopupAction;LX/14gW;)V
+    .locals 4
+
+    const-string v1, "1"
+
+    iget-object v0, p1, Lcom/ss/android/ugc/aweme/pns/universalpopup/core/model/UniversalPopupAction;->actionId:Ljava/lang/String;
+
+    invoke-static {v1, v0}, Lkotlin/jvm/internal/Intrinsics;->LJI(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-object v3, p0, LX/14BC;->LIZIZ:LX/14BA;
+
+    iget-object v2, v3, LX/14Dq;->LIZ:Landroidx/fragment/app/Fragment;
+
+    iget-object v1, v3, LX/14Dq;->LIZIZ:LX/1495;
+
+    iget-object v0, v3, LX/14BA;->LIZJ:Ljava/lang/String;
+
+    invoke-virtual {v3, v2, v1, v0}, LX/14BA;->LIZJ(Landroidx/fragment/app/Fragment;LX/1495;Ljava/lang/String;)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public final LJ(Ljava/lang/Boolean;Ljava/lang/String;)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final LJFF(LX/14gW;)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final LJI()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final LJII(LX/14gW;)V
+    .locals 0
+
+    return-void
+.end method

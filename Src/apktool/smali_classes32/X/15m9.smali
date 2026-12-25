@@ -1,0 +1,40 @@
+.class public final LX/15m9;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroidx/lifecycle/LifecycleOwner;
+
+
+# instance fields
+.field public final LL:Landroidx/lifecycle/LifecycleRegistry;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v1, Landroidx/lifecycle/LifecycleRegistry;
+
+    invoke-direct {v1, p0}, Landroidx/lifecycle/LifecycleRegistry;-><init>(Landroidx/lifecycle/LifecycleOwner;)V
+
+    iput-object v1, p0, LX/15m9;->LL:Landroidx/lifecycle/LifecycleRegistry;
+
+    sget-object v0, Landroidx/lifecycle/Lifecycle$State;->RESUMED:Landroidx/lifecycle/Lifecycle$State;
+
+    invoke-virtual {v1, v0}, Landroidx/lifecycle/LifecycleRegistry;->setCurrentState(Landroidx/lifecycle/Lifecycle$State;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getLifecycle()Landroidx/lifecycle/Lifecycle;
+    .locals 1
+
+    iget-object v0, p0, LX/15m9;->LL:Landroidx/lifecycle/LifecycleRegistry;
+
+    return-object v0
+.end method

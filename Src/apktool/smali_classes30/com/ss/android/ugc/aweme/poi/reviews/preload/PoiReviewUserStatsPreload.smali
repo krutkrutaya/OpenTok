@@ -1,0 +1,133 @@
+.class public final Lcom/ss/android/ugc/aweme/poi/reviews/preload/PoiReviewUserStatsPreload;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LX/0FLd;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "LX/0FLd<",
+        "Lcom/ss/android/ugc/aweme/poi/reviews/PoiReviewsApi;",
+        "LX/03D3<",
+        "Lcom/ss/android/ugc/aweme/poi/reviews/PoiReviewsApi$PoiReviewStatisticsResponse;",
+        ">;>;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final $stable:I
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public enable(Landroid/os/Bundle;)Z
+    .locals 1
+
+    invoke-static {}, LX/11AX;->LIZ()Z
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public getPreloadStrategy(Landroid/os/Bundle;)LX/0IOK;
+    .locals 7
+
+    const/16 v4, 0x4e20
+
+    sget-object v2, Lcom/ss/android/ugc/aweme/app/api/Api;->LIZ:Ljava/lang/String;
+
+    new-instance v0, LX/0IOK;
+
+    const/4 v1, 0x0
+
+    const/4 v3, 0x0
+
+    const/16 v6, 0x1c
+
+    move v5, v1
+
+    invoke-direct/range {v0 .. v6}, LX/0IOK;-><init>(ZLjava/lang/String;Ljava/lang/String;IZI)V
+
+    return-object v0
+.end method
+
+.method public handleException(Ljava/lang/Exception;)Z
+    .locals 0
+
+    throw p1
+.end method
+
+.method public preload(Landroid/os/Bundle;Lkotlin/jvm/functions/Function1;)LX/03D3;
+    .locals 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Landroid/os/Bundle;",
+            "Lkotlin/jvm/functions/Function1<",
+            "-",
+            "Ljava/lang/Class<",
+            "Lcom/ss/android/ugc/aweme/poi/reviews/PoiReviewsApi;",
+            ">;+",
+            "Lcom/ss/android/ugc/aweme/poi/reviews/PoiReviewsApi;",
+            ">;)",
+            "LX/03D3<",
+            "Lcom/ss/android/ugc/aweme/poi/reviews/PoiReviewsApi$PoiReviewStatisticsResponse;",
+            ">;"
+        }
+    .end annotation
+
+    if-eqz p1, :cond_0
+
+    const-string v0, "poi_id"
+
+    invoke-virtual {p1, v0}, Landroid/os/BaseBundle;->getString(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    if-nez v2, :cond_1
+
+    :cond_0
+    const-string v2, ""
+
+    :cond_1
+    const-class v0, Lcom/ss/android/ugc/aweme/poi/reviews/PoiReviewsApi;
+
+    invoke-interface {p2, v0}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/ss/android/ugc/aweme/poi/reviews/PoiReviewsApi;
+
+    const/4 v0, 0x0
+
+    invoke-interface {v1, v2, v0}, Lcom/ss/android/ugc/aweme/poi/reviews/PoiReviewsApi;->getPoiReviewUserStatistic(Ljava/lang/String;Z)LX/03D3;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public bridge synthetic preload(Landroid/os/Bundle;Lkotlin/jvm/functions/Function1;)Ljava/lang/Object;
+    .locals 1
+
+    invoke-virtual {p0, p1, p2}, Lcom/ss/android/ugc/aweme/poi/reviews/preload/PoiReviewUserStatsPreload;->preload(Landroid/os/Bundle;Lkotlin/jvm/functions/Function1;)LX/03D3;
+
+    move-result-object v0
+
+    return-object v0
+.end method

@@ -1,0 +1,84 @@
+.class public final LX/12eM;
+.super LX/03z6;
+.source "SourceFile"
+
+
+# annotations
+.annotation runtime LX/09Vr;
+    c = "com.ss.android.ugc.aweme.socialavatar.mixstudio.iddropdown.MixStudioIdDropdownView$idTabs$2$2$1"
+    f = "MixStudioIdDropdownView.kt"
+    l = {
+        0xa6
+    }
+    m = "emit"
+.end annotation
+
+
+# instance fields
+.field public synthetic LL:Ljava/lang/Object;
+
+.field public final synthetic LLJJIJI:LY/AgS266S0100000_28_I1;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "LY/AgS266S0100000_28_I1<",
+            "Ljava/lang/Object;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public LLJJIJIIJIL:I
+
+
+# direct methods
+.method public constructor <init>(LY/AgS266S0100000_28_I1;LX/03z4;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "LY/AgS266S0100000_28_I1<",
+            "Ljava/lang/Object;",
+            ">;",
+            "LX/03z4<",
+            "-",
+            "LX/12eM;",
+            ">;)V"
+        }
+    .end annotation
+
+    iput-object p1, p0, LX/12eM;->LLJJIJI:LY/AgS266S0100000_28_I1;
+
+    invoke-direct {p0, p2}, LX/03z6;-><init>(LX/03z4;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 3
+
+    const-string v2, "MixStudioIdDropdownView@743b.idTabs$2$2$1$emit$1"
+
+    invoke-static {v2}, LX/02xm;->LIZ(Ljava/lang/String;)V
+
+    iput-object p1, p0, LX/12eM;->LL:Ljava/lang/Object;
+
+    iget v1, p0, LX/12eM;->LLJJIJIIJIL:I
+
+    const/high16 v0, -0x80000000
+
+    or-int/2addr v1, v0
+
+    iput v1, p0, LX/12eM;->LLJJIJIIJIL:I
+
+    iget-object v0, p0, LX/12eM;->LLJJIJI:LY/AgS266S0100000_28_I1;
+
+    invoke-virtual {v0, p0}, LY/AgS266S0100000_28_I1;->LIZIZ$0(LX/03z4;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-static {v2}, LX/02xm;->LIZIZ(Ljava/lang/String;)V
+
+    return-object v0
+.end method

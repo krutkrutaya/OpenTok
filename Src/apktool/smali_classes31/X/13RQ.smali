@@ -1,0 +1,22 @@
+.class public interface abstract LX/13RQ;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/ss/android/ugc/aweme/ui/SignupBottomSheetFragment;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "b"
+.end annotation
+
+
+# virtual methods
+.method public abstract LIZ()V
+.end method
+
+.method public abstract dismiss()V
+.end method

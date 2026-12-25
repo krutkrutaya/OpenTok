@@ -1,0 +1,31 @@
+.class public final LX/11AI;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field public final LIZ:Landroid/view/View;
+
+.field public final LIZIZ:Landroid/view/View;
+
+.field public final LIZJ:Landroid/view/View;
+
+.field public final LIZLLL:Landroid/view/View;
+
+
+# direct methods
+.method public constructor <init>(Landroid/view/View;Landroid/view/View;Landroid/view/View;Landroid/view/View;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LX/11AI;->LIZ:Landroid/view/View;
+
+    iput-object p2, p0, LX/11AI;->LIZIZ:Landroid/view/View;
+
+    iput-object p3, p0, LX/11AI;->LIZJ:Landroid/view/View;
+
+    iput-object p4, p0, LX/11AI;->LIZLLL:Landroid/view/View;
+
+    return-void
+.end method

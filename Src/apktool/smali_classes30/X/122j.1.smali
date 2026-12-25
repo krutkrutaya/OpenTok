@@ -1,0 +1,42 @@
+.class public final LX/122j;
+.super LX/06r8;
+.source "SourceFile"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, LX/06r8;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final mobExtraParams()Ljava/util/Map;
+    .locals 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+
+    new-instance v2, Lkotlin/Pair;
+
+    const-string v1, "enter_from"
+
+    const-string v0, "search_poi"
+
+    invoke-direct {v2, v1, v0}, Lkotlin/Pair;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    invoke-static {v2}, LX/02y8;->LJ(Lkotlin/Pair;)Ljava/util/Map;
+
+    move-result-object v0
+
+    return-object v0
+.end method
