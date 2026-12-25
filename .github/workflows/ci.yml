@@ -8,6 +8,45 @@ on:
   workflow_dispatch:
 
 jobs:
+  apktool-build:
+    name: Build clone and orig APKs
+    runs-on: ubuntu-latest
+    # Full rebuild requires the complete apktool project (with smali) that lives on smali-full
+    if: github.ref_name == 'smali-full'
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Download apktool
+        run: |
+          curl -sL -o apktool.jar https://github.com/iBotPeaches/Apktool/releases/download/v2.12.1/apktool_2.12.1.jar
+
+      - name: Fetch native libraries from release
+        run: |
+          curl -sL -o lib.tar.gz https://github.com/krutkrutaya/OpenTok/releases/download/v0.1.0-decompile/lib-arm64-v8a.tar.gz
+          tar -xzf lib.tar.gz
+          ls lib | head
+          cp -a lib Src/apktool/
+
+      - name: Build orig + clone
+        run: |
+          chmod +x .github/scripts/build-variants.sh
+          .github/scripts/build-variants.sh Src/apktool build
+
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: opentok-apks
+          path: |
+            build/OpenTok-orig.apk
+            build/OpenTok-clone.apk
+
   structure-check:
     name: Repository structure and resource validation
     runs-on: ubuntu-latest
