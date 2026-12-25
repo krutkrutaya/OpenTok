@@ -1,0 +1,411 @@
+.class public final Lcom/ss/android/ugc/profile/business/ci/viewer/ui/ViewerItemFooterCell;
+.super Lcom/bytedance/ies/powerlist/footer/PowerLoadingCell;
+.source "SourceFile"
+
+
+# static fields
+.field public static final synthetic LLJJJJJIL:[LX/02zm;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "[",
+            "LX/02zm<",
+            "Ljava/lang/Object;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# instance fields
+.field public LL:LX/0mHv;
+
+.field public LLJJIJI:LX/09M3;
+
+.field public final LLJJIJIIJIL:LX/1NH5;
+
+.field public final LLJJIJIL:LX/02zH;
+
+.field public final LLJJJ:LX/02zH;
+
+.field public final LLJJJIL:LX/02zH;
+
+.field public final LLJJJJ:LX/02zH;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 6
+
+    const/4 v0, 0x1
+
+    new-array v5, v0, [LX/02zm;
+
+    new-instance v4, LX/02zt;
+
+    const-class v3, Lcom/ss/android/ugc/profile/business/ci/viewer/ui/ViewerItemFooterCell;
+
+    const-string v2, "control"
+
+    const-string v0, "getControl()Lcom/ss/android/ugc/profile/business/ci/viewer/ui/IFooterControl;"
+
+    const/4 v1, 0x0
+
+    invoke-direct {v4, v3, v2, v0, v1}, LX/02zt;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+
+    sget-object v0, LX/02zz;->LIZ:LX/039X;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    aput-object v4, v5, v1
+
+    sput-object v5, Lcom/ss/android/ugc/profile/business/ci/viewer/ui/ViewerItemFooterCell;->LLJJJJJIL:[LX/02zm;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 2
+
+    invoke-direct {p0}, Lcom/bytedance/ies/powerlist/footer/PowerLoadingCell;-><init>()V
+
+    sget-object v0, LX/09M3;->Refresh:LX/09M3;
+
+    iput-object v0, p0, Lcom/ss/android/ugc/profile/business/ci/viewer/ui/ViewerItemFooterCell;->LLJJIJI:LX/09M3;
+
+    new-instance v1, LX/1NH5;
+
+    const/16 v0, 0xb
+
+    invoke-direct {v1, p0, v0}, LX/1NH5;-><init>(Lcom/bytedance/ies/powerlist/PowerCell;I)V
+
+    iput-object v1, p0, Lcom/ss/android/ugc/profile/business/ci/viewer/ui/ViewerItemFooterCell;->LLJJIJIIJIL:LX/1NH5;
+
+    new-instance v1, Lkotlin/jvm/internal/AwS527S0100000_37_I1;
+
+    const/16 v0, 0x534
+
+    invoke-direct {v1, p0, v0}, Lkotlin/jvm/internal/AwS527S0100000_37_I1;-><init>(Lcom/ss/android/ugc/profile/business/ci/viewer/ui/ViewerItemFooterCell;I)V
+
+    invoke-static {v1}, LX/02zF;->LIZJ(Lkotlin/jvm/functions/Function0;)LX/02zH;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/ss/android/ugc/profile/business/ci/viewer/ui/ViewerItemFooterCell;->LLJJIJIL:LX/02zH;
+
+    new-instance v1, Lkotlin/jvm/internal/AwS527S0100000_37_I1;
+
+    const/16 v0, 0x532
+
+    invoke-direct {v1, p0, v0}, Lkotlin/jvm/internal/AwS527S0100000_37_I1;-><init>(Lcom/ss/android/ugc/profile/business/ci/viewer/ui/ViewerItemFooterCell;I)V
+
+    invoke-static {v1}, LX/02zF;->LIZJ(Lkotlin/jvm/functions/Function0;)LX/02zH;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/ss/android/ugc/profile/business/ci/viewer/ui/ViewerItemFooterCell;->LLJJJ:LX/02zH;
+
+    new-instance v1, Lkotlin/jvm/internal/AwS527S0100000_37_I1;
+
+    const/16 v0, 0x533
+
+    invoke-direct {v1, p0, v0}, Lkotlin/jvm/internal/AwS527S0100000_37_I1;-><init>(Lcom/ss/android/ugc/profile/business/ci/viewer/ui/ViewerItemFooterCell;I)V
+
+    invoke-static {v1}, LX/02zF;->LIZJ(Lkotlin/jvm/functions/Function0;)LX/02zH;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/ss/android/ugc/profile/business/ci/viewer/ui/ViewerItemFooterCell;->LLJJJIL:LX/02zH;
+
+    new-instance v1, Lkotlin/jvm/internal/AwS527S0100000_37_I1;
+
+    const/16 v0, 0x535
+
+    invoke-direct {v1, p0, v0}, Lkotlin/jvm/internal/AwS527S0100000_37_I1;-><init>(Lcom/ss/android/ugc/profile/business/ci/viewer/ui/ViewerItemFooterCell;I)V
+
+    invoke-static {v1}, LX/02zF;->LIZJ(Lkotlin/jvm/functions/Function0;)LX/02zH;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/ss/android/ugc/profile/business/ci/viewer/ui/ViewerItemFooterCell;->LLJJJJ:LX/02zH;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final g6(LX/09Lo;)V
+    .locals 1
+
+    invoke-super {p0, p1}, Lcom/bytedance/ies/powerlist/footer/PowerLoadingCell;->g6(LX/09Lo;)V
+
+    iget-object v0, p1, LX/09Lo;->LLJJIJIIJIL:LX/09Lq;
+
+    iget-object v0, v0, LX/09Lq;->LIZIZ:LX/09Lv;
+
+    iget-object v0, v0, LX/09Lv;->LIZ:LX/09M3;
+
+    iput-object v0, p0, Lcom/ss/android/ugc/profile/business/ci/viewer/ui/ViewerItemFooterCell;->LLJJIJI:LX/09M3;
+
+    return-void
+.end method
+
+.method public final h6()V
+    .locals 3
+
+    iget-object v1, p0, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+
+    const v0, 0x7f0a2436
+
+    invoke-virtual {v1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    check-cast v0, LX/07ZM;
+
+    const/16 v1, 0x8
+
+    invoke-static {v0, v1}, LX/00fM;->LLLZIL(LX/07ZM;I)V
+
+    iget-object v0, p0, Lcom/ss/android/ugc/profile/business/ci/viewer/ui/ViewerItemFooterCell;->LLJJJJ:LX/02zH;
+
+    invoke-interface {v0}, LX/02zH;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/Boolean;
+
+    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v0
+
+    const v2, 0x7f0a8ff4
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, p0, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+
+    invoke-virtual {v0, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/bytedance/tux/input/TuxTextView;
+
+    const/4 v0, 0x0
+
+    invoke-static {v1, v0}, LX/00fM;->LLLLLZIL(Lcom/bytedance/tux/input/TuxTextView;I)V
+
+    iget-object v0, p0, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+
+    invoke-virtual {v0, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v1
+
+    check-cast v1, Landroid/widget/TextView;
+
+    const v0, 0x7f11ac68
+
+    invoke-static {v0}, LX/0AIJ;->LIZJ(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v1, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    return-void
+
+    :cond_0
+    iget-object v0, p0, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+
+    invoke-virtual {v0, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/bytedance/tux/input/TuxTextView;
+
+    invoke-static {v0, v1}, LX/00fM;->LLLLLZIL(Lcom/bytedance/tux/input/TuxTextView;I)V
+
+    return-void
+.end method
+
+.method public final i6()V
+    .locals 3
+
+    iget-object v1, p0, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+
+    const v0, 0x7f0a8ff4
+
+    invoke-virtual {v1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/bytedance/tux/input/TuxTextView;
+
+    const/16 v0, 0x8
+
+    invoke-static {v1, v0}, LX/00fM;->LLLLLZIL(Lcom/bytedance/tux/input/TuxTextView;I)V
+
+    iget-object v0, p0, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+
+    const v2, 0x7f0a2436
+
+    invoke-virtual {v0, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v1
+
+    check-cast v1, LX/07ZM;
+
+    const/4 v0, 0x0
+
+    invoke-static {v1, v0}, LX/00fM;->LLLZIL(LX/07ZM;I)V
+
+    invoke-virtual {v1, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    check-cast v0, LX/07ZM;
+
+    invoke-virtual {v0}, LX/07ZM;->LIZJ()V
+
+    return-void
+.end method
+
+.method public final bridge synthetic onBindItemView(LX/07QX;)V
+    .locals 0
+
+    check-cast p1, LX/09Lo;
+
+    invoke-virtual {p0, p1}, Lcom/bytedance/ies/powerlist/footer/PowerLoadingCell;->g6(LX/09Lo;)V
+
+    return-void
+.end method
+
+.method public final onCreateItemView(Landroid/view/ViewGroup;)Landroid/view/View;
+    .locals 3
+
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/00fM;->gf(Landroid/content/Context;)Landroid/view/LayoutInflater;
+
+    move-result-object v2
+
+    const v1, 0x7f0d1b05
+
+    const/4 v0, 0x0
+
+    invoke-static {v1, v2, p1, v0}, LX/00fM;->xe(ILandroid/view/LayoutInflater;Landroid/view/ViewGroup;Z)Landroid/view/View;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final onError()V
+    .locals 5
+
+    iget-object v1, p0, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+
+    const v0, 0x7f0a2436
+
+    invoke-virtual {v1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    check-cast v0, LX/07ZM;
+
+    const/16 v1, 0x8
+
+    invoke-static {v0, v1}, LX/00fM;->LLLZIL(LX/07ZM;I)V
+
+    iget-object v0, p0, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+
+    const v4, 0x7f0a8ff4
+
+    invoke-virtual {v0, v4}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/bytedance/tux/input/TuxTextView;
+
+    invoke-static {v0, v1}, LX/00fM;->LLLLLZIL(Lcom/bytedance/tux/input/TuxTextView;I)V
+
+    iget-object v0, p0, Lcom/ss/android/ugc/profile/business/ci/viewer/ui/ViewerItemFooterCell;->LLJJIJI:LX/09M3;
+
+    sget-object v1, LX/1M5r;->LIZ:[I
+
+    invoke-virtual {v0}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v0
+
+    aget v0, v1, v0
+
+    const/4 v3, 0x1
+
+    if-ne v0, v3, :cond_1
+
+    iget-object v0, p0, Lcom/ss/android/ugc/profile/business/ci/viewer/ui/ViewerItemFooterCell;->LLJJIJIL:LX/02zH;
+
+    invoke-interface {v0}, LX/02zH;->getValue()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Landroidx/recyclerview/widget/RecyclerView;
+
+    if-eqz v2, :cond_1
+
+    iget-object v0, p0, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+
+    invoke-virtual {v0, v4}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/bytedance/tux/input/TuxTextView;
+
+    const/4 v0, 0x0
+
+    invoke-static {v1, v0}, LX/00fM;->LLLLLZIL(Lcom/bytedance/tux/input/TuxTextView;I)V
+
+    iget-object v0, p0, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+
+    invoke-virtual {v0, v4}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v1
+
+    check-cast v1, Landroid/widget/TextView;
+
+    const v0, 0x7f116edd
+
+    invoke-static {v0}, LX/0AIJ;->LIZJ(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v1, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    iget-object v0, p0, Lcom/ss/android/ugc/profile/business/ci/viewer/ui/ViewerItemFooterCell;->LL:LX/0mHv;
+
+    if-nez v0, :cond_0
+
+    new-instance v1, LX/0mHv;
+
+    iget-object v0, p0, Lcom/ss/android/ugc/profile/business/ci/viewer/ui/ViewerItemFooterCell;->LLJJJ:LX/02zH;
+
+    invoke-interface {v0}, LX/02zH;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, LX/0GZp;
+
+    invoke-direct {v1, v2, v0}, LX/0mHv;-><init>(Landroidx/recyclerview/widget/RecyclerView;LX/0GZp;)V
+
+    iput-object v1, p0, Lcom/ss/android/ugc/profile/business/ci/viewer/ui/ViewerItemFooterCell;->LL:LX/0mHv;
+
+    :cond_0
+    iget-object v0, p0, Lcom/ss/android/ugc/profile/business/ci/viewer/ui/ViewerItemFooterCell;->LL:LX/0mHv;
+
+    if-eqz v0, :cond_1
+
+    iput-boolean v3, v0, LX/0mHv;->LLJJIJIIJIL:Z
+
+    :cond_1
+    return-void
+.end method

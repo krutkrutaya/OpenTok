@@ -1,0 +1,95 @@
+.class public final LX/1MFl;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LX/1MFm;
+
+
+# instance fields
+.field public final LIZ:Landroid/view/View;
+
+
+# direct methods
+.method public constructor <init>(Landroid/view/View;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LX/1MFl;->LIZ:Landroid/view/View;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final LIZ(Lkotlin/jvm/functions/Function0;)V
+    .locals 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lkotlin/jvm/functions/Function0<",
+            "Lkotlin/Unit;",
+            ">;)V"
+        }
+    .end annotation
+
+    iget-object v2, p0, LX/1MFl;->LIZ:Landroid/view/View;
+
+    invoke-virtual {v2}, Landroid/view/View;->getAnimation()Landroid/view/animation/Animation;
+
+    move-result-object v0
+
+    if-nez v0, :cond_0
+
+    invoke-virtual {v2}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v1
+
+    const v0, 0x7f020065
+
+    invoke-static {v1, v0}, Landroid/view/animation/AnimationUtils;->loadAnimation(Landroid/content/Context;I)Landroid/view/animation/Animation;
+
+    move-result-object v0
+
+    invoke-virtual {v2, v0}, Landroid/view/View;->startAnimation(Landroid/view/animation/Animation;)V
+
+    invoke-virtual {v2}, Landroid/view/View;->getAnimation()Landroid/view/animation/Animation;
+
+    move-result-object v1
+
+    invoke-static {}, LX/08cb;->LJII()Landroid/view/animation/Interpolator;
+
+    move-result-object v0
+
+    invoke-virtual {v1, v0}, Landroid/view/animation/Animation;->setInterpolator(Landroid/view/animation/Interpolator;)V
+
+    invoke-interface {p1}, Lkotlin/jvm/functions/Function0;->invoke()Ljava/lang/Object;
+
+    :cond_0
+    return-void
+.end method
+
+.method public final LIZIZ(Lkotlin/jvm/functions/Function0;)V
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lkotlin/jvm/functions/Function0<",
+            "Lkotlin/Unit;",
+            ">;)V"
+        }
+    .end annotation
+
+    iget-object v1, p0, LX/1MFl;->LIZ:Landroid/view/View;
+
+    invoke-virtual {v1}, Landroid/view/View;->clearAnimation()V
+
+    const/high16 v0, 0x3f800000    # 1.0f
+
+    invoke-static {v1, v0}, LX/00fM;->qc(Landroid/view/View;F)V
+
+    invoke-static {v1, v0}, LX/00fM;->Rc(Landroid/view/View;F)V
+
+    return-void
+.end method
