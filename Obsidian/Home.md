@@ -1,28 +1,35 @@
 # OpenTok — Obsidian Vault
 
-Рабочее хранилище проекта OpenTok: реконструкция клиента TikTokYou 5.3 в открытых сурсах.
+Working knowledge base of the OpenTok project: reconstructing the TikTokYou 5.3 client as an open-source build.
 
-## Навигация
+## Navigation
 
-- [[План/Дорожная карта]] — этапы проекта, что сделано / что дальше
-- [[Архитектура/Обзор APK]] — что внутри TikTok_You-5.3(48.2.4).apk
-- [[Архитектура/Мод TikTokYou]] — чем мод отличается от оригинального TikTok
-- [[Фронтенд/UI и ресурсы]] — интерфейс 1:1, ресурсы, локализация
-- [[Бекенд/Серверы TikTok]] — как клиент общается с серверами, регион РФ
-- [[Обновления/Обновление клиента TTYou]] — как переносить нашу работу на новые версии TTYou
+- [[Plan/Roadmap]] — project stages, done / next
+- [[Architecture/APK Overview]] — what's inside TikTok_You-5.3(48.2.4).apk
+- [[Architecture/TikTokYou Mod]] — how the mod differs from stock TikTok
+- [[Architecture/Build Pipeline]] — how CI builds clone/orig APKs
+- [[Frontend/UI and Resources]] — 1:1 interface, resources, localization
+- [[Backend/TikTok Servers]] — how the client talks to TikTok's servers
+- [[Backend/TTYou Mod Servers]] — api.ttyou.app, RemoteConfig, live features
+- [[Updates/Updating the TTYou Client]] — how to port our work to newer TTYou versions
+- [[Updates/StringFog Decryption]] — mod string decryptor and findings
 
-## Окружение (быстрая шпаргалка)
+## Environment (quick reference)
 
-| Что | Где |
+| What | Where |
 |---|---|
-| Проект | `D:\OpenTok` |
-| Репо | `github.com/krutkrutaya/OpenTok` |
-| APK | `D:\OpenTok\SourceApk\TikTok_You-5.3(48.2.4).apk` (380 МБ) |
+| Project | `D:\OpenTok` |
+| Repo | `github.com/krutkrutaya/OpenTok` |
+| APK | `D:\OpenTok\SourceApk\TikTok_You-5.3(48.2.4).apk` (380 MB) |
 | apktool | `C:\Users\varenya\Documents\sednya_net\apktools\apktool.jar` |
 | jadx | `C:\Users\varenya\Documents\sednya_net\apktools\jadx\bin\jadx.bat` |
 | Java 21 | `C:\Users\varenya\Documents\sednya_net\java\jdk-21.0.13+9\bin\java.exe` |
-| Правила | `ai-rules.md` в корне проекта |
+| Rules | `ai-rules.md` in project root |
 
-## Принцип
+## Principle
 
-Не пишем клиент с нуля и не взламываем auth. Вскрываем APK до псевдосурсов, реконструируем работающий клиент, который ведёт себя как обычный TikTok-клиент на их серверах. Как форки Telegram-клиентов — только база это декомпилированный TTYou.
+We do not write a client from scratch and we do not hack auth. We open the APK down to pseudosources, reconstruct a working client that behaves like a regular TikTok client on their servers. Like open Telegram clients — except the base is the decompiled TTYou.
+
+## Language policy
+
+All project content (code, docs, vault, README, commits) is English-only.
