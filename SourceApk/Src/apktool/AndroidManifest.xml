@@ -3106,7 +3106,7 @@
         <meta-data android:name="com.android.dynamic.apk.fused.modules" android:value="base,df_a_dex,df_c2pa_fake,df_camera,df_camera_biz,df_ccdc_impl_ocr,df_commerce,df_feed_biz,df_gemini_nano,df_im_bootfinish,df_im_enterchat,df_kids_mode,df_live_cast,df_live_cmaf,df_live_p2p,df_live_quic,df_livesdk_module,df_location,df_m2_player_combo,df_music_dsp,df_oppo_push_on_demand,df_pipo_bnpl,df_pipo_external_payments,df_pitaya,df_player,df_player_optional,df_pns_biz,df_rtc,df_search_biz,df_ship,df_social_fi,df_tiktok_font,df_tiktok_font_fallback,df_ve_codec,df_ve_enc8,df_vmsdk,df_wallpaper_main"/>
         <meta-data android:name="com.android.stamp.source" android:value="https://play.google.com/store"/>
         <meta-data android:name="com.android.stamp.type" android:value="STAMP_TYPE_STANDALONE_APK"/>
-        <meta-data android:name="com.android.vending.splits" android:resource="@1359544320"/>
+        <!-- removed for universal APK build: com.android.vending.splits references Play split package (0x51090000) -->
         <meta-data android:name="com.android.vending.derived.apk.id" android:value="2"/>
         <activity-alias android:enabled="true" android:exported="true" android:name="com.windukk.mod.icon.default" android:targetActivity="com.ss.android.ugc.aweme.main.MainActivity">
             <intent-filter>
