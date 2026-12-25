@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/er8" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.ss.android.ugc.aweme.base.ui.SmartAvatarImageView n1:id="@id/er7" n1:layout_width="@dimen/r7" n1:layout_height="@dimen/r7" n1:layout_marginTop="8.0dip" n1:layout_marginStart="12.0dip" c62="sac" c66="sac" fn6="@drawable/c8i" fn7="ff9" frc="true" fry="?od" fs0="0.5dip" />
+    <X.0ed4 n1:scrollbarSize="4.0dip" n1:scrollbarThumbVertical="@drawable/a6t" n1:ellipsize="end" n1:id="@id/er9" n1:background="@drawable/amv" n1:paddingLeft="16.0dip" n1:paddingTop="10.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="10.0dip" n1:scrollbars="vertical" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:hint="@null" n1:maxLines="5" n1:minLines="2" n1:lineSpacingExtra="3.0dip" n1:fadeScrollbars="true" n1:textAlignment="viewStart" n1:layout_marginStart="6.0dip" n1:layout_marginEnd="12.0dip" n1:paddingHorizontal="16.0dip" n1:paddingVertical="10.0dip" c5j="sac" c61="@id/er7" c66="@id/er7" gcz="bjq" />
+    <FrameLayout n1:id="@id/er_" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="12.0dip" c5d="@id/erb" c62="sac" c66="@id/erb" />
+    <X.031L n1:layout_gravity="center_vertical" n1:id="@id/erb" n1:layout_width="46.0dip" n1:layout_height="28.0dip" n1:layout_marginTop="8.0dip" n1:contentDescription="@null" n1:layout_marginStart="2.0dip" n1:layout_marginEnd="12.0dip" c5e="@id/era" c5j="sac" c65="@id/er9" gc6="true" gc9="tiny" gca="ufs" gdq="16.0dip" ge1="@raw/icon_arrow_up_bold" ge3="16.0dip" ggv="?a22" />
+    <FrameLayout n1:id="@id/era" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" c5j="sac" c62="sac" c65="@id/erb" />
+</androidx.constraintlayout.widget.ConstraintLayout>

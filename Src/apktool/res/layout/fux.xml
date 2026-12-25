@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:focusable="true" n1:clipChildren="false" n1:layout_width="88.0dip" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.ss.android.ugc.aweme.avatar.AvatarComponentView n1:id="@id/ya8" n1:layout_width="86.0dip" n1:layout_height="86.0dip" c5j="sac" c62="sac" c66="sac" gbo="y5l" />
+    <FrameLayout n1:id="@id/z_g" n1:visibility="gone" n1:layout_width="64.0dip" n1:layout_height="64.0dip" c5d="@id/ya8" c5j="@id/ya8" c62="@id/ya8" c66="@id/ya8">
+        <LinearLayout n1:gravity="center" n1:layout_gravity="center" n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/z_f" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:importantForAccessibility="no" gdn="@raw/icon_eye" gdq="20.0dip" ge3="20.0dip" ggv="?f6" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/z_e" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="2.0dip" gcz="bjp" />
+        </LinearLayout>
+    </FrameLayout>
+    <X.039w n1:id="@id/rkt" n1:visibility="invisible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="1.0dip" c5j="sac" c62="sac" c66="sac" />
+    <X.0JZZ n1:id="@id/vov" n1:visibility="gone" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="1.0dip" c5j="sac" c62="sac" c66="sac" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/yad" n1:focusable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="72.0dip" n1:maxLines="1" c5d="sac" c5j="@id/ya8" c62="@id/ya8" gcz="bkg" />
+</androidx.constraintlayout.widget.ConstraintLayout>

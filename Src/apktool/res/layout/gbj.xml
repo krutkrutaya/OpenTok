@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginLeft="32.0dip" n1:layout_marginRight="32.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <Space n1:id="@id/yqp" n1:layout_width="wrap_content" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+    <ImageView n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:src="@drawable/aff" />
+    <TextView n1:textSize="17.0dip" n1:textColor="@color/xk" n1:id="@id/tv_panel_error_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" />
+    <TextView n1:textSize="14.0dip" n1:textColor="@color/yp" n1:gravity="center" n1:id="@id/tv_panel_error_subtitle" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" />
+    <Space n1:id="@id/yq_" n1:layout_width="wrap_content" n1:layout_height="0.0dip" n1:layout_weight="2.0" />
+</LinearLayout>

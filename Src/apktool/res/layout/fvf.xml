@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/fp5" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginBottom="@dimen/ape" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/fs5" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" c66="sac">
+        <FrameLayout n1:gravity="center" n1:id="@id/lcf" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="300.0dip" c5j="sac" c62="sac" c66="sac" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:ellipsize="end" n1:gravity="center" n1:id="@id/tv_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="2" n1:minLines="2" c5j="sac" c62="sac" c65="@id/lcf" c6c="0.7487" gcz="bje" gey="14.0dip" />
+        <X.031L n1:textColor="?a0g" n1:id="@id/en_" n1:layout_width="0.0dip" n1:layout_height="48.0dip" n1:layout_marginTop="44.0dip" n1:text="@null" c5j="sac" c62="sac" c65="@id/tv_title" c6c="0.7487" gc6="true" gc9="o7y" gca="rjb" gcz="bjp" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:gravity="center" n1:id="@id/tv_not_now" n1:layout_width="wrap_content" n1:layout_height="48.0dip" n1:layout_marginLeft="48.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginRight="48.0dip" n1:text="@null" n1:layout_marginHorizontal="48.0dip" c5j="@id/en_" c62="@id/en_" c65="@id/en_" gcz="bju" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

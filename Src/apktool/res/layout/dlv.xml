@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/ns9" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxWidth="400.0dip" n1:layout_centerHorizontal="true" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center_horizontal" n1:id="@id/tv_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginRight="32.0dip" n1:maxWidth="476.0dip" n1:text="@null" n1:layout_below="@id/ns9" n1:layout_marginHorizontal="32.0dip" gcz="bk0" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:gravity="center_horizontal" n1:id="@id/tv_content" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginBottom="40.0dip" n1:maxWidth="476.0dip" n1:layout_below="@id/tv_title" n1:layout_marginHorizontal="32.0dip" gcz="bjq" />
+</RelativeLayout>

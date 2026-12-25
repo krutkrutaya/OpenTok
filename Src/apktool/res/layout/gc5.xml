@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_horizontal" n1:layout_gravity="bottom" n1:orientation="vertical" n1:id="@id/wf8" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.tux.input.TuxTextView n1:layout_gravity="center" n1:id="@id/r9q" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@string/nol" c5d="@id/j5i" c5j="sac" c62="sac" c66="@id/j5i" gcz="bke" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/j5i" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginEnd="12.0dip" c5d="sac" c5j="sac" c66="sac" gdn="@raw/icon_x_mark_small" ggv="@color/ff" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout n1:gravity="center_horizontal" n1:layout_gravity="start" n1:orientation="vertical" n1:id="@id/vw_" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="13.0dip" n1:layout_marginBottom="17.0dip" n1:layout_marginStart="24.0dip">
+        <FrameLayout n1:layout_gravity="center_horizontal" n1:layout_width="48.0dip" n1:layout_height="48.0dip">
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/vwa" n1:layout_width="32.0dip" n1:layout_height="32.0dip" gdn="@raw/icon_2pt_flag" ggv="?a30" />
+            <View n1:id="@id/vwb" n1:background="@drawable/crp" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        </FrameLayout>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:gravity="center_horizontal" n1:layout_gravity="center_horizontal" n1:id="@id/vwc" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:text="@string/v1_" n1:maxLines="2" bdf="11.0sp" bdg="8.0sp" bdj="uniform" gcz="bkr" />
+    </LinearLayout>
+</LinearLayout>

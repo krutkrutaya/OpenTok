@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/gl6" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c62="sac" c66="sac">
+        <ImageView n1:id="@id/uzs" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:scaleType="fitCenter" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+        <ImageView n1:id="@id/uzt" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:scaleType="fitCenter" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.030i n1:textColor="?fan" n1:gravity="start" n1:id="@id/uzv" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="4.0dip" bdf="13.0dip" bdg="11.0dip" c5d="@id/gl6" c5k="@id/uzr" c5s="0.0" c5t="s6t" c61="@id/gl6" c66="@id/gl6" c6_="wrap" style="@style/a_i" />
+    <X.030i n1:textColor="?fan" n1:gravity="center" n1:id="@id/uzr" n1:background="@drawable/ebw" n1:paddingLeft="6.0dip" n1:paddingTop="3.0dip" n1:paddingRight="6.0dip" n1:paddingBottom="3.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="4.0dip" n1:paddingHorizontal="6.0dip" n1:paddingVertical="3.0dip" c5d="@id/uzv" c5j="sac" c61="@id/uzv" c66="@id/uzv" style="@style/sl" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:background="@color/b7" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:id="@id/toolbar" n1:layout_width="fill_parent" n1:layout_height="44.0dip">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/edt" n1:layout_width="@dimen/a_f" n1:layout_height="@dimen/a_f" n1:layout_marginStart="16.0dip" bzt="?d82" c0a="@color/aah" />
+    </LinearLayout>
+    <X.0P1Q n1:id="@id/h0k" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginTop="36.0dip" n1:layout_weight="1.0" />
+    <androidx.recyclerview.widget.RecyclerView n1:id="@id/u_j" n1:background="@color/b4" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="10.0dip" n1:paddingEnd="10.0dip" />
+    <View n1:background="@color/bb" n1:layout_width="fill_parent" n1:layout_height="1.0px" />
+    <RelativeLayout n1:id="@id/e34" n1:background="@color/b4" n1:layout_width="fill_parent" n1:layout_height="52.0dip">
+        <RelativeLayout n1:id="@id/wck" n1:layout_width="56.0dip" n1:layout_height="wrap_content" n1:layout_centerVertical="true">
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/eg_" n1:layout_width="@dimen/a_f" n1:layout_height="@dimen/a_f" n1:layout_centerHorizontal="true" bzt="?efr" c0a="@color/aah" />
+            <X.030i n1:textColor="@color/bd" n1:id="@id/tv_edit" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="1.0dip" n1:text="@null" n1:layout_below="@id/eg_" n1:layout_centerHorizontal="true" style="@style/aa_" />
+        </RelativeLayout>
+        <X.0367 n1:id="@id/eg4" n1:layout_width="80.0dip" n1:layout_height="36.0dip" n1:text="@null" n1:layout_centerVertical="true" n1:layout_marginEnd="12.0dip" n1:layout_alignParentEnd="true" style="@style/a8l" />
+    </RelativeLayout>
+    <View n1:background="@color/b4" n1:layout_width="fill_parent" n1:layout_height="28.0dip" />
+</LinearLayout>

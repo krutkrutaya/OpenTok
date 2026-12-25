@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.035q n1:textColor="?a30" n1:textColorHint="?a33" n1:id="@id/wvn" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxLines="1" n1:singleLine="true" n1:maxLength="14" gcq="18.0dip" gcr="@null" gcz="bjq" gdm="true" gfu="false" />
+    <RelativeLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <androidx.recyclerview.widget.RecyclerView n1:id="@id/wio" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <X.1XTB n1:id="@id/y2g" n1:paddingLeft="8.0dip" n1:paddingRight="8.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_centerVertical="true" n1:paddingStart="8.0dip" n1:paddingEnd="8.0dip" fvw="?a33" fvx="12.0dip" />
+    </RelativeLayout>
+</LinearLayout>

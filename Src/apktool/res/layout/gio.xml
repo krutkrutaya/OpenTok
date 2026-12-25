@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/k93" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:layout_gravity="center" n1:orientation="vertical" n1:id="@id/pn1" n1:background="@drawable/dr7" n1:paddingTop="28.0dip" n1:paddingBottom="14.0dip" n1:focusable="true" n1:clickable="true" n1:layout_width="302.0dip" n1:layout_height="wrap_content">
+        <X.030i n1:textColor="?fao" n1:gravity="center" n1:id="@id/tv_notice_message" n1:paddingLeft="22.0dip" n1:paddingRight="22.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:paddingHorizontal="22.0dip" style="@style/ru" />
+        <X.0367 n1:textAppearance="@style/s4" n1:textColor="?fan" n1:id="@id/ej5" n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:layout_marginLeft="14.0dip" n1:layout_marginTop="20.0dip" n1:layout_marginRight="14.0dip" n1:text="@null" n1:layout_marginHorizontal="14.0dip" bef="?f_1" bky="true" g07="0.0dip" style="@style/a9e" />
+    </LinearLayout>
+</FrameLayout>

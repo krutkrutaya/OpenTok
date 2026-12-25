@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <include n1:id="@id/jmc" n1:paddingTop="18.0dip" n1:paddingBottom="4.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="40.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" layout="@layout/gbb" />
+    <include n1:id="@id/jl_" n1:paddingTop="18.0dip" n1:paddingBottom="4.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="40.0dip" n1:layout_below="@id/jmc" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" layout="@layout/gbb" />
+    <androidx.recyclerview.widget.RecyclerView n1:id="@id/z52" n1:fadingEdgeLength="20.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_below="@id/jmc" n1:layout_alignParentBottom="true" n1:requiresFadingEdge="vertical" />
+</RelativeLayout>

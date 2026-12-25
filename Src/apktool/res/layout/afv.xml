@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:paddingLeft="32.0dip" n1:paddingTop="40.0dip" n1:paddingRight="32.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?es" n1:id="@id/izy" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" c66="sac" gcz="bjh" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/izr" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" c65="@id/izy" gcz="bjq" />
+    <X.1Ofg n1:textColor="?a32" n1:id="@id/izu" n1:layout_width="fill_parent" n1:layout_height="50.0dip" n1:layout_marginTop="25.0dip" n1:maxLength="6" n1:inputType="numberPassword" bqo="?a15" bv3="?a15" by9="10.0dip" c65="@id/izr" c8c="?a33" c8d="1.0dip" c8f="15.0dip" gcz="bjh" />
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/izs" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="13.0dip" c65="@id/izu">
+        <ImageView n1:layout_width="15.0dip" n1:layout_height="15.0dip" n1:src="@drawable/c9i" n1:translationY="1.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a15" n1:id="@id/izt" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="4.0dip" n1:layout_marginStart="4.0dip" gcz="bkc" />
+    </LinearLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="@color/eg" n1:id="@id/izw" n1:background="@drawable/aiq" n1:paddingLeft="6.0dip" n1:paddingTop="10.0dip" n1:paddingRight="6.0dip" n1:paddingBottom="10.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="25.0dip" n1:text="@null" c5d="sac" c5w="sac" gcz="bjq" />
+    <X.033Y n1:textSize="15.0sp" n1:textColor="?a33" n1:id="@id/izx" n1:paddingTop="10.0dip" n1:paddingBottom="10.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="4.0dip" n1:layout_marginBottom="25.0dip" n1:layout_marginStart="4.0dip" c5d="sac" c5x="@id/izw" />
+    <X.038H n1:id="@id/izv" n1:visibility="gone" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginBottom="35.0dip" bkl="?ez" c5d="sac" c60="sac" c8h="3.0dip" />
+</androidx.constraintlayout.widget.ConstraintLayout>

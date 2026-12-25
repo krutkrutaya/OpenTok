@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:background="?ch" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:paddingTop="@dimen/wb" n1:paddingBottom="@dimen/wb" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingVertical="@dimen/wb">
+        <LinearLayout n1:orientation="vertical" n1:paddingLeft="@dimen/vl" n1:paddingTop="@dimen/wb" n1:paddingRight="@dimen/vl" n1:paddingBottom="7.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="@dimen/vl">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/bxc" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" gcz="bkc" />
+        </LinearLayout>
+        <RelativeLayout n1:orientation="horizontal" n1:id="@id/bx3" n1:paddingLeft="@dimen/vl" n1:paddingTop="@dimen/vf" n1:paddingRight="@dimen/vl" n1:paddingBottom="@dimen/vf" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="@dimen/vl" n1:paddingVertical="@dimen/vf">
+            <LinearLayout n1:orientation="vertical" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_centerVertical="true" n1:layout_toStartOf="@id/bx4" n1:layout_alignParentStart="true">
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/bx6" n1:paddingTop="5.5dip" n1:paddingBottom="5.5dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:labelFor="@id/bx4" n1:paddingVertical="5.5dip" gcz="bjw" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/bx5" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" gcz="bkc" />
+            </LinearLayout>
+            <X.0326 n1:id="@id/bx4" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:checked="false" n1:layout_alignParentEnd="true" />
+        </RelativeLayout>
+        <RelativeLayout n1:orientation="horizontal" n1:id="@id/bx7" n1:paddingLeft="@dimen/vl" n1:paddingTop="@dimen/vf" n1:paddingRight="@dimen/vl" n1:paddingBottom="@dimen/vf" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="@dimen/vl" n1:paddingVertical="@dimen/vf">
+            <LinearLayout n1:orientation="vertical" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_centerVertical="true" n1:layout_toStartOf="@id/bx8" n1:layout_alignParentStart="true">
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/bx_" n1:paddingTop="5.5dip" n1:paddingBottom="5.5dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:labelFor="@id/bx8" n1:paddingVertical="5.5dip" gcz="bjw" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/bx9" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" gcz="bkc" />
+            </LinearLayout>
+            <X.0326 n1:id="@id/bx8" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:checked="false" n1:layout_alignParentEnd="true" />
+        </RelativeLayout>
+        <X.13nQ n1:orientation="horizontal" n1:id="@id/bx2" n1:paddingLeft="@dimen/vl" n1:paddingTop="@dimen/vf" n1:paddingRight="@dimen/vl" n1:paddingBottom="@dimen/vf" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="@dimen/vl" n1:paddingVertical="@dimen/vf">
+            <X.0311 n1:id="@id/bxb" n1:paddingTop="5.5dip" n1:paddingBottom="5.5dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:hint="@null" n1:textDirection="locale" n1:layout_marginEnd="@dimen/wb" n1:layout_toStartOf="@id/bxa" n1:paddingVertical="5.5dip" gcz="bjq" />
+            <View n1:id="@id/bx1" n1:background="?od" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_below="@id/bxb" n1:layout_marginEnd="@dimen/wb" n1:layout_toStartOf="@id/bxa" />
+            <X.0326 n1:id="@id/bxa" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:checked="false" n1:layout_centerVertical="true" n1:contentDescription="@null" n1:layout_alignParentEnd="true" />
+        </X.13nQ>
+    </LinearLayout>
+</FrameLayout>

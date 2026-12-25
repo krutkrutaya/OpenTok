@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/fyz" n1:layout_width="44.0dip" n1:layout_height="44.0dip" c5j="sac" c66="sac">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|top" n1:id="@id/fyv" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginTop="14.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="14.0dip" gdn="@raw/icon_chevron_collapse" ggv="?a30" />
+    </FrameLayout>
+    <X.02Ko n1:id="@id/wq9" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="48.0dip" n1:fillViewport="true" c5d="sac" c5j="sac" c62="sac" c66="sac">
+        <LinearLayout n1:orientation="vertical" n1:id="@id/piz" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <com.ss.android.ugc.aweme.tako.botpage.bottombox.view.TakoEditText n1:textColor="?a30" n1:textColorHint="?a33" n1:gravity="start|top" n1:id="@id/isg" n1:focusableInTouchMode="true" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="20.0dip" n1:layout_marginRight="20.0dip" n1:hint="@null" n1:fadeScrollbars="true" n1:textCursorDrawable="@drawable/dif" n1:textDirection="firstStrong" n1:layout_marginHorizontal="20.0dip" n1:lineHeight="24.0dip" gcz="bk3" />
+            <View n1:layout_width="fill_parent" n1:layout_height="64.0dip" />
+        </LinearLayout>
+    </X.02Ko>
+    <View n1:id="@id/e6a" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="64.0dip" c5d="sac" />
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="bottom" n1:id="@id/xd8" n1:layout_width="@dimen/apr" n1:layout_height="@dimen/apr" n1:layout_marginBottom="16.0dip" n1:layout_marginEnd="20.0dip" c5d="sac" c5j="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

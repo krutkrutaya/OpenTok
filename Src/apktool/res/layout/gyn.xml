@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.1Str n1:id="@id/h5u" n1:background="@color/b7" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1Sv7 n1:id="@id/nen" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <X.1StO n1:id="@id/nfb" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</X.1Str>

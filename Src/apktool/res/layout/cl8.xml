@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.01de n1:layout_gravity="center_horizontal" n1:id="@id/top_guide_view" n1:layout_width="180.0dip" n1:layout_height="172.0dip" fc2="true" fcc="true" fce="@raw/tux_lottie_common_infrastructure_profile_save_light" />
+    <X.0338 n1:layout_gravity="center_horizontal" n1:id="@id/user_avatar" n1:layout_width="52.0dip" n1:layout_height="52.0dip" n1:layout_marginTop="20.0dip" />
+</FrameLayout>

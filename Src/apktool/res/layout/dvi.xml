@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:theme="@style/yw" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ViewStub n1:layout_gravity="center" n1:orientation="horizontal" n1:id="@id/e91" n1:visibility="gone" n1:layout="@layout/dvg" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a29" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/tv_highlight_live_sub_notice_tips" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" gcz="bkh" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/ucv" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" gcz="bkc" />
+    <ViewStub n1:gravity="center_horizontal" n1:layout_gravity="bottom" n1:orientation="vertical" n1:id="@id/d5w" n1:visibility="gone" n1:layout="@layout/dqq" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+</LinearLayout>

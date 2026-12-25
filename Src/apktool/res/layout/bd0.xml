@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/y5z" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?vl" n1:ellipsize="end" n1:gravity="start" n1:id="@id/rza" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="120.0dip" n1:maxLines="2" c5d="sac" c5h="@dimen/w5" c5k="@id/uu3" c62="sac" c66="sac" gcz="bkg" />
+    <ProgressBar n1:id="@id/uu3" n1:layout_width="0.0dip" n1:layout_height="6.0dip" n1:progressDrawable="@drawable/b_f" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5d="sac" c5k="@id/sh8" c5u="1.0" c61="@id/rza" c66="sac" style="?android:progressBarStyleHorizontal" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?vl" n1:gravity="end" n1:id="@id/sh8" n1:layout_width="25.0dip" n1:layout_height="wrap_content" n1:maxLines="1" c5d="sac" c5j="sac" c61="@id/uu3" c66="sac" gcz="bkg" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:layout_gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/mt0" n1:paddingLeft="32.0dip" n1:paddingRight="32.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:paddingStart="32.0dip" n1:paddingEnd="32.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.14Lj n1:id="@id/sb6" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" bar="true" />
+    <include n1:id="@id/mt1" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" layout="@layout/ahh" />
+</LinearLayout>

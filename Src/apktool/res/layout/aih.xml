@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:theme="@style/a07" n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:baselineAligned="false" n1:paddingEnd="12.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0">
+        <FrameLayout n1:id="@id/o57" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/fzr" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:paddingStart="12.0dip">
+            <X.01de n1:id="@id/fzv" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:scaleType="fitCenter" n1:importantForAccessibility="no" fc2="false" fcc="true" fce="@raw/tux_lottie_common_infrastructure_playing_music_wave" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a0s" n1:ellipsize="end" n1:id="@id/fzs" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="2" n1:layout_weight="1.0" n1:layout_marginStart="8.0dip" gcz="bka" />
+        </LinearLayout>
+    </FrameLayout>
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/fzq" n1:background="@drawable/ajo" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="8.0dip" gdn="@raw/icon_headphone" gdq="18.0dip" ge3="18.0dip" ggv="?a0p" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a0s" n1:gravity="center" n1:id="@id/fzt" n1:background="@drawable/ajo" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:contentDescription="@null" n1:layout_marginStart="8.0dip" gcz="bka" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/fzp" n1:background="@drawable/ajo" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:contentDescription="@null" n1:layout_marginStart="8.0dip" gdn="@raw/icon_chevron_expand" gdq="18.0dip" ge3="18.0dip" ggv="?a0s" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a0s" n1:gravity="center" n1:id="@id/fzu" n1:background="@drawable/ajo" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="40.0dip" n1:minWidth="74.0dip" n1:importantForAccessibility="no" n1:paddingStart="12.0dip" n1:paddingEnd="12.0dip" n1:layout_marginStart="8.0dip" gcz="bke" />
+</LinearLayout>

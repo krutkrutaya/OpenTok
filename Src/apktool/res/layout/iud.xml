@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1Gh5 n1:layout_gravity="start" n1:id="@id/tux_pin" n1:focusable="true" n1:focusableInTouchMode="true" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" />
+    <X.032U n1:textSize="13.0sp" n1:id="@id/ssf" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginHorizontal="32.0dip" fqb="?a34" />
+</LinearLayout>

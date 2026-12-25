@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:gravity="center" n1:layout_gravity="center_vertical" n1:orientation="horizontal" n1:background="@drawable/dqw" n1:layout_width="wrap_content" n1:layout_height="31.0dip" n1:layout_marginLeft="8.0dip" n1:layout_marginTop="5.0dip" n1:layout_marginBottom="5.0dip" n1:layout_marginStart="8.0dip" n1:layout_marginVertical="5.0dip" c5t="s6t" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textSize="12.0sp" n1:textColor="?f8n" n1:ellipsize="end" n1:layout_gravity="center_vertical" n1:id="@id/dvu" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="8.0dip" n1:maxLines="1" n1:includeFontPadding="false" n1:layout_marginStart="8.0dip" c5_="true" c5d="sac" c5k="@id/dvv" c62="sac" c66="sac" />
+    <LinearLayout n1:id="@id/dvv" n1:layout_width="16.0dip" n1:layout_height="fill_parent" n1:layout_marginLeft="7.0dip" n1:layout_marginStart="7.0dip" c5j="sac" c61="@id/dvu">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center_vertical" n1:id="@id/dvw" n1:layout_width="12.0dip" n1:layout_height="12.0dip" bzt="?ez5" g6b="?f8j" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

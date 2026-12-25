@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:paddingBottom="20.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <Space n1:id="@id/yy7" n1:layout_width="0.0dip" n1:layout_height="1.0dip" c5k="@id/mha" c5u="1.0" c62="sac" c66="sac" />
+    <ImageView n1:id="@id/mha" n1:layout_width="64.0dip" n1:layout_height="36.0dip" c5k="@id/qke" c61="@id/yy7" c66="sac" />
+    <Space n1:id="@id/qke" n1:layout_width="0.0dip" n1:layout_height="1.0dip" c5k="@id/mhb" c5u="1.0" c61="@id/mha" c66="sac" />
+    <ImageView n1:id="@id/mhb" n1:layout_width="64.0dip" n1:layout_height="36.0dip" c5k="@id/qkf" c61="@id/qke" c66="sac" />
+    <Space n1:id="@id/qkf" n1:layout_width="0.0dip" n1:layout_height="1.0dip" c5k="@id/mhc" c5u="1.0" c61="@id/mhb" c66="sac" />
+    <ImageView n1:id="@id/mhc" n1:layout_width="64.0dip" n1:layout_height="36.0dip" c5k="@id/qkg" c61="@id/qkf" c66="sac" />
+    <Space n1:id="@id/qkg" n1:layout_width="0.0dip" n1:layout_height="1.0dip" c5k="@id/mhd" c5u="1.0" c61="@id/mhc" c66="sac" />
+    <ImageView n1:id="@id/mhd" n1:layout_width="64.0dip" n1:layout_height="36.0dip" c5k="@id/qkh" c61="@id/qkg" c66="sac" />
+    <Space n1:id="@id/qkh" n1:layout_width="0.0dip" n1:layout_height="1.0dip" c5k="@id/mhe" c5u="1.0" c61="@id/mhd" c66="sac" />
+    <ImageView n1:id="@id/mhe" n1:layout_width="64.0dip" n1:layout_height="36.0dip" c5k="@id/j65" c61="@id/qkh" c66="sac" />
+    <Space n1:id="@id/j65" n1:layout_width="0.0dip" n1:layout_height="1.0dip" c5k="@id/j1d" c5u="1.0" c61="@id/mhe" c66="sac" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/j1d" n1:paddingLeft="14.0dip" n1:paddingTop="4.0dip" n1:paddingRight="14.0dip" n1:layout_width="60.0dip" n1:layout_height="36.0dip" n1:paddingHorizontal="14.0dip" c5j="sac" c61="@id/j65" c66="sac" gdn="@raw/icon_3pt_plus_circle" ggv="?f6" />
+</androidx.constraintlayout.widget.ConstraintLayout>

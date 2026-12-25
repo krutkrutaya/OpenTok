@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/wf8" n1:background="@drawable/asz" n1:layout_width="fill_parent" n1:layout_height="0.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/mot" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" n1:layout_marginBottom="6.0dip" n1:layout_marginStart="8.0dip" c5d="sac" c5k="@id/ezg" c62="sac" c66="sac">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/lyr" n1:layout_width="40.0dip" n1:layout_height="40.0dip" />
+        <LinearLayout n1:layout_gravity="center_vertical" n1:orientation="vertical" n1:id="@id/text_layout" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="6.0dip">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:id="@id/title" n1:layout_width="wrap_content" n1:layout_height="18.0dip" n1:maxLines="1" gcz="bka" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:id="@id/desc" n1:layout_width="wrap_content" n1:layout_height="16.0dip" n1:maxLines="1" gcz="bkg" />
+        </LinearLayout>
+    </LinearLayout>
+    <X.031L n1:id="@id/ezg" n1:layout_width="wrap_content" n1:layout_height="28.0dip" n1:layout_marginTop="6.0dip" n1:layout_marginBottom="6.0dip" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip" c5d="sac" c5j="sac" c5s="1.0" c61="@id/mot" c66="sac" gc6="false" gc9="tiny" gcz="bka" />
+</androidx.constraintlayout.widget.ConstraintLayout>

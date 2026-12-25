@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/laj" n1:background="@color/a4f" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0329 n1:textSize="15.0sp" n1:textColor="@color/a7a" n1:ellipsize="end" n1:id="@id/lao" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:text="@null" n1:maxLines="2" n1:maxEms="30" n1:paddingStart="16.0dip" c62="sac" c66="sac" style="@style/a_b" />
+    <X.0329 n1:textSize="15.0sp" n1:textColor="@color/a7a" n1:ellipsize="end" n1:id="@id/lal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:maxLines="2" n1:maxEms="30" n1:paddingStart="3.0dip" c61="@id/lao" c66="sac" style="@style/a_b" />
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/lan" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginStart="2.0dip" n1:layout_marginEnd="3.0dip" bzt="@drawable/ey2" c61="@id/lal" c66="sac" />
+    <X.0329 n1:textSize="15.0sp" n1:textColor="@color/a7a" n1:ellipsize="end" n1:id="@id/lap" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:maxLines="1" c61="@id/lan" c66="sac" style="@style/a_b" />
+    <X.0385 n1:id="@id/laq" n1:padding="2.0dip" n1:layout_width="17.0dip" n1:layout_height="17.0dip" n1:layout_marginTop="12.0dip" n1:src="@drawable/ey3" n1:layout_marginStart="2.0dip" n1:layout_marginEnd="3.0dip" c61="@id/lap" c66="sac" />
+    <X.0329 n1:textSize="12.0sp" n1:textColor="@color/a_1" n1:ellipsize="end" n1:id="@id/lam" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="3.0dip" n1:text="@null" n1:maxLines="3" n1:textAlignment="viewStart" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" c5e="@id/lak" c62="sac" c65="@id/lao" />
+    <X.030i n1:id="@id/lak" n1:layout_width="fill_parent" n1:layout_height="11.0dip" c5d="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

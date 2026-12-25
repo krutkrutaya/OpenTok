@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="dimen" name="aem">0.24</item>
+    <item type="dimen" name="aen">0.4</item>
+    <item type="dimen" name="aeo">0.4</item>
+    <item type="dimen" name="aep">0.24</item>
+    <item type="dimen" name="aer">0.12</item>
+    <item type="dimen" name="aes">0.2</item>
+    <item type="dimen" name="aet">0.2</item>
+    <item type="dimen" name="aeu">0.12</item>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/hcw" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="400.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ScrollView n1:id="@id/hd3" n1:paddingLeft="15.0dip" n1:paddingTop="50.0dip" n1:paddingRight="15.0dip" n1:paddingBottom="15.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:paddingHorizontal="15.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f7" n1:id="@id/hda" n1:layout_width="fill_parent" n1:layout_height="wrap_content" gcz="bjs" />
+    </ScrollView>
+    <X.031L n1:textColor="?f7" n1:layout_gravity="end|bottom" n1:id="@id/hdc" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Caption Debug View" n1:layout_marginEnd="72.0dip" n1:backgroundTint="#ffbfbfbb" c5j="sac" c65="@id/uxx" gc9="ydc" gca="x7g" ge1="@raw/icon_effect_fill" ggv="?f7" />
+</FrameLayout>

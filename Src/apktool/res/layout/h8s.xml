@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0353 n1:id="@id/mdu" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" n1:importantForAccessibility="no" frv="2.0dip" />
+    <X.030i n1:textSize="14.0sp" n1:textColor="@color/a4k" n1:id="@id/text" n1:paddingLeft="5.5dip" n1:paddingRight="5.5dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="15.0dip" n1:layout_marginBottom="16.0dip" n1:layout_alignLeft="@id/mdu" n1:layout_alignBottom="@id/mdu" n1:importantForAccessibility="no" n1:paddingStart="5.5dip" n1:paddingEnd="5.5dip" n1:layout_marginStart="15.0dip" n1:layout_alignStart="@id/mdu" />
+    <X.030i n1:textSize="10.0sp" n1:textColor="#a3ffffff" n1:id="@id/o6f" n1:background="@drawable/dq5" n1:paddingLeft="6.0dip" n1:paddingTop="3.0dip" n1:paddingRight="6.0dip" n1:paddingBottom="3.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="8.0dip" n1:layout_marginBottom="6.0dip" n1:includeFontPadding="false" n1:layout_alignParentLeft="true" n1:layout_alignParentBottom="true" n1:importantForAccessibility="no" n1:paddingStart="6.0dip" n1:paddingEnd="6.0dip" n1:layout_marginStart="8.0dip" n1:layout_alignParentStart="true" />
+</RelativeLayout>

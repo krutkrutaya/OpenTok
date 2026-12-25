@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/wfw" n1:background="?a0z" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:id="@id/view_container" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/r9c" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        <FrameLayout n1:orientation="vertical" n1:paddingLeft="8.0dip" n1:paddingRight="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip">
+            <X.0QeQ n1:orientation="vertical" n1:background="?a11" n1:paddingLeft="@dimen/vl" n1:paddingTop="28.0dip" n1:paddingRight="@dimen/vl" n1:paddingBottom="28.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" frx="8.0dip">
+                <com.bytedance.tux.icon.TuxIconView n1:id="@id/lyr" n1:layout_width="70.0dip" n1:layout_height="70.0dip" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="28.0dip" n1:text="@null" gcz="bje" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" n1:text="@null" gcz="bjv" />
+                <LinearLayout n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="48.0dip">
+                    <X.031L n1:id="@id/jtb" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginEnd="9.0dip" gc5="true" gc9="o7y" gcz="bjw" />
+                    <X.031L n1:id="@id/doa" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="158.0dip" n1:text="@null" gc5="true" gc9="o7y" gcz="bjw" />
+                </LinearLayout>
+            </X.0QeQ>
+        </FrameLayout>
+        <X.032S n1:id="@id/u97" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" />
+    </LinearLayout>
+</FrameLayout>

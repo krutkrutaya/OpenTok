@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/l3y" n1:background="@drawable/dz2" n1:padding="24.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textSize="18.0sp" n1:textColor="#ff202124" n1:id="@id/l40" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:textDirection="locale" c66="sac" />
+    <X.030i n1:textSize="14.0sp" n1:textColor="#ff5f6368" n1:id="@id/l3w" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" n1:text="@null" n1:lineSpacingMultiplier="1.2" n1:textDirection="locale" c65="@id/l40" />
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/l3z" n1:background="@drawable/dz3" n1:padding="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" c65="@id/l3w">
+        <androidx.appcompat.widget.AppCompatImageView n1:id="@id/bmd" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:src="@drawable/esu" />
+        <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginStart="12.0dip">
+            <X.030i n1:textSize="14.0sp" n1:textColor="#ff202124" n1:id="@id/bmf" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="12.0dip" n1:text="@null" />
+            <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <X.0353 n1:id="@id/bmg" n1:visibility="invisible" n1:layout_width="32.0dip" n1:layout_height="20.0dip" n1:layout_marginEnd="6.0dip" />
+                <X.0353 n1:id="@id/bmh" n1:visibility="invisible" n1:layout_width="32.0dip" n1:layout_height="20.0dip" n1:src="@drawable/esu" n1:layout_marginEnd="6.0dip" />
+                <X.0353 n1:id="@id/bmi" n1:visibility="invisible" n1:layout_width="32.0dip" n1:layout_height="20.0dip" n1:layout_marginEnd="6.0dip" />
+                <X.0353 n1:id="@id/bmj" n1:visibility="invisible" n1:layout_width="32.0dip" n1:layout_height="20.0dip" n1:layout_marginEnd="6.0dip" />
+                <X.0353 n1:id="@id/bmk" n1:visibility="invisible" n1:layout_width="32.0dip" n1:layout_height="20.0dip" n1:layout_marginEnd="6.0dip" />
+                <X.030i n1:textSize="12.0sp" n1:textColor="#ff5f6368" n1:id="@id/bme" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/l3x" n1:background="@drawable/dz3" n1:padding="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginBottom="16.0dip" n1:layout_marginVertical="16.0dip" c5d="sac" c65="@id/l3z">
+        <androidx.appcompat.widget.AppCompatImageView n1:id="@id/bm_" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:src="@drawable/est" />
+        <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginStart="12.0dip">
+            <X.030i n1:textSize="14.0sp" n1:textColor="#ff202124" n1:id="@id/bmb" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="12.0dip" n1:text="@null" />
+            <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <androidx.appcompat.widget.AppCompatImageView n1:id="@id/bmc" n1:layout_width="190.0dip" n1:layout_height="20.0dip" n1:src="@drawable/est" n1:layout_marginEnd="6.0dip" />
+                <X.030i n1:textSize="12.0sp" n1:textColor="#ff5f6368" n1:id="@id/bma" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

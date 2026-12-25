@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:splitMotionEvents="false" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.recyclerview.widget.RecyclerView n1:layout_gravity="center_horizontal" n1:id="@id/voe" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:overScrollMode="never" n1:splitMotionEvents="false" />
+    <X.05hh n1:layout_gravity="center" n1:id="@id/s7a" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:layout_gravity="center" n1:id="@id/w44" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" />
+    <LinearLayout n1:gravity="center" n1:layout_gravity="center" n1:orientation="vertical" n1:id="@id/s_7" n1:padding="@dimen/vl" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/s_9" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bjo" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/s_8" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/wb" n1:text="@null" gcz="bk_" />
+    </LinearLayout>
+</FrameLayout>

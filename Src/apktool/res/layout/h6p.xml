@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/dmx" n1:paddingTop="@dimen/wb" n1:paddingBottom="@dimen/wb" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:paddingStart="@dimen/wb" n1:paddingEnd="@dimen/vi" n1:paddingVertical="@dimen/wb" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.15Z3 n1:id="@id/p34" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="fill_parent" c5j="sac" />
+    <X.15Z2 n1:id="@id/kwl" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="fill_parent" c5j="sac" />
+    <X.15ZV n1:id="@id/viewer_picks_bubble" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="fill_parent" c5j="sac" />
+    <X.15Z5 n1:id="@id/jfn" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5d="sac" c5j="sac" c66="sac" />
+    <X.15Z5 n1:id="@id/mmv" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5d="sac" c5j="sac" c66="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

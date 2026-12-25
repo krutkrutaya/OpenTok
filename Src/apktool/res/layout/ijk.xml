@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:id="@id/tray_content" n1:background="@drawable/dt5" n1:paddingLeft="8.0dip" n1:paddingTop="4.0dip" n1:paddingRight="8.0dip" n1:paddingBottom="4.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:includeFontPadding="false" n1:paddingHorizontal="8.0dip" n1:paddingVertical="4.0dip" c5_="true" c5d="sac" c5k="@id/g2v" c5s="0.0" c5t="s6t" c62="sac" c66="sac" />
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/g2v" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="4.0dip" c5d="sac" c5j="sac" c61="@id/tray_content">
+        <X.030i n1:textSize="18.0sp" n1:textColor="?cce" n1:id="@id/qyu" n1:layout_width="12.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:includeFontPadding="false" n1:shadowColor="?cc6" n1:shadowDx="0.0" n1:shadowDy="2.0" n1:shadowRadius="4.0" />
+        <X.030i n1:textSize="24.0sp" n1:textColor="?cce" n1:id="@id/gt3" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:includeFontPadding="false" n1:shadowColor="?cc6" n1:shadowDx="0.0" n1:shadowDy="2.0" n1:shadowRadius="4.0" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.02Kn android:layout_width="fill_parent" android:layout_height="fill_parent"
+      xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+        <X.033v android:id="@id/cvm" android:layout_width="fill_parent" android:layout_height="wrap_content" bu3="0.0dip">
+            <X.1WG9 android:layout_width="fill_parent" android:layout_height="fill_parent" c7g="wpw|jgf" g6i="false">
+                <LinearLayout android:orientation="vertical" android:id="@id/pg3" android:background="?a0z" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="183.0dip" c57="spm">
+                    <com.bytedance.lighten.loader.SmartImageView android:layout_gravity="center_horizontal" android:id="@id/n81" android:layout_width="160.0dip" android:layout_height="130.0dip" />
+                    <com.bytedance.tux.input.TuxTextView android:textColor="?a32" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tvGuide" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:layout_marginStart="26.0dip" android:layout_marginEnd="26.0dip" gcz="bk_" />
+                </LinearLayout>
+            </X.1WG9>
+        </X.033v>
+        <LinearLayout android:orientation="vertical" android:id="@id/pfu" android:layout_width="fill_parent" android:layout_height="fill_parent" c53="@null">
+            <X.03G6 android:id="@id/zwh" android:layout_width="fill_parent" android:layout_height="40.0dip" g1i="wqy" />
+            <androidx.viewpager2.widget.ViewPager2 android:id="@id/vpContent" android:background="?a0z" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </LinearLayout>
+    </X.02Kn>
+</FrameLayout>

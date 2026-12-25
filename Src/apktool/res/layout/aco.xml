@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:theme="@style/a07" n1:id="@id/knl" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <View n1:id="@id/d5p" n1:background="?es" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c66="sac" />
+        <FrameLayout n1:id="@id/top_view_container" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c66="sac">
+            <ViewStub n1:id="@id/top_buttons_view_stub" n1:layout="@layout/acy" n1:layout_width="fill_parent" n1:layout_height="44.0dip" />
+        </FrameLayout>
+        <FrameLayout n1:id="@id/ub_" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5e="@id/s_2" c65="@id/top_view_container">
+            <ViewStub n1:id="@id/video_with_pause_layout_view_stub" n1:layout="@layout/acv" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="4.0dip" />
+            <ViewStub n1:id="@id/ud0" n1:layout="@layout/acu" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        </FrameLayout>
+        <LinearLayout n1:orientation="vertical" n1:id="@id/s_2" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac">
+            <LinearLayout n1:orientation="vertical" n1:id="@id/e5q" n1:background="?es" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <FrameLayout n1:id="@id/title_container" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                    <ViewStub n1:id="@id/lbv" n1:layout="@layout/acr" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginBottom="8.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" />
+                    <ViewStub n1:id="@id/u3o" n1:layout="@layout/act" n1:layout_width="fill_parent" n1:layout_height="52.0dip" />
+                    <ViewStub n1:id="@id/smy" n1:layout="@layout/acs" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+                </FrameLayout>
+                <FrameLayout n1:id="@id/bar_container" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                    <ViewStub n1:id="@id/djb" n1:layout="@layout/acw" n1:layout_width="fill_parent" n1:layout_height="41.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="8.0dip" n1:layout_marginStart="2.0dip" />
+                </FrameLayout>
+                <FrameLayout n1:id="@id/ov7" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                    <ViewStub n1:id="@id/template_list_view_stub" n1:layout="@layout/acx" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" />
+                </FrameLayout>
+            </LinearLayout>
+            <include n1:id="@id/e3n" n1:visibility="gone" layout="@layout/acq" />
+            <FrameLayout n1:id="@id/e3j" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <ViewStub n1:id="@id/e3m" n1:paddingTop="2.0dip" n1:paddingBottom="11.0dip" n1:visibility="gone" n1:layout="@layout/acp" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="12.0dip" n1:paddingEnd="12.0dip" />
+            </FrameLayout>
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

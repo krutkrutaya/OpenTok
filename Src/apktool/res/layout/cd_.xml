@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/imm" n1:layout_width="0.0dip" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ViewStub n1:id="@id/lu0" n1:layout="@layout/cde" n1:inflatedId="@id/lu0" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="5.0dip" />
+    <ViewStub n1:id="@id/ltz" n1:layout="@layout/cdd" n1:inflatedId="@id/ltz" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/y8" n1:layout_marginStart="@dimen/y4" />
+    <ViewStub n1:id="@id/rzy" n1:layout="@layout/cdj" n1:inflatedId="@id/rzy" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/y8" n1:layout_marginStart="@dimen/y4" />
+    <ViewStub n1:id="@id/pzk" n1:layout="@layout/cdf" n1:inflatedId="@id/pzk" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="5.0dip" />
+    <ViewStub n1:id="@id/pzl" n1:layout="@layout/cdg" n1:inflatedId="@id/pzl" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/y8" n1:layout_marginStart="@dimen/y4" />
+    <ViewStub n1:id="@id/top_sale_container" n1:layout="@layout/cdu" n1:inflatedId="@id/top_sale_container" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" />
+    <ViewStub n1:id="@id/top_sale_container_gray" n1:layout="@layout/cdv" n1:inflatedId="@id/top_sale_container_gray" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/y8" n1:layout_marginStart="@dimen/y4" />
+    <ViewStub n1:id="@id/kcp" n1:layout="@layout/cd8" n1:inflatedId="@id/kcp" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/y4" n1:layout_marginStart="@dimen/xw" />
+    <ViewStub n1:id="@id/yz3" n1:layout="@layout/cdo" n1:inflatedId="@id/yz3" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/y8" n1:layout_marginStart="@dimen/y4" />
+</FrameLayout>

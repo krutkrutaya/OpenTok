@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.tux.skeleton.TuxSkeletonLayout n1:id="@id/y7_" n1:padding="10.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" gfw="true" gg1="2.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <X.031t n1:layout_gravity="center_vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" gfx="60%">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_gravity="start" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bjs" gfx="100%,20dp,'hello skeleton',40%" />
+        </X.031t>
+        <X.03GZ n1:id="@id/y7a" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginTop="6.0dip" gfv="100.0dip" gg1="12.0dip" gg4="q_q" />
+        <X.03GZ n1:id="@id/y7b" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginTop="6.0dip" gfv="100.0dip" gg1="12.0dip" gg4="q_q" />
+    </LinearLayout>
+</com.bytedance.tux.skeleton.TuxSkeletonLayout>

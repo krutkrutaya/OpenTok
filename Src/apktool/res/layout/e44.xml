@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:orientation="horizontal" n1:background="@drawable/cvn" n1:paddingTop="10.0dip" n1:paddingBottom="10.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="55.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="16.0dip" n1:paddingStart="16.0dip" n1:paddingEnd="12.0dip" n1:elevation="4.0dip" n1:layout_marginHorizontal="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/m60" n1:layout_width="22.0dip" n1:layout_height="22.0dip" n1:layout_centerVertical="true" n1:contentDescription="tiktok" n1:layout_marginEnd="8.0dip" n1:layout_alignParentStart="true" gdn="@raw/icon_logo_coupon_fill" ggv="?a3_" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_discount_info" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_toRightOf="@id/m60" n1:layout_centerVertical="true" n1:layout_toStartOf="@id/m0u" n1:layout_toEndOf="@id/m60" gcz="bka" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/m0u" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_alignParentRight="true" n1:layout_centerVertical="true" n1:contentDescription="close" n1:layout_marginStart="4.0dip" gdn="@raw/icon_x_mark_small" ggv="?a33" />
+</RelativeLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/trade_in_image" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:contentDescription="@null" bc0="ff9" c62="sac" c66="sac"
+      xmlns:n1="http://schemas.android.com/apk/res/android" />
+    <X.039z n2:id="@id/trade_in_checkbox" n2:focusable="true" n2:focusableInTouchMode="false" n2:clickable="true" n2:layout_width="16.0dip" n2:layout_height="16.0dip" n2:layout_marginEnd="2.0dip" c5j="sac" c66="@id/trade_in_title" gce="fmn" gcf="ydc"
+      xmlns:n2="http://schemas.android.com/apk/res/android" />
+    <com.bytedance.tux.input.TuxTextView n3:textColor="?a30" n3:ellipsize="end" n3:id="@id/trade_in_title" n3:layout_width="0.0dip" n3:layout_height="wrap_content" n3:minHeight="16.0dip" n3:layout_marginStart="6.0dip" n3:layout_marginEnd="2.0dip" n3:labelFor="@id/trade_in_checkbox" c5k="@id/trade_in_checkbox" c61="@id/trade_in_image" c66="sac" c6v="0.0dip" gcz="bkh"
+      xmlns:n3="http://schemas.android.com/apk/res/android" />
+    <com.bytedance.tux.icon.TuxIconView n4:id="@id/trade_in_info_icon" n4:padding="2.0dip" n4:focusable="true" n4:focusableInTouchMode="false" n4:clickable="true" n4:layout_width="16.0dip" n4:layout_height="16.0dip" n4:scaleType="center" n4:contentDescription="@null" n4:importantForAccessibility="no" n4:layout_marginStart="4.0dip" n4:layout_marginEnd="2.0dip" c5d="@id/trade_in_subtitle" c5k="@id/trade_in_checkbox" c61="@id/trade_in_subtitle" c66="@id/trade_in_subtitle" gdn="@raw/icon_info_circle" gdq="12.0dip" ge3="12.0dip" ggv="?a33"
+      xmlns:n4="http://schemas.android.com/apk/res/android" />
+    <com.bytedance.tux.input.TuxTextView n5:textColor="?a33" n5:ellipsize="end" n5:id="@id/trade_in_subtitle" n5:layout_width="0.0dip" n5:layout_height="wrap_content" n5:layout_marginTop="4.0dip" n5:minHeight="16.0dip" c5_="true" c5k="@id/trade_in_info_icon" c5s="0.0" c5t="s6t" c62="@id/trade_in_title" c65="@id/trade_in_title" c6_="wrap" c6s="2.0dip" gcz="bkg"
+      xmlns:n5="http://schemas.android.com/apk/res/android" />
+    <com.bytedance.tux.input.TuxTextView n6:textColor="?a33" n6:ellipsize="end" n6:id="@id/trade_in_hint" n6:visibility="gone" n6:layout_width="0.0dip" n6:layout_height="wrap_content" n6:layout_marginTop="4.0dip" n6:minHeight="16.0dip" n6:layout_marginEnd="2.0dip" c5k="@id/trade_in_checkbox" c62="@id/trade_in_title" c65="@id/trade_in_subtitle" gcz="bkg"
+      xmlns:n6="http://schemas.android.com/apk/res/android" />
+</merge>

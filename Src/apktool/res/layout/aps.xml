@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0iDS n1:id="@id/es9" n1:background="?a0z" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/es6" n1:background="?a0z" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        <X.02Ko n1:id="@id/es_" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:fillViewport="true" n1:layout_weight="1.0">
+            <LinearLayout n1:orientation="vertical" n1:paddingBottom="@dimen/vl" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/erz" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                    <ImageView n1:id="@id/es0" n1:layout_width="fill_parent" n1:layout_height="200.0dip" n1:scaleType="fitCenter" />
+                    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center" n1:id="@id/es2" n1:layout_width="fill_parent" n1:layout_height="25.0dip" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="@dimen/vl" n1:layout_marginRight="32.0dip" n1:text="@null" n1:maxLines="1" n1:layout_marginHorizontal="32.0dip" gcz="bjh" />
+                    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:gravity="center|top" n1:id="@id/es1" n1:paddingTop="4.0dip" n1:paddingBottom="4.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="@dimen/wb" n1:layout_marginRight="32.0dip" n1:text="@null" n1:maxLines="3" n1:layout_marginHorizontal="32.0dip" gcz="bk_" />
+                    <FrameLayout n1:padding="6.0dip" n1:layout_width="36.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="@dimen/wb">
+                        <View n1:layout_gravity="start|center" n1:id="@id/erx" n1:background="@drawable/ams" n1:layout_width="@dimen/w9" n1:layout_height="@dimen/w9" />
+                        <View n1:layout_gravity="end|center" n1:id="@id/ery" n1:background="@drawable/ams" n1:layout_width="@dimen/w9" n1:layout_height="@dimen/w9" n1:alpha="0.3" />
+                    </FrameLayout>
+                </LinearLayout>
+                <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginHorizontal="16.0dip">
+                    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:gravity="start" n1:id="@id/es5" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:paddingHorizontal="16.0dip" gcz="bka" />
+                    <X.030r n1:id="@id/es4" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/wb" />
+                    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:gravity="start" n1:id="@id/es8" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/wb" n1:text="@null" n1:maxLines="1" n1:paddingHorizontal="16.0dip" gcz="bka" />
+                    <X.030r n1:id="@id/es7" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/wb" />
+                </LinearLayout>
+            </LinearLayout>
+        </X.02Ko>
+        <X.031L n1:id="@id/erw" n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:layout_marginLeft="20.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginRight="20.0dip" n1:layout_marginBottom="@dimen/vi" n1:text="@null" n1:layout_marginHorizontal="20.0dip" gc6="true" gc9="o7y" gca="ufs" />
+    </LinearLayout>
+    <X.034B n1:layout_gravity="center" n1:id="@id/es3" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" geh="@null" />
+</X.0iDS>

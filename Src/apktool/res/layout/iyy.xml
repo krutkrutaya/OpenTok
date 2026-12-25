@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="start" n1:id="@id/ddo" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="14.0dip" n1:layout_marginRight="16.0dip" n1:contentDescription="Back arrow" n1:layout_marginHorizontal="16.0dip" gdn="@raw/icon_chevron_left_offset_ltr" ggv="?a30" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/wtp_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="10.0dip" n1:layout_marginRight="32.0dip" n1:text="@null" n1:layout_marginHorizontal="32.0dip" gcz="bje" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/wtp_desc" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginRight="32.0dip" n1:text="@null" n1:layout_marginHorizontal="32.0dip" gcz="bjq" />
+    <ScrollView n1:scrollbars="none" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="20.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginHorizontal="16.0dip">
+        <com.bytedance.tux.widget.RadiusLayout n1:id="@id/s9s" n1:layout_width="fill_parent" n1:layout_height="wrap_content" bpb="@dimen/cz">
+            <LinearLayout n1:orientation="vertical" n1:background="?a2q" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <X.035H n1:id="@id/rkl" n1:layout_width="fill_parent" n1:layout_height="wrap_content" gh0="@null" />
+                <X.035H n1:id="@id/vvw" n1:layout_width="fill_parent" n1:layout_height="wrap_content" gcb="hux" gh0="@null" />
+                <X.035H n1:id="@id/jyf" n1:layout_width="fill_parent" n1:layout_height="wrap_content" gcb="hux" gh0="@null" />
+                <X.035H n1:id="@id/q6i" n1:layout_width="fill_parent" n1:layout_height="wrap_content" gcb="hux" gh0="@null" />
+                <X.035H n1:id="@id/ckq" n1:layout_width="fill_parent" n1:layout_height="wrap_content" gcb="hux" gh0="@null" />
+            </LinearLayout>
+        </com.bytedance.tux.widget.RadiusLayout>
+    </ScrollView>
+</LinearLayout>

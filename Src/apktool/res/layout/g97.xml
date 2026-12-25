@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:orientation="horizontal" n1:id="@id/jsy" n1:background="?ev" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/jgc" n1:layout_width="15.0dip" n1:layout_height="15.0dip" n1:layout_marginStart="12.0dip" c5d="sac" c62="sac" c66="sac" gdn="@raw/icon_exclamation_mark_circle_fill" ggv="?f6" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:id="@id/djd" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="12.0dip" n1:maxLines="2" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="8.0dip" c5d="sac" c5k="@id/cxz" c5s="0.0" c61="@id/jgc" c66="sac" c6s="12.0dip" gcz="bke" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/cxz" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:scaleType="center" n1:layout_marginEnd="12.0dip" c5d="sac" c5j="sac" c66="sac" gdn="@raw/icon_chevron_right_ltr" gdq="16.0dip" ge3="16.0dip" ggv="?f6" />
+</androidx.constraintlayout.widget.ConstraintLayout>

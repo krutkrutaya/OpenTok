@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1TCD n1:layout_gravity="center" n1:id="@id/qr3" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c21="true" c2_="false" c2b="false" c2c="false" c2d="false" c2x="34.0dip" c2y="34.0dip" fi4="true" fig="5.0dip" fn3="@drawable/cgj" fuv="true" />
+</FrameLayout>

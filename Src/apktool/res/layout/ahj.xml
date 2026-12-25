@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.150k n1:id="@id/mtf" n1:layout_width="fill_parent" n1:layout_height="20.0dip" n1:maxLines="1" c1h="fsp" />
+    <X.12VE n1:id="@id/mt9" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    <X.10Pu n1:textSize="@dimen/k2" n1:id="@id/mtg" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/k2" bse="?a15" fdx="@dimen/k0" />
+</LinearLayout>

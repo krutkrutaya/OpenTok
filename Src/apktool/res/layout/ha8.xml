@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:background="@drawable/e1n" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="12.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginRight="12.0dip" n1:layout_marginBottom="4.0dip" n1:minHeight="44.0dip" n1:paddingStart="10.0dip" n1:paddingEnd="12.0dip" n1:layout_marginHorizontal="12.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:id="@id/mdu" n1:layout_width="22.0dip" n1:layout_height="22.0dip" n1:layout_marginTop="10.0dip" n1:layout_marginBottom="10.0dip" n1:layout_marginEnd="8.0dip" />
+    <X.030i n1:textColor="@color/au" n1:gravity="left|center" n1:id="@id/go7" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0" n1:layout_marginEnd="6.0dip" style="@style/aa7" />
+    <View n1:background="@color/au" n1:layout_width="1.0dip" n1:layout_height="fill_parent" n1:layout_marginTop="6.0dip" n1:layout_marginBottom="6.0dip" n1:alpha="0.2" />
+    <X.030i n1:textColor="@color/au" n1:gravity="center" n1:id="@id/ezg" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:layout_marginStart="13.0dip" style="@style/aa0" />
+</LinearLayout>

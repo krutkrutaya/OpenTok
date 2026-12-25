@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="@drawable/el9" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.032V n1:id="@id/zxy" n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:layout_marginLeft="52.0dip" n1:layout_marginRight="52.0dip" n1:layout_marginHorizontal="52.0dip" c66="sac" g14="jxf" g1_="@color/bd" g1a="@color/bd" g1b="@color/bd" g1d="e21" g1e="2.0dip" g1g="0.0dip" g1h="30.0dip" g1i="k2f" g1p="@color/bd" g1t="@style/a3s" g1u="@color/bh" g5i="17.0dip" />
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/ddr" n1:paddingLeft="16.0dip" n1:paddingTop="14.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="14.0dip" n1:layout_width="56.0dip" n1:layout_height="52.0dip" n1:paddingHorizontal="16.0dip" n1:paddingVertical="14.0dip" bzt="?d86" c0a="?cce" c62="sac" c66="sac" />
+    <View n1:id="@id/top_line" n1:background="@color/a46" n1:layout_width="fill_parent" n1:layout_height="0.5dip" c65="@id/zxy" />
+    <androidx.viewpager2.widget.ViewPager2 n1:id="@id/viewpager" n1:saveEnabled="false" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c65="@id/top_line" />
+</androidx.constraintlayout.widget.ConstraintLayout>

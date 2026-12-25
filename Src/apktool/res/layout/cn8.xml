@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:focusable="false" n1:visibility="gone" n1:clickable="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:importantForAccessibility="noHideDescendants" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:background="?a0j" n1:focusable="false" n1:clickable="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:importantForAccessibility="no" />
+    <View n1:layout_gravity="end" n1:id="@id/kfh" n1:focusable="false" n1:clickable="false" n1:layout_width="50.0dip" n1:layout_height="fill_parent" n1:importantForAccessibility="no" />
+    <LinearLayout n1:gravity="center_horizontal" n1:layout_gravity="center" n1:orientation="vertical" n1:id="@id/kfg" n1:focusable="false" n1:clickable="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:translationY="-48.0dip" n1:importantForAccessibility="noHideDescendants" n1:paddingStart="32.0dip" n1:paddingEnd="32.0dip">
+        <FrameLayout n1:focusable="false" n1:clickable="false" n1:layout_width="194.0dip" n1:layout_height="194.0dip" n1:importantForAccessibility="no">
+            <ImageView n1:id="@id/kfk" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:contentDescription="@null" n1:importantForAccessibility="no" />
+            <X.01de n1:id="@id/kfj" n1:focusable="false" n1:clickable="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:importantForAccessibility="no" fc_="tt_swipe_left_tux_lottie.json" />
+        </FrameLayout>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="@android:color/white" n1:gravity="center" n1:id="@id/kfl" n1:focusable="false" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:maxWidth="238.0dip" n1:text="@null" n1:maxLines="4" n1:shadowColor="?a2n" n1:shadowDx="0.0" n1:shadowDy="0.0" n1:shadowRadius="4.0" n1:importantForAccessibility="no" gcz="bjk" />
+    </LinearLayout>
+</FrameLayout>

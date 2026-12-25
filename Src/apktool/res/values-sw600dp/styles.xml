@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="a3q" parent="@style/hm">
+        <item name="g14">ff8</item>
+        <item name="g1i">k2f</item>
+    </style>
+</resources>

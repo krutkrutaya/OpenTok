@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.02Kn n1:id="@id/ibe" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <RelativeLayout n1:layout_gravity="bottom" n1:id="@id/ibc" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="198.0dip">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/ibd" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_centerHorizontal="true" n1:alpha="0.0" gcz="bjs" />
+        </RelativeLayout>
+        <RelativeLayout n1:layout_gravity="bottom" n1:id="@id/ib_" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="70.0dip" n1:layout_marginBottom="128.0dip">
+            <X.1JBL n1:layout_gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/ibb" n1:layout_width="fill_parent" n1:layout_height="fill_parent" bwj="0.0dip" c2z="15.0dip" />
+            <X.05hh n1:gravity="center" n1:layout_gravity="center" n1:id="@id/iba" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            <ImageView n1:id="@id/ib9" n1:layout_width="52.0dip" n1:layout_height="52.0dip" n1:layout_centerInParent="true" n1:alpha="1.0" />
+        </RelativeLayout>
+    </X.02Kn>
+    <include n1:layout_gravity="end" n1:layout_width="40.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="32.0dip" n1:layout_marginBottom="40.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="10.0dip" layout="@layout/dck" />
+    <include layout="@layout/dn9" />
+</FrameLayout>

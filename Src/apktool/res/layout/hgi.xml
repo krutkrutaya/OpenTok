@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/xcb" n1:layout_width="fill_parent" n1:layout_height="64.0dip" n1:elevation="8.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/view" n1:background="@color/a77" n1:layout_width="fill_parent" n1:layout_height="1.0dip" c66="sac" />
+    <X.030i n1:textColor="?a38" n1:id="@id/tv_rank" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="16.0dip" c5d="sac" c62="sac" c66="sac" style="@style/a_k" />
+    <X.037n n1:id="@id/lij" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:layout_marginStart="40.0dip" c5d="sac" c62="sac" c66="sac" />
+    <X.030i n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/r8f" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="15.0dip" n1:maxLines="1" n1:textAlignment="viewStart" n1:layout_marginStart="92.0dip" n1:layout_marginEnd="70.0dip" c5_="true" c5j="sac" c5s="0.0" c62="sac" c66="sac" style="@style/a_k" />
+    <X.030i n1:textColor="?g_d" n1:id="@id/l_8" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:textAlignment="viewStart" n1:layout_marginStart="92.0dip" n1:layout_marginEnd="70.0dip" c5j="sac" c5s="0.0" c62="sac" c65="@id/r8f" style="@style/aa1" />
+    <X.030i n1:textColor="?a33" n1:id="@id/time" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="16.0dip" c5d="sac" c5j="sac" c66="sac" style="@style/aa1" />
+</androidx.constraintlayout.widget.ConstraintLayout>

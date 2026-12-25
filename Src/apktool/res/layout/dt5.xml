@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:paddingBottom="32.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:id="@id/lo9" n1:layout_width="390.0dip" n1:layout_height="235.0dip" n1:layout_marginTop="24.0dip" n1:scaleType="fitXY" n1:minHeight="230.0dip" c5j="sac" c62="sac" c66="sac" />
+    <ImageView n1:id="@id/lo_" n1:layout_width="310.0dip" n1:layout_height="172.0dip" n1:layout_marginLeft="40.0dip" n1:layout_marginTop="46.0dip" n1:layout_marginRight="40.0dip" n1:scaleType="centerCrop" n1:minHeight="160.0dip" n1:layout_marginHorizontal="40.0dip" c5j="@id/lo9" c62="@id/lo9" c66="@id/lo9" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/lo1" n1:layout_width="156.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="34.0dip" n1:text="@null" n1:layout_marginStart="34.0dip" c62="@id/lo_" c66="@id/lo_" gcz="bkh" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center_horizontal" n1:id="@id/lo3" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="5.0dip" n1:layout_marginRight="32.0dip" n1:text="@null" n1:textAlignment="center" n1:layout_marginHorizontal="32.0dip" c65="@id/lo9" gcz="bje" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:gravity="center_horizontal" n1:id="@id/lo2" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginRight="32.0dip" n1:text="@null" n1:textAlignment="center" n1:layout_marginHorizontal="32.0dip" c65="@id/lo3" gcz="bjq" />
+    <X.031L n1:gravity="center" n1:id="@id/rxi" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:layout_marginTop="32.0dip" n1:text="@null" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" c5d="sac" c65="@id/lo2" gc9="o7y" gca="ufs" />
+    <ImageView n1:id="@id/lo0" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="14.0dip" n1:layout_marginBottom="14.0dip" n1:src="@drawable/coy" n1:tint="?a30" n1:contentDescription="close page" n1:layout_marginEnd="16.0dip" c5j="sac" c66="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

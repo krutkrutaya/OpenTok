@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/hwo" n1:background="@color/a0z" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/jpz" n1:background="@drawable/dwt" n1:layout_width="310.0dip" n1:layout_height="fill_parent" n1:layout_marginTop="44.0dip" n1:layout_marginBottom="44.0dip" n1:layout_marginVertical="44.0dip">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/ndk" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_margin="8.0dip" bzt="?eza" c5j="sac" c66="sac" g6b="?f8i" />
+        <X.01de n1:id="@id/q1j" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="100.0dip" n1:scaleType="centerCrop" c66="sac" />
+        <X.0353 n1:layout_gravity="center" n1:id="@id/jq5" n1:visibility="gone" n1:layout_width="56.0dip" n1:layout_height="56.0dip" n1:layout_marginTop="24.0dip" c5j="sac" c62="sac" c66="sac" />
+        <Space n1:id="@id/lz1" n1:layout_width="fill_parent" n1:layout_height="16.0dip" c65="@id/jq5" />
+        <Space n1:id="@id/topSpace" n1:layout_width="fill_parent" n1:layout_height="24.0dip" c5j="sac" c62="sac" c66="sac" />
+        <X.01Y5 n1:id="@id/topIconBarrier" n1:layout_width="fill_parent" n1:layout_height="wrap_content" bf4="e21" boi="lz1,q1j,topSpace" />
+        <X.030i n1:textColor="@color/cy" n1:gravity="center" n1:id="@id/jq6" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c65="@id/topIconBarrier" style="@style/a_d" />
+        <X.030i n1:textColor="@color/a7a" n1:gravity="center_horizontal" n1:id="@id/tvPrompt" n1:paddingTop="6.0dip" n1:paddingBottom="6.0dip" n1:scrollbars="vertical" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginLeft="20.0dip" n1:layout_marginRight="20.0dip" n1:text="@null" n1:layout_marginHorizontal="20.0dip" n1:paddingVertical="6.0dip" c5e="@id/tvPromptBottomBarrier" c65="@id/jq6" style="@style/a_j" />
+        <X.01Y5 n1:id="@id/tvPromptBottomBarrier" n1:layout_width="fill_parent" n1:layout_height="wrap_content" bf4="APKTOOL_DUPLICATE_id_0x7f0a89b2" boi="kv3,tvRedirect" />
+        <X.030i n1:textColor="@color/a7c" n1:gravity="center" n1:id="@id/tvRedirect" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="22.0dip" c5e="@id/kv3" style="@style/a_k" />
+        <FrameLayout n1:id="@id/kv3" n1:background="@drawable/dws" n1:layout_width="fill_parent" n1:layout_height="44.0dip" n1:layout_marginLeft="20.0dip" n1:layout_marginRight="20.0dip" n1:layout_marginBottom="8.0dip" n1:layout_marginHorizontal="20.0dip" c5e="@id/tvReminder">
+            <X.030i n1:textColor="@color/bd" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/kzf" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:drawablePadding="10.0dip" c5e="@id/tvReminder" style="@style/a_l" />
+        </FrameLayout>
+        <X.030i n1:textColor="#88161823" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/tvReminder" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="20.0dip" n1:layout_marginRight="20.0dip" n1:layout_marginBottom="10.0dip" n1:text="@null" n1:layout_marginHorizontal="20.0dip" c5d="sac" style="@style/a_y" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

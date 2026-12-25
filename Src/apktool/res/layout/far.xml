@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/do7" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="2.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/nw5" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_medal_tick_fill" gdq="12.0dip" ge3="12.0dip" ggv="?a3c" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a3c" n1:ellipsize="end" n1:id="@id/tv_search_card_best_match_label" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Best match" n1:maxLines="1" n1:layout_marginStart="2.0dip" gcz="bkh" />
+</LinearLayout>

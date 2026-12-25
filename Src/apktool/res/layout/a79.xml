@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.02Ko n1:scrollbarStyle="insideOverlay" n1:id="@id/cqb" n1:scrollbars="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <LinearLayout n1:orientation="vertical" n1:id="@id/cnx" n1:paddingTop="8.0dip" n1:paddingBottom="32.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    </X.02Ko>
+</LinearLayout>

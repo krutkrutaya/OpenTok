@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/odi" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_centerVertical="true" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/video_view_entrance_container" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0" />
+    <FrameLayout n1:id="@id/tv_insights_digest_container" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0" n1:paddingStart="12.0dip" n1:paddingEnd="0.0dip">
+        <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/mvq" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="fill_parent">
+            <com.bytedance.tux.icon.TuxIconView n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:alpha="0.75" gdn="@raw/icon_line_chart" gdq="16.0dip" ge3="16.0dip" ggv="?f6" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:id="@id/tv_insights_digest" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:lines="1" n1:alpha="0.75" n1:layout_marginStart="9.0dip" gcz="bjq" />
+        </LinearLayout>
+        <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/mvp" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0">
+                <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:alpha="0.75" n1:importantForAccessibility="no" gdn="@raw/icon_play_fill" gdq="16.0dip" ge3="16.0dip" ggv="?f6" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?f8" n1:ellipsize="end" n1:id="@id/mvl" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="5.0dip" gcz="bjq" />
+                <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:alpha="0.75" n1:importantForAccessibility="no" n1:layout_marginStart="4.0dip" gdn="@raw/icon_arrow_turn_up_right_fill" gdq="16.0dip" ge3="16.0dip" ggv="?f6" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?f8" n1:ellipsize="end" n1:id="@id/mvo" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="5.0dip" gcz="bjq" />
+                <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/mvn" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:alpha="0.75" n1:importantForAccessibility="no" n1:layout_marginStart="4.0dip" gdn="@raw/icon_fire_4_fill" gdq="16.0dip" ge3="16.0dip" ggv="?f6" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?f8" n1:ellipsize="end" n1:id="@id/mvm" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="5.0dip" gcz="bjq" />
+                <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/mvj" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="8.0dip">
+                    <com.bytedance.tux.icon.TuxIconView n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_fire_4" gdq="16.0dip" ge3="16.0dip" ggv="?f6" />
+                    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:id="@id/mvk" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="6.0dip" gcz="bka" />
+                </LinearLayout>
+            </LinearLayout>
+            <X.031L n1:ellipsize="end" n1:id="@id/uvn" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minWidth="48.0dip" n1:text="@null" n1:maxLines="1" n1:layout_marginStart="4.0dip" gc9="ydc" gca="ufs" />
+        </LinearLayout>
+    </FrameLayout>
+    <X.0QeQ n1:layout_gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/gmg" n1:background="?f0" n1:paddingLeft="12.0dip" n1:paddingTop="8.0dip" n1:paddingRight="12.0dip" n1:paddingBottom="8.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minWidth="60.0dip" n1:layout_marginStart="4.0dip" n1:paddingHorizontal="12.0dip" n1:paddingVertical="8.0dip">
+        <X.0BAq n1:textColor="?f6" n1:id="@id/tv_insights_more_data" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bka" gdv="4.0dip" />
+    </X.0QeQ>
+</LinearLayout>

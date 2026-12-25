@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:paddingTop="40.0dip" n1:paddingBottom="12.0dip" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/w2w" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    <X.030i n1:textColor="?fan" n1:gravity="center" n1:id="@id/w3_" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" n1:layout_marginStart="28.0dip" n1:layout_marginEnd="28.0dip" style="@style/a_a" />
+    <X.030i n1:textColor="?fan" n1:gravity="center" n1:id="@id/w39" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginStart="28.0dip" n1:layout_marginEnd="28.0dip" style="@style/a_j" />
+    <X.15zN n1:textColor="?fan" n1:gravity="center" n1:id="@id/w2s" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" n1:layout_marginStart="28.0dip" n1:layout_marginEnd="28.0dip" gcz="bjq" />
+</LinearLayout>

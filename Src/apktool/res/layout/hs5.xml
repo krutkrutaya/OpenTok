@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:clipChildren="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/r8w" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:layout_marginTop="2.0dip" n1:layout_marginBottom="2.0dip" n1:importantForAccessibility="noHideDescendants" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="4.0dip" c5d="sac" c5j="sac" c5s="0.0" c5t="s6t" c61="@id/lij" c66="sac" c6_="wrap" c6s="12.0dip">
+        <LinearLayout n1:gravity="center_vertical" n1:id="@id/user_base" n1:layout_width="wrap_content" n1:layout_height="17.0dip" c5e="@id/d3r" c5w="sac" c62="sac" c66="sac">
+            <X.030i n1:textColor="?f9a" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/user_name" n1:layout_width="0.0dip" n1:layout_height="35.0dip" n1:singleLine="true" n1:includeFontPadding="false" n1:layout_weight="1.0" fq3="true" style="@style/a_x" />
+        </LinearLayout>
+        <X.01Y5 n1:id="@id/d3r" n1:layout_width="fill_parent" n1:layout_height="0.0dip" bf4="APKTOOL_DUPLICATE_id_0x7f0a89b2" boi="rk3" c5d="sac" />
+        <View n1:id="@id/j3_" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5w="sac" c62="sac" c65="sac" />
+        <FrameLayout n1:id="@id/rk3" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5w="sac" c62="sac" c65="@id/d3r">
+            <X.0Sch n1:ellipsize="end" n1:id="@id/oqf" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:singleLine="true" n1:includeFontPadding="false" fq3="true" style="@style/aa3" />
+        </FrameLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.037n n1:id="@id/lij" n1:background="@drawable/drj" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:scaleType="fitXY" n1:importantForAccessibility="no" c5d="sac" c62="sac" c66="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

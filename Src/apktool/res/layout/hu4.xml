@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/oal" n1:layout_width="72.0dip" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <ImageView n1:id="@id/oan" n1:layout_width="54.0dip" n1:layout_height="54.0dip" n1:contentDescription="@null" />
+        <X.034a n1:layout_gravity="center" n1:id="@id/pur" n1:visibility="gone" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:scaleX="0.55" n1:scaleY="0.55" />
+    </FrameLayout>
+    <X.030i n1:textColor="?fan" n1:ellipsize="end" n1:gravity="center" n1:id="@id/oin" n1:layout_width="72.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxLines="2" bdf="12.0dip" bdg="10.0dip" bdi="1.0dip" bdj="uniform" style="@style/sg" />
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/qc0" n1:background="@drawable/ejk" n1:paddingTop="2.0dip" n1:paddingBottom="2.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:paddingStart="4.0dip" n1:paddingEnd="4.0dip">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:gravity="center_vertical" n1:layout_gravity="center_vertical" n1:layout_width="11.0dip" n1:layout_height="11.0dip" n1:layout_marginStart="2.0dip" n1:layout_marginEnd="3.0dip" bzt="?ewm" c0a="?fan" />
+        <X.030i n1:textColor="?fan" n1:gravity="center_vertical" n1:layout_gravity="center_vertical" n1:id="@id/qc1" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:includeFontPadding="false" style="@style/sh" />
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:gravity="center_vertical" n1:layout_gravity="center_vertical" n1:id="@id/qc2" n1:layout_width="11.0dip" n1:layout_height="11.0dip" n1:layout_marginStart="1.0dip" bzt="?d8e" c0a="?fap" />
+    </LinearLayout>
+</LinearLayout>

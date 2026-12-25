@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns="">
+    <item>
+        <shape
+          xmlns:android="http://schemas.android.com/apk/res/android">
+            <stroke />
+            <gradient android:startColor="#ff0a222f" android:endColor="#ff25162c" android:useLevel="false" android:angle="225.0" android:type="linear" android:centerY="0.5" android:centerColor="#ff151e32" />
+        </shape>
+    </item>
+    <item n1:bottom="220.0dip"
+      xmlns:n1="http://schemas.android.com/apk/res/android">
+        <bitmap n1:gravity="center_horizontal" n1:src="@drawable/dn2" />
+    </item>
+</layer-list>

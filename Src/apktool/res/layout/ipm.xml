@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="?a0z" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:textDirection="locale" n1:layoutDirection="locale" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <include n1:id="@id/ucp_orders_details_topbar" c5j="sac" c62="sac" c66="sac" layout="@layout/is8" />
+    <X.02Ko n1:id="@id/wq3" n1:background="?a0z" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:fillViewport="true" c5d="sac" c65="@id/ucp_orders_details_topbar">
+        <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <include n1:id="@id/o94" layout="@layout/iqm" />
+            <include n1:id="@id/o9w" layout="@layout/iqn" />
+            <include n1:id="@id/o_0" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" layout="@layout/irw" />
+        </LinearLayout>
+    </X.02Ko>
+</androidx.constraintlayout.widget.ConstraintLayout>

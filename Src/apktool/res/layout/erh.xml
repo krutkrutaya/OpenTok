@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <X.039t n1:id="@id/ugc_avatar" n1:layout_width="32.0dip" n1:layout_height="32.0dip"
+      xmlns:n1="http://schemas.android.com/apk/res/android" />
+    <LinearLayout n2:layout_gravity="center_vertical" n2:orientation="vertical" n2:layout_width="0.0dip" n2:layout_height="wrap_content" n2:layout_weight="1.0" n2:layout_marginStart="8.0dip"
+      xmlns:n2="http://schemas.android.com/apk/res/android">
+        <androidx.constraintlayout.widget.ConstraintLayout n2:layout_width="fill_parent" n2:layout_height="wrap_content">
+            <com.bytedance.tux.input.TuxTextView n2:textColor="?a32" n2:ellipsize="end" n2:id="@id/ugc_name" n2:layout_width="wrap_content" n2:layout_height="wrap_content" n2:maxLines="1" c5_="true" c5k="@id/ugc_level_container" c5s="0.0" c5t="s6t" c62="sac" c66="sac" gcz="bka" />
+            <androidx.constraintlayout.widget.ConstraintLayout n2:id="@id/ugc_level_container" n2:visibility="gone" n2:layout_width="wrap_content" n2:layout_height="wrap_content" n2:layout_marginStart="8.0dip" c5d="@id/ugc_name" c5j="sac" c61="@id/ugc_name" c66="@id/ugc_name">
+                <X.00DK n2:orientation="vertical" n2:id="@id/ugc_level_guideline" n2:layout_width="wrap_content" n2:layout_height="wrap_content" c5l="8.0dip" />
+                <TextView n2:textSize="10.0dip" n2:textStyle="bold" n2:textColor="?v9" n2:id="@id/ugc_level_text" n2:paddingBottom="2.0dip" n2:layout_width="wrap_content" n2:layout_height="wrap_content" n2:paddingStart="10.0dip" n2:paddingEnd="4.0dip" c5d="sac" c62="@id/ugc_level_guideline" c66="sac" />
+                <com.bytedance.lighten.loader.SmartImageView n2:id="@id/ugc_level_icon" n2:visibility="gone" n2:layout_width="14.0dip" n2:layout_height="14.0dip" c5d="@id/ugc_level_text" c62="sac" c66="@id/ugc_level_text" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <LinearLayout n2:gravity="center_vertical" n2:orientation="horizontal" n2:id="@id/ugc_meta_row" n2:layout_width="fill_parent" n2:layout_height="wrap_content" n2:layout_marginTop="2.0dip">
+            <LinearLayout n2:gravity="center_vertical" n2:orientation="horizontal" n2:id="@id/ugc_meta" n2:layout_width="wrap_content" n2:layout_height="wrap_content">
+                <com.bytedance.tux.input.TuxTextView n2:textColor="?a32" n2:id="@id/ugc_meta_time" n2:layout_width="wrap_content" n2:layout_height="wrap_content" n2:maxLines="1" gcz="bkc" />
+                <com.bytedance.tux.input.TuxTextView n2:textColor="?a32" n2:id="@id/ugc_meta_mid_sep" n2:visibility="gone" n2:layout_width="wrap_content" n2:layout_height="wrap_content" n2:text=" · " n2:maxLines="1" gcz="bkc" />
+                <com.bytedance.tux.input.TuxTextView n2:textColor="?a32" n2:ellipsize="end" n2:id="@id/ugc_meta_source" n2:layout_width="wrap_content" n2:layout_height="wrap_content" n2:maxLines="1" gcz="bkc" />
+                <com.bytedance.tux.input.TuxTextView n2:textColor="?a32" n2:id="@id/ugc_meta_trail_sep" n2:visibility="gone" n2:layout_width="wrap_content" n2:layout_height="wrap_content" n2:text=" ·" n2:maxLines="1" gcz="bkc" />
+            </LinearLayout>
+            <LinearLayout n2:gravity="center_vertical" n2:orientation="horizontal" n2:id="@id/ugc_verified_container" n2:visibility="gone" n2:layout_width="wrap_content" n2:layout_height="wrap_content" n2:layout_marginStart="4.0dip">
+                <com.bytedance.tux.icon.TuxIconView n2:id="@id/ugc_verified_tux_icon" n2:visibility="gone" n2:layout_width="14.0dip" n2:layout_height="14.0dip" n2:layout_marginEnd="2.0dip" />
+                <com.bytedance.lighten.loader.SmartImageView n2:id="@id/ugc_verified_image_icon" n2:visibility="gone" n2:layout_width="14.0dip" n2:layout_height="14.0dip" n2:layout_marginEnd="2.0dip" />
+                <com.bytedance.tux.input.TuxTextView n2:textColor="?a3f" n2:id="@id/ugc_verified" n2:layout_width="wrap_content" n2:layout_height="wrap_content" n2:maxLines="1" gcz="bkc" />
+            </LinearLayout>
+            <LinearLayout n2:gravity="center_vertical" n2:orientation="horizontal" n2:id="@id/ugc_video_chip" n2:visibility="gone" n2:layout_width="0.0dip" n2:layout_height="wrap_content" n2:layout_weight="1.0" n2:layout_marginStart="4.0dip">
+                <com.bytedance.tux.icon.TuxIconView n2:id="@id/ugc_video_chip_icon" n2:layout_width="10.0dip" n2:layout_height="10.0dip" />
+                <com.bytedance.tux.input.TuxTextView n2:textColor="?a32" n2:ellipsize="end" n2:id="@id/ugc_video_chip_title" n2:layout_width="wrap_content" n2:layout_height="wrap_content" n2:maxLines="1" n2:layout_marginStart="2.0dip" gcz="bkh" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</merge>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="?g9g" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textSize="17.0dip" n1:textColor="?g9l" n1:id="@id/ri5" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="51.0dip" n1:text="@null" c5j="sac" c62="sac" c66="sac" style="@style/rx" />
+    <androidx.recyclerview.widget.RecyclerView n1:id="@id/whu" n1:layout_width="wrap_content" n1:layout_height="203.0dip" n1:layout_marginTop="29.0dip" c5j="sac" c62="sac" c65="@id/ri5" />
+</androidx.constraintlayout.widget.ConstraintLayout>

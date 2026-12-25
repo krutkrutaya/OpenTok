@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns="">
+    <item n1:drawable="@drawable/fpa"
+      xmlns:n1="http://schemas.android.com/apk/res/android" />
+    <item>
+        <shape>
+            <stroke n2:width="2.0dip" n2:color="?p1"
+              xmlns:n2="http://schemas.android.com/apk/res/android" />
+            <corners n3:radius="@dimen/d8"
+              xmlns:n3="http://schemas.android.com/apk/res/android" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <androidx.cardview.widget.CardView n1:id="@id/meo" n1:layout_width="wrap_content" n1:layout_height="wrap_content" bj3="@dimen/d2" bj4="0.0dip"
+      xmlns:n1="http://schemas.android.com/apk/res/android">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/target_image" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+    </androidx.cardview.widget.CardView>
+</merge>

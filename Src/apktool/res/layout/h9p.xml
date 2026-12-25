@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="4.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginRight="4.0dip" n1:layout_marginBottom="8.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0353 n1:id="@id/ttlive_iv_cover" n1:layout_width="fill_parent" n1:layout_height="284.0dip" n1:scaleType="centerCrop" n1:importantForAccessibility="no" c5j="sac" c62="sac" c66="sac" />
+    <View n1:background="@drawable/epq" n1:layout_width="fill_parent" n1:layout_height="58.0dip" c5d="@id/ttlive_iv_cover" c5j="@id/ttlive_iv_cover" c62="@id/ttlive_iv_cover" />
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="8.0dip" c5d="@id/ttlive_iv_cover" c5j="@id/ttlive_iv_cover" c5k="@id/ttlive_iv_cover">
+        <View n1:background="@drawable/f22" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="8.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f9a" n1:id="@id/ttlive_tv_likes" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="2.0dip" gcz="bke" />
+    </LinearLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?fap" n1:ellipsize="end" n1:id="@id/ttlive_tv_desc" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:maxLines="2" c5j="@id/ttlive_iv_cover" c62="@id/ttlive_iv_cover" c65="@id/ttlive_iv_cover" gcz="bjq" />
+</androidx.constraintlayout.widget.ConstraintLayout>

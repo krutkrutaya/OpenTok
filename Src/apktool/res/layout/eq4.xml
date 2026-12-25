@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="right" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/mid" n1:visibility="gone" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:layout_marginEnd="-8.0dip" bc0="ff9" fn6="?c_" frc="false" frv="@dimen/d8" fry="?a21" frz="1.5dip" fs0="1.5dip" />
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/mie" n1:visibility="gone" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:layout_marginEnd="-8.0dip" bc0="ff9" fn6="?c_" frc="false" frv="@dimen/d8" fry="?a21" frz="1.5dip" fs0="1.5dip" />
+    <FrameLayout n1:layout_gravity="center" n1:id="@id/w_u" n1:visibility="gone" n1:layout_width="32.0dip" n1:layout_height="32.0dip">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/mif" n1:visibility="gone" n1:layout_width="32.0dip" n1:layout_height="32.0dip" bc0="ff9" fn6="?c_" frc="false" frv="@dimen/d8" fry="?a21" frz="1.5dip" fs0="1.5dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:gravity="center" n1:id="@id/text_cover_right" n1:visibility="gone" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:textAlignment="center" gcz="bkh" />
+    </FrameLayout>
+</LinearLayout>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:focusable="false" n1:clickable="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:focusable="false" n1:clickable="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <View n1:id="@id/tako_pdf_spark_status_bar_space" n1:background="?cb" n1:focusable="false" n1:clickable="false" n1:layout_width="fill_parent" n1:layout_height="0.0dip" />
+        <androidx.constraintlayout.widget.ConstraintLayout n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="52.0dip">
+            <FrameLayout n1:id="@id/tako_pdf_spark_close" n1:background="@drawable/dj4" n1:focusable="true" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:contentDescription="@null" n1:layout_marginStart="12.0dip" c5d="sac" c62="sac" c66="sac">
+                <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:layout_width="20.0dip" n1:layout_height="20.0dip" gdn="@raw/icon_x_mark" gdq="20.0dip" ge3="20.0dip" ggv="?a30" />
+            </FrameLayout>
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center" n1:id="@id/tako_pdf_spark_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="100.0dip" n1:layout_marginEnd="100.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" gcz="bju" />
+            <FrameLayout n1:id="@id/tako_pdf_spark_download" n1:background="@drawable/dj4" n1:focusable="true" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:layout_marginEnd="8.0dip" c5d="sac" c5k="@id/tako_pdf_spark_share" c66="sac">
+                <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:layout_width="20.0dip" n1:layout_height="20.0dip" gdn="@raw/icon_arrow_down_to_line" gdq="20.0dip" ge3="20.0dip" ggv="?a30" />
+            </FrameLayout>
+            <FrameLayout n1:id="@id/tako_pdf_spark_share" n1:background="@drawable/dj4" n1:focusable="true" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:layout_marginEnd="12.0dip" c5d="sac" c5j="sac" c66="sac">
+                <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:layout_width="20.0dip" n1:layout_height="20.0dip" gdn="@raw/icon_arrow_turn_up_right" gdq="20.0dip" ge3="20.0dip" ggv="?a30" />
+            </FrameLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+    <include n1:layout_gravity="bottom" n1:layout_width="fill_parent" n1:layout_height="wrap_content" layout="@layout/g5o" />
+</FrameLayout>

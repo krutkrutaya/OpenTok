@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:id="@id/w90" n1:layout_width="wrap_content" n1:layout_height="16.0dip" n1:paddingStart="5.0dip" n1:paddingEnd="5.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:id="@id/w8x" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_centerVertical="true" n1:layout_toEndOf="@id/w8z" gcz="bkr" />
+    <ImageView n1:id="@id/w8z" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+</RelativeLayout>

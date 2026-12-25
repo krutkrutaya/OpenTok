@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/vio" n1:paddingTop="16.0dip" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="84.0dip" n1:paddingStart="20.0dip" n1:paddingEnd="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030x n1:orientation="vertical" n1:id="@id/vis" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginEnd="12.0dip" c5k="@id/vit" c62="sac" c66="sac">
+        <X.030i n1:textSize="26.0dip" n1:textColor="?fao" n1:ellipsize="end" n1:id="@id/vir" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxLines="2" n1:includeFontPadding="false" n1:textFontWeight="800" c8d="31.0dip" style="@style/a_a" />
+        <X.030i n1:textSize="16.0dip" n1:textColor="?fap" n1:gravity="center_vertical" n1:id="@id/vim" n1:layout_width="fill_parent" n1:layout_height="21.0dip" n1:layout_marginTop="8.0dip" n1:maxLines="1" n1:includeFontPadding="false" n1:textFontWeight="600" c8d="21.0dip" />
+    </X.030x>
+    <FrameLayout n1:id="@id/vit" n1:layout_width="32.0dip" n1:layout_height="32.0dip" c5j="sac" c66="sac">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/viq" n1:visibility="gone" n1:layout_width="89.0dip" n1:layout_height="89.0dip" n1:scaleType="fitCenter" n1:contentDescription="@null" />
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center" n1:id="@id/vip" n1:visibility="gone" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:contentDescription="@null" bzt="?ekd" c0a="?fan" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

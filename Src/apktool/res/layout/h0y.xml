@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.1bmN n1:background="@drawable/en2" n1:layout_width="fill_parent" n1:layout_height="140.0dip" fp5="24.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.01de n1:layout_gravity="center_horizontal" n1:id="@id/pzg" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" />
+    <X.035M n1:layout_gravity="center_horizontal" n1:id="@id/nq0" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f9a" n1:ellipsize="end" n1:layout_gravity="center" n1:id="@id/tv_lop_mini_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="@dimen/vj" n1:layout_marginRight="@dimen/vj" n1:layout_marginBottom="@dimen/vj" n1:maxLines="1" n1:layout_alignParentBottom="true" n1:layout_centerHorizontal="true" n1:textAlignment="center" n1:layout_marginHorizontal="@dimen/vj" gey="@dimen/vp" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/wg3" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginLeft="@dimen/vt" n1:layout_marginTop="@dimen/vr" n1:layout_marginRight="@dimen/vt" n1:layout_marginHorizontal="@dimen/vt">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f9a" n1:ellipsize="end" n1:id="@id/tv_lop_mini_title_progress" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxLines="1" c62="sac" c66="sac" gcz="bjl" gey="@dimen/vp" />
+        <LinearLayout n1:orientation="vertical" n1:id="@id/pma" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" />
+    </LinearLayout>
+</X.1bmN>

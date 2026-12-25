@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:layout_gravity="end|center" n1:orientation="horizontal" n1:id="@id/wvr" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/qqj" n1:focusable="true" n1:clickable="true" n1:layout_width="34.0dip" n1:layout_height="36.0dip" n1:contentDescription="@null" gdn="@raw/icon_microphone" gdq="@dimen/vr" ge3="@dimen/vr" ggv="?a30" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/qqi" n1:paddingTop="3.0dip" n1:paddingBottom="3.0dip" n1:focusable="true" n1:clickable="true" n1:layout_width="40.0dip" n1:layout_height="36.0dip" n1:contentDescription="@null" n1:paddingStart="7.0dip" n1:paddingEnd="13.0dip" gdn="@raw/icon_camera" gdq="@dimen/vr" ge3="@dimen/vr" ggv="?vd" />
+</LinearLayout>

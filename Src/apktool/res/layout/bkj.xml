@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:id="@id/grp" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0cf8 n1:id="@id/f_s" n1:background="@drawable/bde" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="48.0dip" n1:layout_alignParentBottom="true" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="100.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="start" n1:id="@id/tv_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginBottom="16.0dip" n1:textDirection="locale" n1:layout_marginStart="16.0dip" n1:layout_toStartOf="@id/m0u" n1:layout_alignParentStart="true" gcz="bjs" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/m0u" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="10.0dip" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="10.0dip" n1:layout_alignParentEnd="true" gdn="@raw/icon_x_mark" gdw="true" ggv="?f9" />
+        <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="8.0dip" n1:layout_below="@id/tv_title" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip">
+            <androidx.recyclerview.widget.RecyclerView n1:id="@id/q1u" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+        </LinearLayout>
+    </X.0cf8>
+    <ViewStub n1:id="@id/x7s" n1:layout="@layout/bkm" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="48.0dip" n1:layout_alignParentBottom="true" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="100.0dip" />
+</RelativeLayout>

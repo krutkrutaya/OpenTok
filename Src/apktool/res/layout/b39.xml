@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/gl6" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:focusable="true" n1:focusableInTouchMode="true" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5e="@id/hxq" c5j="sac" c62="sac" c66="sac">
+        <X.032S n1:id="@id/iz1" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:focusable="true" n1:focusableInTouchMode="true" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    </LinearLayout>
+    <FrameLayout n1:id="@id/htk" n1:background="@drawable/b4v" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_above="@id/hxq" />
+    <View n1:id="@id/hxq" n1:background="?oa" n1:focusable="true" n1:focusableInTouchMode="true" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_marginBottom="12.0dip" c5e="@id/e3g" c5j="sac" c62="sac" />
+    <X.01Y5 n1:id="@id/e3g" n1:layout_width="wrap_content" n1:layout_height="wrap_content" bf4="APKTOOL_DUPLICATE_id_0x7f0a89b2" boi="ece,htj" />
+    <X.031L n1:enabled="false" n1:id="@id/ece" n1:layout_width="fill_parent" n1:layout_height="44.0dip" n1:layout_marginBottom="8.0dip" n1:text="@null" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5d="sac" c5j="sac" c62="sac" gc5="false" gc9="o7y" gca="ufs" gcz="bjs" />
+    <com.ss.android.ugc.aweme.ecommerce.base.osp.payment.view.DirectCheckoutBottomWidget n1:id="@id/htj" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="8.0dip" c5d="sac" c5j="sac" c62="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

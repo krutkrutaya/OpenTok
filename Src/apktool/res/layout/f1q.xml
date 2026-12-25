@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ss.android.ugc.aweme.base.widget.FixedRatioFrameLayout n1:layout_width="fill_parent" n1:layout_height="0.0dip" bxz="k2u" gjp="0.75" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/cover" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:src="@drawable/cj9" n1:scaleType="centerCrop" />
+    <LinearLayout n1:gravity="start|top" n1:layout_gravity="top" n1:orientation="vertical" n1:background="@drawable/d50" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="start" n1:id="@id/tv_draft" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="6.0dip" n1:layout_marginTop="6.0dip" n1:layout_marginRight="6.0dip" n1:layout_marginBottom="20.0dip" n1:text="@null" n1:layout_marginStart="6.0dip" n1:layout_marginEnd="6.0dip" gcz="bjs" />
+    </LinearLayout>
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|top" n1:id="@id/szx" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_margin="6.0dip" n1:importantForAccessibility="no" n1:elevation="2.0dip" gdn="@raw/icon_joystick_fill" gdq="16.0dip" ge3="16.0dip" ggv="?f6" />
+    <LinearLayout n1:gravity="center_vertical" n1:layout_gravity="center|bottom" n1:orientation="horizontal" n1:id="@id/szz" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="8.0dip" n1:elevation="2.0dip">
+        <com.bytedance.tux.status.loading.TuxSpinner n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_spinner_thin" ggv="?f6" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/t00" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:shadowColor="?pz" n1:shadowDy="1.0" n1:shadowRadius="1.0" n1:layout_marginStart="2.0dip" gcz="bkc" />
+    </LinearLayout>
+    <FrameLayout n1:layout_gravity="center" n1:id="@id/f2v" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+    <FrameLayout n1:layout_gravity="center" n1:id="@id/dao" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <X.031h n1:id="@id/dan" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+    </FrameLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_gravity="bottom" n1:id="@id/task_status_container" n1:background="@drawable/bmf" n1:paddingBottom="@dimen/w9" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="@dimen/w6" n1:paddingStart="@dimen/w5">
+        <FrameLayout n1:id="@id/yzw" n1:layout_width="@dimen/vl" n1:layout_height="@dimen/vl" c5d="sac" c62="sac">
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/m5h" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:importantForAccessibility="no" gdq="16.0dip" ge3="16.0dip" ggv="?f6" />
+            <X.03Iu n1:id="@id/uv6" n1:visibility="gone" n1:layout_width="@dimen/vl" n1:layout_height="@dimen/vl" gci="?a0p" gck="?a0r" />
+        </FrameLayout>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/tv_status" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="2.0dip" n1:layout_marginEnd="@dimen/w5" c5d="@id/yzw" c5j="sac" c61="@id/yzw" c66="@id/yzw" gcz="bke" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout n1:gravity="start|bottom" n1:layout_gravity="bottom" n1:orientation="horizontal" n1:id="@id/e4s" n1:background="@drawable/d4z" n1:paddingTop="20.0dip" n1:paddingBottom="4.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="4.0dip" n1:paddingEnd="4.0dip">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_draft" gdq="16.0dip" ge3="16.0dip" ggv="?f6" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/e4t" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="2.0dip" gcz="bkg" />
+    </LinearLayout>
+</com.ss.android.ugc.aweme.base.widget.FixedRatioFrameLayout>

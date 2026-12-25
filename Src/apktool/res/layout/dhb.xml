@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/hak" n1:background="?a2o" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/xav" n1:paddingTop="24.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="24.0dip" n1:layout_marginRight="24.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:layout_gravity="start" n1:id="@id/tv_selected_tips" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bjq" />
+        <LinearLayout n1:gravity="end" n1:orientation="horizontal" n1:id="@id/total_time_linear_layout" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_cut_music_start_time" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="00:00" gcz="bjq" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tv_cut_music_total_time" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text=" / 00:00" gcz="bjq" />
+        </LinearLayout>
+    </LinearLayout>
+    <HorizontalScrollView n1:id="@id/wqx" n1:paddingTop="24.0dip" n1:paddingBottom="24.0dip" n1:scrollbars="none" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:paddingVertical="24.0dip">
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/ot0" n1:clipChildren="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layoutDirection="ltr" />
+    </HorizontalScrollView>
+    <RelativeLayout n1:orientation="horizontal" n1:id="@id/haj" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="13.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_cut_music_cancel_bottom" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_alignParentLeft="true" n1:layout_alignParentStart="true" gcz="bjq" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_cut_music_done_bottom" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_alignParentEnd="true" gcz="bjs" />
+    </RelativeLayout>
+</LinearLayout>

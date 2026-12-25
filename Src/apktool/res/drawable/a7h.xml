@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<inset android:insetLeft="@dimen/fi" android:insetRight="@dimen/fi" android:insetTop="@dimen/fj" android:insetBottom="@dimen/fh"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <selector>
+        <item android:state_enabled="false">
+            <nine-patch android:src="@drawable/a8y" android:tint="?bm6" android:alpha="?android:disabledAlpha" />
+        </item>
+        <item android:state_focused="false" android:state_pressed="false">
+            <nine-patch android:src="@drawable/a8y" android:tint="?bm6" />
+        </item>
+        <item>
+            <nine-patch android:src="@drawable/a8x" android:tint="?bm4" />
+        </item>
+    </selector>
+</inset>

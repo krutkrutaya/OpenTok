@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="?a0t" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:alpha="1.0" n1:paddingStart="12.0dip" n1:paddingEnd="12.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/wvn" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5j="sac" c62="sac" c66="sac">
+        <View n1:id="@id/yzi" n1:layout_width="fill_parent" n1:layout_height="44.0dip" c5e="@id/wyc" c5j="sac" c62="sac" c66="sac" />
+        <View n1:id="@id/wyc" n1:background="@drawable/b92" n1:layout_width="0.0dip" n1:layout_height="36.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginBottom="8.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/yzi" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/tool_panel" n1:background="@drawable/b92" n1:layout_width="fill_parent" n1:layout_height="62.0dip" c5j="sac" c62="sac" c65="@id/wvn" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/hcj" n1:background="@drawable/b92" n1:layout_width="fill_parent" n1:layout_height="108.0dip" n1:layout_marginTop="8.0dip" c5j="sac" c62="sac" c65="@id/tool_panel" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/hcq" n1:layout_width="fill_parent" n1:layout_height="97.0dip" n1:layout_marginTop="8.0dip" c5j="sac" c62="sac" c65="@id/hcj">
+        <View n1:id="@id/hck" n1:background="@drawable/b92" n1:layout_width="0.0dip" n1:layout_height="fill_parent" c5d="sac" c5k="@id/hcn" c5u="1.0" c62="sac" c66="sac" />
+        <View n1:id="@id/hcn" n1:background="@drawable/b92" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_marginStart="8.0dip" c5d="sac" c5j="sac" c5u="1.0" c61="@id/hck" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/zyu" n1:background="@drawable/b94" n1:layout_width="fill_parent" n1:layout_height="24.0dip" n1:layout_marginTop="16.0dip" c5j="sac" c62="sac" c65="@id/hcq" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/jv1" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginTop="20.0dip" c5j="sac" c62="sac" c65="@id/zyu">
+        <View n1:id="@id/hcl" n1:background="@drawable/b92" n1:layout_width="0.0dip" n1:layout_height="249.0dip" c5k="@id/hcm" c5u="1.0" c62="sac" c66="sac" />
+        <View n1:id="@id/hcm" n1:background="@drawable/b92" n1:layout_width="0.0dip" n1:layout_height="220.0dip" n1:layout_marginStart="8.0dip" c5j="sac" c5u="1.0" c61="@id/hcl" c66="sac" />
+        <View n1:id="@id/hco" n1:background="@drawable/b92" n1:layout_width="0.0dip" n1:layout_height="249.0dip" n1:layout_marginTop="8.0dip" c5j="@id/hcl" c5u="1.0" c62="@id/hcl" c65="@id/hcl" />
+        <View n1:id="@id/hcp" n1:background="@drawable/b92" n1:layout_width="0.0dip" n1:layout_height="249.0dip" n1:layout_marginTop="8.0dip" c5j="@id/hcm" c5u="1.0" c62="@id/hcm" c65="@id/hcm" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

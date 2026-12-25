@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:paddingTop="6.0dip" n1:paddingBottom="6.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="6.0dip" n1:paddingEnd="12.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0353 n1:id="@id/m6f" n1:layout_width="@dimen/b0y" n1:layout_height="@dimen/b0y" bw5="@drawable/erv" bw6="ff9" c62="sac" c66="sac" frc="true" />
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/ydo" n1:visibility="gone" n1:layout_width="@dimen/vl" n1:layout_height="@dimen/vl" bzt="?cpy" c0a="?f9d" c5d="@id/m6f" c5j="@id/m6f" c62="@id/m6f" c66="@id/m6f" />
+    <X.17Uy n1:textColor="?g9l" n1:gravity="start|center" n1:id="@id/text" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:minHeight="28.0dip" n1:includeFontPadding="false" n1:shadowColor="?cc6" n1:shadowDx="0.0" n1:shadowDy="1.0" n1:shadowRadius="2.0" n1:textIsSelectable="false" n1:textAlignment="viewStart" n1:layout_marginStart="6.0dip" c5d="sac" c5k="@id/w_t" c5s="0.0" c61="@id/m6f" c66="sac" c6_="wrap" c6s="8.0dip" style="@style/aa3" />
+    <X.01Y5 n1:id="@id/w_t" n1:layout_width="wrap_content" n1:layout_height="wrap_content" bf4="ywk" boi="fvi,sq2" />
+    <ImageView n1:id="@id/fvi" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:src="@drawable/c11" n1:importantForAccessibility="no" c5j="sac" c66="sac" />
+    <ImageView n1:id="@id/sq2" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:src="@drawable/c41" n1:importantForAccessibility="no" c5d="sac" c5j="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

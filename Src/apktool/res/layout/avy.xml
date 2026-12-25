@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:paddingLeft="16.0dip" n1:paddingTop="8.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="64.0dip" n1:importantForAccessibility="yes" n1:paddingHorizontal="16.0dip" n1:paddingVertical="8.0dip" n1:screenReaderFocusable="true" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.039s n1:id="@id/d_s" n1:layout_width="48.0dip" n1:layout_height="48.0dip" c5d="sac" c62="sac" c66="sac" />
+    <X.039n n1:layout_gravity="end|bottom" n1:id="@id/bty" n1:visibility="gone" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:translationX="3.0dip" n1:translationY="3.0dip" bbv="@color/e2" bsy="true" c16="?ve" c5d="@id/d_s" c5j="@id/d_s" fzq="?ch" fzr="3.0dip" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/gkw" n1:paddingLeft="12.0dip" n1:paddingRight="12.0dip" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:paddingHorizontal="12.0dip" c5d="sac" c5k="@id/x9s" c5s="0.0" c61="@id/d_s" c66="sac">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/r94" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:textDirection="locale" n1:labelFor="@id/gku" n1:screenReaderFocusable="false" c5_="true" c5e="@id/hqa" c5j="sac" c5s="0.0" c62="sac" c66="sac" gcz="bjs" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/hqa" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:maxLines="1" n1:textDirection="locale" n1:screenReaderFocusable="false" c5_="true" c5e="@id/qsu" c5j="sac" c5s="0.0" c62="sac" c65="@id/r94" gcz="bkc" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a36" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/hcx" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:textDirection="locale" n1:layout_marginStart="@dimen/vx" n1:screenReaderFocusable="false" c5_="true" c5d="@id/hqa" c5j="sac" c5s="0.0" c61="@id/hqa" c66="@id/hqa" gcz="bkc" />
+        <FrameLayout n1:layout_gravity="start|center" n1:id="@id/qsu" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:screenReaderFocusable="false" c5d="sac" c5j="sac" c5s="0.0" c62="sac" c65="@id/hqa" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/x9s" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c66="sac">
+        <X.039z n1:id="@id/gku" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:importantForAccessibility="no" n1:screenReaderFocusable="false" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+        <X.0326 n1:id="@id/gl0" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:importantForAccessibility="no" n1:screenReaderFocusable="false" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

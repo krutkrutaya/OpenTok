@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="?a11" n1:paddingLeft="16.0dip" n1:paddingTop="8.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginHorizontal="16.0dip" n1:paddingHorizontal="16.0dip" n1:paddingVertical="8.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.033V n1:id="@id/wgq" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c62="sac" c66="sac" g_f="16.0dip">
+        <X.0353 n1:id="@id/video_cover" n1:layout_width="74.0dip" n1:layout_height="94.0dip" n1:scaleType="centerCrop" fn6="?f_1" />
+    </X.033V>
+    <X.03Iu n1:id="@id/video_upload_progress_bar" n1:visibility="gone" n1:layout_width="48.0dip" n1:layout_height="48.0dip" c5d="@id/wgq" c5j="@id/wgq" c62="@id/wgq" c66="@id/wgq" gci="?a1c" gck="?a1d" gdn="@raw/icon_spinner_thin" />
+    <X.030i n1:textSize="12.0dip" n1:textColor="?f9y" n1:id="@id/video_upload_progress_tv" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:textFontWeight="500" c5d="@id/wgq" c5j="@id/wgq" c62="@id/wgq" c66="@id/wgq" />
+    <X.030i n1:textColor="?cce" n1:id="@id/video_length" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="4.0dip" n1:shadowColor="?pw" n1:shadowDx="0.0" n1:shadowDy="0.0" n1:shadowRadius="4.0" c5_="true" c5d="@id/wgq" c5j="@id/wgq" c62="@id/wgq" style="@style/si" />
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/upload_retry_icon" n1:layout_width="32.0dip" n1:layout_height="32.0dip" bzt="?ctk" c5d="@id/wgq" c5j="@id/wgq" c62="@id/wgq" c66="@id/wgq" g6b="?fav" />
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/r6b" n1:layout_width="32.0dip" n1:layout_height="32.0dip" bzt="?ep0" c5d="@id/wgq" c5j="@id/wgq" c62="@id/wgq" c66="@id/wgq" g6b="?f_m" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/video_info_container" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" c5_="true" c5d="@id/wgq" c5k="@id/bpi" c61="@id/wgq" c66="@id/wgq">
+        <X.030i n1:textColor="?fan" n1:ellipsize="end" n1:id="@id/video_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="2" style="@style/s4" />
+        <X.030i n1:textColor="?a38" n1:id="@id/yzs" n1:paddingBottom="2.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:maxLines="2" c5s="0.0" style="@style/sd" />
+    </LinearLayout>
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/bpi" n1:layout_width="16.0dip" n1:layout_height="16.0dip" bzt="?dsw" c5d="@id/wgq" c5j="sac" c66="@id/wgq" g6b="?faq" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/hd1" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <X.030i n1:textColor="?far" n1:id="@id/s5f" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c62="sac" c66="sac" />
+        <X.030i n1:textColor="?far" n1:id="@id/dca" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="4.0dip" c61="@id/s5f" c66="@id/s5f" />
+        <X.030i n1:textColor="?far" n1:id="@id/video_content_review_status" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c62="sac" c65="@id/s5f" />
+        <X.030i n1:textColor="?far" n1:id="@id/d2f" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c62="sac" c65="@id/video_content_review_status" />
+        <X.030i n1:textColor="?far" n1:id="@id/d2e" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="4.0dip" c61="@id/d2f" c66="@id/d2f" />
+        <X.030i n1:textColor="?far" n1:id="@id/rbq" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c62="sac" c65="@id/d2f" />
+        <X.030i n1:textColor="?far" n1:id="@id/h08" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c62="sac" c65="@id/rbq" />
+        <X.030i n1:textColor="?far" n1:id="@id/title_review_status" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="4.0dip" c61="@id/h08" c66="@id/h08" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

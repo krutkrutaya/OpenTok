@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:background="?a0t" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.033c n1:id="@id/ty3" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <include n1:id="@id/ty4" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" layout="@layout/err" />
+    <X.05hh n1:id="@id/ty5" n1:background="?a0t" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</FrameLayout>

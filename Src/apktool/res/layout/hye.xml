@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/dhv" n1:background="?cb" n1:paddingTop="12.0dip" n1:paddingBottom="8.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0354 n1:id="@id/n9f" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="wrap_content" g_f="6.5dip" />
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="end|top" n1:id="@id/n9g" n1:padding="@dimen/w1" n1:visibility="gone" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="@dimen/w5" n1:layout_marginEnd="@dimen/w5" bzt="@raw/icon_x_mark" g6b="@color/a0u" />
+</FrameLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView n1:layout_width="fill_parent" n1:layout_height="fill_parent" bj3="@dimen/z1" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <View n1:id="@id/iwr" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5e="@id/hxq" c5j="sac" c62="sac" c66="sac" />
+        <View n1:id="@id/ivv" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/hxq" />
+        <X.030e n1:id="@id/ix0" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_marginTop="@dimen/z7" n1:layout_marginStart="@dimen/z6" c59="true" c5_="true" c5e="@id/hxq" c5j="sac" c5p="@dimen/z8" c5q="@dimen/z9" c5s="0.0" c62="sac" c66="sac" c67="0.0" c68="s6t" c6a="@dimen/z8" c6b="@dimen/z9" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="start" n1:id="@id/iyn" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:maxLines="1" n1:layout_marginStart="@dimen/zf" n1:layout_marginEnd="@dimen/zf" c5_="true" c5j="sac" c5s="0.0" c61="@id/ix0" c66="@id/ix0" gcz="bjl" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:gravity="center" n1:id="@id/iw6" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/z2" n1:maxLines="1" c5_="true" c5j="sac" c5s="0.0" c62="@id/iyn" c65="@id/iyn" gcz="bjq" />
+        <View n1:id="@id/hxq" n1:background="?od" n1:layout_width="0.0dip" n1:layout_height="1.0dip" n1:layout_marginTop="@dimen/z3" c5d="sac" c5j="sac" c62="sac" c65="@id/ix0" c67="0.0" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/ivu" n1:layout_width="19.0dip" n1:layout_height="19.0dip" n1:layout_marginEnd="6.0dip" c5k="@id/ivt" c66="@id/ivt" gdn="@raw/icon_video_fill" ggv="?a3_" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a3_" n1:gravity="center" n1:id="@id/ivt" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/z0" n1:layout_marginBottom="@dimen/yz" n1:maxLines="1" c5d="sac" c5j="sac" c5s="0.0" c62="@id/iyn" c65="@id/hxq" c67="0.5" gcz="bjs" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.cardview.widget.CardView>

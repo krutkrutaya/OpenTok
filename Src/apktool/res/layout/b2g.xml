@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="14.0dip" c55="50%" c56="50%" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:ellipsize="end" n1:id="@id/zmc" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:maxLines="1" g6b="?gv" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?gv" n1:ellipsize="end" n1:id="@id/zmd" n1:focusable="true" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="4.0dip" n1:maxLines="1" gcz="bks" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/zmb" n1:visibility="gone" n1:layout_width="@dimen/vi" n1:layout_height="@dimen/vi" n1:importantForAccessibility="no" n1:layout_marginStart="@dimen/w1" gdn="@raw/icon_chevron_right_ltr" gdq="@dimen/vi" ge3="@dimen/vi" ggv="?gp" />
+</LinearLayout>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns="">
+    <item n1:id="@android:id/background"
+      xmlns:n1="http://schemas.android.com/apk/res/android">
+        <shape n1:shape="rectangle">
+            <corners n1:radius="2.0dip" />
+            <solid n1:color="?f95" />
+            <stroke n1:width="0.5dip" n1:color="?f95" />
+        </shape>
+    </item>
+    <item n2:id="@android:id/progress"
+      xmlns:n2="http://schemas.android.com/apk/res/android">
+        <clip>
+            <shape n2:shape="rectangle">
+                <corners n2:radius="2.0dip" />
+                <solid n2:color="#ffffffff" />
+            </shape>
+        </clip>
+    </item>
+</layer-list>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:id="@id/zlz" n1:layout_width="266.0dip" n1:layout_height="68.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:gravity="top" n1:id="@id/tv_subtitle_top_name" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxWidth="58.0dip" n1:maxLines="1" n1:textAlignment="viewStart" n1:layout_marginStart="6.0dip" c62="sac" c66="sac" style="@style/aa0" />
+    <X.030i n1:gravity="top" n1:id="@id/tv_subtitle_top_content" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxLines="1" n1:textAlignment="viewStart" n1:layout_marginStart="2.0dip" c5k="@id/zln" c61="@id/tv_subtitle_top_name" c66="sac" style="@style/aa0" />
+    <X.01Y5 n1:id="@id/zme" n1:layout_width="wrap_content" n1:layout_height="wrap_content" bf4="e21" boi="tv_subtitle_top_name,tv_subtitle_top_content" />
+    <X.030i n1:gravity="top" n1:id="@id/tv_subtitle_middle_name" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="58.0dip" n1:maxLines="1" n1:textAlignment="viewStart" n1:layout_marginStart="6.0dip" c62="sac" c65="@id/zme" style="@style/aa0" />
+    <X.030i n1:gravity="top" n1:id="@id/tv_subtitle_middle_content" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:textAlignment="viewStart" n1:layout_marginStart="2.0dip" c5k="@id/zln" c61="@id/tv_subtitle_middle_name" c65="@id/zme" style="@style/aa0" />
+    <X.01Y5 n1:id="@id/zmf" n1:layout_width="wrap_content" n1:layout_height="wrap_content" bf4="e21" boi="tv_subtitle_middle_name,tv_subtitle_middle_content" />
+    <X.030i n1:gravity="top" n1:id="@id/tv_subtitle_bottom_name" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="58.0dip" n1:maxLines="1" n1:textAlignment="viewStart" n1:layout_marginStart="6.0dip" c62="sac" c65="@id/zmf" style="@style/aa0" />
+    <X.030i n1:gravity="top" n1:id="@id/tv_subtitle_bottom_content" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:textAlignment="viewStart" n1:layout_marginStart="2.0dip" c5k="@id/zln" c61="@id/tv_subtitle_bottom_name" c65="@id/zmf" style="@style/aa0" />
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/zln" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginBottom="4.0dip" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="4.0dip" bzt="?ez5" c0a="?f9c" c5j="sac" c66="sac" />
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/zll" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginBottom="4.0dip" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="4.0dip" bzt="?d9r" c0a="?f2e" c5d="sac" c5j="sac" />
+</merge>

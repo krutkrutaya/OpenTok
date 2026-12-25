@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:background="?cb" n1:padding="16.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:background="?cl" n1:layout_width="204.0dip" n1:layout_height="16.0dip" />
+    <View n1:background="?cl" n1:layout_width="233.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="12.0dip" />
+    <View n1:background="?od" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_marginTop="16.0dip" />
+    <RelativeLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.5dip">
+        <com.ss.android.ugc.aweme.views.RoundedFrameLayout n1:id="@id/wgm" n1:background="?cl" n1:layout_width="24.0dip" n1:layout_height="24.0dip" frx="12.0dip" />
+        <View n1:background="?cl" n1:layout_width="96.0dip" n1:layout_height="16.0dip" n1:layout_marginLeft="10.0dip" n1:layout_toRightOf="@id/wgm" n1:layout_centerVertical="true" n1:layout_marginStart="10.0dip" n1:layout_toEndOf="@id/wgm" />
+    </RelativeLayout>
+    <RelativeLayout n1:layout_width="fill_parent" n1:layout_height="93.0dip" n1:layout_marginTop="16.0dip">
+        <View n1:id="@id/yv0" n1:background="?cl" n1:layout_width="93.0dip" n1:layout_height="93.0dip" />
+        <View n1:id="@id/vni" n1:background="?cl" n1:layout_width="fill_parent" n1:layout_height="16.0dip" n1:layout_marginLeft="12.0dip" n1:layout_toRightOf="@id/yv0" n1:layout_marginStart="12.0dip" n1:layout_toEndOf="@id/yv0" />
+        <View n1:background="?cl" n1:layout_width="136.0dip" n1:layout_height="16.0dip" n1:layout_marginLeft="12.0dip" n1:layout_marginTop="32.0dip" n1:layout_toRightOf="@id/yv0" n1:layout_marginStart="12.0dip" n1:layout_toEndOf="@id/yv0" />
+        <View n1:background="?cl" n1:layout_width="89.0dip" n1:layout_height="16.0dip" n1:layout_marginLeft="12.0dip" n1:layout_toRightOf="@id/yv0" n1:layout_alignParentBottom="true" n1:layout_marginStart="12.0dip" n1:layout_toEndOf="@id/yv0" />
+    </RelativeLayout>
+    <View n1:background="?cl" n1:layout_width="218.0dip" n1:layout_height="18.0dip" n1:layout_marginTop="20.0dip" />
+    <View n1:background="?cl" n1:layout_width="fill_parent" n1:layout_height="18.0dip" n1:layout_marginTop="20.0dip" />
+    <View n1:background="?cl" n1:layout_width="fill_parent" n1:layout_height="18.0dip" n1:layout_marginTop="34.0dip" />
+    <View n1:background="?cl" n1:layout_width="fill_parent" n1:layout_height="18.0dip" n1:layout_marginTop="34.0dip" n1:layout_marginBottom="20.0dip" />
+    <LinearLayout n1:orientation="vertical" n1:paddingTop="@dimen/ri" n1:paddingBottom="@dimen/ri" n1:layout_width="fill_parent" n1:layout_height="89.0dip" n1:paddingStart="@dimen/ri" n1:paddingEnd="@dimen/ri">
+        <View n1:background="?cl" n1:layout_width="202.0dip" n1:layout_height="18.0dip" />
+        <View n1:background="?cl" n1:layout_width="fill_parent" n1:layout_height="18.0dip" n1:layout_marginTop="20.0dip" />
+    </LinearLayout>
+    <View n1:background="?cl" n1:layout_width="fill_parent" n1:layout_height="18.0dip" n1:layout_marginTop="28.0dip" />
+    <View n1:background="?cl" n1:layout_width="218.0dip" n1:layout_height="18.0dip" n1:layout_marginTop="28.0dip" />
+</LinearLayout>

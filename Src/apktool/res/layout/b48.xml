@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:id="@id/ztf" n1:padding="2.0dip" n1:layout_width="148.0dip" n1:layout_height="32.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.031q n1:id="@id/h5m" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+    <X.031q n1:id="@id/xys" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+</LinearLayout>

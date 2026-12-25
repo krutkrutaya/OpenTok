@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="@dimen/h1" n1:layout_height="@dimen/gu" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:layout_gravity="bottom" n1:id="@id/vta" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="@dimen/gr">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a38" n1:gravity="start" n1:layout_gravity="start|top" n1:id="@id/vtc" n1:layout_width="@dimen/h9" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/h8" n1:text="@null" n1:maxLines="2" n1:layout_marginStart="@dimen/h7" gcz="bkb" />
+        <com.bytedance.lighten.loader.SmartImageView n1:layout_gravity="start|top" n1:id="@id/vtb" n1:background="@drawable/a_2" n1:layout_width="@dimen/h6" n1:layout_height="@dimen/h3" n1:layout_marginTop="@dimen/h5" n1:rotation="@dimen/h2" n1:layout_marginStart="@dimen/h4" bc0="ff9" frv="@dimen/d6" />
+        <ImageView n1:layout_gravity="start|top" n1:id="@id/vt8" n1:layout_width="@dimen/hc" n1:layout_height="@dimen/h_" n1:layout_marginTop="@dimen/hb" n1:alpha="0.25" n1:scaleX="@dimen/gk" n1:scaleY="-1.0" n1:rotation="@dimen/gj" n1:importantForAccessibility="no" n1:layout_marginStart="@dimen/ha" />
+        <X.039s n1:layout_gravity="start|top" n1:id="@id/vt9" n1:background="@drawable/a9z" n1:layout_width="@dimen/hf" n1:layout_height="@dimen/hf" n1:layout_marginTop="@dimen/he" n1:layout_marginStart="@dimen/hd" fry="?a0t" fs0="2.0dip" />
+        <LinearLayout n1:gravity="center" n1:layout_gravity="bottom" n1:orientation="horizontal" n1:padding="@dimen/gq" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a21" n1:ellipsize="end" n1:gravity="center" n1:id="@id/vt_" n1:background="@drawable/a_0" n1:layout_width="wrap_content" n1:layout_height="@dimen/hj" n1:maxWidth="@dimen/hk" n1:minWidth="@dimen/hl" n1:text="@null" n1:maxLines="1" n1:paddingStart="@dimen/go" n1:paddingEnd="@dimen/go" gcz="bkh" gey="@dimen/gn" />
+        </LinearLayout>
+    </FrameLayout>
+</FrameLayout>

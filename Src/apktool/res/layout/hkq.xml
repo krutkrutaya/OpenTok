@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0365 n1:background="@drawable/edp" n1:layout_width="fill_parent" n1:layout_height="wrap_content" fp5="2.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textColor="?cce" n1:ellipsize="end" n1:id="@id/ucy" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:layout_marginBottom="10.0dip" n1:maxLines="2" n1:textAlignment="viewStart" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="6.0dip" n1:layout_marginVertical="10.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" style="@style/a_l" />
+</X.0365>

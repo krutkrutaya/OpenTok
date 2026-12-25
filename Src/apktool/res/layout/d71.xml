@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:paddingRight="10.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:paddingEnd="10.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0339 n1:id="@id/d_o" n1:layout_width="40.0dip" n1:layout_height="40.0dip" fn6="@drawable/c2o" fn7="ff9" frc="true" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/verify_iv" style="@style/aen" />
+</FrameLayout>

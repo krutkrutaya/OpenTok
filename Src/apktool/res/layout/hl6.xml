@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.01de n1:layout_gravity="center_horizontal" n1:id="@id/haq" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5j="sac" c62="sac" c66="sac" />
+    <X.01de n1:id="@id/view_take_the_stage_win_anim" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:maxWidth="375.0dip" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip" c5i="1.85" c5w="sac" c60="sac" c66="sac" />
+    <X.0353 n1:id="@id/m5y" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:scaleType="fitXY" c5w="@id/view_take_the_stage_win_anim" c60="@id/view_take_the_stage_win_anim" c66="@id/view_take_the_stage_win_anim" />
+    <X.01de n1:id="@id/view_take_the_stage_lose_anim" n1:visibility="gone" n1:layout_width="140.0dip" n1:layout_height="122.0dip" n1:layout_marginTop="25.0dip" c5w="@id/m5x" c60="@id/m5x" c66="@id/m5x" />
+    <ImageView n1:id="@id/m5x" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:scaleType="fitXY" c5w="sac" c60="sac" c66="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

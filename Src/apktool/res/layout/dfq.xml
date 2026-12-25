@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:paddingLeft="16.0dip" n1:paddingTop="4.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_ai_bio_description" n1:layout_width="fill_parent" n1:layout_height="wrap_content" gcz="bk_" />
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/phm" n1:paddingLeft="16.0dip" n1:paddingTop="12.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:paddingHorizontal="16.0dip" n1:paddingVertical="12.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tv_ai_bio_feedback_question" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" gcz="bjq" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/n9p" n1:layout_width="24.0dip" n1:layout_height="24.0dip" gdn="@raw/icon_thumbs_up" gdq="24.0dip" ge3="24.0dip" ggv="?a33" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/n9o" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginStart="28.0dip" gdn="@raw/icon_thumbs_down" gdq="24.0dip" ge3="24.0dip" ggv="?a33" />
+    </LinearLayout>
+</LinearLayout>

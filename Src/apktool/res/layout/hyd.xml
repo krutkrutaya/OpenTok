@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:paddingLeft="16.0dip" n1:paddingTop="7.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="7.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="16.0dip" n1:paddingVertical="7.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/d9w" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c62="sac" c66="sac">
+        <X.08pU n1:id="@id/user_avatar_img_border" n1:padding="2.5dip" n1:layout_width="68.0dip" n1:layout_height="68.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" fbk="2.5dip" />
+        <X.0338 n1:id="@id/user_avatar_img" n1:layout_width="56.0dip" n1:layout_height="56.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+        <X.1Kgh n1:id="@id/d96" n1:layout_width="20.0dip" n1:layout_height="20.0dip" c5d="@id/user_avatar_img" c5j="@id/user_avatar_img" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="vertical" n1:id="@id/user_name_container" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="12.0dip" c5d="sac" c5k="@id/ehw" c61="@id/d9w" c66="sac">
+        <X.030i n1:textColor="?fan" n1:ellipsize="end" n1:id="@id/user_name" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" style="@style/a_o" />
+        <X.030i n1:textColor="?faq" n1:ellipsize="end" n1:id="@id/user_desc" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:maxLines="2" style="@style/a_v" />
+    </LinearLayout>
+    <X.0367 n1:id="@id/ehw" n1:layout_width="88.0dip" n1:layout_height="32.0dip" bky="true" c5d="sac" c5j="sac" c61="@id/user_name_container" c66="sac" style="@style/a93" />
+</androidx.constraintlayout.widget.ConstraintLayout>

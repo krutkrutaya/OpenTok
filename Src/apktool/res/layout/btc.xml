@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center" n1:orientation="vertical" n1:background="?a2m" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:layout_gravity="center" n1:orientation="vertical" n1:background="@drawable/bgl" n1:paddingTop="24.0dip" n1:layout_width="280.0dip" n1:layout_height="wrap_content">
+        <X.02Ko n1:scrollbars="none" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_weight="1.0">
+            <LinearLayout n1:layout_gravity="center_horizontal" n1:orientation="vertical" n1:layout_width="240.0dip" n1:layout_height="wrap_content">
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/terms_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" gcz="bjh" />
+                <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="18.0dip">
+                    <LinearLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                        <X.039z n1:id="@id/fcq" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcf="qcv" />
+                        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_gravity="center_vertical" n1:id="@id/tv_agree_all" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="@dimen/wb" n1:labelFor="@id/fcq" gcz="bjp" />
+                    </LinearLayout>
+                    <LinearLayout n1:orientation="vertical" n1:id="@id/o5u" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" n1:layout_marginStart="@dimen/vl">
+                        <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                            <LinearLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                                <X.039z n1:id="@id/fcv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcf="ydc" />
+                                <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_gravity="center_vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="@dimen/wb" n1:labelFor="@id/fcv" gcz="bk_" />
+                            </LinearLayout>
+                            <com.bytedance.tux.input.TuxTextView n1:textColor="?a3_" n1:id="@id/tv_term_detail_link" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:text="@null" n1:layout_marginStart="@dimen/vt" gcz="bka" />
+                        </LinearLayout>
+                        <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vi">
+                            <LinearLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                                <X.039z n1:id="@id/fct" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcf="ydc" />
+                                <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_gravity="center_vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="@dimen/wb" n1:labelFor="@id/fct" gcz="bk_" />
+                            </LinearLayout>
+                            <com.bytedance.tux.input.TuxTextView n1:textColor="?a3_" n1:id="@id/tv_personal_detail_link" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:text="@null" n1:layout_marginStart="@dimen/vt" gcz="bka" />
+                        </LinearLayout>
+                        <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vi">
+                            <LinearLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                                <X.039z n1:id="@id/fcr" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcf="ydc" />
+                                <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_gravity="center_vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="@dimen/wb" n1:labelFor="@id/fcr" gcz="bk_" />
+                            </LinearLayout>
+                            <com.bytedance.tux.input.TuxTextView n1:textColor="?a3_" n1:id="@id/tv_market_detail_link" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:text="@null" n1:layout_marginStart="@dimen/vt" gcz="bka" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <androidx.recyclerview.widget.RecyclerView n1:id="@id/wj_" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" n1:layout_marginStart="@dimen/vl" n1:nestedScrollingEnabled="false" />
+                </LinearLayout>
+            </LinearLayout>
+        </X.02Ko>
+        <X.031L n1:textColor="?a22" n1:id="@id/efj" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="20.0dip" n1:layout_marginTop="20.0dip" n1:layout_marginRight="20.0dip" n1:layout_marginBottom="16.0dip" n1:text="@null" n1:layout_marginHorizontal="20.0dip" gca="ufs" gcz="bjw" />
+    </LinearLayout>
+</LinearLayout>

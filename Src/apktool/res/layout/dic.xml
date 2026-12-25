@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:gravity="center" n1:id="@id/tv_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginHorizontal="32.0dip" gcz="bje" />
+    <androidx.recyclerview.widget.RecyclerView n1:id="@id/whu" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" />
+    <X.031L n1:id="@id/eds" n1:layout_width="fill_parent" n1:layout_height="44.0dip" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="10.0dip" n1:layout_marginRight="32.0dip" n1:text="@null" n1:layout_marginHorizontal="32.0dip" gc9="o7y" gcz="bjo" />
+    <X.031L n1:id="@id/enf" n1:layout_width="fill_parent" n1:layout_height="44.0dip" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="10.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginBottom="12.0dip" n1:text="@null" n1:layout_marginHorizontal="32.0dip" gc9="o7y" gca="x7g" gcz="bjo" />
+</LinearLayout>

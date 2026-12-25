@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/m0u" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="14.0dip" n1:layout_alignParentTop="true" n1:importantForAccessibility="no" n1:layout_marginEnd="16.0dip" n1:layout_alignParentEnd="true" gdn="@raw/icon_x_mark_small" gdq="24.0dip" ge3="24.0dip" ggv="?a30" />
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/otd" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="44.0dip" n1:layout_centerHorizontal="true">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_currency_symbol" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bjh" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_money_amount" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="4.0dip" gcz="bje" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_subscription_slash" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="4.0dip" n1:text="/" gcz="bji" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_subscription_period" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="4.0dip" gcz="bji" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="bottom" n1:id="@id/tv_subscription_hint" n1:padding="4.0dip" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginBottom="4.0dip" n1:contentDescription="subscription hint" gdn="@raw/icon_info_circle" ggv="?vd" />
+    </LinearLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/tv_subscription_renew_info" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_below="@id/otd" n1:layout_centerHorizontal="true" gcz="bkc" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/tv_sandbox_hint" n1:visibility="invisible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:text="[environment:sandbox]" n1:layout_below="@id/tv_subscription_renew_info" n1:layout_centerHorizontal="true" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="none" n1:gravity="left" n1:id="@id/tv_service_link" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="44.0dip" n1:layout_below="@id/tv_subscription_renew_info" n1:paddingStart="1.0dip" n1:paddingEnd="1.0dip" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" gcz="bkc" />
+    <X.031L n1:textColor="?a1g" n1:id="@id/eff" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginBottom="12.0dip" n1:text="@null" n1:layout_below="@id/tv_service_link" n1:layout_alignParentBottom="true" n1:layout_centerHorizontal="true" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" />
+</RelativeLayout>

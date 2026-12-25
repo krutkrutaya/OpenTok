@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:background="@drawable/aol" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:id="@id/pjj" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <RelativeLayout n1:layout_width="fill_parent" n1:layout_height="44.0dip">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_centerInParent="true" gcz="bjo" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/ndg" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_centerVertical="true" n1:contentDescription="Close dislike reason dialog" n1:layout_marginEnd="16.0dip" n1:layout_alignParentEnd="true" gdn="@raw/icon_x_mark_small" ggv="?a30" />
+        </RelativeLayout>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="center_vertical" n1:id="@id/tv_select_hint" n1:layout_width="fill_parent" n1:layout_height="42.0dip" n1:paddingStart="16.0sp" gcz="bjq" />
+        <androidx.recyclerview.widget.RecyclerView n1:id="@id/wit" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        <LinearLayout n1:orientation="vertical" n1:id="@id/pi4" n1:paddingTop="12.0dip" n1:paddingBottom="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip">
+            <X.031L n1:textColor="@android:color/white" n1:id="@id/ekp" n1:background="@drawable/aot" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:text="@null" n1:contentDescription="Submit button for dislike reasons." gc9="o7y" gca="ufs" gcz="bjs" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

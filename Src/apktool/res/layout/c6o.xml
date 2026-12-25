@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/gx9" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" n1:layout_marginBottom="6.0dip" n1:layout_marginEnd="8.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/kjg" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip" c5d="@id/plc" c5j="sac" c61="@id/plc" c66="@id/plc">
+        <X.0kCL n1:textSize="12.0sp" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/ent" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="24.0dip" n1:maxWidth="77.0dip" n1:minWidth="64.0dip" n1:textAllCaps="false" n1:textAlignment="center" gc9="tiny" gcz="bkh" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a1g" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/ttv_coupon_status" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:textAllCaps="false" n1:paddingStart="8.0dip" n1:paddingEnd="8.0dip" gcz="bkh" />
+    </FrameLayout>
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="vertical" n1:id="@id/plc" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="8.0dip" n1:layout_marginStart="8.0dip" c5e="@id/hy7" c5k="@id/kjg" c62="sac" c66="sac">
+        <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <com.bytedance.lighten.loader.SmartImageView n1:id="@id/gy1" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="13.0dip" n1:layout_marginEnd="4.0dip" frv="2.0dip" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/hvi" n1:layout_width="wrap_content" n1:layout_height="19.0dip" n1:maxLines="1" gcz="bk9" />
+            <com.bytedance.tux.input.TuxTextView n1:ellipsize="end" n1:id="@id/tv_sub_title" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="4.0dip" gcz="bkv" />
+        </LinearLayout>
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/pj0" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <FrameLayout n1:layout_gravity="center_vertical" n1:id="@id/k75" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginEnd="4.0dip">
+                <com.bytedance.lighten.loader.SmartImageView n1:id="@id/y53" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+                <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|bottom" n1:id="@id/tiv_status" n1:background="@drawable/b51" n1:visibility="visible" n1:layout_width="8.0dip" n1:layout_height="8.0dip" gdn="@raw/icon_plus_fill" gdq="4.169983dip" ge3="4.169983dip" ggv="?a30" />
+            </FrameLayout>
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:id="@id/ttv_threshold_text" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxLines="2" gcz="bkr" />
+        </LinearLayout>
+    </LinearLayout>
+    <View n1:id="@id/hy7" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="2.0dip" n1:layerType="software" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip" c5e="@id/oej" c5j="sac" c62="sac" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/oej" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="32.0dip" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip" c5d="sac" c5j="sac" c62="sac">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/tv_cost_role" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginEnd="12.0dip" c5d="sac" c5k="@id/tv_terms_apply" c62="sac" c66="sac" gcz="bkg" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?bq" n1:id="@id/tv_terms_apply" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" c5d="sac" c5j="sac" c61="@id/tv_cost_role" c66="sac" gcz="bkg" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <FrameLayout n1:id="@id/gy3" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5j="sac" c66="sac">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a22" n1:id="@id/tv_coupon_number" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="X13" n1:layout_marginStart="5.0dip" n1:layout_marginEnd="5.0dip" gcz="bkv" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.18pe n1:id="@id/tako_bot_switch_scroller" n1:background="?a0z" n1:scrollbars="none" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:fillViewport="true">
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/tako_bot_switch_container" n1:layout_width="wrap_content" n1:layout_height="fill_parent">
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/tako_bot_main" n1:layout_width="wrap_content" n1:layout_height="fill_parent" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/tako_bot_sub" n1:layout_width="wrap_content" n1:layout_height="fill_parent" />
+        </LinearLayout>
+    </X.18pe>
+</LinearLayout>

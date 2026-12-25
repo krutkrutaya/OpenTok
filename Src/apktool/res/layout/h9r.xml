@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="horizontal" n1:background="@drawable/enm" n1:layout_width="fill_parent" n1:layout_height="64.0dip" n1:importantForAccessibility="yes" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="4.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0385 n1:layout_gravity="center_vertical" n1:id="@id/jga" n1:visibility="gone" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:src="@drawable/eno" n1:importantForAccessibility="no" n1:layout_marginStart="8.0dip" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/jg8" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0" n1:importantForAccessibility="no" n1:layout_marginStart="16.0dip" n1:paddingVertical="12.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="@color/kx" n1:id="@id/j_3" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:importantForAccessibility="no" c5e="@id/j9o" c5j="sac" c62="sac" c66="sac" c68="s6t" gcz="bka" gey="1.0dip" gg9="false" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="@color/kw" n1:gravity="center_vertical" n1:id="@id/j9o" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:maxLines="1" n1:importantForAccessibility="no" c5d="sac" c5j="sac" c62="sac" c65="@id/j_3" gcz="bkg" gey="1.0dip" gg9="false" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <include n1:layout_gravity="center_vertical" n1:id="@id/jg9" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="4.0dip" c5d="sac" c5k="@id/j9g" c66="sac" g6b="?f8i" layout="@layout/h9q" />
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/j9g" n1:layout_width="@dimen/aqt" n1:layout_height="@dimen/aqt" n1:contentDescription="@null" n1:layout_marginEnd="16.0dip" gdn="@raw/icon_chevron_right_offset_ltr" ggv="?f8i" />
+</LinearLayout>

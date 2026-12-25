@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/tako_standalone_main_container" n1:background="?a0t" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.02Kn n1:fitsSystemWindows="false" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <LinearLayout n1:orientation="vertical" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <FrameLayout n1:id="@id/tako_standalone_content_container" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+            <FrameLayout n1:id="@id/mtx" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        </LinearLayout>
+        <View n1:id="@id/qfm" n1:background="?a2m" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <FrameLayout n1:id="@id/qfl" n1:paddingTop="10.0dip" n1:visibility="gone" n1:fitsSystemWindows="false" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c53="com.google.android.material.bottomsheet.BottomSheetBehavior" />
+        <FrameLayout n1:id="@id/smz" n1:fitsSystemWindows="false" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c53="com.google.android.material.bottomsheet.BottomSheetBehavior" />
+        <FrameLayout n1:layout_gravity="bottom" n1:id="@id/e22" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    </X.02Kn>
+</FrameLayout>

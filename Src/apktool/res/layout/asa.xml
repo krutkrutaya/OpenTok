@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/rni" n1:paddingLeft="16.0dip" n1:paddingTop="10.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="10.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0339 n1:id="@id/rmi" n1:layout_width="48.0dip" n1:layout_height="48.0dip" c5w="sac" c62="sac" fn6="@color/gm" fn7="ff9" frc="true" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center_vertical" n1:layout_gravity="start" n1:id="@id/rmb" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="12.0dip" n1:layout_marginRight="20.0dip" n1:textDirection="locale" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="20.0dip" c5d="sac" c5k="@id/lwj" c5x="@id/rmi" c5z="@id/lwj" c61="@id/rmi" c66="sac" gcz="bk_" />
+    <X.032Z n1:id="@id/lwj" n1:layout_width="42.0dip" n1:layout_height="56.0dip" c5j="sac" c60="sac" c66="sac" fn6="?c6" frv="2.0dip" />
+</androidx.constraintlayout.widget.ConstraintLayout>

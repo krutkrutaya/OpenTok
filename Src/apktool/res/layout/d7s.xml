@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ViewFlipper n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:inAnimation="@anim/ch" n1:outAnimation="@anim/ci" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1Iy4 n1:layout_gravity="center|top" n1:orientation="horizontal" n1:id="@id/v8b" n1:clipChildren="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="36.0dip" />
+    <X.0bOI n1:layout_gravity="center|top" n1:orientation="vertical" n1:id="@id/v_5" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" />
+    <X.1Ixp n1:layout_gravity="center|top" n1:orientation="horizontal" n1:id="@id/v7a" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" />
+</ViewFlipper>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.tux.skeleton.TuxSkeletonLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" gfw="true" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <X.03GZ n1:layout_width="fill_parent" n1:layout_height="wrap_content" gg4="q_q">
+            <ImageView n1:layout_width="fill_parent" n1:layout_height="160.0dip" />
+        </X.03GZ>
+        <X.03GZ n1:layout_width="264.0dip" n1:layout_height="30.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginStart="16.0dip" gfv="wrap_content" gg4="wrap_content">
+            <ImageView n1:layout_width="264.0dip" n1:layout_height="30.0dip" />
+        </X.03GZ>
+        <X.03GZ n1:layout_width="160.0dip" n1:layout_height="18.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginStart="16.0dip" gfv="wrap_content" gg4="wrap_content">
+            <ImageView n1:layout_width="160.0dip" n1:layout_height="18.0dip" />
+        </X.03GZ>
+        <X.03GZ n1:layout_width="200.0dip" n1:layout_height="30.0dip" n1:layout_marginTop="26.0dip" n1:layout_marginStart="16.0dip" gfv="wrap_content" gg4="wrap_content">
+            <ImageView n1:layout_width="200.0dip" n1:layout_height="30.0dip" />
+        </X.03GZ>
+        <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip">
+            <X.03GZ n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="16.0dip" gfv="wrap_content" gg4="wrap_content">
+                <ImageView n1:layout_width="76.0dip" n1:layout_height="88.0dip" />
+            </X.03GZ>
+            <X.03GZ n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="16.0dip" gfv="wrap_content" gg4="wrap_content">
+                <ImageView n1:layout_width="76.0dip" n1:layout_height="88.0dip" />
+            </X.03GZ>
+            <X.03GZ n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="16.0dip" gfv="wrap_content" gg4="wrap_content">
+                <ImageView n1:layout_width="76.0dip" n1:layout_height="88.0dip" />
+            </X.03GZ>
+            <X.03GZ n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="16.0dip" gfv="wrap_content" gg4="wrap_content">
+                <ImageView n1:layout_width="76.0dip" n1:layout_height="88.0dip" />
+            </X.03GZ>
+        </LinearLayout>
+        <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip">
+            <X.03GZ n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="16.0dip" gfv="wrap_content" gg4="wrap_content">
+                <ImageView n1:layout_width="76.0dip" n1:layout_height="88.0dip" />
+            </X.03GZ>
+            <X.03GZ n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="16.0dip" gfv="wrap_content" gg4="wrap_content">
+                <ImageView n1:layout_width="76.0dip" n1:layout_height="88.0dip" />
+            </X.03GZ>
+            <X.03GZ n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="16.0dip" gfv="wrap_content" gg4="wrap_content">
+                <ImageView n1:layout_width="76.0dip" n1:layout_height="88.0dip" />
+            </X.03GZ>
+            <X.03GZ n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="16.0dip" gfv="wrap_content" gg4="wrap_content">
+                <ImageView n1:layout_width="76.0dip" n1:layout_height="88.0dip" />
+            </X.03GZ>
+        </LinearLayout>
+        <X.03GZ n1:layout_width="200.0dip" n1:layout_height="30.0dip" n1:layout_marginTop="32.0dip" n1:layout_marginStart="16.0dip" gfv="wrap_content" gg4="wrap_content">
+            <ImageView n1:layout_width="200.0dip" n1:layout_height="30.0dip" />
+        </X.03GZ>
+        <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip">
+            <X.03GZ n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="12.0dip" gfv="wrap_content" gg4="wrap_content">
+                <ImageView n1:layout_width="76.0dip" n1:layout_height="32.0dip" />
+            </X.03GZ>
+            <X.03GZ n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="12.0dip" gfv="wrap_content" gg4="wrap_content">
+                <ImageView n1:layout_width="76.0dip" n1:layout_height="32.0dip" />
+            </X.03GZ>
+            <X.03GZ n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="12.0dip" gfv="wrap_content" gg4="wrap_content">
+                <ImageView n1:layout_width="76.0dip" n1:layout_height="32.0dip" />
+            </X.03GZ>
+            <X.03GZ n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="12.0dip" gfv="wrap_content" gg4="wrap_content">
+                <ImageView n1:layout_width="76.0dip" n1:layout_height="32.0dip" />
+            </X.03GZ>
+        </LinearLayout>
+        <X.03GZ n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="32.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" gfv="wrap_content" gg4="q_q">
+            <ImageView n1:layout_width="fill_parent" n1:layout_height="36.0dip" />
+        </X.03GZ>
+    </LinearLayout>
+</com.bytedance.tux.skeleton.TuxSkeletonLayout>

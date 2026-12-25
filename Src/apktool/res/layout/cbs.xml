@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/ilz" n1:layout_width="@dimen/xx" n1:layout_height="@dimen/xx" n1:layout_marginTop="@dimen/yd" n1:importantForAccessibility="no" n1:layout_marginEnd="@dimen/yd" c5j="sac" c66="sac" gdn="@raw/icon_x_mark_small" ggv="?f9" />
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/ils" n1:layout_width="@dimen/xm" n1:layout_height="@dimen/xm" n1:layout_marginTop="@dimen/xg" n1:layout_marginStart="@dimen/xj" c62="sac" c66="sac" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:id="@id/ilp" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="@dimen/xw" c5d="@id/ils" c61="@id/ils" c66="@id/ils" gcz="bkc" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:id="@id/ilr" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/y4" n1:maxLines="1" n1:layout_marginStart="@dimen/xj" n1:layout_marginEnd="@dimen/y5" c5e="@id/ilq" c5j="sac" c62="sac" c65="@id/ils" gcz="bjw" />
+    <FrameLayout n1:id="@id/ilq" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:layout_marginStart="@dimen/xj" n1:layout_marginEnd="@dimen/yn" c5k="@id/ilz" c62="sac" c65="@id/ilr" />
+    <X.0OEv n1:id="@id/in1" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="@dimen/yn" n1:layout_marginStart="@dimen/xj" c5d="sac" c5k="@id/in1" c62="sac" fo_="?f6" />
+    <FrameLayout n1:id="@id/d1m" n1:clipChildren="false" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="@dimen/yd" c5d="@id/in1" c61="@id/in1" c66="@id/in1" />
+</merge>

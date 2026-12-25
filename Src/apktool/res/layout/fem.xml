@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ss.android.ugc.aweme.base.widget.FixedRatioFrameLayout n1:id="@id/wfp" n1:layout_width="120.0dip" n1:layout_height="160.0dip" n1:layout_marginRight="8.0dip" n1:layout_marginEnd="8.0dip" bxz="k2u" gjp="0.75" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0RF8 n1:id="@id/cover" n1:layout_width="fill_parent" n1:layout_height="fill_parent" bc0="ke9" bui="?a2n" c88="180.0dip" frv="2.0dip" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center_vertical" n1:id="@id/p68" n1:background="@drawable/d7e" n1:paddingLeft="5.0dip" n1:paddingRight="5.0dip" n1:layout_width="wrap_content" n1:layout_height="17.0dip" n1:layout_marginTop="4.0dip" n1:text="@null" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="4.0dip" n1:paddingHorizontal="5.0dip" gcz="bkh" />
+</com.ss.android.ugc.aweme.base.widget.FixedRatioFrameLayout>

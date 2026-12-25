@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.034K n1:id="@id/grp" n1:background="#73000000" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <RelativeLayout n1:id="@id/zqf" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <RelativeLayout n1:id="@id/video_survey_bg" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_centerInParent="true">
+            <com.bytedance.lighten.loader.SmartImageView n1:id="@id/video_cover" n1:background="@color/da" n1:layout_width="90.0dip" n1:layout_height="120.0dip" n1:layout_centerHorizontal="true" fn6="@color/da" frv="2.0dip" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:gravity="center" n1:id="@id/tv_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginBottom="16.0dip" n1:maxLines="3" n1:layout_below="@id/video_cover" n1:layout_centerHorizontal="true" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" gcz="bjl" gey="17.0dip" />
+            <androidx.recyclerview.widget.RecyclerView n1:gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/q1u" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_below="@id/tv_title" n1:layout_alignStart="@id/tv_title" n1:layout_alignEnd="@id/tv_title" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:id="@id/tv_options" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" n1:text="rating" n1:maxLines="1" n1:layout_below="@id/q1u" n1:layout_centerHorizontal="true" n1:layout_alignStart="@id/q1u" n1:layout_alignEnd="@id/q1u" gcz="bjv" gey="17.0dip" />
+            <X.0335 n1:enabled="false" n1:gravity="center" n1:id="@id/em6" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="44.0dip" n1:layout_marginTop="22.0dip" n1:layout_below="@id/tv_options" n1:layout_alignStart="@id/tv_title" n1:layout_alignEnd="@id/tv_title" gc5="false" gca="gk3" gcz="bjs" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f9" n1:gravity="center" n1:id="@id/tv_privacy" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_below="@id/em6" n1:paddingStart="10.0dip" n1:paddingEnd="10.0dip" n1:layout_alignStart="@id/em6" n1:layout_alignEnd="@id/em6" gcz="bkc" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <ViewStub n1:id="@id/x7s" n1:layout="@layout/bpf" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <com.bytedance.tux.icon.TuxIconView n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginBottom="24.0dip" n1:layout_alignParentBottom="true" n1:layout_centerHorizontal="true" gdn="@raw/icon_chevron_up_double_fill" gdw="true" ggv="?f9" />
+</X.034K>

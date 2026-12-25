@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/oht" n1:paddingTop="4.0dip" n1:paddingBottom="4.0dip" n1:layout_width="fill_parent" n1:layout_height="52.0dip"
+      xmlns:n1="http://schemas.android.com/apk/res/android">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/mi4" n1:layout_width="52.0dip" n1:layout_height="fill_parent" n1:importantForAccessibility="no" gdn="@raw/icon_block" gdq="20.0dip" ge3="20.0dip" ggv="?a30" />
+        <View n1:id="@id/osq" n1:background="?a30" n1:focusableInTouchMode="true" n1:layout_width="0.5dip" n1:layout_height="24.0dip" n1:alpha="0.2" />
+        <com.ss.android.ugc.tools.view.style.StyleTabLayout n1:id="@id/template_tab" n1:fadingEdgeLength="30.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:requiresFadingEdge="horizontal" n1:layout_marginStart="0.0dip" g0z="@android:color/transparent" g14="jxf" g1_="?f6" g1e="0.0dip" g1h="30.0dip" g1i="wqy" g1l="0.0dip" g1m="0.0dip" g5r="@style/a3q" />
+    </LinearLayout>
+    <RelativeLayout n2:layout_width="fill_parent" n2:layout_height="wrap_content"
+      xmlns:n2="http://schemas.android.com/apk/res/android">
+        <androidx.viewpager.widget.ViewPager n2:id="@id/viewpager" n2:layout_width="fill_parent" n2:layout_height="200.0dip" />
+        <RelativeLayout n2:id="@id/w3u" n2:layout_width="fill_parent" n2:layout_height="200.0dip">
+            <LinearLayout n2:orientation="horizontal" n2:id="@id/w45" n2:visibility="gone" n2:layout_width="wrap_content" n2:layout_height="wrap_content" n2:layout_marginBottom="130.0dip" n2:layout_centerInParent="true">
+                <com.bytedance.tux.icon.TuxIconView n2:id="@id/w3r" n2:layout_width="14.0dip" n2:layout_height="14.0dip" n2:layout_marginTop="1.0dip" n2:importantForAccessibility="no" gdn="@raw/icon_arrow_clockwise" ggv="?a30" />
+                <com.bytedance.tux.input.TuxTextView n2:textColor="?a30" n2:id="@id/w41" n2:layout_width="wrap_content" n2:layout_height="wrap_content" n2:text="@null" n2:layout_marginStart="5.0dip" gcz="bke" />
+            </LinearLayout>
+            <X.05hh n2:layout_gravity="center_vertical" n2:id="@id/text_template_loading_status" n2:visibility="visible" n2:layout_width="fill_parent" n2:layout_height="fill_parent" n2:layout_marginBottom="130.0dip" />
+        </RelativeLayout>
+    </RelativeLayout>
+</merge>

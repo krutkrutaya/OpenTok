@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/q9m" n1:background="?a0j" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:alpha="0.5" />
+    <LinearLayout n1:gravity="center_horizontal" n1:layout_gravity="center" n1:orientation="vertical" n1:id="@id/ccs" n1:paddingBottom="200.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <FrameLayout n1:layout_gravity="center" n1:layout_width="100.0dip" n1:layout_height="100.0dip">
+            <X.01de n1:layout_gravity="center" n1:id="@id/ccr" n1:layout_width="100.0dip" n1:layout_height="100.0dip" fcc="true" fce="@raw/tux_lottie_common_creation_ailoading_hex_large" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:layout_gravity="center" n1:id="@id/cct" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:textAlignment="center" gcz="bjh" />
+        </FrameLayout>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:id="@id/ccv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:textAlignment="center" gcz="bjl" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a0s" n1:id="@id/ccu" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:textAlignment="center" gcz="bka" />
+    </LinearLayout>
+    <LinearLayout n1:gravity="center" n1:layout_gravity="center" n1:orientation="vertical" n1:id="@id/cdn" n1:paddingBottom="200.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:id="@id/cdo" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:textAlignment="center" gcz="bjl" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a0s" n1:id="@id/cdp" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:text="@null" n1:textAlignment="center" gcz="bka" />
+        <X.031L n1:textColor="?gi" n1:id="@id/cdm" n1:layout_width="120.0dip" n1:layout_height="40.0dip" n1:layout_marginTop="24.0dip" n1:text="@null" gc6="true" gc9="o7y" gca="rjb" ggv="?gi" />
+    </LinearLayout>
+</FrameLayout>

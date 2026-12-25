@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_gravity="bottom" n1:id="@id/wfl" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/gs4" n1:padding="9.0dip" n1:layout_width="34.0dip" n1:layout_height="34.0dip" n1:layout_marginBottom="3.0dip" c5d="sac" c5j="sac" />
+    <RelativeLayout n1:id="@id/zpi" n1:background="@drawable/bjx" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5j="sac" c62="sac">
+        <X.01de n1:id="@id/ccx" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_centerInParent="true" />
+        <RelativeLayout n1:layout_gravity="center_horizontal" n1:id="@id/ccy" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="@dimen/vi" n1:minHeight="@dimen/yu" n1:layout_alignParentBottom="true" n1:layout_centerHorizontal="true">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:id="@id/hau" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:shadowDx="0.0" n1:shadowDy="1.0" n1:shadowRadius="12.0" n1:layout_centerVertical="true" n1:layout_marginStart="@dimen/vx" n1:fontFeatureSettings="tnum" gcz="bka" />
+            <View n1:id="@id/hat" n1:clickable="true" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:layout_centerVertical="true" n1:contentDescription="@string/fs2" n1:layout_marginStart="@dimen/vi" n1:layout_marginEnd="@dimen/vx" n1:layout_toEndOf="@id/hau" />
+        </RelativeLayout>
+        <FrameLayout n1:layout_gravity="center" n1:id="@id/g1v" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    </RelativeLayout>
+    <X.0p1k n1:layout_gravity="center" n1:id="@id/g1t" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <FrameLayout n1:id="@id/q3o" n1:background="@drawable/cpw" n1:layout_width="124.0dip" n1:layout_height="124.0dip" n1:layout_marginStart="@dimen/wb" c5w="sac" c66="sac">
+        <SurfaceView n1:id="@id/q3n" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_margin="@dimen/vx" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="@drawable/amy" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="12.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginRight="12.0dip" n1:layout_marginBottom="8.0dip" n1:layout_marginHorizontal="12.0dip" n1:layout_marginVertical="8.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/exf" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="6.0dip" c5d="sac" c5k="@id/exg" c62="sac" c66="sac" c6s="12.0dip">
+        <X.0311 n1:textColor="?a30" n1:textColorHint="?a38" n1:id="@id/exe" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.5dip" n1:layout_marginBottom="8.5dip" n1:hint="@null" n1:maxLines="3" n1:layout_marginVertical="8.5dip" gcz="bjm" />
+    </FrameLayout>
+    <FrameLayout n1:id="@id/exg" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="2.5dip" n1:layout_marginEnd="6.0dip" c5d="@id/exf" c5j="sac" c61="@id/exf" />
+</androidx.constraintlayout.widget.ConstraintLayout>

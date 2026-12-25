@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.034S n1:id="@id/k56" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/foj" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <androidx.appcompat.widget.AppCompatImageView n1:id="@id/nef" n1:layout_width="fill_parent" n1:layout_height="fill_parent" fx5="@drawable/eid" />
+        <X.1JGa n1:id="@id/ofc" n1:paddingLeft="4.0dip" n1:paddingTop="8.0dip" n1:paddingRight="4.0dip" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:paddingHorizontal="4.0dip" n1:paddingVertical="8.0dip" c5d="sac" c66="sac" />
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/foq" n1:background="@drawable/e5s" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="29.0dip" n1:layout_marginTop="190.0dip" n1:layout_marginStart="12.0dip" c62="sac" c66="sac">
+            <X.0bwZ n1:id="@id/nhe" n1:layout_width="22.0dip" n1:layout_height="22.0dip" n1:layout_marginStart="4.0dip" c5d="sac" c62="sac" c66="sac" g_i="22.0dip" />
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/nhg" n1:background="@drawable/e5t" n1:padding="3.0dip" n1:visibility="gone" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:layout_marginTop="10.0dip" n1:layout_marginStart="10.0dip" bzt="?ep0" c62="@id/nhe" c66="@id/nhe" g6b="?cce" />
+            <X.030i n1:textColor="?f_n" n1:ellipsize="end" n1:id="@id/tv_enlarge_nickname" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="48.0dip" n1:singleLine="true" n1:layout_marginStart="4.0dip" c5d="sac" c5k="@id/nhf" c61="@id/nhe" c66="sac" c6s="12.0dip" style="@style/aa0" />
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/nhf" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:layout_marginStart="6.0dip" n1:layout_marginEnd="4.0dip" bzt="@drawable/f31" c5d="@id/nhe" c5j="sac" c61="@id/tv_enlarge_nickname" c66="@id/nhe" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <X.030i n1:textSize="9.0sp" n1:textColor="?f_n" n1:id="@id/tv_compact_tag" n1:background="@drawable/e5r" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="4.0dip" n1:text="@null" n1:paddingStart="4.0dip" n1:paddingEnd="4.0dip" n1:layout_marginStart="4.0dip" c5d="sac" c62="sac" style="@style/aa_" />
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/foe" n1:background="@drawable/e5q" n1:padding="3.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="4.0dip" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="4.0dip" c5_="true" c5d="sac" c5j="sac" c5s="0.0" c62="sac">
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/ne_" n1:layout_width="12.0dip" n1:layout_height="12.0dip" bzt="?ep0" c03="?f8p" c5d="sac" c62="sac" c66="sac" g6b="?cce" />
+            <X.030i n1:textColor="?f_n" n1:ellipsize="end" n1:id="@id/tv_compact_nickname" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:singleLine="true" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="4.0dip" c5_="true" c5d="@id/ne_" c5k="@id/ne9" c5s="0.0" c61="@id/ne_" c66="@id/ne_" style="@style/aa_" />
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/ne9" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:layout_marginEnd="4.0dip" bzt="@drawable/f31" c5d="@id/ne_" c5j="sac" c66="@id/ne_" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <X.034a n1:layout_gravity="center_horizontal" n1:id="@id/view_loading" n1:padding="6.0dip" n1:layout_width="wrap_content" n1:layout_height="48.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <View n1:id="@id/view_compact_border" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</X.034S>

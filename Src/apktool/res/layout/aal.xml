@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/k8r" n1:layout_width="fill_parent" n1:layout_height="280.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/kbq" n1:layout_width="fill_parent" n1:layout_height="76.0dip" />
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="76.0dip">
+        <FrameLayout n1:id="@id/k69" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <X.1T6d n1:id="@id/videoEditView" n1:layout_width="fill_parent" n1:layout_height="wrap_content" bqp="72.0dip" bqq="4.0dip" c7w="36.0dip" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="@color/xk" n1:id="@id/tv_duration_indicator" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginStart="68.0dip" gcz="bkv" />
+        </FrameLayout>
+        <FrameLayout n1:id="@id/k4j" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    </LinearLayout>
+</FrameLayout>

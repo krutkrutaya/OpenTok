@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.1WWQ n1:id="@id/p35" n1:background="?fad" n1:layout_width="wrap_content" n1:layout_height="fill_parent" g_f="18.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0YkO n1:textSize="12.0dip" n1:textColor="?faq" n1:ellipsize="marquee" n1:id="@id/tv_progress" n1:focusable="true" n1:focusableInTouchMode="true" n1:fadingEdgeLength="16.0dip" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:singleLine="true" n1:marqueeRepeatLimit="marquee_forever" n1:requiresFadingEdge="horizontal" n1:textAlignment="viewStart" n1:paddingStart="12.0dip" n1:layout_marginEnd="4.0dip" c5d="sac" c5k="@id/nvp" c66="sac" style="@style/a_y" />
+    <X.0385 n1:id="@id/nvp" n1:padding="2.0dip" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:scaleType="centerInside" n1:layout_marginEnd="6.0dip" c5d="sac" c5j="sac" c66="sac" />
+</X.1WWQ>

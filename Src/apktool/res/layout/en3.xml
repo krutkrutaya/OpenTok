@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/fes" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/y8y" n1:layout_width="72.0dip" n1:layout_height="72.0dip" c62="sac" c66="sac" fn6="?cl" fn7="ffb" frv="@dimen/d_" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/y_n" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="2" n1:layout_marginStart="12.0dip" c5j="sac" c61="@id/y8y" c66="sac" gcz="bka" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/y9m" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginStart="12.0dip" c5j="sac" c61="@id/y8y" c65="@id/y_n" />
+    <X.01Y5 n1:id="@id/y8m" n1:layout_width="wrap_content" n1:layout_height="wrap_content" bf4="e21" boi="y8y,y_n,y9m" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/y9j" n1:background="@drawable/czr" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:layout_width="wrap_content" n1:layout_height="32.0dip" n1:layout_marginTop="16.0dip" n1:text="@null" n1:paddingHorizontal="16.0dip" c5j="sac" c65="@id/y8m" gcz="bka" />
+</androidx.constraintlayout.widget.ConstraintLayout>

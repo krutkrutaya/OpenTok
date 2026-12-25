@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="horizontal" n1:id="@id/sag" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="10.0dip" n1:layout_marginRight="10.0dip" n1:layout_marginHorizontal="10.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1SkU n1:id="@id/qsc" n1:paddingTop="12.5dip" n1:paddingBottom="12.5dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:layout_marginStart="0.0dip" n1:layout_marginEnd="0.0dip" bql="16" br6="?a32" br7="21.0sp" bs6="?oa" buh="12" fs2="5" fze="1" gie="true" gir="30.0dip" />
+    <X.1SkU n1:id="@id/hci" n1:paddingTop="12.5dip" n1:paddingBottom="12.5dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:layout_marginStart="0.0dip" n1:layout_marginEnd="0.0dip" bql="11" br6="?a32" br7="21.0sp" bs6="?oa" buh="31" fs2="5" fze="1" gie="true" gir="30.0dip" />
+    <X.1SkU n1:id="@id/year_picker" n1:paddingTop="12.5dip" n1:paddingBottom="12.5dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:layout_marginStart="0.0dip" n1:layout_marginEnd="0.0dip" bql="1900" br6="?a32" br7="21.0sp" bs6="?oa" buh="2100" fs2="5" fze="1900" gie="true" gir="30.0dip" />
+</LinearLayout>

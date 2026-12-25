@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="64.0dip" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textSize="15.0sp" n1:textColor="?a38" n1:id="@id/tv_item_rank_num" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:layout_marginTop="23.0dip" n1:layout_marginBottom="21.0dip" n1:layout_marginStart="16.0dip" c5d="sac" c62="sac" c66="sac" style="@style/aa3" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/n69" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:layout_marginStart="16.0dip" c5d="sac" c61="@id/tv_item_rank_num" c66="sac">
+        <X.0354 n1:id="@id/na7" n1:background="?ov" n1:visibility="gone" n1:layout_width="40.0dip" n1:layout_height="40.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" g_f="20.0dip" />
+        <ImageView n1:id="@id/n68" n1:layout_width="40.0dip" n1:layout_height="40.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/tv_item_user_name_container" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:paddingEnd="9.0dip" n1:layout_marginStart="12.0dip" c5d="sac" c5j="sac" c61="@id/n69" c66="sac">
+        <X.030i n1:textSize="15.0sp" n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/tv_item_user_name" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="13.0dip" n1:maxLines="1" c5e="@id/tv_item_coins_count" c62="sac" c66="sac" style="@style/a_l" />
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/m2o" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:layout_marginTop="6.0dip" bzt="?dn6" c62="sac" c65="@id/tv_item_user_name" />
+        <X.030i n1:textSize="12.0sp" n1:textColor="?a33" n1:ellipsize="end" n1:gravity="end|center" n1:id="@id/tv_item_coins_count" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:layout_marginBottom="13.0dip" n1:maxLines="1" n1:layout_marginStart="4.0dip" c5d="sac" c61="@id/m2o" c65="@id/tv_item_user_name" style="@style/aa3" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

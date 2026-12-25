@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ss.android.ugc.aweme.base.widget.FixedRatioFrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" bxz="k2u" gjp="0.5625" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/cover" n1:background="?c6" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:id="@id/hcb" n1:layout_width="36.0dip" n1:layout_height="36.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:id="@id/hcf" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bjp" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:id="@id/qs4" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bku" />
+    </LinearLayout>
+    <com.bytedance.tux.tag.TuxTag n1:layout_gravity="start|bottom" n1:id="@id/z8c" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_margin="6.0dip" n1:text="@null" gbr="?a0s" gcz="bkq" ge1="@raw/icon_star_ring" ggg="?a0g" ggi="o7y" ggj="?a0g" />
+    <X.031h n1:layout_gravity="start|bottom" n1:id="@id/dan" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_margin="8.0dip" gbq="qcv" />
+</com.ss.android.ugc.aweme.base.widget.FixedRatioFrameLayout>

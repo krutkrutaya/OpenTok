@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/q4g" n1:background="?cb" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/ir7" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c66="sac" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/fgu" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginTop="88.0dip" c5d="sac" c65="@id/ir7">
+        <X.0311 n1:textColor="?a30" n1:textColorHint="?a38" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/ir4" n1:focusable="true" n1:focusableInTouchMode="true" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip" n1:inputType="text" n1:imeOptions="actionDone" n1:textDirection="locale" n1:paddingStart="12.0dip" n1:paddingEnd="40.0dip" n1:layout_marginHorizontal="16.0dip" c66="sac" gcz="bjv" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/ir0" n1:visibility="gone" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginTop="14.0dip" n1:layout_marginEnd="32.0dip" c5j="sac" c66="sac" gdn="@raw/icon_x_mark_circle_fill" ggv="?a38" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/ir3" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginEnd="20.0dip" c5j="sac" c65="@id/ir4" gcz="bkc" />
+        <View n1:id="@id/sul" n1:layout_width="fill_parent" n1:layout_height="20.0dip" c65="@id/ir3" />
+        <X.031L n1:enabled="false" n1:id="@id/ir1" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="20.0dip" n1:text="@null" n1:layout_marginHorizontal="16.0dip" c5e="@id/su2" c65="@id/sul" c67="1.0" c6r="24.0dip" gca="ufs" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/ir5" n1:visibility="gone" n1:layout_width="12.0dip" n1:layout_height="12.0dip" c5d="@id/ir6" c62="@id/ir4" c66="@id/ir6" gdn="@raw/icon_color_warning_red" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a15" n1:ellipsize="end" n1:id="@id/ir6" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:maxLines="2" n1:layout_marginStart="32.0dip" c5_="true" c5k="@id/ir3" c5s="0.0" c62="sac" c65="@id/ir4" gcz="bke" />
+        <com.bytedance.tux.input.TuxTextView n1:id="@id/su2" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/ttsa_photo_viewPager_container" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5d="sac" c5j="sac" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/smk" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="8.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="8.0dip" c62="sac" c66="sac" gdn="@raw/icon_square_corner_border_fill" gdw="true" ggv="?a0p" />
+    <FrameLayout n1:id="@id/ttsa_photo_player_bottom_layout" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:id="@id/dkm" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="18.0dip">
+        <FrameLayout n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:paddingHorizontal="16.0dip">
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|center" n1:id="@id/jgj" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_x_mark_small" gdq="24.0dip" ge3="24.0dip" ggv="?a30" />
+        </FrameLayout>
+        <X.02Ko n1:id="@id/rou" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/xv_" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="28.0dip" n1:text="Here the title" gcz="bjh" />
+                <LinearLayout n1:gravity="center" n1:orientation="horizontal" n1:id="@id/zlo" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="6.5dip">
+                    <com.bytedance.tux.icon.TuxIconView n1:id="@id/zlu" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_camera_flash_fill" gdq="20.0dip" ge3="20.0dip" ggv="?cr" />
+                    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/zmi" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="here the retry count" gcz="bjq" />
+                </LinearLayout>
+                <FrameLayout n1:id="@id/mvd" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+                <FrameLayout n1:id="@id/f12" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+            </LinearLayout>
+        </X.02Ko>
+    </LinearLayout>
+    <androidx.cardview.widget.CardView n1:layout_gravity="center|top" n1:layout_width="wrap_content" n1:layout_height="wrap_content" bj2="?a2o" bj3="@dimen/d2" bj4="8.0dip" bot="3.0dip" gid="true">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/mk8" n1:layout_width="74.0dip" n1:layout_height="74.0dip" fn6="?ca" />
+    </androidx.cardview.widget.CardView>
+</FrameLayout>

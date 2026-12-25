@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:id="@id/rlk" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_margin="12.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0bxe n1:id="@id/m2i" n1:layout_width="20.0dip" n1:layout_height="24.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginRight="12.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="12.0dip" />
+    <LinearLayout n1:layout_gravity="center_vertical" n1:orientation="vertical" n1:id="@id/title_container" n1:paddingTop="16.0dip" n1:paddingBottom="16.0dip" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:minHeight="66.0dip" n1:layout_weight="1.0">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="@color/cy" n1:id="@id/tv_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:breakStrategy="simple" gcz="bjs" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="@color/cy" n1:id="@id/tv_content" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:breakStrategy="simple" gcz="bkr" />
+    </LinearLayout>
+    <X.030O n1:id="@id/fvb" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginLeft="12.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginRight="12.0dip" n1:src="@drawable/c3j" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" />
+</LinearLayout>

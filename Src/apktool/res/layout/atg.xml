@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/zw0" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:breakStrategy="simple" c62="sac" c66="sac" gcz="bjo"
+      xmlns:n1="http://schemas.android.com/apk/res/android" />
+    <com.bytedance.tux.input.TuxTextView n2:textColor="?a32" n2:id="@id/zvs" n2:visibility="gone" n2:layout_width="0.0dip" n2:layout_height="wrap_content" n2:layout_marginTop="4.0dip" n2:breakStrategy="simple" c5k="@id/zvw" c62="sac" c65="@id/zw0" gcz="bk_"
+      xmlns:n2="http://schemas.android.com/apk/res/android" />
+    <View n3:id="@id/zvt" n3:visibility="gone" n3:layout_width="44.0dip" n3:layout_height="44.0dip" c5d="@id/zvs" c5j="@id/zvs"
+      xmlns:n3="http://schemas.android.com/apk/res/android" />
+    <X.030e n4:id="@id/zvk" n4:visibility="gone" n4:layout_width="fill_parent" n4:layout_height="130.0dip" n4:layout_marginTop="8.0dip" c5j="sac" c62="sac" c65="@id/zw0"
+      xmlns:n4="http://schemas.android.com/apk/res/android" />
+    <X.030e n5:id="@id/zvw" n5:visibility="gone" n5:layout_width="56.0dip" n5:layout_height="56.0dip" n5:layout_marginTop="3.0dip" c5j="sac" c65="@id/zw0"
+      xmlns:n5="http://schemas.android.com/apk/res/android" />
+    <X.030e n6:id="@id/zvx" n6:visibility="gone" n6:layout_width="56.0dip" n6:layout_height="56.0dip" n6:layout_marginTop="11.0dip" c5j="sac" c65="@id/zvs"
+      xmlns:n6="http://schemas.android.com/apk/res/android" />
+    <androidx.constraintlayout.widget.ConstraintLayout n7:id="@id/zvz" n7:visibility="gone" n7:layout_width="0.0dip" n7:layout_height="wrap_content" n7:layout_marginTop="8.0dip" c5k="@id/zvx" c62="sac" c65="@id/zvs"
+      xmlns:n7="http://schemas.android.com/apk/res/android" />
+    <X.01Y5 n8:id="@id/zvl" n8:layout_width="wrap_content" n8:layout_height="wrap_content" bf4="e21" boi="zvz,zvk"
+      xmlns:n8="http://schemas.android.com/apk/res/android" />
+    <com.bytedance.tux.input.TuxTextView n9:textColor="?a38" n9:id="@id/zvp" n9:visibility="gone" n9:layout_width="wrap_content" n9:layout_height="wrap_content" n9:layout_marginTop="8.0dip" c62="sac" c65="@id/zvl" gcz="bk_"
+      xmlns:n9="http://schemas.android.com/apk/res/android" />
+</merge>

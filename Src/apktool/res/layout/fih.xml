@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:paddingTop="14.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.03G6 n1:id="@id/tux_tab_bar" n1:layout_width="fill_parent" n1:layout_height="wrap_content" b8l="?a2o" ggf="text" />
+    <FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <X.08Q8 n1:id="@id/u9e" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <LinearLayout n1:orientation="vertical" n1:id="@id/jzb" n1:background="?a2m" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:background="?a11" n1:layout_width="fill_parent" n1:layout_height="56.0dip">
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Filter" n1:maxLines="1" n1:layout_marginStart="12.0dip" gcz="bjs" />
+                <Space n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" />
+                <com.bytedance.tux.icon.TuxIconView n1:id="@id/m0w" n1:background="@drawable/d8h" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:layout_marginLeft="12.0dip" n1:layout_marginRight="12.0dip" n1:importantForAccessibility="no" n1:layout_marginHorizontal="12.0dip" gdn="@raw/icon_chevron_up_small_fill" gdq="20.0dip" ge3="20.0dip" ggv="?a1c" />
+            </LinearLayout>
+            <FrameLayout n1:id="@id/jz_" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <com.bytedance.tux.widget.RadiusLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" bpc="@dimen/d0" bpe="@dimen/d0">
+                    <X.032S n1:id="@id/jza" n1:background="?a11" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="24.0dip" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="16.0dip" />
+                </com.bytedance.tux.widget.RadiusLayout>
+            </FrameLayout>
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

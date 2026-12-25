@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="@drawable/fk8" n1:focusable="true" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="212.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textColor="?f8i" n1:gravity="start" n1:id="@id/h9z" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" n1:text="@null" n1:layout_marginStart="16.0dip" c62="sac" c66="sac" style="@style/a_l" />
+    <X.030i n1:textColor="?f8r" n1:id="@id/text_count" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="16.0dip" c5d="@id/h9z" c5j="sac" c66="@id/h9z" style="@style/a_j" />
+    <com.bytedance.android.live.design.widget.LiveEditText n1:textColor="?f8i" n1:textColorHint="?f8j" n1:ellipsize="end" n1:gravity="start" n1:id="@id/h_z" n1:background="@drawable/fka" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="75.0dip" n1:layout_marginTop="14.0dip" n1:hint="@null" n1:imeOptions="actionDone" n1:textCursorDrawable="@drawable/el0" n1:textAlignment="viewStart" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" bxt="qcv" c62="sac" c65="@id/h9z" style="@style/a_j" />
+    <RelativeLayout n1:id="@id/u5l" n1:layout_width="fill_parent" n1:layout_height="68.0dip" c5d="sac" c5j="sac" c62="sac">
+        <X.0367 n1:gravity="center" n1:id="@id/tv_item_sub_only_space_post_topic" n1:layout_width="fill_parent" n1:layout_height="44.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="12.0dip" n1:text="@null" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" style="@style/a8s" />
+    </RelativeLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

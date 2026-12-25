@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/qw9" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginHorizontal="16.0dip" c65="@id/xl8" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0353 n1:id="@id/qw8" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c66="sac" />
+    <X.0353 n1:id="@id/qw7" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:orientation="horizontal" n1:id="@id/qwa" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" c66="sac" c67="0.2">
+        <X.0353 n1:id="@id/qw5" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c62="sac" />
+        <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/qw_" n1:background="@drawable/eiy" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5j="sac" c62="sac" c66="sac">
+            <X.0353 n1:id="@id/qwb" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_marginStart="3.0dip" />
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_width="7.0dip" n1:layout_height="7.0dip" n1:layout_marginStart="3.0dip" bzt="?ej1" c0a="?f9a" />
+            <X.030i n1:textColor="?f_n" n1:id="@id/qwc" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+        </LinearLayout>
+        <X.0353 n1:id="@id/qw6" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5j="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

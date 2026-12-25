@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/odj" n1:layout_width="fill_parent" n1:layout_height="48.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/odc" n1:layout_width="48.0dip" n1:layout_height="48.0dip" c5d="sac" c62="sac" c66="sac">
+        <X.037n n1:layout_gravity="center" n1:id="@id/nku" n1:layout_width="48.0dip" n1:layout_height="48.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" fn6="@drawable/erw" fqd="k2b" frc="true" />
+        <X.0353 n1:layout_gravity="center" n1:id="@id/nkv" n1:visibility="gone" n1:layout_width="48.0dip" n1:layout_height="48.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+        <androidx.appcompat.widget.AppCompatImageView n1:layout_gravity="center_vertical" n1:id="@id/nkz" n1:visibility="gone" n1:layout_width="18.0dip" n1:layout_height="18.0dip" c5d="@id/nku" c5j="@id/nku" fx5="@drawable/f59" />
+        <androidx.appcompat.widget.AppCompatImageView n1:layout_gravity="center" n1:id="@id/nkw" n1:visibility="gone" n1:layout_width="48.0dip" n1:layout_height="48.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" fx5="@drawable/dt6" />
+        <X.030i n1:textColor="?cce" n1:id="@id/tv_head_view_avatar_countdown_text" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:includeFontPadding="false" c5d="@id/nkw" c5j="@id/nkw" c62="@id/nkw" c66="@id/nkw" style="@style/a_j" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/ojc" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="8.0dip" c5d="sac" c5j="sac" c61="@id/odc" c66="sac">
+        <X.0329 n1:textColor="?g_a" n1:ellipsize="end" n1:gravity="start" n1:id="@id/tv_user_name" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:includeFontPadding="false" n1:textAlignment="viewStart" n1:layout_marginEnd="3.0dip" c5_="true" c5k="@id/tv_first_turn" c62="sac" c66="sac" style="@style/a_l" />
+        <X.030i n1:textColor="?faq" n1:id="@id/tv_turn_label" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" c5_="true" c5k="@id/tv_first_turn" c62="sac" c65="@id/tv_user_name" style="@style/aa1" />
+        <X.030i n1:textColor="?f8p" n1:id="@id/tv_first_turn" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:includeFontPadding="false" n1:layout_marginEnd="2.0dip" c5j="sac" c66="sac" style="@style/a_y" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

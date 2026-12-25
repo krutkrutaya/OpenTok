@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:background="@drawable/ebq" n1:layout_width="@dimen/b99" n1:layout_height="wrap_content" n1:minWidth="@dimen/b99" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <RelativeLayout n1:id="@id/top_image_container" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <X.035M n1:id="@id/top_image" n1:layout_width="fill_parent" n1:layout_height="160.0dip" gau="@dimen/b98" gav="@dimen/b98" />
+        <X.0353 n1:id="@id/top_close" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginRight="16.0dip" n1:scaleType="centerInside" n1:layout_alignParentRight="true" n1:layout_marginEnd="16.0dip" n1:layout_alignParentEnd="true" fn6="@drawable/esz" fn7="ff9" />
+    </RelativeLayout>
+    <X.030i n1:textSize="17.0sp" n1:textColor="@color/a92" n1:gravity="center" n1:layout_gravity="center_horizontal" n1:id="@id/wej" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" bxt="qcv" />
+    <X.030i n1:textSize="14.0sp" n1:textColor="@color/a91" n1:gravity="center" n1:layout_gravity="center_horizontal" n1:id="@id/wei" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="15.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginRight="15.0dip" n1:lineSpacingExtra="2.0dip" n1:layout_marginStart="15.0dip" n1:layout_marginEnd="15.0dip" />
+    <View n1:id="@id/p0h" n1:layout_marginTop="24.0dip" style="@style/akl" />
+    <X.030i n1:id="@id/wee" n1:visibility="gone" style="@style/akk" />
+    <include n1:id="@id/wef" layout="@layout/gpi" />
+    <X.030i n1:textSize="14.0sp" n1:textColor="@color/a8y" n1:gravity="center" n1:id="@id/wed" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="32.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginRight="16.0dip" n1:drawableLeft="@drawable/et0" n1:drawablePadding="8.0dip" n1:lineSpacingExtra="2.0dip" n1:drawableStart="@drawable/et0" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" />
+</LinearLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <X.030b n1:id="@id/qcq" n1:layout_width="fill_parent" n1:layout_height="fill_parent"
+      xmlns:n1="http://schemas.android.com/apk/res/android" />
+    <X.032z n2:layout_gravity="right|top" n2:id="@id/fjp" n2:layout_width="wrap_content" n2:layout_height="wrap_content"
+      xmlns:n2="http://schemas.android.com/apk/res/android" />
+    <ImageView n3:layout_gravity="right|bottom" n3:id="@id/kut" n3:visibility="gone" n3:layout_width="wrap_content" n3:layout_height="wrap_content" n3:layout_marginRight="8.0dip" n3:layout_marginBottom="8.0dip" n3:src="@drawable/c29"
+      xmlns:n3="http://schemas.android.com/apk/res/android" />
+    <TextView n4:textSize="12.0sp" n4:textColor="@android:color/white" n4:layout_gravity="right|bottom" n4:id="@id/video_duration" n4:visibility="gone" n4:layout_width="wrap_content" n4:layout_height="wrap_content" n4:layout_marginRight="8.0dip" n4:layout_marginBottom="8.0dip"
+      xmlns:n4="http://schemas.android.com/apk/res/android" />
+</merge>

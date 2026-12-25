@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center" n1:orientation="vertical" n1:background="@drawable/aak" n1:layout_width="298.0dip" n1:layout_height="132.0dip" n1:paddingStart="12.0dip" n1:paddingEnd="12.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <TextView n1:textSize="16.0sp" n1:textColor="@color/bd" n1:ellipsize="end" n1:gravity="start|center" n1:id="@id/tv_search" n1:background="@drawable/aal" n1:layout_width="fill_parent" n1:layout_height="40.0dip" n1:text="@string/vnz" n1:maxLines="1" n1:drawablePadding="9.0dip" n1:layout_centerVertical="true" n1:drawableStart="@drawable/aaj" n1:drawableEnd="@drawable/aae" n1:paddingStart="12.75dip" n1:paddingEnd="13.519989dip" n1:layout_toStartOf="@id/nw3" n1:layout_alignParentStart="true" />
+    <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="56.0dip" n1:layout_marginTop="12.0dip">
+        <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:id="@id/pkf" n1:background="@drawable/aal" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0">
+            <ImageView n1:id="@id/niy" n1:layout_width="24.0dip" n1:layout_height="24.0dip" />
+            <TextView n1:textSize="13.0sp" n1:textColor="@color/bd" n1:id="@id/tv_following" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="1.0dip" n1:text="@string/vns" />
+        </LinearLayout>
+        <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:id="@id/pnx" n1:background="@drawable/aal" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0" n1:layout_marginStart="7.0dip" n1:layout_marginEnd="7.0dip">
+            <ImageView n1:id="@id/ntq" n1:layout_width="24.0dip" n1:layout_height="24.0dip" />
+            <TextView n1:textSize="13.0sp" n1:textColor="@color/bd" n1:id="@id/tv_post" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="1.0dip" n1:text="@string/vnt" />
+        </LinearLayout>
+        <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:id="@id/pl9" n1:background="@drawable/aal" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0">
+            <ImageView n1:id="@id/nmw" n1:layout_width="24.0dip" n1:layout_height="24.0dip" />
+            <TextView n1:textSize="13.0sp" n1:textColor="@color/bd" n1:id="@id/tv_inbox" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="1.0dip" n1:text="@string/vnu" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/cqx" n1:background="@drawable/ap5" n1:paddingTop="4.0dip" n1:paddingBottom="4.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="278.0dip" n1:paddingStart="4.0dip" n1:paddingEnd="8.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:layout_gravity="start|top" n1:id="@id/cqv" n1:clickable="false" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginEnd="6.0dip" frv="@dimen/d9" />
+    <LinearLayout n1:gravity="center_vertical" n1:layout_gravity="center_vertical" n1:orientation="vertical" n1:id="@id/o_e" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:gravity="start|center" n1:id="@id/crj" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+            <com.bytedance.tux.input.TuxTextView n1:theme="@style/i9" n1:textColor="?f6" n1:ellipsize="end" n1:gravity="start|center" n1:layout_gravity="start|center" n1:id="@id/cr2" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:singleLine="true" n1:textDirection="locale" n1:textAlignment="viewStart" c5k="@id/cr3" c62="sac" c66="sac" gcz="bke" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="start|center" n1:layout_gravity="start|center" n1:id="@id/cr3" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:singleLine="true" n1:textDirection="locale" n1:textAlignment="viewStart" c5j="sac" c61="@id/cr2" c66="sac" gcz="bke" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f8" n1:ellipsize="end" n1:gravity="start|center" n1:id="@id/cqn" n1:visibility="gone" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:singleLine="true" n1:textDirection="locale" n1:textAlignment="viewStart" gcz="bks" />
+    </LinearLayout>
+</LinearLayout>

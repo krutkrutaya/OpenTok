@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:clipChildren="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0ceC n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:fillViewport="true" n1:layout_below="@id/title_bar" c53="@null">
+        <FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="8.0dip">
+            <X.05oa n1:id="@id/yv_" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                <androidx.recyclerview.widget.RecyclerView n1:id="@id/wjc" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+            </X.05oa>
+            <X.05hh n1:id="@id/z13" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" gec="k2n" />
+        </FrameLayout>
+    </X.0ceC>
+</RelativeLayout>

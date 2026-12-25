@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.tux.skeleton.TuxSkeletonLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" gfw="true" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="horizontal" n1:paddingTop="8.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:paddingStart="6.0dip" n1:paddingEnd="6.0dip">
+        <LinearLayout n1:orientation="vertical" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:paddingEnd="3.0dip">
+            <X.03GZ n1:id="@id/view_left_1" n1:layout_width="fill_parent" n1:layout_height="256.0dip" gfv="256.0dip" gfw="true" gg1="10.0dip" gg4="q_q" />
+            <X.03GZ n1:id="@id/view_left_2" n1:layout_width="fill_parent" n1:layout_height="318.0dip" n1:layout_marginTop="6.0dip" gfv="318.0dip" gfw="true" gg1="10.0dip" gg4="q_q" />
+            <X.03GZ n1:id="@id/view_left_3" n1:layout_width="fill_parent" n1:layout_height="301.0dip" n1:layout_marginTop="6.0dip" gfv="301.0dip" gfw="true" gg1="10.0dip" gg4="q_q" />
+        </LinearLayout>
+        <LinearLayout n1:orientation="vertical" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:paddingStart="3.0dip">
+            <X.03GZ n1:id="@id/view_right_1" n1:layout_width="fill_parent" n1:layout_height="318.0dip" gfv="318.0dip" gfw="true" gg1="10.0dip" gg4="q_q" />
+            <X.03GZ n1:id="@id/view_right_2" n1:layout_width="fill_parent" n1:layout_height="303.0dip" n1:layout_marginTop="6.0dip" gfv="303.0dip" gfw="true" gg1="10.0dip" gg4="q_q" />
+            <X.03GZ n1:id="@id/view_right_3" n1:layout_width="fill_parent" n1:layout_height="219.0dip" n1:layout_marginTop="6.0dip" gfv="219.0dip" gfw="true" gg1="10.0dip" gg4="q_q" />
+        </LinearLayout>
+    </LinearLayout>
+</com.bytedance.tux.skeleton.TuxSkeletonLayout>

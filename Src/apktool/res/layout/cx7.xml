@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:elevation="4.0dip" n1:outlineAmbientShadowColor="?q0" bj2="?a2s" bj3="@dimen/dz" bj8="true" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/o2i" n1:paddingLeft="@dimen/vj" n1:paddingTop="12.0dip" n1:paddingRight="@dimen/vj" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:layout_marginBottom="4.0dip" n1:layout_marginVertical="4.0dip" n1:paddingHorizontal="@dimen/vj" n1:paddingVertical="12.0dip">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:importantForAccessibility="no" gdn="@raw/icon_two_same_person_fill" gdq="@dimen/vl" ge3="@dimen/vl" ggv="?a32" />
+        <Space n1:layout_width="8.0dip" n1:layout_height="wrap_content" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/text" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="2" n1:layout_weight="1.0" n1:layout_marginEnd="8.0dip" gcz="bkc" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/lyr" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:importantForAccessibility="no" n1:layout_marginStart="@dimen/wb" gdn="@raw/icon_chevron_right_slim_thin_ltr" gdq="14.0dip" ge3="7.0dip" ggv="?a33" />
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_gravity="center" n1:id="@id/y3w" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c59="true" c5_="true" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.00DK n1:orientation="vertical" n1:id="@id/lg0" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5n="0.5" />
+    <X.00DK n1:orientation="horizontal" n1:id="@id/lfk" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5n="0.5" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/let" n1:background="@drawable/ddt" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_marginTop="28.0dip" c5d="sac" c5i="172:228" c61="@id/lg0" c66="sac" c6c="0.435">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/les" n1:background="@drawable/ddu" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5i="1:1" c5j="sac" c62="sac" c66="sac" c6c="0.44">
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/lxk" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:contentDescription="upload" c5d="sac" c5j="sac" c5r="0.5" c62="sac" c66="sac" c6c="0.5" gdn="@raw/icon_plus_fill" ggv="?a0p" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.bytedance.tux.widget.RadiusLayout n1:id="@id/daa" n1:layout_width="0.0dip" n1:layout_height="0.0dip" bpb="@dimen/ap6" c5d="sac" c5i="172:228" c5k="@id/lg0" c66="sac" c6c="0.435" fp6="?a0p">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/nen" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    </com.bytedance.tux.widget.RadiusLayout>
+    <View n1:background="?vo" n1:visibility="invisible" n1:layout_width="1.0px" n1:layout_height="fill_parent" c62="@id/lg0" />
+    <View n1:background="?vo" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="1.0px" c65="@id/lfk" />
+</androidx.constraintlayout.widget.ConstraintLayout>

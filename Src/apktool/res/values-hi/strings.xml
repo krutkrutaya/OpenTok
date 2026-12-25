@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gi_">चालू करें</string>
+    <string name="gia">जब तक आप Google Play सेवाएं चालू नहीं करते, %1$s काम नहीं करेगा.</string>
+    <string name="gib">Google Play सेवाएं चालू करें</string>
+    <string name="gic">इंस्टॉल करें</string>
+    <string name="gid">%1$s उन Google Play सेवाओं के बिना नहीं चलेगा जो आपके डिवाइस में उपलब्ध नहीं हैं.</string>
+    <string name="gie">Google Play सेवाएं इंस्टॉल करें</string>
+    <string name="gif">Google Play सेवाएं उपलब्ध हैं</string>
+    <string name="gig">Google Play सेवाओं से जुड़ी गड़बड़ी</string>
+    <string name="gih">%1$s को Google Play सेवाओं के साथ समस्या आ रही है. कृपया फिर से कोशिश करें.</string>
+    <string name="gii">%1$s उन Google Play सेवाओं के बिना नहीं चलेगा, जो आपके डिवाइस पर काम नहीं करती हैं.</string>
+    <string name="gij">अपडेट करें</string>
+    <string name="gik">%1$s तब तक नहीं चलेगा जब तक आप Google Play सेवाओं को अपडेट नहीं करते.</string>
+    <string name="gil">Google Play सेवाओं को अपडेट करें</string>
+    <string name="gim">%1$s उन Google Play सेवाओं के बिना नहीं चलेगा जो अभी अपडेट हो रही हैं.</string>
+    <string name="gin">Google Play सेवाओं के नए वर्शन की ज़रूरत है. यह जल्द ही अपने आप अपडेट हो जाएगा.</string>
+    <string name="nqs">@android:string/ok</string>
+</resources>

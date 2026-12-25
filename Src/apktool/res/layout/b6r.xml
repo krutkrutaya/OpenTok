@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/hju" n1:layout_width="16.0dip" n1:layout_height="0.0dip" />
+    <FrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <X.0kLQ n1:gravity="center_vertical" n1:id="@id/mt_" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:inputType="number" bnq="15.0dip" />
+        <LinearLayout n1:gravity="center_vertical" n1:layout_gravity="end|bottom" n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="fill_parent">
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/lz2" n1:visibility="gone" n1:layout_width="14.0dip" n1:layout_height="14.0dip" gdn="@drawable/fq0" ggv="?a33" />
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/lzg" n1:layout_width="20.0dip" n1:layout_height="20.0dip" gdn="@raw/icon_camera" ggv="?a33" />
+            <androidx.appcompat.widget.LinearLayoutCompat n1:orientation="horizontal" n1:id="@id/wo6" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/nma" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:layout_marginEnd="2.0dip"
+      xmlns:n1="http://schemas.android.com/apk/res/android" />
+    <com.bytedance.tux.input.TuxTextView n2:textColor="?f8" n2:ellipsize="end" n2:id="@id/tv_promotion" n2:layout_width="wrap_content" n2:layout_height="wrap_content" n2:maxLines="1" gcz="bkg" gey="10.0dip"
+      xmlns:n2="http://schemas.android.com/apk/res/android" />
+    <com.bytedance.tux.input.TuxTextView n3:textColor="?f8" n3:ellipsize="end" n3:id="@id/tv_promotion_extra" n3:layout_width="wrap_content" n3:layout_height="wrap_content" n3:maxLines="1" n3:layout_marginStart="2.0dip" gcz="bkg" gey="10.0dip"
+      xmlns:n3="http://schemas.android.com/apk/res/android" />
+</merge>

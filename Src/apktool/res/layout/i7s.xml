@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.02Ko n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:fillViewport="true" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <X.0329 n1:textColor="?f8n" n1:ellipsize="end" n1:background="?c9r" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" style="@style/a_j" />
+        <X.0329 n1:textColor="?f3k" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:text="@null" n1:textAlignment="viewStart" n1:paddingStart="16.0dip" style="@style/a_y" />
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/fps" n1:layout_width="fill_parent" n1:layout_height="72.0dip" n1:layout_marginTop="4.0dip" n1:alpha="0.4">
+            <ImageView n1:id="@id/nir" n1:background="@drawable/fc9" n1:paddingLeft="3.5dip" n1:paddingTop="3.5dip" n1:paddingRight="3.5dip" n1:paddingBottom="3.5dip" n1:layout_width="0.0dip" n1:layout_height="51.0dip" n1:src="@drawable/fby" n1:scaleType="fitXY" n1:paddingStart="3.5dip" n1:paddingEnd="3.5dip" n1:layout_marginStart="16.0dip" c5d="sac" c5k="@id/nhq" c62="sac" c66="sac" />
+            <LinearLayout n1:orientation="horizontal" n1:id="@id/pkd" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="@id/nir" c5w="@id/nir" c60="@id/nir" c66="@id/nir">
+                <ImageView n1:id="@id/nrw" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:src="@drawable/fbx" />
+                <X.030i n1:textColor="?f5l" n1:layout_gravity="center_vertical" n1:id="@id/tv_panel" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="8.0dip" style="@style/a_l" />
+            </LinearLayout>
+            <ImageView n1:id="@id/nhq" n1:paddingLeft="3.5dip" n1:paddingTop="3.5dip" n1:paddingRight="3.5dip" n1:paddingBottom="3.5dip" n1:layout_width="0.0dip" n1:layout_height="48.0dip" n1:src="@drawable/fbv" n1:scaleType="fitXY" n1:paddingStart="3.5dip" n1:paddingEnd="3.5dip" n1:layout_marginStart="3.0dip" n1:layout_marginEnd="16.0dip" c5d="sac" c5j="sac" c61="@id/nir" c66="sac" />
+            <LinearLayout n1:orientation="horizontal" n1:id="@id/pk3" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="@id/nhq" c5w="@id/nhq" c60="@id/nhq" c66="@id/nhq">
+                <ImageView n1:id="@id/nk8" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:src="@drawable/fbw" />
+                <X.030i n1:textColor="?f5l" n1:layout_gravity="center_vertical" n1:id="@id/tv_grid" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="8.0dip" style="@style/a_l" />
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <RelativeLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <X.0329 n1:textColor="?ccj" n1:id="@id/tv_fix_window_title" n1:paddingTop="6.0dip" n1:paddingBottom="6.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="11.0dip" n1:text="@null" n1:layout_marginStart="16.0dip" n1:layout_alignParentStart="true" n1:paddingVertical="6.0dip" style="@style/a_l" />
+            <X.0329 n1:textColor="?f8p" n1:id="@id/tv_fix_window_description" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" n1:layout_marginBottom="16.0dip" n1:text="@null" n1:layout_below="@id/tv_fix_window_title" n1:lineSpacingExtra="3.0dip" n1:textAlignment="viewStart" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" n1:layout_alignParentStart="true" style="@style/a_y" />
+            <RelativeLayout n1:id="@id/kb6" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_alignTop="@id/tv_fix_window_title" n1:layout_alignBottom="@id/tv_fix_window_title" n1:layout_marginEnd="16.0dip" n1:layout_alignParentEnd="true">
+                <X.0388 n1:id="@id/zto" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:checked="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+        <View n1:background="?f3g" n1:layout_width="fill_parent" n1:layout_height="8.0dip" />
+        <X.0329 n1:textColor="?f3k" n1:id="@id/tv_layout_permission" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginBottom="4.0dip" n1:text="@null" n1:textAlignment="viewStart" n1:paddingStart="16.0dip" style="@style/a_y" />
+        <RelativeLayout n1:id="@id/clg" n1:layout_width="fill_parent" n1:layout_height="52.0dip">
+            <X.0329 n1:textColor="?ccj" n1:ellipsize="end" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="2" n1:layout_centerVertical="true" n1:textAlignment="viewStart" n1:paddingStart="16.0dip" n1:layout_marginEnd="12.0dip" n1:layout_toStartOf="@id/viewer_permission_switch_layout" n1:layout_alignParentStart="true" style="@style/a_j" />
+            <RelativeLayout n1:id="@id/viewer_permission_switch_layout" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_centerVertical="true" n1:layout_marginEnd="16.0dip" n1:layout_alignParentEnd="true">
+                <X.0388 n1:id="@id/zv3" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:checked="true" n1:layout_centerVertical="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+        <RelativeLayout n1:id="@id/rwm" n1:layout_width="fill_parent" n1:layout_height="52.0dip">
+            <X.0329 n1:textColor="?f8i" n1:ellipsize="end" n1:id="@id/rwo" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="2" n1:layout_centerVertical="true" n1:textAlignment="viewStart" n1:paddingStart="16.0dip" n1:layout_marginEnd="12.0dip" n1:layout_toStartOf="@id/rwn" n1:layout_alignParentStart="true" style="@style/a_j" />
+            <RelativeLayout n1:id="@id/rwn" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_centerVertical="true" n1:layout_marginEnd="16.0dip" n1:layout_alignParentEnd="true">
+                <X.0388 n1:id="@id/zu4" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:checked="true" n1:layout_centerVertical="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+        <RelativeLayout n1:id="@id/kmr" n1:layout_width="fill_parent" n1:layout_height="52.0dip">
+            <X.0329 n1:textColor="?f8i" n1:ellipsize="end" n1:id="@id/kmx" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="2" n1:layout_centerVertical="true" n1:textAlignment="viewStart" n1:paddingStart="16.0dip" n1:layout_marginEnd="12.0dip" n1:layout_toStartOf="@id/kms" n1:layout_alignParentStart="true" style="@style/a_j" />
+            <RelativeLayout n1:id="@id/kms" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_centerVertical="true" n1:layout_marginEnd="16.0dip" n1:layout_alignParentEnd="true">
+                <X.0388 n1:id="@id/ztq" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:checked="true" n1:layout_centerVertical="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+        <RelativeLayout n1:id="@id/kh4" n1:layout_width="fill_parent" n1:layout_height="52.0dip">
+            <X.0329 n1:textColor="?f8i" n1:ellipsize="end" n1:id="@id/kh6" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="2" n1:layout_centerVertical="true" n1:textAlignment="viewStart" n1:paddingStart="16.0dip" n1:layout_marginEnd="12.0dip" n1:layout_toStartOf="@id/kh5" n1:layout_alignParentStart="true" style="@style/a_j" />
+            <RelativeLayout n1:id="@id/kh5" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_centerVertical="true" n1:layout_marginEnd="16.0dip" n1:layout_alignParentEnd="true">
+                <X.0388 n1:id="@id/ztp" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:checked="true" n1:layout_centerVertical="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+        <RelativeLayout n1:id="@id/s4i" n1:layout_width="fill_parent" n1:layout_height="52.0dip">
+            <X.0329 n1:textColor="?f8i" n1:ellipsize="end" n1:id="@id/s4m" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="2" n1:layout_centerVertical="true" n1:textAlignment="viewStart" n1:paddingStart="16.0dip" n1:layout_marginEnd="12.0dip" n1:layout_toStartOf="@id/s4j" n1:layout_alignParentStart="true" style="@style/a_j" />
+            <RelativeLayout n1:id="@id/s4j" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_centerVertical="true" n1:layout_marginEnd="16.0dip" n1:layout_alignParentEnd="true">
+                <X.0388 n1:id="@id/zu7" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:checked="true" n1:layout_centerVertical="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+    </LinearLayout>
+</X.02Ko>

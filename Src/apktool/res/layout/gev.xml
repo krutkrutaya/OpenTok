@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:paddingBottom="20.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textColor="?fan" n1:id="@id/mrf" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:includeFontPadding="false" c62="sac" c66="sac" style="@style/a_n" />
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/jpj" n1:paddingTop="6.0dip" n1:paddingBottom="6.0dip" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:paddingStart="2.0dip" n1:paddingEnd="10.0dip" n1:paddingVertical="6.0dip" bzt="?e5f" c0a="?faq" c5d="@id/mrf" c61="@id/mrf" c66="@id/mrf" />
+    <ImageView n1:id="@id/eag" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="140.0dip" n1:layout_marginBottom="16.0dip" n1:scaleType="fitCenter" n1:layout_marginStart="41.0dip" n1:layout_marginEnd="41.0dip" c5j="sac" c62="sac" c65="@id/mrf" />
+    <include n1:id="@id/n3r" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c65="@id/eag" layout="@layout/geu" />
+    <include n1:id="@id/n57" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" c65="@id/n3r" layout="@layout/geu" />
+    <include n1:id="@id/n5u" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" c65="@id/n57" layout="@layout/geu" />
+</androidx.constraintlayout.widget.ConstraintLayout>

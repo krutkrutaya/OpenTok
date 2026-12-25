@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:background="?a0t" n1:paddingTop="2.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.03G6 n1:id="@id/ty9" n1:background="?a0t" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gge="false" />
+    <View n1:id="@id/ty_" n1:background="?a1e" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="1.0dip" />
+</LinearLayout>

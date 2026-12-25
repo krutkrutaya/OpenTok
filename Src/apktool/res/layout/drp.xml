@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.tux.widget.RadiusLayout n1:id="@id/va9" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1P18 n1:id="@id/xb_" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/xb6" n1:layout_width="fill_parent" n1:layout_height="52.0dip" />
+        <X.032S n1:scrollbarThumbVertical="@drawable/a6t" n1:scrollbarStyle="outsideInset" n1:id="@id/xb9" n1:paddingTop="8.0dip" n1:paddingBottom="8.0dip" n1:scrollbars="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_below="@id/xb6" n1:fadeScrollbars="false" />
+        <RelativeLayout n1:id="@id/xb3" n1:background="@android:color/transparent" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_alignBottom="@id/xb9">
+            <View n1:background="?a1d" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="1.0px" />
+            <LinearLayout n1:gravity="center_horizontal" n1:orientation="horizontal" n1:padding="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <X.031L n1:id="@id/xb7" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:layout_marginEnd="4.0dip" gc9="o7y" gca="x7g" />
+                <X.031L n1:enabled="false" n1:id="@id/xb8" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:layout_marginStart="4.0dip" gc9="o7y" gca="ufs" />
+            </LinearLayout>
+        </RelativeLayout>
+    </X.1P18>
+</com.bytedance.tux.widget.RadiusLayout>

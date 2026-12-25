@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/gl6" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:focusable="true" n1:focusableInTouchMode="true" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/c2z" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5j="sac" c62="sac" c66="sac">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/c2y" n1:layout_width="104.0dip" n1:layout_height="104.0dip" bc0="ff9" c62="sac" c66="sac" fn6="@drawable/b9m" fn7="ff9" frv="@dimen/d6" />
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/s3l" n1:layout_width="104.0dip" n1:layout_height="104.0dip" c62="sac" c66="sac" fn6="?xp" frv="@dimen/d6" />
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/c2u" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:minHeight="76.0dip" n1:layout_marginStart="12.0dip" c5j="sac" c61="@id/c2y" c66="@id/c2y" c6v="16.0dip">
+            <X.17bQ n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/c35" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:textAlignment="viewStart" c5j="sac" c62="sac" c66="sac" gcz="bke" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/c34" n1:layout_width="0.0dip" n1:layout_height="20.0dip" n1:layout_marginTop="2.0dip" n1:maxLines="1" n1:textAlignment="viewStart" c5j="sac" c62="sac" c65="@id/c35" gcz="bkg" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center_vertical" n1:id="@id/c32" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="20.0dip" n1:layout_marginTop="2.0dip" n1:labelFor="@id/c2s" bwt="olu" c5j="sac" c62="sac" c65="@id/c34" gcz="bkh" />
+            <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/c4t" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" c5j="sac" c62="sac" c65="@id/c32">
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/c4o" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="4.5" n1:maxLines="1" c62="sac" c66="sac" gcz="bkh" />
+                <com.bytedance.tux.icon.TuxIconView n1:id="@id/c4n" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="2.0dip" c5d="sac" c61="@id/c4o" c66="sac" gdn="@raw/icon_star_fill" ggv="?a30" />
+                <LinearLayout n1:id="@id/c4s" n1:layout_width="wrap_content" n1:layout_height="0.0dip" n1:paddingStart="4.0dip" n1:paddingEnd="4.0dip" c5d="@id/c4n" c5k="@id/c4q" c5s="0.0" c5t="s6t" c61="@id/c4n" c66="@id/c4n">
+                    <View n1:background="?a1e" n1:layout_width="1.0dip" n1:layout_height="fill_parent" />
+                </LinearLayout>
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:gravity="start" n1:id="@id/c4r" n1:visibility="invisible" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="8.9K+ sold" n1:maxLines="1" c5_="true" c5j="sac" c61="@id/c4s" c66="sac" gcz="bkg" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:gravity="start" n1:id="@id/c4q" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="8.9K+ sold" n1:maxLines="1" c5_="true" c61="@id/c4s" c66="sac" gcz="bkg" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <ViewStub n1:gravity="bottom" n1:id="@id/c31" n1:visibility="visible" n1:inflatedId="@id/c31" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" bwt="olu" bwv="2" c5d="@id/c2y" c5k="@id/c2s" c62="@id/c2u" />
+        <X.039z n1:id="@id/c2s" n1:focusable="false" n1:focusableInTouchMode="false" n1:visibility="visible" n1:clickable="false" n1:duplicateParentState="false" n1:layout_width="24.0dip" n1:layout_height="24.0dip" c5d="@id/c2y" c5j="sac" gce="fmn" gcf="qcv" />
+        <View n1:id="@id/c2t" n1:layout_width="28.0dip" n1:layout_height="28.0dip" c5d="sac" c5j="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

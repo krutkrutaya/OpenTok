@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:orientation="horizontal" n1:id="@id/nn_" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.037n n1:id="@id/nn5" n1:background="@drawable/dpp" n1:padding="0.5dip" n1:layout_width="56.5dip" n1:layout_height="56.5dip" n1:layout_marginTop="10.0dip" n1:src="@drawable/erw" n1:layout_marginStart="16.0dip" c5e="@id/w0f" c62="sac" c66="sac" c6r="10.0dip" fn6="@drawable/erw" frc="true" />
+    <X.1Kgh n1:id="@id/pff" n1:visibility="gone" n1:layout_width="18.0dip" n1:layout_height="18.0dip" c5d="@id/nn5" c5j="@id/nn5" />
+    <X.0385 n1:id="@id/user_status_icon" n1:background="@drawable/eio" n1:visibility="gone" n1:layout_width="18.0dip" n1:layout_height="18.0dip" c5d="@id/nn5" c5j="@id/nn5" />
+    <ViewStub n1:id="@id/tv_cross_arc_test_inner_channel_id" n1:layout="@layout/ha1" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c62="@id/nn5" c66="@id/nn5" />
+    <ViewStub n1:id="@id/tv_cross_arc_test_group_channel_id" n1:layout="@layout/ha0" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="@id/nn5" c62="@id/nn5" />
+    <LinearLayout n1:gravity="start" n1:orientation="vertical" n1:id="@id/ojc" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" c5d="@id/nn5" c5k="@id/ebp" c61="@id/nn5" c66="@id/nn5" c6s="110.0dip">
+        <LinearLayout n1:gravity="start|center" n1:orientation="horizontal" n1:id="@id/oj9" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+            <X.030i n1:textSize="14.0sp" n1:textColor="?f8i" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/tv_invite_list_username" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:includeFontPadding="false" n1:layout_weight="1.0" style="@style/a_x" />
+            <ViewStub n1:id="@id/nn6" n1:layout="@layout/h_x" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="4.0dip" />
+            <ViewStub n1:id="@id/tv_invite_list_username_dot" n1:layout="@layout/h_v" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="2.0dip" n1:layout_marginEnd="2.0dip" />
+            <ViewStub n1:id="@id/tv_invite_list_username_tag" n1:layout="@layout/h_w" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+            <ViewStub n1:id="@id/tv_eoy_global_tag" n1:layout="@layout/h_u" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="3.0dip" />
+        </LinearLayout>
+        <ViewStub n1:id="@id/o_s" n1:layout="@layout/haa" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:layout_marginBottom="2.0dip" n1:layout_marginVertical="2.0dip" />
+        <ViewStub n1:id="@id/tv_missed_invite_tag" n1:layout="@layout/h_p" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" />
+        <ViewStub n1:id="@id/ogp" n1:layout="@layout/h_y" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" />
+        <ViewStub n1:id="@id/ojk" n1:layout="@layout/ha3" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+        <ViewStub n1:id="@id/od5" n1:layout="@layout/h_o" n1:layout_width="wrap_content" n1:layout_height="20.0dip" n1:layout_marginTop="2.0dip" />
+        <ViewStub n1:id="@id/tv_similar_interest" n1:layout="@layout/h_z" n1:layout_width="wrap_content" n1:layout_height="20.0dip" n1:layout_marginTop="2.0dip" />
+        <ViewStub n1:id="@id/oeq" n1:layout="@layout/h_q" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" />
+        <ViewStub n1:id="@id/tv_invite_list_reason" n1:layout="@layout/h_m" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" />
+        <ViewStub n1:id="@id/tv_offlive_invite_status" n1:layout="@layout/h_r" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" />
+    </LinearLayout>
+    <ViewStub n1:id="@id/w0f" n1:layout="@layout/h_t" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="10.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/nn5" />
+    <X.0367 n1:id="@id/ebp" n1:layout_width="88.0dip" n1:layout_height="32.0dip" n1:text="@null" n1:layout_marginEnd="16.0dip" c5d="@id/nn5" c5j="sac" c66="@id/nn5" style="@style/a95" />
+    <View n1:id="@id/n19" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="@id/ebp" c5j="@id/ebp" c62="@id/ebp" c66="@id/ebp" />
+    <X.0367 n1:id="@id/ebq" n1:visibility="gone" n1:layout_width="88.0dip" n1:layout_height="32.0dip" n1:text="@null" n1:layout_marginEnd="16.0dip" c5d="@id/nn5" c5j="sac" c66="@id/nn5" style="@style/a95" />
+</androidx.constraintlayout.widget.ConstraintLayout>

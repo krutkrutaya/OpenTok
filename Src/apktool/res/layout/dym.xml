@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <FrameLayout n1:id="@id/plx" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:paddingStart="@dimen/a_l" c62="sac" c66="sac"
+      xmlns:n1="http://schemas.android.com/apk/res/android">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="start|center" n1:id="@id/onl" n1:visibility="gone" n1:layout_width="@dimen/a_x" n1:layout_height="@dimen/a_x" c00="0.6" c0d="0.6" />
+        <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/plw" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="fill_parent" />
+    </FrameLayout>
+    <X.032V n2:id="@id/zxy" n2:fadingEdgeLength="30.0dip" n2:layout_width="0.0dip" n2:layout_height="fill_parent" n2:requiresFadingEdge="horizontal" n2:layout_marginStart="16.0dip" c5k="@id/pok" c62="sac" c66="sac" c6u="16.0dip" g0z="@color/zm" g1_="?g_0" g1a="@color/a2t" g1b="@color/a5s" g1c="true" g1h="@dimen/a_u" g1o="@null" g1p="?g_0" g1q="@color/a2t" g1r="@color/a5s" g1t="@style/rx" g1u="?g_d" g1v="@color/a31" g1w="@color/a60"
+      xmlns:n2="http://schemas.android.com/apk/res/android" />
+    <LinearLayout n3:gravity="center_vertical" n3:orientation="horizontal" n3:id="@id/pok" n3:visibility="gone" n3:layout_width="wrap_content" n3:layout_height="fill_parent" n3:paddingEnd="@dimen/a_l" c5j="sac"
+      xmlns:n3="http://schemas.android.com/apk/res/android" />
+    <View n4:id="@id/view_separator_line" n4:background="?g9q" n4:layout_width="fill_parent" n4:layout_height="0.5dip" c5d="sac" c5w="sac" c60="sac"
+      xmlns:n4="http://schemas.android.com/apk/res/android" />
+    <LinearLayout n5:gravity="center_horizontal" n5:orientation="vertical" n5:id="@id/pqe" n5:layout_width="0.0dip" n5:layout_height="wrap_content" n5:layout_marginLeft="@dimen/a_i" n5:layout_marginRight="@dimen/a_i" n5:layout_marginHorizontal="@dimen/a_i" c5d="sac" c5j="sac" c62="sac" c66="sac"
+      xmlns:n5="http://schemas.android.com/apk/res/android">
+        <X.030i n5:textColor="?g_a" n5:ellipsize="end" n5:gravity="center" n5:id="@id/tv_title" n5:visibility="gone" n5:layout_width="wrap_content" n5:layout_height="wrap_content" n5:maxLines="1" bdf="@dimen/bb6" bdg="@dimen/bbb" bdj="uniform" style="@style/rx" />
+        <X.030i n5:textColor="?g_d" n5:ellipsize="end" n5:gravity="center" n5:id="@id/tv_subtitle" n5:visibility="gone" n5:layout_width="wrap_content" n5:layout_height="wrap_content" n5:maxLines="1" style="@style/sl" />
+    </LinearLayout>
+    <X.030i n6:textColor="?g_a" n6:gravity="center_vertical" n6:id="@id/tv_left_button" n6:visibility="gone" n6:layout_width="wrap_content" n6:layout_height="fill_parent" n6:paddingStart="18.0dip" n6:paddingEnd="4.0dip" c5d="sac" c62="sac" c66="sac" style="@style/rz"
+      xmlns:n6="http://schemas.android.com/apk/res/android" />
+    <X.01Y5 n7:id="@id/dk1" n7:layout_width="wrap_content" n7:layout_height="wrap_content" bf4="j59" boi="plx,tv_left_button"
+      xmlns:n7="http://schemas.android.com/apk/res/android" />
+    <X.030i n8:textColor="?g_a" n8:gravity="center_vertical" n8:id="@id/tv_right_button" n8:visibility="gone" n8:layout_width="wrap_content" n8:layout_height="fill_parent" n8:paddingStart="4.0dip" n8:paddingEnd="18.0dip" c5d="sac" c5j="sac" c66="sac" style="@style/rz"
+      xmlns:n8="http://schemas.android.com/apk/res/android" />
+    <X.01Y5 n9:id="@id/dk9" n9:layout_width="wrap_content" n9:layout_height="wrap_content" bf4="ywk" boi="pok,tv_right_button"
+      xmlns:n9="http://schemas.android.com/apk/res/android" />
+</merge>

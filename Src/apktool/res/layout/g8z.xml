@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/gl6" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/video_cover" n1:layout_width="fill_parent" n1:layout_height="fill_parent" bc0="k28" />
+    <com.bytedance.tux.status.loading.TuxSpinner n1:layout_gravity="center" n1:id="@id/video_loading" n1:visibility="gone" n1:layout_width="48.0dip" n1:layout_height="48.0dip" ggv="?a30" />
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/swj" n1:visibility="gone" n1:layout_width="60.0dip" n1:layout_height="60.0dip" gdn="@raw/icon_color_play" ggv="?a1d" />
+    <FrameLayout n1:id="@id/video_error" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <View n1:background="?a0i" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <LinearLayout n1:layout_gravity="center" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_horizontal" n1:layout_width="40.0dip" n1:layout_height="40.0dip" gdn="@raw/icon_exclamation_mark_circle_fill" ggv="?a32" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_gravity="center_horizontal" n1:id="@id/jd1" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" gcz="bjw" />
+        </LinearLayout>
+    </FrameLayout>
+</FrameLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/gp2" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0353 n1:textColor="?f9d" n1:id="@id/lyj" n1:layout_width="48.0dip" n1:layout_height="48.0dip" c5j="sac" c62="sac" c66="sac" style="@style/a_x" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?fan" n1:ellipsize="end" n1:gravity="center" n1:id="@id/tv_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:maxLines="2" bdf="24.0sp" bdg="15.0sp" bdj="uniform" c5j="sac" c62="sac" c65="@id/lyj" gcz="bje" />
+    <X.0353 n1:id="@id/nmb" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginTop="40.0dip" c62="sac" c65="@id/tv_title" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?fan" n1:ellipsize="end" n1:id="@id/tv_content1" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="2" n1:layout_marginStart="@dimen/vi" bdf="16.0sp" bdg="11.0sp" bdj="uniform" c5j="sac" c5s="0.0" c61="@id/nmb" c66="@id/nmb" gcz="bju" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f9d" n1:ellipsize="end" n1:id="@id/tv_sub_content1" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxLines="3" bdf="14.0sp" bdg="11.0sp" bdj="uniform" c5j="sac" c5s="0.0" c62="@id/tv_content1" c65="@id/tv_content1" gcz="bk_" />
+    <X.0353 n1:id="@id/nmc" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:layout_marginTop="18.0dip" c62="sac" c65="@id/tv_sub_content1" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?fan" n1:ellipsize="end" n1:id="@id/tv_content2" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="2" n1:layout_marginStart="@dimen/vi" bdf="16.0sp" bdg="11.0sp" bdj="uniform" c5j="sac" c5s="0.0" c61="@id/nmc" c66="@id/nmc" gcz="bju" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f9d" n1:ellipsize="end" n1:id="@id/tv_sub_content2" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxLines="3" bdf="14.0sp" bdg="11.0sp" bdj="uniform" c5j="sac" c5s="0.0" c62="@id/tv_content2" c65="@id/tv_content2" gcz="bk_" />
+    <X.0353 n1:id="@id/nmd" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:layout_marginTop="18.0dip" c62="sac" c65="@id/tv_sub_content2" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?fan" n1:ellipsize="end" n1:id="@id/tv_content3" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="2" n1:layout_marginStart="@dimen/vi" bdf="16.0sp" bdg="11.0sp" bdj="uniform" c5j="sac" c5s="0.0" c61="@id/nmd" c66="@id/nmd" gcz="bju" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f9d" n1:ellipsize="end" n1:id="@id/tv_sub_content3" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxLines="3" bdf="14.0sp" bdg="11.0sp" bdj="uniform" c5j="sac" c5s="0.0" c62="@id/tv_content3" c65="@id/tv_content3" gcz="bk_" />
+</androidx.constraintlayout.widget.ConstraintLayout>

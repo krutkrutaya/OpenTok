@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:id="@id/ovq" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/tkg" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxLines="1" n1:layout_weight="1.0" c62="sac" c66="sac" gcz="bjs" />
+    <LinearLayout n1:gravity="center_vertical" n1:id="@id/w69" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:layout_marginTop="4.0dip" c62="sac" c65="@id/tkg">
+        <X.035Q n1:id="@id/w68" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/w66" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="4.0dip" gcz="bkc" />
+    </LinearLayout>
+    <LinearLayout n1:id="@id/s45" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:maxLines="1" c5d="sac" c62="sac" c65="@id/w69" />
+    <LinearLayout n1:id="@id/lu7" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxLines="1" c5d="sac" c62="sac" c65="@id/w69" />
+</androidx.constraintlayout.widget.ConstraintLayout>

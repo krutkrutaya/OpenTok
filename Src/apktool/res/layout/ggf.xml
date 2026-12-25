@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textSize="15.0dip" n1:textColor="@color/aah" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/text_empty_view" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="24.0dip" n1:layout_marginRight="24.0dip" n1:layout_marginHorizontal="24.0dip" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/svp" n1:layout_width="wrap_content" n1:layout_height="52.0dip">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/svq" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginStart="16.0dip" bzt="?f5e" c0a="?ccg" c5d="sac" c62="sac" c66="sac" />
+        <X.030i n1:textColor="@color/a3_" n1:id="@id/svr" n1:layout_width="wrap_content" n1:layout_height="22.0dip" n1:layout_marginStart="10.0dip" n1:layout_marginEnd="20.0dip" c5d="@id/svq" c61="@id/svq" c66="@id/svq" style="@style/a_l" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:id="@id/ynt" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <View n1:background="@drawable/ezw" n1:layout_width="48.0dip" n1:layout_height="48.0dip" />
+        <X.030i n1:textColor="?g_a" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginRight="32.0dip" n1:text="@null" n1:layout_marginHorizontal="32.0dip" style="@style/a_h" />
+        <X.030i n1:textColor="?f8r" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginRight="32.0dip" n1:text="@null" n1:layout_marginHorizontal="32.0dip" style="@style/a_v" />
+    </LinearLayout>
+    <X.0cLT n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <X.034Y n1:orientation="vertical" n1:id="@id/vo3" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="52.0dip" c4y="androidx.recyclerview.widget.LinearLayoutManager" />
+    </X.0cLT>
+    <X.034a n1:id="@id/pur" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</FrameLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/vs4" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.032S n1:id="@id/u97" n1:visibility="gone" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <X.08dJ n1:id="@id/vpj" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <X.032S n1:id="@id/u98" n1:visibility="gone" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    </X.08dJ>
+    <com.bytedance.tux.skeleton.TuxSkeletonLayout n1:id="@id/y72" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" gg2="czt" />
+    <X.05hh n1:id="@id/z0u" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" gec="k2n" />
+</FrameLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/weak_guidance_container" n1:background="?c6" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="60.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/pwk" n1:layout_width="@dimen/vl" n1:layout_height="@dimen/vl" n1:layout_marginTop="@dimen/vl" n1:importantForAccessibility="no" n1:layout_marginStart="@dimen/vl" c62="sac" c66="sac" gdn="@raw/icon_lock_large_fill" ggv="?a32" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:gravity="center_vertical" n1:id="@id/khd" n1:focusable="true" n1:clickable="true" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:text="@null" n1:layout_marginStart="@dimen/wb" c5d="sac" c5k="@id/fv3" c61="@id/pwk" c66="sac" gcz="bk_" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/fv3" n1:layout_width="@dimen/vl" n1:layout_height="@dimen/vl" n1:layout_marginTop="@dimen/vl" n1:contentDescription="@null" n1:layout_marginEnd="@dimen/vl" c5j="sac" c66="sac" gdn="@raw/icon_x_mark" ggv="?a32" />
+</androidx.constraintlayout.widget.ConstraintLayout>

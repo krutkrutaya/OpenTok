@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:paddingLeft="5.0dip" n1:paddingRight="5.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:paddingHorizontal="5.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <RelativeLayout n1:background="@drawable/aqs" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:minHeight="84.0dip">
+        <FrameLayout n1:paddingBottom="4.0dip" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:layout_centerHorizontal="true">
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:layout_marginLeft="20.0dip" n1:layout_marginRight="20.0dip" n1:layout_marginHorizontal="20.0dip" gdn="@raw/icon_plus_small" gdq="20.0dip" ge3="20.0dip" ggv="?f_" />
+        </FrameLayout>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:id="@id/time" n1:paddingBottom="8.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="5.0dip" n1:layout_marginRight="5.0dip" n1:maxLines="1" n1:layout_alignParentBottom="true" n1:layout_centerHorizontal="true" n1:layout_marginHorizontal="5.0dip" gcz="bjq" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/npv" n1:focusable="false" n1:visibility="gone" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_margin="@dimen/w9" n1:layout_alignParentTop="true" n1:importantForAccessibility="no" n1:layout_alignParentEnd="true" gdn="@raw/icon_video_fill" gdq="16.0dip" ge3="16.0dip" ggv="?f_" />
+        <View n1:id="@id/s5_" n1:background="@drawable/azm" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    </RelativeLayout>
+</FrameLayout>

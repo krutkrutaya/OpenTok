@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.tux.skeleton.TuxSkeletonLayout n1:background="?a0t" n1:focusable="true" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:importantForAccessibility="noHideDescendants" gfw="true" gfy="?a1f" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:paddingTop="4.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip">
+            <X.03GZ n1:id="@id/d1b" n1:layout_width="0.0dip" n1:layout_height="40.0dip" c62="sac" c66="sac" c6c="0.625" gfv="40.0dip" gg1="2.0dip" gg4="q_q" />
+            <X.03GZ n1:layout_width="0.0dip" n1:layout_height="18.0dip" n1:layout_marginTop="4.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/d1b" gfv="18.0dip" gg1="2.0dip" gg4="q_q" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <com.bytedance.tux.skeleton.TuxSkeletonLayout n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="109.0dip" n1:layout_marginTop="4.0dip" n1:paddingStart="16.0dip" gfz="@layout/c72" gg3="lsh" />
+        <com.bytedance.tux.skeleton.TuxSkeletonLayout n1:layout_width="fill_parent" n1:layout_height="40.0dip" n1:paddingStart="16.0dip" gfz="@layout/c75" gg3="lsh" />
+        <View n1:background="?a1e" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+        <com.bytedance.tux.skeleton.TuxSkeletonLayout n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginTop="12.0dip" n1:layout_weight="1.0" n1:paddingStart="8.0dip" n1:paddingEnd="8.0dip" gfz="@layout/c74" gg3="vertical" />
+    </LinearLayout>
+</com.bytedance.tux.skeleton.TuxSkeletonLayout>

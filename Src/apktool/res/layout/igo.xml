@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0P1A n1:clipChildren="false" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:layout_marginLeft="8.0dip" n1:layout_marginStart="8.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:layout_gravity="center" n1:clipChildren="false" n1:layout_width="36.0dip" n1:layout_height="24.0dip">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center" n1:id="@id/nma" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <androidx.appcompat.widget.AppCompatImageView n1:id="@id/nmh" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" fx5="@drawable/c00" />
+        <X.01de n1:id="@id/nmf" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <X.038L n1:id="@id/nme" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <X.030i n1:textColor="?f6" n1:layout_gravity="center" n1:id="@id/gvt" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" style="@style/a_x" />
+    </FrameLayout>
+</X.0P1A>

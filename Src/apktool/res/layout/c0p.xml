@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:id="@id/cyy" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac">
+        <LinearLayout n1:orientation="vertical" n1:id="@id/cyw" n1:paddingTop="32.0dip" n1:paddingBottom="20.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <X.0cfo n1:ellipsize="end" n1:id="@id/cz5" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxLines="2" n1:lineSpacingExtra="6.0dip" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" gcz="bjh" />
+            <X.032S n1:id="@id/cz3" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:overScrollMode="never" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" />
+        </LinearLayout>
+        <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:layout_marginTop="20.0dip">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:gravity="center" n1:id="@id/cyz" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:text="@null" n1:maxLines="1" n1:layout_weight="1.0" n1:paddingStart="14.0dip" n1:paddingEnd="14.0dip" gcz="bjw" />
+            <Space n1:layout_width="10.0dip" n1:layout_height="fill_parent" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center" n1:id="@id/cz0" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:text="@null" n1:maxLines="1" n1:layout_weight="1.0" n1:paddingStart="14.0dip" n1:paddingEnd="14.0dip" gcz="bjw" />
+        </LinearLayout>
+    </LinearLayout>
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/cyv" n1:focusable="false" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginBottom="16.0dip" n1:rotation="180.0" n1:importantForAccessibility="no" c5d="sac" c5j="sac" c62="sac" gdn="@raw/icon_chevron_down_double" gdq="20.0dip" ge3="20.0dip" ggv="?a0j" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:id="@id/glc" n1:background="?cc" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/title_bar" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    <FrameLayout n1:id="@id/v5e" n1:layout_width="316.0dip" n1:layout_height="400.0dip" n1:layout_marginTop="32.0dip" n1:layout_below="@id/title_bar" n1:layout_centerHorizontal="true" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="center" n1:id="@id/wo8" n1:layout_width="316.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:text="@null" n1:layout_below="@id/v5e" n1:layout_centerHorizontal="true" gcz="bkg" />
+    <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="24.0dip" n1:layout_alignParentBottom="true" n1:layout_centerHorizontal="true">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center" n1:id="@id/tv_save_image" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:drawableTop="@drawable/d6c" n1:drawablePadding="8.0dip" n1:layout_weight="1.0" gcz="bkg" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center" n1:id="@id/tv_scan" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@string/vfl" n1:drawableTop="@drawable/d6b" n1:drawablePadding="8.0dip" n1:layout_weight="1.0" gcz="bkg" />
+    </LinearLayout>
+</RelativeLayout>

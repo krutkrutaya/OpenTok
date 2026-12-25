@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.02Ko n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+      xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+        <ImageView android:id="@id/lf5" android:layout_width="fill_parent" android:layout_height="220.0dip" android:importantForAccessibility="no" />
+        <X.030i android:gravity="center" android:paddingLeft="32.0dip" android:paddingRight="32.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dip" android:text="@null" android:paddingHorizontal="32.0dip" style="@style/a_a" />
+        <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:paddingLeft="32.0dip" android:paddingRight="32.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dip" android:paddingHorizontal="32.0dip">
+            <com.bytedance.android.live.design.view.icon.LiveIconView android:layout_gravity="top" android:layout_width="24.0dip" android:layout_height="24.0dip" bzt="@raw/icon_flag" c0a="?fan" />
+            <X.030i android:id="@id/cc9" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@null" android:layout_marginStart="@dimen/vi" style="@style/a_j" />
+        </LinearLayout>
+        <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:paddingLeft="32.0dip" android:paddingRight="32.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dip" android:paddingHorizontal="32.0dip">
+            <com.bytedance.android.live.design.view.icon.LiveIconView android:layout_width="24.0dip" android:layout_height="24.0dip" bzt="@raw/icon_shield_tick" c0a="?fan" />
+            <X.030i android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@null" android:layout_marginStart="@dimen/vi" style="@style/a_j" />
+        </LinearLayout>
+        <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:paddingLeft="32.0dip" android:paddingRight="32.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dip" android:paddingHorizontal="32.0dip">
+            <com.bytedance.android.live.design.view.icon.LiveIconView android:layout_width="24.0dip" android:layout_height="24.0dip" bzt="@raw/icon_block" c0a="?fan" />
+            <X.030i android:id="@id/ghz" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@null" android:layout_marginStart="@dimen/vi" style="@style/a_j" />
+        </LinearLayout>
+    </LinearLayout>
+</X.02Ko>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView n1:layout_width="114.0dip" n1:layout_height="184.0dip" n1:layout_marginEnd="8.0dip" bj3="8.0dip" bj4="0.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0353 n1:id="@id/mh_" n1:background="?c9o" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" n1:contentDescription="cover" />
+    <X.030i n1:textColor="?cce" n1:ellipsize="end" n1:gravity="start|bottom" n1:layout_gravity="bottom" n1:id="@id/title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="4.0dip" n1:maxLines="1" n1:layout_marginStart="6.0dip" style="@style/sf" />
+</androidx.cardview.widget.CardView>

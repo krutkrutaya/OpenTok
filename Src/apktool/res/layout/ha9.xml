@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:padding="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0388 n1:id="@id/q16" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c66="sac" />
+    <X.030i n1:textColor="?g_a" n1:id="@id/q18" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c62="sac" c66="sac" style="@style/a_j" />
+    <X.030i n1:textColor="?g_d" n1:id="@id/q19" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:layout_marginEnd="10.0dip" c5_="true" c5k="@id/q16" c5s="0.0" c62="sac" c65="@id/q18" style="@style/aa1" />
+</androidx.constraintlayout.widget.ConstraintLayout>

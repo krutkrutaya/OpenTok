@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:paddingBottom="2.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:accessibilityPaneTitle="@null" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <TextView n1:id="@id/lly" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:text="@null" n1:importantForAccessibility="no" n1:layout_marginStart="24.0dip" c62="sac" c66="sac" style="?g4u" />
+    <X.01Y5 n1:id="@id/djl" n1:layout_width="wrap_content" n1:layout_height="wrap_content" bf4="e21" bf5="@dimen/ab6" boi="qba,qbg" />
+    <X.1WIv n1:id="@id/qbg" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="24.0dip" n1:layout_marginTop="@dimen/aaf" n1:layout_marginRight="24.0dip" n1:layout_marginBottom="24.0dip" c5j="sac" c62="sac" c66="sac" />
+    <ViewStub n1:id="@id/qba" n1:layout="@layout/e1n" n1:inflatedId="@id/qba" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="24.0dip" n1:layout_marginTop="44.0dip" n1:layout_marginRight="24.0dip" n1:layout_marginBottom="24.0dip" c5j="sac" c62="sac" c66="sac" />
+    <X.035P n1:id="@id/qbe" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="12.0dip" c62="sac" c65="@id/djl" style="?c13" />
+    <Button n1:id="@id/qbb" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:minWidth="72.0dip" n1:text="@android:string/cancel" n1:layout_marginEnd="8.0dip" c5k="@id/qbf" c66="@id/qbe" style="?bgd" />
+    <Button n1:id="@id/qbf" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:minWidth="64.0dip" n1:text="@android:string/ok" n1:layout_marginEnd="8.0dip" c5j="sac" c66="@id/qbe" style="?bgd" />
+</androidx.constraintlayout.widget.ConstraintLayout>

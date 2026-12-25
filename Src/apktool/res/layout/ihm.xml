@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="@drawable/eg6" n1:paddingLeft="8.0dip" n1:paddingTop="10.0dip" n1:paddingBottom="10.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="8.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/mji" n1:layout_width="16.0dip" n1:layout_height="16.0dip" bzt="?dto" c0a="@color/bd" c5d="sac" c5k="@id/tv_warn_info" c5w="sac" c62="sac" c66="sac" />
+    <X.030i n1:textSize="12.0dip" n1:textColor="#fffffcfc" n1:id="@id/tv_warn_info" n1:paddingRight="10.0dip" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="6.0dip" n1:paddingEnd="10.0dip" n1:layout_marginStart="6.0dip" c5_="true" c5j="@id/mhw" c5x="@id/mji" c60="@id/mhw" c61="@id/mji" c66="sac" />
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/mhw" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginLeft="8.0dip" n1:layout_marginRight="8.0dip" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip" bzt="?d8e" c0a="@color/a0a" c5d="sac" c5j="sac" c5x="@id/tv_warn_info" c60="sac" c61="@id/tv_warn_info" c66="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

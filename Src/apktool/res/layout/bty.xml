@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <FrameLayout n1:layout_width="fill_parent" n1:layout_height="44.0dip">
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="start|center" n1:id="@id/sjl" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginStart="16.0dip" gdn="@raw/icon_x_mark" />
+            <com.bytedance.tux.input.TuxTextView n1:layout_gravity="center" n1:id="@id/sjs" n1:visibility="invisible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bjl" />
+            <View n1:layout_gravity="bottom" n1:id="@id/sjq" n1:background="?oa" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+        </FrameLayout>
+        <X.02Ko n1:id="@id/sjo" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0">
+            <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/sjt" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" gcz="bk0" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/sjr" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" gcz="bk_" />
+                <androidx.recyclerview.widget.RecyclerView n1:id="@id/sjn" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginTop="32.0dip" n1:layout_weight="1.0" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" n1:nestedScrollingEnabled="false" />
+            </LinearLayout>
+        </X.02Ko>
+        <View n1:id="@id/sjm" n1:background="?oa" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+        <X.031L n1:id="@id/sjc" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="16.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" gc9="o7y" gca="ufs" />
+    </LinearLayout>
+    <X.05hh n1:id="@id/sjp" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="fill_parent" gec="k2n" />
+</FrameLayout>

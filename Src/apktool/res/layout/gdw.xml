@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="72.0dip" n1:layout_height="66.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/template_item_place_holder" n1:background="@drawable/dn3" n1:layout_width="64.0dip" n1:layout_height="64.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" frv="8.0dip">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/nsh" n1:layout_width="32.0dip" n1:layout_height="32.0dip" bzt="@raw/icon_image_alt_1_fill" c5d="sac" c5j="sac" c62="sac" c66="sac" g6b="?f9c" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.0353 n1:id="@id/template_quick_select_im" n1:layout_width="64.0dip" n1:layout_height="64.0dip" n1:layout_marginStart="7.0dip" n1:layout_marginEnd="7.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" frv="8.0dip" />
+    <View n1:id="@id/template_quick_not_select_border" n1:background="@drawable/dn5" n1:visibility="gone" n1:layout_width="64.0dip" n1:layout_height="64.0dip" n1:layout_marginStart="6.0dip" n1:layout_marginEnd="6.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" frv="8.0dip" />
+    <View n1:id="@id/template_quick_select_loading_bg" n1:background="@drawable/dn6" n1:visibility="gone" n1:layout_width="60.0dip" n1:layout_height="60.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" frv="8.0dip" />
+    <com.bytedance.tux.status.loading.TuxSpinner n1:layout_gravity="center|bottom" n1:id="@id/template_quick_select_loading_icon" n1:visibility="gone" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginBottom="4.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" gdn="@drawable/f54" ggv="?f_n" />
+</androidx.constraintlayout.widget.ConstraintLayout>

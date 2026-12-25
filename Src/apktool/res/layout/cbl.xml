@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:id="@id/ujx" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c62="sac" c66="sac">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/imt" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip">
+            <View n1:id="@id/ims" n1:background="@drawable/bqp" n1:visibility="gone" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:layout_marginTop="@dimen/xb" n1:transformPivotX="0.0dip" n1:transformPivotY="0.0dip" n1:rotation="11.0" n1:layout_marginStart="19.0dip" c62="@id/imr" c66="@id/imr" />
+            <com.bytedance.lighten.loader.SmartImageView n1:id="@id/imr" n1:layout_width="42.0dip" n1:layout_height="42.0dip" frv="@dimen/d6" />
+            <View n1:id="@id/imu" n1:background="@drawable/bqq" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="@id/imr" c5j="@id/imr" c62="@id/imr" c66="@id/imr" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <X.039s n1:id="@id/il4" n1:layout_width="42.0dip" n1:layout_height="42.0dip" n1:layout_marginTop="4.0dip" />
+        <X.0XgC n1:id="@id/il5" n1:layout_width="42.0dip" n1:layout_height="42.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginStart="-16.0dip" fs0="0.0dip" />
+    </LinearLayout>
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="vertical" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginStart="@dimen/yd" c5d="sac" c5j="sac" c5s="0.0" c61="@id/ujx" c66="sac">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/imp" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="16.0dip" n1:layout_marginTop="2.0dip" n1:layout_marginBottom="@dimen/y8" />
+        <com.bytedance.tux.input.TuxTextView n1:ellipsize="end" n1:layout_gravity="start" n1:id="@id/imo" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="@dimen/y8" n1:maxLines="1" n1:textAlignment="viewStart" />
+        <X.0d3l n1:ellipsize="end" n1:layout_gravity="start" n1:id="@id/in7" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="@dimen/xw" n1:textAlignment="viewStart" />
+        <LinearLayout n1:id="@id/phx" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

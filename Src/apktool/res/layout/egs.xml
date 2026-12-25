@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.tux.widget.RadiusLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" bpb="@dimen/d6" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/t94" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:paddingTop="@dimen/wb" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="12.0dip" n1:paddingEnd="12.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac">
+        <LinearLayout n1:orientation="vertical" n1:id="@id/t97" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginEnd="12.0dip" c5d="sac" c5k="@id/tgl" c62="sac" c66="sac">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a31" n1:ellipsize="end" n1:gravity="start" n1:id="@id/tev" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxLines="2" gcz="bkc" />
+            <LinearLayout n1:orientation="horizontal" n1:id="@id/t9b" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip">
+                <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/t98" n1:visibility="gone" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="@dimen/vx" gdn="@raw/icon_color_google_map" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:id="@id/t9g" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" gcz="bkg" />
+            </LinearLayout>
+        </LinearLayout>
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/tk1" n1:background="@drawable/cyb" n1:padding="@dimen/wb" n1:focusable="false" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="16.0dip" c5d="sac" c5k="@id/twp" c66="sac" c6s="0.0dip" gdn="@raw/icon_location_north_east_fill" ggv="?a30" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/twp" n1:background="@drawable/cyb" n1:padding="@dimen/wb" n1:focusable="false" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:importantForAccessibility="no" c5d="sac" c5j="sac" c66="sac" gdn="@raw/icon_telephone_fill" ggv="?a30" />
+        <X.01Y5 n1:id="@id/tgl" n1:layout_width="wrap_content" n1:layout_height="wrap_content" bf4="ywk" boi="twp,tk1" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.bytedance.tux.widget.RadiusLayout>

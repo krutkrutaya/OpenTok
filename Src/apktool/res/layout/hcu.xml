@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="@drawable/eam" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:layout_marginBottom="12.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <include n1:id="@id/vc3" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginStart="12.0dip" c62="sac" c66="sac" layout="@layout/hct" />
+    <X.030i n1:textColor="@color/d0" n1:id="@id/tv_rank_league_description" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="13.0dip" n1:layout_marginStart="12.0dip" c5j="@id/djo" c62="sac" c66="sac" style="@style/a_k" />
+    <X.0353 n1:id="@id/nfx" n1:layout_width="72.0dip" n1:layout_height="48.0dip" c5d="sac" c5j="sac" />
+    <X.030i n1:textColor="@color/cy" n1:id="@id/tv_rank_league_sub_description" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="13.0dip" n1:layout_marginEnd="12.0dip" c5j="sac" c66="sac" style="@style/a_k" />
+    <X.01Y5 n1:id="@id/djn" n1:layout_width="wrap_content" n1:layout_height="wrap_content" bf4="e21" boi="vc3,tv_rank_league_description" />
+    <ImageView n1:id="@id/nfy" n1:layout_width="44.0dip" n1:layout_height="11.0dip" n1:layout_marginTop="4.0dip" n1:src="@drawable/f0s" c5j="sac" c62="sac" c65="@id/djn" />
+    <X.030i n1:textColor="@color/d4" n1:id="@id/tv_rank_league_rule" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:paddingStart="12.0dip" n1:paddingEnd="9.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/djn" style="@style/aa1" />
+    <ImageView n1:id="@id/nfw" n1:layout_width="44.0dip" n1:layout_height="11.0dip" n1:layout_marginTop="4.0dip" n1:src="@drawable/f0q" c5d="sac" c5j="sac" c62="sac" c65="@id/tv_rank_league_rule" />
+    <X.01Y5 n1:id="@id/djo" n1:layout_width="wrap_content" n1:layout_height="wrap_content" bf4="j59" boi="nfy,nfw" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0353 n1:id="@id/nad" n1:background="@drawable/dq4" n1:layout_width="56.0dip" n1:layout_height="56.0dip" bc0="k2b" c5j="sac" c62="sac" c66="sac" frc="true" />
+    <View n1:id="@id/wbg" n1:background="@drawable/ebn" n1:focusable="false" n1:clickable="false" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="@id/nad" c5j="@id/nad" c62="@id/nad" c66="@id/nad" />
+    <View n1:id="@id/wbe" n1:background="@drawable/ebo" n1:focusable="false" n1:clickable="false" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="@id/nad" c5j="@id/nad" c62="@id/nad" c66="@id/nad" />
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/nq4" n1:focusable="false" n1:clickable="false" n1:layout_width="@dimen/vt" n1:layout_height="@dimen/vt" n1:importantForAccessibility="no" c0a="?fap" c5d="@id/nad" c5j="@id/nad" c62="@id/nad" c66="@id/nad" gdn="@raw/icon_ellipsis_horizontal" />
+    <X.030i n1:textSize="@dimen/vi" n1:textColor="?fap" n1:gravity="center|top" n1:id="@id/tv_avatar_desc" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/w9" n1:maxLines="2" n1:minLines="2" c5j="sac" c62="sac" c65="@id/nad" style="@style/sg" />
+    <X.030i n1:textSize="@dimen/vi" n1:textColor="?fan" n1:gravity="center|top" n1:id="@id/tv_avatar_desc_selected" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/w9" n1:maxLines="2" n1:minLines="2" c5j="sac" c62="sac" c65="@id/nad" style="@style/si" />
+</androidx.constraintlayout.widget.ConstraintLayout>

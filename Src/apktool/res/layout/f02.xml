@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:gravity="center_vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:gravity="center_vertical" n1:layout_gravity="center|bottom" n1:id="@id/rzv" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_marginBottom="143.0dip" c5d="sac" c5i="375:323" c5j="sac" c62="sac" c66="sac" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/x_mark_close_button" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:layout_marginTop="10.0dip" n1:contentDescription="@null" n1:layout_marginEnd="10.0dip" c5j="sac" c66="sac" gdn="@raw/icon_x_mark" gdq="16.0dip" ge3="16.0dip" ggv="?a1c" />
+    <LinearLayout n1:gravity="center_vertical" n1:layout_gravity="center|bottom" n1:orientation="vertical" n1:id="@id/u4j" n1:background="?a2o" n1:layout_width="fill_parent" n1:layout_height="143.0dip" n1:layout_marginBottom="0.0dip" n1:layout_marginStart="0.0dip" n1:layout_marginEnd="0.0dip" c5d="sac" c5j="sac" c62="sac">
+        <com.bytedance.tux.input.TuxTextView n1:gravity="center|top" n1:id="@id/rzu" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5j="sac" c62="sac" c66="sac" gcz="bke" />
+        <X.031L n1:gravity="center|top" n1:id="@id/rzt" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="25.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5d="sac" c5j="sac" c62="sac" c66="@id/rzu" gca="ufs" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

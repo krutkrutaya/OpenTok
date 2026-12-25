@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/n52" n1:background="@drawable/aul" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:clipChildren="false" n1:descendantFocusability="afterDescendants" n1:layout_width="fill_parent" n1:layout_height="56.0dip" n1:paddingHorizontal="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.ss.android.ugc.aweme.base.ui.SmartAvatarImageView n1:id="@id/d_s" n1:layout_width="40.0dip" n1:layout_height="40.0dip" c5d="sac" c62="sac" c66="sac" fry="?od" fs0="0.5dip" />
+    <X.0Qwj n1:id="@id/bty" n1:clipChildren="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:translationX="3.0dip" n1:translationY="3.0dip" bsm="?cj" bsn="2.5dip" c5d="@id/d_s" c5j="@id/d_s" fv6="false" g57="@integer/ad" g59="3.0dip" g5_="4.0dip" g5k="?cj" g5l="2.5dip" g5n="0.0dip" giy="12.0dip" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/r94" n1:layout_width="wrap_content" n1:layout_height="18.0dip" n1:maxLines="1" n1:lineSpacingMultiplier="0.9" n1:textAlignment="viewStart" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="4.0dip" n1:labelFor="@id/v_q" c5_="true" c5d="sac" c5k="@id/oua" c5s="0.0" c5t="s6t" c61="@id/d_s" c66="sac" gcz="bka" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:id="@id/oua" n1:background="@drawable/cd2" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="4.0dip" n1:text="@null" n1:layout_marginStart="4.0dip" c5d="sac" c5k="@id/elo" c61="@id/r94" c66="sac" gcz="bkh" />
+    <X.031L n1:textColor="?a30" n1:id="@id/elo" n1:visibility="gone" n1:layout_width="90.0dip" n1:layout_height="24.0dip" n1:text="@null" bdf="11.0dip" c5d="sac" c5k="@id/v_q" c66="sac" gc9="tiny" gca="x7g" />
+    <X.0326 n1:id="@id/v_q" n1:focusable="false" n1:focusableInTouchMode="false" n1:visibility="gone" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginEnd="4.0dip" c5d="sac" c5j="sac" c66="sac" />
+    <View n1:id="@id/mdl" n1:background="?od" n1:layout_width="fill_parent" n1:layout_height="0.5dip" c5d="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

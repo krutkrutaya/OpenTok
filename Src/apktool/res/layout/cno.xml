@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/title_bar" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    <FrameLayout n1:id="@id/i4k" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0">
+        <X.02Kn n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <X.033v n1:id="@id/i4j" n1:background="@null" n1:fadingEdge="none" n1:layout_width="fill_parent" n1:layout_height="wrap_content" bu3="0.0dip" c53="com.ss.android.ugc.aweme.tools.draft.draftbox.widgets.NoScrollBehavior">
+                <LinearLayout n1:orientation="vertical" n1:id="@id/i5h" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c7g="wpw|jgf">
+                    <LinearLayout n1:orientation="vertical" n1:id="@id/i4s" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="12.0dip" n1:paddingEnd="12.0dip">
+                        <ViewStub n1:id="@id/i4p" n1:layout="@layout/c4j" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+                        <ViewStub n1:id="@id/i4r" n1:layout="@layout/c4l" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+                        <ViewStub n1:id="@id/i4q" n1:layout="@layout/c4k" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+                        <ViewStub n1:id="@id/i4n" n1:layout="@layout/c4h" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+                        <ViewStub n1:id="@id/i4o" n1:layout="@layout/c4i" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+                    </LinearLayout>
+                    <X.1FvD n1:id="@id/i66" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" />
+                    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/i5f" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" gcz="bjh" />
+                    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/i6_" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:text="@null" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" gcz="bkc" />
+                </LinearLayout>
+                <X.1WG9 n1:layout_width="fill_parent" n1:layout_height="wrap_content" c7g="wpw|jgf">
+                    <FrameLayout n1:id="@id/i67" n1:layout_width="fill_parent" n1:layout_height="56.0dip" c57="spm" />
+                </X.1WG9>
+            </X.033v>
+            <androidx.recyclerview.widget.RecyclerView n1:id="@id/vo3" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c53="@null" />
+            <X.05hh n1:id="@id/i4l" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" gec="luy" gg6="80.0dip" />
+        </X.02Kn>
+        <X.05hh n1:id="@id/i4m" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" gec="k2n" />
+    </FrameLayout>
+    <FrameLayout n1:id="@id/oc0" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="64.0dip" n1:layout_alignParentBottom="true">
+        <View n1:background="?od" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+        <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip">
+            <X.031L n1:id="@id/efy" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_weight="1.0" gc9="o7y" gca="x7g" />
+            <X.031L n1:id="@id/ek8" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_weight="1.0" n1:layout_marginStart="8.0dip" gc9="o7y" gca="ufs" />
+            <X.031L n1:id="@id/eew" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="Date" n1:layout_weight="1.0" n1:layout_marginStart="8.0dip" gc9="o7y" gca="ufs" />
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center" n1:orientation="horizontal" n1:id="@id/voucher_detail_panel" n1:paddingTop="72.0dip" n1:paddingBottom="20.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:background="?a1d" n1:layout_width="20.0dip" n1:layout_height="1.0dip" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/ljw" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="4.0dip" />
+    <View n1:background="?a1d" n1:layout_width="20.0dip" n1:layout_height="1.0dip" />
+</LinearLayout>

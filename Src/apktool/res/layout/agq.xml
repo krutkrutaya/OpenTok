@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/trust_device_list_fragment" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:id="@id/trust_device_list_container" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c59="true" c5e="@id/c1f" c5j="sac" c62="sac" c66="sac" c67="0.0">
+        <X.032S n1:id="@id/trust_device_power_list" n1:background="@drawable/ahg" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" n1:nestedScrollingEnabled="false" />
+    </LinearLayout>
+    <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:id="@id/j3y" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5e="@id/c1f" c5j="sac" c62="sac" c66="sac" c67="0.4">
+        <ImageView n1:id="@id/j40" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="90.0dip" n1:layout_marginBottom="16.0dip" n1:contentDescription="@null" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/j41" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="8.0dip" n1:text="@null" gcz="bjw" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="center" n1:id="@id/j3z" n1:paddingLeft="48.0dip" n1:paddingRight="48.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:paddingHorizontal="48.0dip" gcz="bkc" />
+        <X.031L n1:id="@id/j2v" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" n1:text="@null" gc9="qcv" gca="ufs" />
+    </LinearLayout>
+    <X.031L n1:id="@id/c1f" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" gc5="true" gc9="o7y" gca="ufs" />
+    <X.05hh n1:id="@id/yze" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" gec="k2n" />
+</androidx.constraintlayout.widget.ConstraintLayout>

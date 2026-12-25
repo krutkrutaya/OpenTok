@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <ImageView n1:layout_gravity="start" n1:id="@id/time_unlock_whiteclose" n1:visibility="invisible" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginLeft="20.0dip" n1:layout_marginTop="24.0dip" n1:layout_marginRight="20.0dip" n1:src="@drawable/fq2" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:layout_gravity="center_horizontal" n1:id="@id/txt_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="20.0dip" n1:layout_marginTop="22.0dip" n1:layout_marginRight="20.0dip" n1:text="@string/yb5" gcz="bjf" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:layout_gravity="center_horizontal" n1:id="@id/txt_desc" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="40.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginRight="40.0dip" n1:text="@null" gcz="bjq" />
+            <include layout="@layout/bu8" />
+        </LinearLayout>
+        <X.05hh n1:id="@id/z0u" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" gec="k2n" />
+    </FrameLayout>
+</ScrollView>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/zf5" n1:visibility="gone" n1:layout_width="86.0dip" n1:layout_height="86.0dip" n1:layout_marginStart="-100.0dip">
+        <X.0353 n1:id="@id/oue" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5d="sac" c62="sac" c66="sac" />
+        <X.0353 n1:id="@id/ouc" n1:layout_width="40.0dip" n1:layout_height="40.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" frc="true" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/zf6" n1:visibility="gone" n1:layout_width="346.0dip" n1:layout_height="346.0dip" n1:layout_marginStart="-500.0dip">
+        <X.0353 n1:id="@id/ouf" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5d="sac" c62="sac" c66="sac" />
+        <X.0353 n1:id="@id/oud" n1:layout_width="76.0dip" n1:layout_height="76.0dip" n1:layout_marginTop="92.0dip" c5j="sac" c62="sac" c66="sac" frc="true" />
+        <X.030i n1:textColor="?g_a" n1:ellipsize="end" n1:id="@id/ouh" n1:layout_width="wrap_content" n1:layout_height="18.0dip" n1:maxLines="1" n1:paddingStart="72.0dip" n1:paddingEnd="72.0dip" c5j="sac" c62="sac" c65="@id/oud" style="@style/a_v" />
+        <X.030i n1:textSize="26.0sp" n1:textColor="?g_a" n1:gravity="center_horizontal" n1:id="@id/oug" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:paddingStart="72.0dip" n1:paddingEnd="72.0dip" bxt="e04" c5j="sac" c62="sac" c65="@id/ouh" />
+        <X.0353 n1:id="@id/oui" n1:layout_width="166.0dip" n1:layout_height="31.0dip" c5j="sac" c62="sac" c65="@id/oug" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</merge>

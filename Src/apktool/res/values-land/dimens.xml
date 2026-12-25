@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="ec">48.0dip</dimen>
+    <dimen name="abg">24.0dip</dimen>
+    <dimen name="abj">24.0dip</dimen>
+    <dimen name="acw">20.0dip</dimen>
+    <dimen name="acy">4.0dip</dimen>
+    <dimen name="ad2">96.0dip</dimen>
+    <dimen name="ad5">0.0dip</dimen>
+    <dimen name="ad6">0.0dip</dimen>
+    <dimen name="ad7">104.0dip</dimen>
+    <dimen name="ade">68.0dip</dimen>
+    <dimen name="adh">64.0dip</dimen>
+    <dimen name="adi">32.0dip</dimen>
+    <dimen name="adj">24.0dip</dimen>
+    <dimen name="adk">32.0dip</dimen>
+    <item type="dimen" name="b6f">@dimen/b2o</item>
+</resources>

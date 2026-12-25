@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/lyr" n1:tag="layout/commerce_pdp_policies_item_0" n1:layout_width="20.0dip" n1:layout_height="20.0dip" c62="sac" c66="sac" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="start" n1:id="@id/title" n1:tag="layout/commerce_pdp_policies_item_1" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:textAlignment="viewStart" c5j="sac" c61="@id/lyr" c66="sac" c6v="0.0dip" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/hl8" n1:tag="layout/commerce_pdp_policies_item_2" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" c5d="sac" c5j="sac" c62="@id/title" c65="@id/title">
+        <LinearLayout n1:orientation="vertical" n1:id="@id/hl6" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5j="sac" c62="sac" c66="sac" />
+        <com.bytedance.tux.input.TuxTextView n1:gravity="start" n1:id="@id/desc" n1:tag="binding_3" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:textAlignment="viewStart" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</merge>

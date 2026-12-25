@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="dimen" name="f4">50.0%</item>
+    <item type="dimen" name="f5">70.00001%</item>
+    <item type="dimen" name="f8">45.000004%</item>
+    <item type="dimen" name="f9">72.0%</item>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/k8d" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="8.0dip" />
+    <com.ss.android.ugc.aweme.base.widget.FixedRatioFrameLayout n1:id="@id/k9j" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginHorizontal="16.0dip" bxz="k2u" gjp="1.78">
+        <com.bytedance.tux.widget.RadiusLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" bpb="@dimen/d6">
+            <com.bytedance.lighten.loader.SmartImageView n1:id="@id/y54" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" />
+            <FrameLayout n1:id="@id/gn2" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            <ViewStub n1:id="@id/vs_static_cover" n1:layout="@layout/fiy" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            <LinearLayout n1:gravity="center_vertical" n1:layout_gravity="start|bottom" n1:orientation="horizontal" n1:id="@id/plb" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="8.0dip" n1:layout_marginStart="8.0dip" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/m41" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="8.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="8.0dip" gdn="@raw/icon_square_corner_border_fill" ggv="?f6" />
+            <FrameLayout n1:layout_gravity="end|bottom" n1:id="@id/ypi" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+        </com.bytedance.tux.widget.RadiusLayout>
+    </com.ss.android.ugc.aweme.base.widget.FixedRatioFrameLayout>
+</LinearLayout>

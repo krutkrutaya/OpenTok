@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030b n1:id="@id/nma" n1:layout_width="120.0dip" n1:layout_height="120.0dip" c62="sac" c66="sac" fn6="?a1f" fn7="k2b" />
+    <FrameLayout n1:id="@id/k68" n1:layout_width="31.0dip" n1:layout_height="31.0dip" n1:layout_marginBottom="9.0dip" n1:layout_marginEnd="9.0dip" c5d="@id/nma" c5j="@id/nma">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/nmg" n1:layout_width="20.0dip" n1:layout_height="20.0dip" />
+    </FrameLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:gravity="center" n1:id="@id/tv_icon_name" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="7.0dip" c5j="@id/nma" c62="@id/nma" c65="@id/nma" gcz="bkc" />
+    <X.07ZM n1:id="@id/m36" n1:visibility="gone" n1:layout_width="44.0dip" n1:layout_height="44.0dip" c5d="@id/nma" c5j="@id/nma" c62="@id/nma" c66="@id/nma" />
+</androidx.constraintlayout.widget.ConstraintLayout>

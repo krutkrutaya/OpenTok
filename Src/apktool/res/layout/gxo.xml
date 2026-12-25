@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="68.0dip" n1:layout_height="116.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0353 n1:id="@id/nbd" n1:layout_width="52.0dip" n1:layout_height="52.0dip" c5d="@id/e14" c5j="@id/e14" c62="@id/e14" c66="@id/e14" frc="true" />
+    <View n1:id="@id/e14" n1:background="@drawable/dqh" n1:layout_width="52.0dip" n1:layout_height="52.0dip" n1:layout_marginTop="16.0dip" c5e="@id/tv_name" c5j="sac" c62="sac" c66="sac" c68="s6t" />
+    <ImageView n1:id="@id/nrc" n1:visibility="gone" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:src="@drawable/eyw" n1:scaleType="fitXY" n1:importantForAccessibility="no" c5d="@id/e14" c5j="@id/e14" c62="@id/e14" c66="@id/e14" />
+    <ImageView n1:id="@id/np2" n1:visibility="gone" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:layout_margin="16.0dip" n1:src="@drawable/f8b" n1:importantForAccessibility="no" c5d="@id/e14" c5j="@id/e14" c62="@id/e14" c66="@id/e14" />
+    <View n1:id="@id/n3q" n1:background="@drawable/es_" n1:visibility="gone" n1:layout_width="8.0dip" n1:layout_height="8.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginRight="4.0dip" n1:layout_marginEnd="4.0dip" c5j="sac" c60="@id/e14" c66="sac" />
+    <X.030i n1:textSize="12.0dip" n1:textColor="?ccf" n1:gravity="center" n1:id="@id/tv_name" n1:focusable="true" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:singleLine="true" c5j="@id/e14" c62="@id/e14" c65="@id/e14" fq3="true" style="@style/si" />
+    <ImageView n1:id="@id/n6m" n1:visibility="gone" n1:layout_width="4.0dip" n1:layout_height="4.0dip" n1:layout_marginTop="8.0dip" n1:src="@drawable/dpd" n1:importantForAccessibility="no" c5j="@id/e14" c62="@id/e14" c65="@id/tv_name" />
+</androidx.constraintlayout.widget.ConstraintLayout>

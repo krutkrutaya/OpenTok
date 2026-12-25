@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/xuy" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="@dimen/a_6">
+        <ImageView n1:layout_gravity="end|center" n1:id="@id/xuz" n1:layout_width="@dimen/a_f" n1:layout_height="@dimen/a_f" n1:layout_marginRight="@dimen/a_i" n1:layout_marginEnd="@dimen/a_i" fx5="@drawable/cm_" />
+        <X.030i n1:textColor="?g_a" n1:layout_gravity="center" n1:id="@id/xv0" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_margin="@dimen/a_i" n1:maxLines="1" n1:singleLine="true" style="@style/a_h" />
+        <X.0bzT n1:layout_gravity="center_horizontal" n1:id="@id/xux" n1:visibility="gone" n1:layout_width="@dimen/a_5" n1:layout_height="@dimen/a_1" n1:layout_marginTop="@dimen/a_2" />
+        <View n1:layout_gravity="bottom" n1:background="?g9q" n1:layout_width="fill_parent" n1:layout_height="@dimen/a9p" />
+    </FrameLayout>
+    <FrameLayout n1:id="@id/xum" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</LinearLayout>

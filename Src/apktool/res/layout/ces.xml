@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="60.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.recyclerview.widget.RecyclerView n1:id="@id/kl6" n1:layout_width="0.0dip" n1:layout_height="50.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <View n1:id="@id/view_rect" n1:focusable="false" n1:layout_width="180.0dip" n1:layout_height="54.0dip" n1:paddingStart="2.0dip" n1:paddingEnd="2.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <View n1:id="@id/c6x" n1:background="?es" n1:focusable="false" n1:layout_width="0.0dip" n1:layout_height="54.0dip" n1:alpha="0.4" n1:paddingStart="2.0dip" n1:paddingEnd="2.0dip" c5d="sac" c5k="@id/c6w" c62="@id/kl6" c66="sac" />
+    <View n1:id="@id/c6w" n1:background="@drawable/brt" n1:focusable="false" n1:layout_width="184.0dip" n1:layout_height="54.0dip" n1:paddingStart="2.0dip" n1:paddingEnd="2.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <View n1:id="@id/c6k" n1:background="?es" n1:focusable="false" n1:layout_width="0.0dip" n1:layout_height="54.0dip" n1:alpha="0.4" n1:paddingStart="2.0dip" n1:paddingEnd="2.0dip" c5d="sac" c5j="@id/kl6" c61="@id/c6w" c66="sac" />
+    <X.0389 n1:id="@id/ipu" n1:layout_width="25.0dip" n1:layout_height="60.0dip" n1:src="@drawable/bsd" n1:paddingStart="11.0dip" n1:paddingEnd="11.0dip" c5d="sac" c5k="@id/view_rect" c62="@id/view_rect" c66="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:background="?c9l" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatImageView n1:layout_gravity="center_horizontal" n1:layout_width="110.0dip" n1:layout_height="92.0dip" fx5="@drawable/fdq" />
+    <X.030i n1:textSize="17.0sp" n1:textColor="?f4x" n1:gravity="center_horizontal" n1:layout_gravity="center_horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" />
+    <X.030i n1:textSize="14.0sp" n1:textColor="@color/a7a" n1:gravity="center" n1:layout_gravity="center_horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:text="@null" />
+</LinearLayout>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/viewer_wishes" n1:background="@drawable/dnk" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="80.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="12.0dip" n1:layout_marginHorizontal="16.0dip">
+        <FrameLayout n1:background="@drawable/fez" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:layout_marginStart="16.0dip">
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center" n1:layout_width="24.0dip" n1:layout_height="24.0dip" bzt="?ey6" c0a="?fan" />
+        </FrameLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="12.0dip">
+            <X.030i n1:textColor="?fan" n1:id="@id/title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" c5d="sac" c62="sac" c66="sac" style="@style/ry" />
+            <View n1:id="@id/voj" n1:background="@drawable/exz" n1:visibility="gone" n1:layout_width="8.0dip" n1:layout_height="8.0dip" c61="@id/title" c66="@id/title" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/t0q" n1:background="@drawable/dnk" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="80.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="12.0dip" n1:layout_marginHorizontal="16.0dip">
+        <FrameLayout n1:background="@drawable/fez" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:layout_marginStart="16.0dip">
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center" n1:layout_width="24.0dip" n1:layout_height="24.0dip" bzt="?ef4" c0a="?fan" />
+            <View n1:layout_gravity="end|top" n1:id="@id/t5d" n1:background="@drawable/exz" n1:visibility="gone" n1:layout_width="8.0dip" n1:layout_height="8.0dip" />
+        </FrameLayout>
+        <X.030i n1:textColor="?fan" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="12.0dip" style="@style/ry" />
+    </LinearLayout>
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/text_poll" n1:background="@drawable/dnk" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="80.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="12.0dip" n1:layout_marginHorizontal="16.0dip">
+        <FrameLayout n1:background="@drawable/fez" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:layout_marginStart="16.0dip">
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center" n1:background="@drawable/fez" n1:layout_width="24.0dip" n1:layout_height="24.0dip" bzt="?dfu" c0a="?fan" />
+        </FrameLayout>
+        <X.030i n1:textColor="?fan" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="12.0dip" style="@style/ry" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.19MH n1:layout_gravity="bottom" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.widget.RadiusLayout n1:orientation="vertical" n1:id="@id/volume_layout" n1:background="@drawable/adl" n1:paddingBottom="67.0dip" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_alignParentBottom="true">
+        <LinearLayout n1:orientation="vertical" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <FrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_gravity="end|center" n1:id="@id/ncs" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="17.0dip" n1:layout_marginBottom="17.0dip" n1:text="@string/jki" n1:layout_marginEnd="16.0dip" gcz="bjs" />
+            </FrameLayout>
+            <X.19MH n1:orientation="vertical" n1:id="@id/uv1" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip">
+                <com.bytedance.tux.icon.TuxIconView n1:id="@id/lxh" n1:visibility="gone" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="16.0dip" gdn="@raw/icon_microphone" ggv="?a30" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="start|center" n1:id="@id/tv_people" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="16.0dip" gcz="bjs" />
+                <X.19MF n1:id="@id/x8u" n1:layout_width="fill_parent" n1:layout_height="56.0dip" n1:layout_marginTop="6.0dip" n1:max="200" n1:layout_below="@id/tv_people" n1:layout_marginStart="6.0dip" n1:min="0" fh_="@raw/icon_speaker_2_fill_ltr" fha="20.0dip" fhb="?ep" fhc="?f7" fhd="46.0dip" fhe="8.0dip" fhf="?f6" fhg="55.0dip" fhh="19.0dip" fhi="8.0dip" fhj="46.0dip" fhk="?c4" fhl="16.0dip" />
+            </X.19MH>
+            <X.19MH n1:orientation="vertical" n1:id="@id/uv0" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="17.0dip">
+                <com.bytedance.tux.icon.TuxIconView n1:id="@id/lxb" n1:visibility="gone" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="16.0dip" gdn="@raw/icon_music_note_s_alt" ggv="?a30" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="start|center" n1:id="@id/tv_people2" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="16.0dip" gcz="bjs" />
+                <X.19MF n1:id="@id/x8v" n1:layout_width="fill_parent" n1:layout_height="56.0dip" n1:layout_marginTop="6.0dip" n1:max="200" n1:layout_below="@id/tv_people2" n1:layout_marginStart="6.0dip" n1:min="0" fh_="@raw/icon_music_note_s_alt" fha="20.0dip" fhb="?ep" fhc="?f7" fhd="46.0dip" fhe="8.0dip" fhf="?f6" fhg="55.0dip" fhh="19.0dip" fhi="8.0dip" fhj="46.0dip" fhk="?c4" fhl="16.0dip" />
+            </X.19MH>
+        </LinearLayout>
+    </com.bytedance.tux.widget.RadiusLayout>
+</X.19MH>

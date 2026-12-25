@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0DmE n1:id="@id/soa" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="4.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:layout_gravity="center" n1:id="@id/som" n1:layout_width="@dimen/wa" n1:layout_height="@dimen/vt" />
+    <X.0DmQ n1:gravity="center_vertical" n1:layout_gravity="center" n1:id="@id/sob" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+</X.0DmE>

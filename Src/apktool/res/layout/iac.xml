@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/dny" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/dns" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5e="@id/jgt" c5o="wrap" c66="sac">
+        <androidx.recyclerview.widget.RecyclerView n1:id="@id/dnt" n1:scrollbars="none" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:overScrollMode="never" n1:nestedScrollingEnabled="false" />
+        <View n1:layout_gravity="bottom" n1:id="@id/dno" n1:background="@drawable/ees" n1:visibility="invisible" n1:clickable="false" n1:layout_width="fill_parent" n1:layout_height="40.0dip" n1:importantForAccessibility="no" />
+    </FrameLayout>
+    <LinearLayout n1:gravity="center" n1:orientation="horizontal" n1:id="@id/jgt" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="28.0dip" c5d="sac" c5j="sac" c62="sac">
+        <X.030i n1:textColor="?faq" n1:id="@id/jh6" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" style="@style/aa3" />
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/jgy" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:layout_marginStart="4.0dip" bzt="?d7t" c0a="?faq" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:padding="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:gravity="center" n1:layout_gravity="center" n1:id="@id/nrn" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:layout_marginTop="16.0dip" />
+    <X.030i n1:gravity="center" n1:layout_gravity="center" n1:id="@id/tv_offlive_banner_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" style="@style/a_d" />
+    <X.030i n1:textSize="16.0sp" n1:textColor="?fap" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/tv_offlive_banner_description" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="5.0dip" gcz="bjv" />
+</LinearLayout>

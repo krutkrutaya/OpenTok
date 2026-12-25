@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:paddingTop="28.0dip" n1:paddingBottom="3.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <LinearLayout n1:gravity="center" n1:layout_gravity="center_horizontal" n1:orientation="vertical" n1:background="@drawable/d65" n1:layout_width="165.0dip" n1:layout_height="0.0dip" n1:layout_weight="1.0">
+            <LinearLayout n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+                <ImageView n1:background="@drawable/d66" n1:layout_width="25.0dip" n1:layout_height="25.0dip" n1:layout_marginEnd="11.0dip" />
+                <ImageView n1:background="@drawable/d66" n1:layout_width="25.0dip" n1:layout_height="25.0dip" n1:layout_marginEnd="11.0dip" />
+                <ImageView n1:background="@drawable/d66" n1:layout_width="25.0dip" n1:layout_height="25.0dip" n1:layout_marginEnd="11.0dip" />
+                <ImageView n1:background="@drawable/d66" n1:layout_width="25.0dip" n1:layout_height="25.0dip" />
+            </LinearLayout>
+            <LinearLayout n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="11.0dip">
+                <ImageView n1:background="@drawable/d66" n1:layout_width="25.0dip" n1:layout_height="25.0dip" n1:layout_marginEnd="11.0dip" />
+                <ImageView n1:background="@drawable/d66" n1:layout_width="25.0dip" n1:layout_height="25.0dip" n1:layout_marginEnd="11.0dip" />
+                <com.bytedance.lighten.loader.SmartImageView n1:id="@id/qnh" n1:background="@drawable/d66" n1:layout_width="25.0dip" n1:layout_height="25.0dip" n1:scaleType="centerCrop" n1:layout_marginEnd="11.0dip" n1:clipToOutline="true" fn6="@drawable/cr0" />
+                <Space n1:layout_width="25.0dip" n1:layout_height="25.0dip" />
+            </LinearLayout>
+        </LinearLayout>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:layout_gravity="center_horizontal" n1:id="@id/c1n" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="28.0dip" n1:layout_marginTop="15.0dip" n1:layout_marginRight="28.0dip" gcz="bjh" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:layout_gravity="center_horizontal" n1:id="@id/c1o" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="28.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginRight="28.0dip" gcz="bjq" />
+        <X.031L n1:id="@id/c1f" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:layout_marginLeft="28.0dip" n1:layout_marginTop="15.0dip" n1:layout_marginRight="28.0dip" n1:text="@null" gc6="true" gc9="o7y" gca="ufs" ggv="?a1g" />
+        <X.031L n1:textColor="?a30" n1:id="@id/vr7" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:layout_marginLeft="28.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginRight="28.0dip" n1:text="@null" gc6="false" gc9="o7y" gca="rjb" />
+    </LinearLayout>
+    <X.039s n1:id="@id/qng" n1:visibility="invisible" n1:layout_width="48.0dip" n1:layout_height="48.0dip" frc="true" />
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|top" n1:id="@id/c1m" n1:background="@drawable/cr8" n1:padding="4.0dip" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:layout_marginTop="24.0dip" n1:contentDescription="@null" n1:layout_marginEnd="24.0dip" gdn="@raw/icon_x_mark_small" ggv="?a32" />
+</FrameLayout>

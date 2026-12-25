@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gi_">Attiva</string>
+    <string name="gia">%1$s non funzionerà se non attivi Google Play Services.</string>
+    <string name="gib">Attiva Google Play Services</string>
+    <string name="gic">Installa</string>
+    <string name="gid">"L'app %1$s non funzionerà senza Google Play Services, non presente sul tuo dispositivo."</string>
+    <string name="gie">Installa Google Play Services</string>
+    <string name="gif">Disponibilità di Google Play Services</string>
+    <string name="gig">Errore Google Play Services</string>
+    <string name="gih">%1$s sta riscontrando problemi con Google Play Services. Riprova.</string>
+    <string name="gii">%1$s non funzionerà senza Google Play Services, non supportati dal tuo dispositivo.</string>
+    <string name="gij">Aggiorna</string>
+    <string name="gik">%1$s non funzionerà se non aggiorni Google Play Services.</string>
+    <string name="gil">Aggiorna Google Play Services</string>
+    <string name="gim">%1$s non funzionerà senza Google Play Services, attualmente in fase di aggiornamento.</string>
+    <string name="gin">"È richiesta una nuova versione di Google Play Services. L'aggiornamento automatico verrà eseguito a breve."</string>
+    <string name="ncb">Camera</string>
+    <string name="nqs">@android:string/ok</string>
+</resources>

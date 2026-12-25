@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="64.0dip" n1:paddingHorizontal="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:clipChildren="false" n1:layout_width="48.0dip" n1:layout_height="48.0dip">
+        <X.0N2u n1:id="@id/veo" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|bottom" n1:id="@id/d9_" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginBottom="-3.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="-3.0dip" />
+    </FrameLayout>
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="vertical" n1:id="@id/vf9" n1:paddingLeft="12.0dip" n1:paddingRight="12.0dip" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0" n1:paddingHorizontal="12.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/vfa" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:singleLine="true" gcz="bka" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/vf8" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" gcz="bk_" />
+    </LinearLayout>
+    <FrameLayout n1:layout_width="64.0dip" n1:layout_height="64.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:gravity="center" n1:layout_gravity="center" n1:id="@id/veq" n1:layout_width="wrap_content" n1:layout_height="fill_parent" gcz="bje" />
+        <com.bytedance.lighten.loader.SmartImageView n1:layout_gravity="center" n1:id="@id/ven" n1:layout_width="64.0dip" n1:layout_height="64.0dip" />
+    </FrameLayout>
+</LinearLayout>

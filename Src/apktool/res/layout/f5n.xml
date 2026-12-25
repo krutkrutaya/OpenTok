@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:layout_width="fill_parent" n1:layout_height="52.0dip">
+        <X.033d n1:textStyle="bold" n1:textColor="@color/cy" n1:gravity="center_vertical" n1:id="@id/tvTime" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:layout_marginLeft="16.0dip" n1:shadowColor="?pz" n1:shadowRadius="2.0" n1:layout_marginStart="16.0dip" bdu="qcv" style="@style/adz" />
+        <LinearLayout n1:gravity="center_vertical" n1:layout_gravity="end" n1:orientation="horizontal" n1:id="@id/tools_layout" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:layout_marginRight="20.0dip" n1:layout_marginEnd="20.0dip">
+            <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/vui" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="fill_parent">
+                <X.033h n1:id="@id/n8r" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:src="@drawable/afw" />
+                <X.033d n1:textSize="13.0sp" n1:textColor="?f6" n1:id="@id/n8s" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:lineSpacingExtra="3.0sp" />
+            </LinearLayout>
+            <X.1TCI n1:id="@id/n96" n1:visibility="invisible" n1:layout_width="32.0dip" n1:layout_height="32.0dip" fti="@drawable/bjw" gi4="@drawable/bjv" />
+            <X.033h n1:id="@id/n8v" n1:visibility="gone" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:layout_marginLeft="20.0dip" n1:src="@drawable/c9u" n1:layout_marginStart="20.0dip" />
+            <X.033h n1:id="@id/n7p" n1:visibility="gone" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:layout_marginLeft="20.0dip" n1:src="@drawable/c_b" n1:layout_marginStart="20.0dip" />
+        </LinearLayout>
+    </FrameLayout>
+</FrameLayout>

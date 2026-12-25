@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.039z n1:id="@id/fcp" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:visibility="visible" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c62="sac" c66="sac" gce="yuz" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center_vertical" n1:id="@id/tvSaveDisplayText" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="8.0dip" n1:labelFor="@id/fcp" n1:paddingVertical="12.0dip" c5d="sac" c61="@id/fcp" c66="sac" c6v="0.0dip" gcz="bjs" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/m50" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:contentDescription="icon_save_info" n1:layout_marginStart="4.0dip" n1:paddingVertical="12.0dip" c5d="sac" c61="@id/tvSaveDisplayText" c66="sac" gdn="@raw/icon_info_circle" ggv="?vh" />
+</androidx.constraintlayout.widget.ConstraintLayout>

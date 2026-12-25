@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="horizontal" n1:background="?bml" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:baselineAligned="false" n1:layoutDirection="ltr" c5w="sac" c60="sac" c66="sac" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/e1s" />
+    <include n1:id="@id/qau" n1:layout_width="@dimen/aam" n1:layout_height="@dimen/aak" n1:layout_marginStart="@dimen/aal" layout="@layout/e1i" />
+</LinearLayout>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/wge" n1:background="@color/r_" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/titleBar" n1:background="@color/r_" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="@dimen/bdo" n1:layout_weight="0.0">
+            <ImageView n1:id="@id/ddo" n1:layout_width="52.0dip" n1:layout_height="fill_parent" />
+            <View n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0" />
+            <Button n1:enabled="true" n1:id="@id/rfz" n1:background="@drawable/av6" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginRight="16.0dip" n1:text="@null" n1:layout_marginEnd="16.0dip" />
+        </LinearLayout>
+        <FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_weight="1.0">
+            <include n1:id="@id/videoPlayContainer" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginBottom="@dimen/bdj" layout="@layout/cnl" />
+            <FrameLayout n1:layout_gravity="bottom" n1:id="@id/fai" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="50.0dip" n1:layout_marginBottom="@dimen/bdk" />
+            <FrameLayout n1:layout_gravity="bottom" n1:id="@id/e5q" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <include n1:layout_gravity="bottom" n1:id="@id/videoThumbListContainer" n1:layout_width="fill_parent" n1:layout_height="@dimen/bdj" layout="@layout/cnj" />
+                <X.1Zeo n1:id="@id/t5w" n1:background="@color/fd" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="@dimen/bdj" />
+            </FrameLayout>
+        </FrameLayout>
+    </LinearLayout>
+    <X.19Ws n1:id="@id/swf" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</FrameLayout>

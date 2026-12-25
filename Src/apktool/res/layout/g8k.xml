@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/ksw" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:clipToOutline="true" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip">
+        <LinearLayout n1:orientation="vertical" n1:id="@id/text_container" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginEnd="8.0dip" c5d="sac" c5k="@id/mer" c62="sac" c66="sac">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Generating your video..." gcz="bjs" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tv_subtitle" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:text="This can take 2 mins" gcz="bkg" />
+        </LinearLayout>
+        <FrameLayout n1:id="@id/mer" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:clipToOutline="true" c5d="sac" c5j="sac" c66="sac">
+            <com.bytedance.lighten.loader.SmartImageView n1:id="@id/nzy" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="start|top" n1:id="@id/nxo" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="16.0dip" n1:rotation="-20.0" n1:layout_marginStart="12.0dip" gdn="@raw/icon_story_star" ggv="?a0p" />
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|bottom" n1:id="@id/nxp" n1:layout_width="10.0dip" n1:layout_height="10.0dip" n1:layout_marginBottom="15.0dip" n1:rotation="15.0" n1:layout_marginEnd="12.0dip" gdn="@raw/icon_story_star" ggv="?a0p" />
+        </FrameLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout n1:layout_gravity="bottom" n1:orientation="horizontal" n1:id="@id/uu3" n1:layout_width="fill_parent" n1:layout_height="2.5dip">
+        <ImageView n1:id="@id/uuo" n1:layout_width="0.0dip" n1:layout_height="fill_parent" />
+    </LinearLayout>
+</FrameLayout>

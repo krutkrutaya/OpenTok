@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/j4p" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/xun" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.tux.input.TuxTextView n1:id="@id/title_tv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:text="@null" c5j="sac" c62="sac" c66="sac" gcz="bjl" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/ndg" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginEnd="13.0dip" n1:layout_alignParentEnd="true" c5d="@id/title_tv" c5j="sac" c66="@id/title_tv" gdn="@raw/icon_x_mark_small" ggv="?a30" />
+        <View n1:id="@id/mdm" n1:background="?oa" n1:layout_width="fill_parent" n1:layout_height="1.0px" n1:layout_marginTop="16.0dip" c65="@id/title_tv" />
+        <X.0MBx n1:gravity="top" n1:id="@id/qxk" n1:scrollbars="vertical" n1:layout_width="0.0dip" n1:layout_height="48.0dip" n1:layout_marginTop="24.0dip" n1:hint="@null" n1:layout_weight="1.0" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="29.0dip" c5j="@id/qxj" c5k="@id/qxj" c62="sac" c65="@id/mdm" gcz="bjq" />
+        <X.030e n1:id="@id/qxj" n1:layout_width="42.0dip" n1:layout_height="56.0dip" n1:layout_marginTop="24.0dip" n1:layout_marginEnd="16.0dip" c5j="sac" c65="@id/mdm" />
+        <FrameLayout n1:id="@id/xqf" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:layout_marginBottom="3.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c65="@id/qxj" />
+        <X.031L n1:textColor="?f7" n1:gravity="center" n1:id="@id/xd4" n1:background="@drawable/cco" n1:layout_width="0.0dip" n1:layout_height="44.0dip" n1:layout_margin="16.0dip" n1:text="@null" c5d="sac" c5j="sac" c62="sac" c65="@id/xqf" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

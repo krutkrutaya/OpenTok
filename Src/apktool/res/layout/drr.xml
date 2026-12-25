@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_gravity="center" n1:padding="@dimen/vl" n1:layout_width="266.0dip" n1:layout_height="421.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0353 n1:id="@id/noj" n1:layout_width="110.0dip" n1:layout_height="110.0dip" n1:layout_marginTop="41.0dip" c5j="sac" c62="sac" c66="sac" frc="true" fry="?a1e" fs0="2.0dip" />
+    <X.0SfW n1:id="@id/nof" n1:padding="2.0dip" n1:visibility="gone" n1:layout_width="128.0dip" n1:layout_height="128.0dip" c5d="@id/noj" c5w="@id/noj" c60="@id/noj" c66="@id/noj" fbk="4.5dip" />
+    <X.0353 n1:id="@id/owh" n1:visibility="gone" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:importantForAccessibility="no" bc0="k2b" c5d="@id/noj" c5j="@id/noj" fn6="@drawable/doa" frc="true" />
+    <X.0SfW n1:id="@id/owj" n1:padding="1.25dip" n1:visibility="gone" n1:layout_width="32.0dip" n1:layout_height="32.0dip" c5d="@id/owh" c5w="@id/owh" c60="@id/owh" c66="@id/owh" fbk="3.5dip" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/pm3" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="32.0dip" c5j="sac" c62="sac" c65="@id/noj">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a3_" n1:ellipsize="end" n1:gravity="center_horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" gcz="bjq" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center_horizontal" n1:id="@id/tv_live_event_story_sticker_date" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:maxWidth="234.0dip" n1:text="@null" n1:maxLines="1" gcz="bje" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:gravity="center_horizontal" n1:id="@id/tv_live_event_story_sticker_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxWidth="234.0dip" n1:maxLines="2" gcz="bjq" />
+    </LinearLayout>
+    <X.031L n1:ellipsize="end" n1:gravity="center_horizontal" n1:id="@id/ei9" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" c5d="sac" c5j="sac" c62="sac" c65="@id/pm3" c67="1.0" gc6="true" gc9="o7y" gca="ufs" />
+</androidx.constraintlayout.widget.ConstraintLayout>

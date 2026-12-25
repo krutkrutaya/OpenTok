@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/n3b" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <androidx.cardview.widget.CardView n1:id="@id/z3g" n1:layout_width="60.0dip" n1:layout_height="60.0dip" n1:layout_marginTop="2.0dip" n1:layout_marginBottom="2.0dip" bj2="@color/zm" bj3="@dimen/d2">
+            <com.bytedance.lighten.loader.SmartImageView n1:layout_gravity="center" n1:id="@id/ngy" n1:layout_width="52.0dip" n1:layout_height="52.0dip" />
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|bottom" n1:id="@id/ngk" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_margin="1.0dip" n1:scaleType="fitXY" gdn="@raw/icon_arrow_down_circle_fill" ggv="?f7" />
+            <X.036r n1:layout_gravity="center" n1:id="@id/np2" n1:background="@drawable/af7" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" g8m="4.0dip" g8n="16.0dip" />
+            <X.036r n1:layout_gravity="center" n1:id="@id/i3p" n1:background="@drawable/ah6" n1:visibility="gone" n1:layout_width="60.0dip" n1:layout_height="60.0dip" g8m="8.0dip" g8n="18.0dip" />
+            <X.035j n1:layout_gravity="center" n1:id="@id/i3o" n1:background="@drawable/ah6" n1:visibility="gone" n1:layout_width="60.0dip" n1:layout_height="60.0dip" g8m="8.0dip" g8n="18.0dip" />
+            <View n1:layout_gravity="center" n1:id="@id/i32" n1:background="@drawable/ah6" n1:visibility="gone" n1:layout_width="60.0dip" n1:layout_height="60.0dip" />
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/tiv_speak_state_vc" n1:visibility="gone" n1:layout_width="26.0dip" n1:layout_height="26.0dip" gdn="@raw/icon_human_soundwave_fill" ggv="?f6" />
+            <X.0bj5 n1:layout_gravity="center" n1:id="@id/tiv_preview_state_svc" n1:visibility="gone" n1:layout_width="24.0dip" n1:layout_height="24.0dip" />
+        </androidx.cardview.widget.CardView>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="marquee" n1:gravity="center_horizontal" n1:id="@id/tv_effect_name" n1:focusable="true" n1:focusableInTouchMode="true" n1:layout_width="74.0dip" n1:layout_height="28.0dip" n1:singleLine="true" n1:marqueeRepeatLimit="marquee_forever" gcz="bkh" />
+    </LinearLayout>
+</FrameLayout>

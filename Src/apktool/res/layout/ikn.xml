@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:clipChildren="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textColor="#e6ffffff" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/j3x" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" n1:text="@null" n1:layout_marginStart="33.0dip" n1:layout_marginEnd="33.0dip" style="@style/a_i" />
+    <X.030i n1:textColor="#e6ffffff" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/ri2" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" n1:text="@null" n1:layout_marginStart="33.0dip" n1:layout_marginEnd="33.0dip" style="@style/a_i" />
+    <X.034Y n1:id="@id/kyp" n1:paddingLeft="6.0dip" n1:paddingRight="6.0dip" n1:paddingBottom="28.0dip" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:paddingHorizontal="6.0dip" />
+    <View n1:layout_gravity="bottom" n1:id="@id/kyq" n1:background="@drawable/dyj" n1:layout_width="fill_parent" n1:layout_height="@dimen/b00" />
+    <X.034m n1:layout_gravity="center" n1:id="@id/q_i" n1:visibility="gone" n1:layout_width="310.0dip" n1:layout_height="wrap_content" />
+    <X.034m n1:layout_gravity="center" n1:id="@id/kyk" n1:visibility="gone" n1:layout_width="310.0dip" n1:layout_height="wrap_content" />
+    <X.034a n1:layout_gravity="center" n1:id="@id/kys" n1:visibility="gone" n1:layout_width="36.0dip" n1:layout_height="36.0dip" />
+    <X.0SB6 n1:id="@id/g2k" n1:visibility="invisible" n1:clipChildren="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+</FrameLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.10Xz n1:layout_gravity="center_horizontal" n1:id="@id/k3_" n1:layout_width="164.0dip" n1:layout_height="204.0dip" g0e="@layout/caf" />
+    <androidx.cardview.widget.CardView n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" bj2="?a11" bj3="8.0dip" bj4="0.0dip">
+        <LinearLayout n1:orientation="vertical" n1:paddingTop="20.0dip" n1:paddingBottom="20.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip">
+            <FrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <com.bytedance.tux.input.TuxTextView n1:layout_gravity="start|center" n1:id="@id/tvTitle" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bjp" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:layout_gravity="end|center" n1:id="@id/tvContentLimit" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bjq" />
+            </FrameLayout>
+            <X.0311 n1:textColorHint="?a38" n1:gravity="start|top" n1:id="@id/jdc" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="23.0dip" n1:layout_marginBottom="14.0dip" n1:minHeight="54.0dip" gcz="bjq" />
+            <View n1:background="?ob" n1:layout_width="fill_parent" n1:layout_height="1.0px" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</LinearLayout>

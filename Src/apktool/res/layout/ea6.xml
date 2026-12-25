@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/dwt" n1:background="@android:color/transparent" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/r9c" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c62="sac" c66="sac" />
+    <LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/jcz" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_centerInParent="true" c5d="sac" c5j="sac" c62="sac" c66="sac" c67="0.38">
+        <ImageView n1:id="@id/rwy" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:scaleType="centerInside" n1:adjustViewBounds="true" n1:maxWidth="834.0dip" n1:maxHeight="357.0dip" n1:layout_marginStart="24.0dip" n1:layout_marginEnd="24.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/rwz" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:text="@null" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" gcz="bje" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:gravity="center" n1:id="@id/rwx" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:text="@null" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" gcz="bk_" />
+    </LinearLayout>
+    <X.031L n1:gravity="center" n1:id="@id/w3j" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginBottom="34.0dip" n1:text="@null" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5d="sac" c62="sac" gc9="o7y" gca="ufs" />
+    <X.034B n1:gravity="center" n1:layout_gravity="center" n1:id="@id/pur" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <X.07ZM n1:gravity="center" n1:layout_gravity="center" n1:id="@id/opk" n1:visibility="gone" n1:layout_width="48.0dip" n1:layout_height="48.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

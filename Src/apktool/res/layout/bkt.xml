@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_gravity="center_vertical" n1:id="@id/bwk" n1:background="@drawable/bbz" n1:layout_width="wrap_content" n1:layout_height="28.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?cb" n1:gravity="start" n1:id="@id/bwj" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:layout_marginTop="7.0dip" n1:layout_marginBottom="7.0dip" n1:text="Ad starts in 5" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" n1:fontFeatureSettings="tnum" gcz="bks" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center_vertical" n1:id="@id/bv7" n1:paddingLeft="4.0dip" n1:paddingTop="0.0dip" n1:paddingRight="4.0dip" n1:paddingBottom="0.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:text="Ad starts in 5" n1:fontFeatureSettings="tnum" gcz="bks" />
+</FrameLayout>

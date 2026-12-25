@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:id="@id/n6j" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <RelativeLayout n1:orientation="vertical" n1:id="@id/n3b" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" c66="sac">
+                <X.0311 n1:textColor="@color/bh" n1:gravity="center" n1:id="@id/isg" n1:paddingTop="8.0dip" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="44.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginRight="44.0dip" n1:layout_marginBottom="4.0dip" n1:maxLength="100" n1:lineSpacingExtra="3.0dip" n1:imeOptions="actionDone" n1:layout_marginHorizontal="44.0dip" n1:layout_marginVertical="4.0dip" n1:paddingVertical="8.0dip" gcz="bjs" />
+                <FrameLayout n1:id="@id/m6q" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_centerVertical="true" n1:layout_marginEnd="3.0dip" n1:layout_alignParentEnd="true">
+                    <com.bytedance.tux.icon.TuxIconView n1:id="@id/translation_play_icon" n1:padding="3.0dip" n1:visibility="gone" n1:layout_width="22.0dip" n1:layout_height="22.0dip" n1:layout_centerVertical="true" n1:layout_marginEnd="10.0dip" n1:layout_alignParentEnd="true" gdn="@raw/icon_play_fill" gdw="true" ggv="@color/bd" />
+                    <X.01de n1:id="@id/pzi" n1:padding="3.0dip" n1:visibility="gone" n1:layout_width="22.0dip" n1:layout_height="22.0dip" n1:layout_centerVertical="true" n1:layout_marginEnd="10.0dip" n1:layout_alignParentEnd="true" />
+                </FrameLayout>
+            </RelativeLayout>
+            <Button n1:id="@id/htt" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:alpha="0.0" c5d="@id/n3b" c5j="@id/n3b" c62="@id/n3b" c66="@id/n3b" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+</LinearLayout>

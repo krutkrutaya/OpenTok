@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="?es" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1Ns5 n1:id="@id/t6b" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_centerInParent="true" bs2="u_v" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <X.036Z n1:id="@id/video_control_button" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="16.0dip" n1:layout_marginEnd="16.0dip" bi7="?ev" c0h="20.0dip" c0i="7.0dip" c0j="@raw/icon_play_fill" c0k="?f6" c0l="20.0dip" c5d="sac" c5j="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

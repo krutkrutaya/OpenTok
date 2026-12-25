@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:theme="@style/yl" n1:background="@drawable/ay9" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="250.0dip" n1:minWidth="168.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0c4J n1:id="@id/g3m" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:scaleType="fitXY" c62="sac" c66="sac" fn6="@drawable/aay" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="middle" n1:id="@id/g3n" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="200.0dip" n1:text="@null" n1:maxLines="1" n1:layout_marginStart="6.0dip" c5j="sac" c5s="0.0" c61="@id/g3m" c66="@id/g3m" gcz="bkh" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?vd" n1:ellipsize="end" n1:id="@id/g6r" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:maxWidth="200.0dip" n1:maxLines="4" c5e="@id/g5j" c5j="sac" c5s="0.0" c62="sac" c65="@id/g3m" gcz="bjp" />
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/g5j" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:scaleType="centerCrop" c5d="sac" c5j="sac" c5s="0.0" c62="sac" c65="@id/g6r" />
+</androidx.constraintlayout.widget.ConstraintLayout>

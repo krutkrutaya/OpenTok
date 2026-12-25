@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/joi" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="100.0dip">
+        <androidx.cardview.widget.CardView n1:layout_width="fill_parent" n1:layout_height="fill_parent" bj2="@color/zm" bj3="12.0dip" bj4="0.0dip" bj6="0.0dip">
+            <ImageView n1:id="@id/dp4" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            <ImageView n1:id="@id/dq7" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        </androidx.cardview.widget.CardView>
+        <X.0353 n1:id="@id/d8j" n1:layout_width="80.0dip" n1:layout_height="80.0dip" n1:layout_marginTop="20.0dip" n1:scaleType="fitXY" c5j="sac" c62="sac" c66="sac" />
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/zp2" n1:padding="3.0dip" n1:layout_width="30.0dip" n1:layout_height="30.0dip" n1:layout_marginTop="13.0dip" n1:layout_marginEnd="13.0dip" bzt="?ekd" c5j="sac" c66="sac" g6b="#ff734300" />
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/jnp" n1:padding="3.0dip" n1:layout_width="30.0dip" n1:layout_height="30.0dip" n1:layout_marginTop="13.0dip" n1:layout_marginEnd="13.0dip" bzt="?ekd" c5j="sac" c66="sac" g6b="#ffffffff" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.0Aj1 n1:id="@id/zxy" n1:layout_width="fill_parent" n1:layout_height="40.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginHorizontal="16.0dip" g1_="?f9y" g1e="2.0dip" g1i="k2f" g1o="@color/zm" />
+    <View n1:background="?f_0" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_marginTop="-0.5dip" />
+    <FrameLayout n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0">
+        <FrameLayout n1:id="@id/jok" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <FrameLayout n1:id="@id/zp3" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <FrameLayout n1:layout_gravity="end" n1:id="@id/video_container" n1:visibility="gone" n1:layout_width="350.0dip" n1:layout_height="117.0dip" n1:layout_marginTop="24.0dip" n1:layout_marginEnd="20.0dip" />
+    </FrameLayout>
+</LinearLayout>

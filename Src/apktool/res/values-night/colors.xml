@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="e3">#ffd63cff</color>
+    <color name="i4">#ff000000</color>
+    <color name="i5">#ffffffff</color>
+    <color name="i6">#bfffffff</color>
+    <color name="i7">#bfffffff</color>
+    <color name="qc">#ffffffff</color>
+    <color name="qd">#ff666666</color>
+    <color name="qe">#ff777777</color>
+    <color name="qf">#ffcccccc</color>
+    <color name="qg">#14ffffff</color>
+    <color name="qh">#1fffffff</color>
+    <color name="qi">#2effffff</color>
+    <color name="rg">#ff0a84ff</color>
+    <color name="rs">#6666a4ff</color>
+    <color name="ug">#ff252525</color>
+    <color name="uh">#57ffffff</color>
+</resources>

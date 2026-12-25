@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ss.android.ugc.aweme.story.feed.immersive.panel.ui.ImmersiveGestureMonitor n1:id="@id/frb" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/fra" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <include n1:id="@id/svt" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginTop="@dimen/apf" n1:layout_marginBottom="@dimen/ape" c5d="sac" c66="sac" layout="@layout/fvs" />
+        <FrameLayout n1:id="@id/under_interaction_overlay" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <include n1:id="@id/mxt" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" c66="sac" layout="@layout/fvv" />
+        <include n1:id="@id/mxn" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5e="@id/mxd" c65="@id/mxt" layout="@layout/fvr" />
+        <include n1:id="@id/mxd" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5e="@id/mxe" layout="@layout/fvp" />
+        <include n1:id="@id/mxe" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="64.0dip" c5d="sac" layout="@layout/fv8" />
+        <FrameLayout n1:id="@id/k_2" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="@id/svt" c66="@id/svt" />
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/nsi" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:src="@drawable/cj6" n1:alpha="0.0" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <FrameLayout n1:id="@id/s5i" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/z8l" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</com.ss.android.ugc.aweme.story.feed.immersive.panel.ui.ImmersiveGestureMonitor>

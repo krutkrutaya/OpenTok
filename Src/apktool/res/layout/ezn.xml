@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ss.android.ugc.aweme.base.widget.FixedRatioFrameLayout n1:id="@id/yue" n1:layout_width="fill_parent" n1:layout_height="wrap_content" bxz="k2u" gjp="0.75" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/cover" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" fn6="?c6" fn7="ff9" frn="?cb" frv="@dimen/d9" />
+    <com.bytedance.tux.tag.TuxTag n1:layout_gravity="start|top" n1:id="@id/APKTOOL_DUPLICATE_id_0x7f0a82d5" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:text="@null" n1:layout_marginStart="8.0dip" gbr="?a0n" ggi="qcv" ggj="?a0p" />
+    <LinearLayout n1:layout_gravity="start|bottom" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="4.0dip" n1:layout_marginRight="4.0dip" n1:layout_marginBottom="4.0dip" n1:layout_marginHorizontal="4.0dip">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/m45" n1:layout_width="16.0dip" n1:layout_height="16.0dip" gdn="@raw/icon_play_small" gdq="16.0dip" ge3="16.0dip" ggv="?a0p" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:id="@id/tv_count" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:layout_marginStart="2.0dip" gcz="bke" />
+    </LinearLayout>
+</com.ss.android.ugc.aweme.base.widget.FixedRatioFrameLayout>

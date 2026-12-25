@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:id="@id/pfu" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <X.03G6 n1:id="@id/zwh" n1:layout_width="fill_parent" n1:layout_height="40.0dip" />
+        <androidx.viewpager2.widget.ViewPager2 n1:id="@id/vpContent" n1:background="?a0z" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    </LinearLayout>
+</FrameLayout>

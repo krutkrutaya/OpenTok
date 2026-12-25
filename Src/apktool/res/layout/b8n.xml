@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:focusable="true" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/gl6" n1:focusable="true" n1:clickable="true" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac">
+        <include n1:id="@id/bop" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" layout="@layout/b8m" />
+        <X.032K n1:id="@id/sw8" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="72.0dip" n1:layout_height="72.0dip" n1:clipToOutline="true" c5d="sac" c5j="sac" c62="sac" c66="sac" gcw="@drawable/bnh" gfk="@drawable/bni" />
+        <ImageView n1:id="@id/jge" n1:paddingLeft="4.0dip" n1:paddingTop="8.0dip" n1:paddingRight="4.0dip" n1:paddingBottom="8.0dip" n1:visibility="gone" n1:layout_width="32.0dip" n1:layout_height="40.0dip" n1:layout_marginLeft="@dimen/bcl" n1:layout_marginTop="@dimen/bcm" n1:src="@drawable/c1z" n1:paddingStart="4.0dip" n1:paddingEnd="4.0dip" n1:layout_marginStart="@dimen/bcl" c62="sac" c66="sac" style="@style/alz" />
+        <X.035L n1:id="@id/time_tips" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="56.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <ProgressBar n1:id="@id/yc4" n1:background="?f_" n1:layout_width="0.0dip" n1:layout_height="2.0dip" n1:progressTint="@color/bf" c5d="sac" c5j="sac" c62="sac" style="@android:style/Widget.ProgressBar.Horizontal" />
+    <com.bytedance.tux.status.loading.TuxSpinner n1:id="@id/sx8" n1:layout_width="@dimen/bct" n1:layout_height="@dimen/bct" c5e="@id/sx9" c5j="sac" c62="sac" c66="sac" c68="s6t" ggv="?b6x" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?b6x" n1:id="@id/sx9" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/bcs" n1:text="0KB/s" c5d="sac" c5j="sac" c62="sac" c65="@id/sx8" gcz="?b76" style="@style/alz" />
+    <X.01Y7 n1:id="@id/swx" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+    <View n1:id="@id/video_error_mask" n1:background="?b6v" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <ImageView n1:id="@id/sxm" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:src="@drawable/c3i" c5e="@id/sxn" c5j="@id/video_error_mask" c62="@id/video_error_mask" c66="@id/video_error_mask" c68="s6t" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?b6z" n1:id="@id/sxn" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:text="?b77" c5d="@id/video_error_mask" c5j="@id/video_error_mask" c62="@id/video_error_mask" c65="@id/sxm" gcz="?b76" style="@style/alz" />
+    <X.01Y7 n1:id="@id/video_error" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+    <View n1:id="@id/video_retry_mask" n1:background="?b6v" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <ImageView n1:id="@id/sxo" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:src="@drawable/c4h" c5e="@id/sxp" c5j="@id/video_retry_mask" c62="@id/video_retry_mask" c66="@id/video_retry_mask" c68="s6t" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?b6x" n1:id="@id/sxp" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:text="?b78" c5d="@id/video_retry_mask" c5j="@id/video_retry_mask" c62="@id/video_retry_mask" c65="@id/sxo" gcz="?b76" style="@style/alz" />
+    <X.01Y7 n1:id="@id/video_retry" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+</androidx.constraintlayout.widget.ConstraintLayout>

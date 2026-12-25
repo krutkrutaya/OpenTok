@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:theme="@style/ka" n1:background="?jw" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030b n1:id="@id/y59" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="fitXY" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <LinearLayout n1:layout_gravity="top" n1:orientation="vertical" n1:id="@id/ppk" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5e="@id/e98" c5j="sac" c62="sac" c66="sac">
+        <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:id="@id/pic" n1:paddingTop="32.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5j="sac" c62="sac" c66="sac">
+            <ImageView n1:gravity="center" n1:id="@id/tiktok_logo" n1:focusable="false" n1:layout_width="64.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" />
+            <com.bytedance.tux.input.TuxTextView n1:ellipsize="end" n1:gravity="center" n1:id="@id/tv_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:maxLines="3" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" gcz="bje" gey="18.0dip" />
+            <com.bytedance.tux.input.TuxTextView n1:ellipsize="end" n1:gravity="center" n1:id="@id/tv_sub_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:layout_marginBottom="8.0dip" n1:maxLines="2" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" gcz="bk_" gey="14.0dip" />
+            <androidx.constraintlayout.widget.ConstraintLayout n1:gravity="center" n1:id="@id/ys4" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <X.01de n1:gravity="center" n1:id="@id/gh6" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:scaleType="centerInside" n1:adjustViewBounds="true" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+                <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/qz2" n1:layout_width="179.0dip" n1:layout_height="150.0dip" c62="sac" c66="sac">
+                    <X.030b n1:id="@id/y58" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+                    <com.bytedance.tux.input.TuxTextView n1:gravity="center" n1:id="@id/tv_multiple_reward" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5d="sac" c5j="sac" c62="sac" c66="sac" gcz="bjh" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+                <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/uu5" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac">
+                    <LinearLayout n1:gravity="start" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="48.0dip" c5e="@id/uu3" c5j="sac" c62="sac">
+                        <com.bytedance.tux.input.TuxTextView n1:gravity="center" n1:id="@id/tip_top" n1:paddingLeft="28.0dip" n1:paddingTop="3.0dip" n1:paddingRight="28.0dip" n1:paddingBottom="3.0dip" n1:layout_width="wrap_content" n1:layout_height="31.0dip" n1:paddingHorizontal="28.0dip" n1:paddingVertical="3.0dip" gcz="bjh" />
+                        <ImageView n1:id="@id/tip_bottom" n1:layout_width="wrap_content" n1:layout_height="9.0dip" />
+                    </LinearLayout>
+                    <X.0nXE n1:gravity="bottom" n1:id="@id/uu3" n1:layout_width="fill_parent" n1:layout_height="12.0dip" n1:layout_marginLeft="40.0dip" n1:layout_marginRight="40.0dip" n1:layout_marginHorizontal="40.0dip" c5d="sac" c5j="sac" c62="sac" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+                <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/fr7" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac">
+                    <com.bytedance.tux.input.TuxTextView n1:id="@id/tv_reward_subtitle" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="48.0dip" n1:layout_marginBottom="35.0dip" c5d="sac" c5j="sac" c62="sac" gcz="bk0" />
+                    <com.bytedance.tux.input.TuxTextView n1:id="@id/tv_reward_title" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5e="@id/tv_reward_subtitle" c5j="sac" c62="sac" c6r="83.0dip" gcz="bjl" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+                <com.bytedance.tux.input.TuxTextView n1:id="@id/tv_desc" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="24.0dip" n1:layout_marginStart="26.0dip" n1:layout_marginEnd="26.0dip" c5d="sac" c5j="sac" c62="sac" gcz="bkc" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </LinearLayout>
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/phg" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" c5d="sac" c5j="sac" c62="sac">
+            <X.031L n1:layout_gravity="center" n1:id="@id/ys5" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:layout_weight="0.5" gc9="o7y" gca="ufs" />
+            <X.031L n1:layout_gravity="center" n1:id="@id/ys6" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:layout_weight="0.5" n1:layout_marginStart="8.0dip" gc9="o7y" gca="ufs" />
+        </LinearLayout>
+    </LinearLayout>
+    <FrameLayout n1:orientation="vertical" n1:id="@id/e98" n1:layout_width="fill_parent" n1:layout_height="54.0dip" c5d="sac" c5j="sac" c62="sac">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/cya" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_chevron_up_double_fill" gdw="true" ggv="?f_" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

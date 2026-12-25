@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/wge" n1:background="?a0t" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/trending_header_image_view" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c66="sac" />
+    <X.05LT n1:id="@id/trending_view_pager" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c66="sac" />
+    <X.1LPs n1:id="@id/yzm" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c66="sac" />
+    <X.0aW9 n1:id="@id/trending_page_nav" n1:layout_width="fill_parent" n1:layout_height="44.0dip" c65="@id/yzm" />
+    <X.0bpa n1:id="@id/trending_banner_indicator" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="93.0dip" c5j="sac" c62="sac" c65="@id/trending_page_nav" />
+    <FrameLayout n1:id="@id/gqa" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c65="@id/trending_page_nav">
+        <X.08dJ n1:id="@id/trending_refresh_layout" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <X.0cEg n1:id="@id/ihs" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        </X.08dJ>
+    </FrameLayout>
+    <X.05hh n1:id="@id/trending_error_status_view" n1:layout_width="fill_parent" n1:layout_height="fill_parent" gec="k2n" />
+    <include n1:id="@id/trending_skeleton_view" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="44.0dip" layout="@layout/c_9" />
+</androidx.constraintlayout.widget.ConstraintLayout>

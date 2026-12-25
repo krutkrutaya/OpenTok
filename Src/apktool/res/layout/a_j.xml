@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:theme="@style/a07" n1:gravity="center_horizontal" n1:orientation="vertical" n1:paddingLeft="4.0dip" n1:paddingRight="4.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:paddingHorizontal="4.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:theme="@style/a07" n1:id="@id/gzn" n1:layout_width="72.0dip" n1:layout_height="72.0dip">
+        <com.bytedance.lighten.loader.SmartImageView n1:layout_gravity="center" n1:id="@id/theme_cover_blur" n1:visibility="gone" n1:layout_width="69.0dip" n1:layout_height="92.0dip" frv="@dimen/d6" />
+        <X.032Z n1:layout_gravity="center" n1:id="@id/theme_cover" n1:layout_width="66.0dip" n1:layout_height="66.0dip" frv="6.0dip" />
+        <com.bytedance.lighten.loader.SmartImageView n1:layout_gravity="center" n1:id="@id/theme_cover_color" n1:visibility="gone" n1:layout_width="69.0dip" n1:layout_height="92.0dip" frv="@dimen/d6" />
+        <com.bytedance.tux.input.TuxTextView n1:ellipsize="none" n1:gravity="top" n1:layout_gravity="left|top" n1:id="@id/wmc" n1:visibility="gone" n1:layout_width="92.0dip" n1:layout_height="21.0dip" n1:singleLine="true" n1:translationX="-31.0dip" n1:translationY="39.0dip" n1:rotation="90.0" />
+        <View n1:layout_gravity="center" n1:id="@id/q2f" n1:background="@drawable/ab6" n1:visibility="gone" n1:layout_width="66.0dip" n1:layout_height="66.0dip" />
+        <X.032Z n1:layout_gravity="center" n1:id="@id/q2g" n1:visibility="gone" n1:layout_width="66.0dip" n1:layout_height="66.0dip" frv="6.0dip" />
+        <com.bytedance.tux.icon.TuxIconView n1:theme="@style/a07" n1:layout_gravity="center" n1:id="@id/rjf" n1:background="@drawable/abe" n1:padding="21.0dip" n1:visibility="gone" n1:layout_width="66.0dip" n1:layout_height="66.0dip" gdn="@raw/icon_block" gdq="24.0dip" ge3="24.0dip" ggv="?a0p" />
+        <com.bytedance.tux.icon.TuxIconView n1:theme="@style/a07" n1:layout_gravity="center" n1:id="@id/smv" n1:background="@drawable/abe" n1:padding="21.0dip" n1:visibility="gone" n1:layout_width="66.0dip" n1:layout_height="66.0dip" gdn="@raw/icon_block" gdq="24.0dip" ge3="24.0dip" ggv="?a0p" />
+        <com.bytedance.tux.icon.TuxIconView n1:theme="@style/a07" n1:layout_gravity="center" n1:id="@id/smw" n1:background="@drawable/abe" n1:padding="17.0dip" n1:visibility="gone" n1:layout_width="66.0dip" n1:layout_height="66.0dip" gdn="@raw/icon_color_slideshow" gdq="40.0dip" ge3="40.0dip" />
+        <FrameLayout n1:layout_gravity="center" n1:layout_width="66.0dip" n1:layout_height="66.0dip">
+            <View n1:layout_gravity="top" n1:id="@id/n42" n1:background="@drawable/ab5" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="16.0dip" n1:alpha="0.8" />
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|top" n1:id="@id/n3x" n1:padding="4.0dip" n1:visibility="gone" n1:layout_width="20.0dip" n1:layout_height="20.0dip" gdq="12.0dip" gdw="true" ge3="12.0dip" ggv="?f6" />
+        </FrameLayout>
+        <X.035j n1:layout_gravity="center" n1:id="@id/pug" n1:visibility="gone" n1:layout_width="66.0dip" n1:layout_height="66.0dip" g8m="@dimen/d7" g8n="14.0dip" />
+        <View n1:layout_gravity="center" n1:id="@id/pty" n1:background="?a0g" n1:visibility="gone" n1:layout_width="66.0dip" n1:layout_height="66.0dip" n1:alpha="0.5" />
+        <X.03GZ n1:id="@id/y7_" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" gfv="q_q" gfw="true" gg1="6.0dip" gg4="q_q" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/w3r" n1:visibility="gone" n1:layout_width="66.0dip" n1:layout_height="66.0dip" gdn="@raw/icon_arrow_clockwise" gdq="24.0dip" ge3="24.0dip" ggv="?a30" />
+        <View n1:layout_gravity="center|bottom" n1:id="@id/cb4" n1:visibility="gone" n1:layout_width="66.0dip" n1:layout_height="33.0dip" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center|bottom" n1:id="@id/cco" n1:visibility="gone" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginBottom="4.0dip" gdn="@raw/icon_ai_label" gdq="20.0dip" gdw="true" ge3="20.0dip" ggv="?ie" />
+        <View n1:layout_gravity="center" n1:id="@id/xa_" n1:background="@drawable/ab7" n1:visibility="gone" n1:layout_width="72.0dip" n1:layout_height="72.0dip" />
+    </FrameLayout>
+    <FrameLayout n1:layout_gravity="center" n1:id="@id/theme_name_container" n1:layout_width="72.0dip" n1:layout_height="20.0dip" n1:layout_marginTop="3.0dip">
+        <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <View n1:id="@id/gi7" n1:background="@drawable/aba" n1:visibility="gone" n1:layout_width="4.0dip" n1:layout_height="4.0dip" n1:layout_marginEnd="5.0dip" />
+            <X.10Ud n1:textColor="?f6" n1:ellipsize="marquee" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/theme_name" n1:focusable="true" n1:focusableInTouchMode="true" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:scrollHorizontally="true" n1:singleLine="true" n1:layout_weight="1.0" n1:marqueeRepeatLimit="marquee_forever" gcz="bkh" />
+        </LinearLayout>
+        <View n1:layout_gravity="end" n1:id="@id/jl0" n1:background="@drawable/abb" n1:visibility="gone" n1:layout_width="20.0dip" n1:layout_height="fill_parent" />
+        <View n1:layout_gravity="start" n1:id="@id/jl1" n1:background="@drawable/abb" n1:visibility="gone" n1:layout_width="20.0dip" n1:layout_height="fill_parent" />
+    </FrameLayout>
+    <FrameLayout n1:layout_gravity="center_vertical" n1:id="@id/d42" n1:layout_width="72.0dip" n1:layout_height="20.0dip">
+        <X.10Ud n1:textColor="?f9" n1:ellipsize="marquee" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/d41" n1:focusable="true" n1:focusableInTouchMode="true" n1:layout_width="72.0dip" n1:layout_height="wrap_content" n1:scrollHorizontally="true" n1:singleLine="true" n1:marqueeRepeatLimit="marquee_forever" gcz="bkh" />
+        <View n1:layout_gravity="end" n1:id="@id/d43" n1:background="@drawable/abb" n1:layout_width="20.0dip" n1:layout_height="fill_parent" />
+    </FrameLayout>
+</LinearLayout>

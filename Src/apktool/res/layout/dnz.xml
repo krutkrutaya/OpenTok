@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.035B n1:orientation="horizontal" n1:id="@id/oht" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="wrap_content" g8_="?a0n" g8p="@dimen/j0" g8z="true" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:id="@id/s29" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="18.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="5.0dip" n1:layout_marginStart="18.0dip">
+        <X.030O n1:id="@id/miy" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:src="@drawable/cv_" />
+        <X.0323 n1:textSize="17.0sp" n1:ellipsize="end" n1:gravity="center_horizontal" n1:layout_gravity="center_horizontal" n1:id="@id/s28" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginRight="17.0sp" n1:text="@null" n1:maxLines="1" n1:singleLine="true" g8g="qcv" g8w="@color/z3" />
+    </LinearLayout>
+    <FrameLayout n1:id="@id/s24" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="12.0dip" n1:layout_marginTop="10.0dip" n1:layout_below="@id/s29" n1:layout_marginStart="12.0dip">
+        <X.0c4J n1:id="@id/miz" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:layout_margin="7.0dip" n1:scaleType="fitXY" />
+        <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="55.0dip" n1:layout_marginTop="7.0dip" n1:layout_marginStart="55.0dip" n1:layout_marginEnd="120.0dip">
+            <X.0323 n1:textStyle="bold" n1:ellipsize="end" n1:id="@id/s27" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="username" n1:maxLines="1" n1:singleLine="true" n1:shadowDx="0.0" n1:shadowDy="1.0" n1:shadowRadius="1.0" g8g="qcv" />
+            <X.0323 n1:id="@id/s23" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:text="effects" n1:shadowDx="0.0" n1:shadowDy="1.0" n1:shadowRadius="1.0" g8t="?ajb" />
+        </LinearLayout>
+        <X.0323 n1:textSize="14.0sp" n1:gravity="center" n1:layout_gravity="end|center" n1:id="@id/kf2" n1:background="@drawable/cva" n1:layout_width="88.0dip" n1:layout_height="28.0dip" n1:layout_marginRight="16.0dip" n1:text="@null" n1:layout_marginEnd="16.0dip" g8g="qcv" g8w="@color/z4" />
+    </FrameLayout>
+    <View n1:background="@drawable/cvc" n1:layout_width="fill_parent" n1:layout_height="2.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="5.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="5.0dip" n1:layout_below="@id/s24" n1:alpha="0.2" />
+</X.035B>

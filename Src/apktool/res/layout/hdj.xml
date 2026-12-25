@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="@drawable/ec3" n1:paddingTop="@dimen/vl" n1:paddingBottom="@dimen/vr" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="14.0dip" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0hgJ n1:id="@id/mgt" n1:layout_width="0.0dip" n1:layout_height="150.0dip" c5j="sac" c62="sac" c66="sac" />
+    <LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/qr0" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/mgt">
+        <View n1:background="@drawable/ec5" n1:layout_width="fill_parent" n1:layout_height="12.0dip" n1:layout_marginLeft="46.0dip" n1:layout_marginRight="46.0dip" n1:layout_marginHorizontal="46.0dip" />
+    </LinearLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?fan" n1:ellipsize="end" n1:gravity="center" n1:id="@id/tv_course_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:maxLines="1" c5d="sac" c5j="sac" c62="sac" c65="@id/mgt" gcz="bjw" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="horizontal" n1:background="?a2o" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.ss.android.ugc.aweme.avatar.AvatarComponentView n1:layout_gravity="top" n1:id="@id/vwy" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:layout_marginTop="10.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="12.0dip" gbo="y5j" />
+    <LinearLayout n1:layout_gravity="top" n1:orientation="vertical" n1:id="@id/qk0" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:layout_weight="1.0">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?vd" n1:ellipsize="end" n1:id="@id/username" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" gcz="bjw" />
+        <com.ss.android.ugc.aweme.relation.label.RelationLabelTextView n1:textColor="?a33" n1:id="@id/upvote_maf_relation_label" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" gcz="bkc" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/g9b" n1:focusable="false" n1:focusableInTouchMode="false" n1:clickable="false" n1:longClickable="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:maxLines="4" n1:textDirection="locale" gcz="bjq" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a38" n1:id="@id/timestamp" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" gcz="bkg" />
+    </LinearLayout>
+    <LinearLayout n1:gravity="center_vertical" n1:layout_gravity="top" n1:orientation="horizontal" n1:id="@id/upvote_maf_button_container" n1:layout_width="wrap_content" n1:layout_height="56.0dip" n1:layout_marginTop="10.0dip" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="18.0dip">
+        <com.ss.android.ugc.aweme.relation.follow.ui.RelationButton n1:id="@id/upvote_maf_follow_button" n1:layout_width="wrap_content" n1:layout_height="40.0dip" n1:maxWidth="110.0dip" n1:minWidth="64.0dip" n1:minHeight="40.0dip" gc6="true" gcz="bjs" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/upvote_maf_close_button" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:contentDescription="@null" n1:layout_marginStart="8.0dip" gdn="@raw/icon_x_mark_small" gdq="20.0dip" ge3="20.0dip" ggv="?a33" />
+    </LinearLayout>
+</LinearLayout>

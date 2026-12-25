@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/titlebar_root_view" n1:layout_width="fill_parent" n1:layout_height="@dimen/aon" n1:minHeight="@dimen/aon" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:layout_gravity="start|center" n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="6.0dip" n1:layout_marginStart="6.0dip">
+        <X.031u n1:id="@id/nas" n1:padding="10.0dip" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:src="@drawable/dc9" />
+        <X.031u n1:layout_gravity="center_vertical" n1:id="@id/ndh" n1:padding="10.0dip" n1:visibility="invisible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:src="@drawable/dcb" />
+    </LinearLayout>
+    <LinearLayout n1:gravity="center" n1:layout_gravity="center" n1:orientation="vertical" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <TextView n1:textSize="17.0sp" n1:textStyle="bold" n1:ellipsize="end" n1:id="@id/tv_title" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:lines="1" n1:maxEms="9" />
+        <TextView n1:textSize="10.0sp" n1:textStyle="normal" n1:ellipsize="end" n1:id="@id/tv_sub_title" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:lines="1" n1:maxEms="15" />
+    </LinearLayout>
+    <FrameLayout n1:layout_gravity="end|center" n1:id="@id/title_bar_right_layout" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:layout_marginStart="6.0dip" n1:layout_marginEnd="6.0dip">
+        <TextView n1:textColor="@color/m3" n1:gravity="center" n1:id="@id/eiv" n1:visibility="invisible" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:textAllCaps="false" />
+    </FrameLayout>
+</FrameLayout>

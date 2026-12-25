@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0356 n1:layout_width="fill_parent" n1:layout_height="fill_parent" byi="@array/bh" byk="top_start_bottom_end" byl="@array/bi" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <X.0353 n1:id="@id/da7" n1:layout_width="48.0dip" n1:layout_height="48.0dip" c5d="sac" c5e="@id/tv_moving" c5j="sac" c62="sac" c66="sac" c68="s6t" frc="true" fry="@color/bf" fs0="1.0dip" />
+        <X.0353 n1:id="@id/d_s" n1:layout_width="48.0dip" n1:layout_height="48.0dip" c5d="@id/da7" c5j="@id/da7" c62="@id/da7" c66="@id/da7" frc="true" fry="@color/bf" fs0="1.0dip" />
+        <X.030i n1:textColor="@color/a1m" n1:id="@id/tv_moving" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:text="@null" c5d="sac" c5j="sac" c62="sac" c65="@id/da7" style="@style/sf" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</merge>

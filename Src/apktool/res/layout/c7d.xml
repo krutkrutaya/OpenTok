@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/y7o" n1:paddingTop="8.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:paddingStart="8.0dip" n1:paddingEnd="8.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/f8i" n1:background="@drawable/bnt" n1:layout_width="0.0dip" n1:layout_height="304.0dip" n1:layout_marginTop="0.0dip" n1:layout_marginEnd="8.0dip" c5w="sac" c5z="@id/f8j" c66="sac" />
+    <View n1:id="@id/f8j" n1:background="@drawable/bnt" n1:layout_width="0.0dip" n1:layout_height="304.0dip" c5x="@id/f8i" c60="sac" c66="@id/f8i" />
+    <View n1:id="@id/f8k" n1:background="@drawable/bnt" n1:layout_width="0.0dip" n1:layout_height="304.0dip" n1:layout_marginTop="8.0dip" c5w="@id/f8i" c60="@id/f8i" c65="@id/f8i" />
+    <View n1:id="@id/f8l" n1:background="@drawable/bnt" n1:layout_width="0.0dip" n1:layout_height="304.0dip" c5w="@id/f8j" c60="@id/f8j" c66="@id/f8k" />
+    <View n1:id="@id/f8m" n1:background="@drawable/bnt" n1:layout_width="0.0dip" n1:layout_height="304.0dip" n1:layout_marginTop="8.0dip" c5w="@id/f8i" c60="@id/f8i" c65="@id/f8k" />
+    <View n1:id="@id/f8n" n1:background="@drawable/bnt" n1:layout_width="0.0dip" n1:layout_height="304.0dip" c5w="@id/f8j" c60="@id/f8j" c66="@id/f8m" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0KOZ n1:orientation="vertical" n1:clipChildren="false" n1:layout_width="wrap_content" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center" n1:orientation="horizontal" n1:id="@id/qjy" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:layout_centerInParent="true">
+        <com.bytedance.tux.badge.TuxAlertBadgeLayout n1:layout_gravity="center" n1:id="@id/zwq" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gc3="i2e">
+            <LinearLayout n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="fill_parent">
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a38" n1:layout_gravity="center" n1:id="@id/zy3" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bjs" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a38" n1:layout_gravity="center" n1:id="@id/video_number" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="2.0dip" gcz="bjs" />
+            </LinearLayout>
+        </com.bytedance.tux.badge.TuxAlertBadgeLayout>
+        <FrameLayout n1:id="@id/zpb" n1:layout_width="22.0dip" n1:layout_height="fill_parent">
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/c4g" n1:layout_width="12.0dip" n1:layout_height="12.0dip" ggv="?a30" />
+        </FrameLayout>
+    </LinearLayout>
+</X.0KOZ>

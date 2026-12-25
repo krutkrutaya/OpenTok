@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:tag="layout/ttlive_layout_pcs_onboarding_welcome_message_0" n1:layout_width="fill_parent" n1:layout_height="310.0dip" n1:layout_marginTop="71.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <include n1:id="@id/lj6" layout="@layout/hm0" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:background="@drawable/axd" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="26.0dip" c5d="sac" c66="sac">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?fan" n1:id="@id/title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="24.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginRight="24.0dip" n1:textAlignment="center" n1:layout_marginHorizontal="24.0dip" c5j="sac" c62="sac" c66="sac" gcz="bju" />
+        <androidx.constraintlayout.widget.ConstraintLayout n1:gravity="start|bottom" n1:orientation="horizontal" n1:id="@id/fi5" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="12.0dip" n1:layout_marginTop="81.0dip" n1:layout_marginRight="12.0dip" n1:layout_marginHorizontal="12.0dip" c5j="sac" c62="sac" c65="@id/title">
+            <X.0353 n1:id="@id/um8" n1:layout_width="32.0dip" n1:layout_height="32.0dip" c5d="sac" c62="sac" frc="true" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?fan" n1:id="@id/tv_message_body" n1:background="@drawable/axh" n1:paddingLeft="19.5dip" n1:paddingTop="14.0dip" n1:paddingRight="19.5dip" n1:paddingBottom="14.0dip" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="10.0dip" n1:paddingHorizontal="19.5dip" n1:paddingVertical="14.0dip" c5j="sac" c61="@id/um8" c66="sac" gcz="bk_" />
+            <X.0353 n1:layout_gravity="start|bottom" n1:id="@id/nby" n1:layout_width="4.0dip" n1:layout_height="10.0dip" n1:layout_marginBottom="-1.0dip" n1:scaleType="center" n1:layout_marginStart="-4.0dip" c5d="sac" c5k="@id/tv_message_body" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

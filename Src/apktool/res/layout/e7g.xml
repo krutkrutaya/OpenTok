@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:theme="@style/yl" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginBottom="@dimen/uo" n1:layout_centerHorizontal="true" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <RelativeLayout n1:id="@id/xsd" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="@dimen/up" n1:layout_alignParentBottom="true" n1:paddingStart="24.0dip" n1:paddingEnd="24.0dip">
+        <LinearLayout n1:gravity="center" n1:orientation="horizontal" n1:id="@id/xsh" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_centerHorizontal="true" n1:layout_centerVertical="true">
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/xpu" n1:focusable="false" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:layout_centerVertical="true" n1:importantForAccessibility="no" gdn="@raw/icon_music_note_s_alt" ggv="?a30" />
+            <FrameLayout n1:layout_gravity="center_vertical" n1:id="@id/v97" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+                <X.039s n1:layout_gravity="center" n1:id="@id/xpy" n1:focusable="false" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:importantForAccessibility="no" fn6="@drawable/aay" fn7="ff9" />
+                <com.ss.android.ugc.aweme.nows.ui.StoryBlueBorderView n1:layout_gravity="center" n1:id="@id/d9d" n1:layout_width="26.0dip" n1:layout_height="26.0dip" />
+            </FrameLayout>
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_share_btn" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_centerVertical="true" n1:layout_marginStart="6.0dip" n1:layout_toEndOf="@id/xpu" gcz="bjs" />
+        </LinearLayout>
+    </RelativeLayout>
+    <X.031L n1:gravity="center" n1:id="@id/v87" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="@dimen/up" n1:maxLines="1" n1:layout_alignParentBottom="true" />
+    <androidx.cardview.widget.CardView n1:id="@id/eeo" n1:visibility="invisible" n1:layout_width="38.0dip" n1:layout_height="54.0dip" n1:layout_marginTop="-10.0dip" n1:layout_alignTop="@id/xsd" n1:layout_marginStart="20.0dip" bj2="?a0p" bj3="@dimen/d7">
+        <X.0QeQ n1:layout_gravity="center" n1:orientation="vertical" n1:id="@id/f94" n1:layout_width="32.0dip" n1:layout_height="48.0dip" frx="4.0dip">
+            <com.bytedance.lighten.loader.SmartImageView n1:id="@id/eir" n1:focusable="false" n1:layout_width="fill_parent" n1:layout_height="32.0dip" n1:scaleType="fitXY" n1:importantForAccessibility="no" />
+            <com.ss.android.ugc.aweme.views.RoundedFrameLayout n1:id="@id/eh1" n1:background="?a0r" n1:layout_width="16.0dip" n1:layout_height="2.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginStart="3.0dip" frx="2.0dip" />
+            <com.ss.android.ugc.aweme.views.RoundedFrameLayout n1:background="?a0r" n1:layout_width="8.0dip" n1:layout_height="2.0dip" n1:layout_marginTop="2.0dip" n1:layout_marginStart="3.0dip" frx="2.0dip" />
+        </X.0QeQ>
+    </androidx.cardview.widget.CardView>
+    <Space n1:id="@id/ffv" n1:layout_width="wrap_content" n1:layout_height="1.0dip" n1:layout_centerHorizontal="true" />
+    <androidx.cardview.widget.CardView n1:id="@id/eep" n1:visibility="invisible" n1:layout_width="72.0dip" n1:layout_height="98.0dip" n1:layout_marginBottom="-18.0dip" n1:layout_above="@id/xsd" n1:rotation="10.0" n1:layout_marginEnd="-31.0dip" n1:layout_alignEnd="@id/ffv" bj2="?a0p" bj3="@dimen/cy" bj4="0.0dip">
+        <X.0QeQ n1:layout_gravity="center" n1:orientation="vertical" n1:id="@id/f95" n1:layout_width="60.0dip" n1:layout_height="87.0dip" frx="8.0dip">
+            <com.bytedance.lighten.loader.SmartImageView n1:id="@id/eis" n1:focusable="false" n1:layout_width="fill_parent" n1:layout_height="60.0dip" n1:scaleType="fitXY" n1:importantForAccessibility="no" c5j="sac" c62="sac" c66="sac" />
+            <com.ss.android.ugc.aweme.views.RoundedFrameLayout n1:id="@id/eh2" n1:background="?a0r" n1:layout_width="31.0dip" n1:layout_height="3.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginStart="7.0dip" frx="4.0dip" />
+            <com.ss.android.ugc.aweme.views.RoundedFrameLayout n1:background="?a0r" n1:layout_width="16.0dip" n1:layout_height="3.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginStart="7.0dip" frx="4.0dip" />
+        </X.0QeQ>
+    </androidx.cardview.widget.CardView>
+</RelativeLayout>

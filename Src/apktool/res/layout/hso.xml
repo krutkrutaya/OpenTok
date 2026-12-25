@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:background="@drawable/dod" n1:paddingTop="11.0dip" n1:paddingBottom="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="horizontal" n1:paddingLeft="16.0dip" n1:paddingTop="6.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="6.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="16.0dip" n1:paddingVertical="6.0dip">
+        <X.0329 n1:textColor="?fan" n1:ellipsize="end" n1:layout_gravity="start|center" n1:id="@id/tv_cur_guest_nums" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_weight="1.0" n1:layout_marginEnd="8.0dip" style="@style/a_o" />
+        <X.0329 n1:textColor="?fap" n1:layout_gravity="end|center" n1:id="@id/tv_disconnect_all" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" style="@style/a_v" />
+        <LinearLayout n1:layout_gravity="end|center" n1:orientation="horizontal" n1:id="@id/o_y" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/eit" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" bzt="?ecp" c0a="?faq" />
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/efb" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginStart="22.0dip" bzt="?exv" c0a="?faq" />
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/ei0" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginStart="22.0dip" bzt="?ehk" c0a="?faq" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/dae" n1:paddingLeft="12.0dip" n1:paddingTop="8.0dip" n1:paddingRight="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" n1:paddingHorizontal="12.0dip" />
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/daf" n1:paddingLeft="12.0dip" n1:paddingRight="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:paddingHorizontal="12.0dip" />
+</LinearLayout>

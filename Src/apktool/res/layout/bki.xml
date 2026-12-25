@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/s_e" n1:background="@drawable/bcq" n1:layout_width="fill_parent" n1:layout_height="208.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <RelativeLayout n1:layout_width="fill_parent" n1:layout_height="52.0dip">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/m0u" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="14.0dip" n1:layout_marginEnd="16.0dip" n1:layout_alignParentEnd="true" gdn="@raw/icon_x_mark_small" ggv="?a30" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/tv_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_centerHorizontal="true" n1:layout_centerVertical="true" n1:layout_marginStart="40.0dip" n1:layout_marginEnd="40.0dip" gcz="bjp" />
+    </RelativeLayout>
+    <View n1:background="?oa" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+    <X.0311 n1:id="@id/s47" n1:paddingTop="16.0dip" n1:paddingBottom="0.0dip" n1:scrollbars="vertical" n1:layout_width="fill_parent" n1:layout_height="104.0dip" n1:hint="@null" n1:maxLength="200" n1:textAlignment="viewStart" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" gcz="bjq" />
+    <RelativeLayout n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a38" n1:gravity="center" n1:id="@id/gqd" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="" n1:layout_centerVertical="true" n1:layout_alignParentStart="true" gcz="bjq" />
+        <X.031L n1:enabled="false" n1:gravity="center" n1:id="@id/eg4" n1:clickable="false" n1:layout_width="88.0dip" n1:layout_height="28.0dip" n1:text="@null" n1:layout_centerVertical="true" n1:layout_alignParentEnd="true" gc5="false" gca="ufs" gcz="bjm" />
+    </RelativeLayout>
+</LinearLayout>

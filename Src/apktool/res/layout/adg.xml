@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center" n1:id="@id/zv9" n1:background="@drawable/acu" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:paddingStart="12.0dip" n1:paddingEnd="12.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:contentDescription="switch to photo mode icon" gdn="@raw/icon_arrow_left_arrow_right_fill" ggv="?a0p" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:gravity="center" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:text="@null" n1:layout_marginStart="2.0dip" n1:layout_marginEnd="6.0dip" gcz="bka" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/smk" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:contentDescription="switch to photo mode icon" gdn="@raw/icon_image_alt_1" ggv="?a0p" />
+</LinearLayout>

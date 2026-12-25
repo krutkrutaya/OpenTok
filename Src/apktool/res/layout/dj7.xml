@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:paddingTop="20.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0367 n1:id="@id/xlv" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_margin="10.0dip" n1:text="Setting Manager" c5w="sac" c66="sac" style="@style/a8l" />
+    <X.0367 n1:id="@id/o4o" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_margin="10.0dip" n1:text="Keva Manager" c5w="sac" c65="@id/xlv" style="@style/a8l" />
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/pwv" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5w="sac" c65="@id/o4o">
+        <X.0367 n1:id="@id/pwu" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_margin="10.0dip" n1:text="Log Level Verbose" style="@style/a8l" />
+    </LinearLayout>
+    <X.0367 n1:id="@id/da3" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_margin="10.0dip" n1:text="Live Gift Avatar Management" c5w="sac" c65="@id/pwv" style="@style/a8l" />
+    <FrameLayout n1:id="@id/gl6" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

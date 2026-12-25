@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:id="@id/l6d" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/l6r" n1:background="@drawable/cbm" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="20.0dip" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" n1:elevation="6.0dip" n1:clipToOutline="true" c5d="sac" c5j="sac" c62="sac" c66="sac">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/tv_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" n1:layout_marginStart="24.0dip" n1:layout_marginEnd="24.0dip" gcz="bjw" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="center" n1:id="@id/tv_details" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:layout_marginStart="24.0dip" n1:layout_marginEnd="24.0dip" gcz="bk_" />
+        <ViewSwitcher n1:id="@id/bpo" n1:layout_width="fill_parent" n1:layout_height="38.0dip" n1:layout_marginTop="10.0dip" n1:layout_marginBottom="10.0dip">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/tv_one_action_button" n1:layout_width="fill_parent" n1:layout_height="fill_parent" gcz="bka" />
+            <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:gravity="center" n1:id="@id/tv_two_action_button_1" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0" gcz="bka" />
+                <View n1:layout_gravity="center_vertical" n1:background="?a1e" n1:layout_width="1.0dip" n1:layout_height="24.0dip" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/tv_two_action_button_2" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0" gcz="bka" />
+            </LinearLayout>
+        </ViewSwitcher>
+    </LinearLayout>
+</merge>

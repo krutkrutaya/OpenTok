@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/product_tile_ad_native_root_layout" n1:layout_width="fill_parent" n1:layout_height="52.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.032S n1:id="@id/by1" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginBottom="@dimen/sa" />
+    <FrameLayout n1:layout_gravity="end" n1:id="@id/by2" n1:background="@drawable/bbv" n1:layout_width="20.0dip" n1:layout_height="fill_parent" />
+</FrameLayout>

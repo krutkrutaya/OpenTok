@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:theme="@style/yz" n1:background="@drawable/cn1" n1:focusable="false" n1:visibility="gone" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:padding="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="14.0dip" n1:layout_marginEnd="25.0dip">
+            <com.bytedance.lighten.loader.SmartImageView n1:id="@id/p9h" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:importantForAccessibility="no" bc0="k28" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a31" n1:ellipsize="end" n1:id="@id/p9i" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="" n1:maxLines="1" n1:layout_weight="1.0" n1:layout_marginStart="6.0dip" gcz="bka" />
+        </LinearLayout>
+        <include n1:id="@id/p9g" layout="@layout/dwf" />
+        <include n1:id="@id/p9l" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" layout="@layout/dwf" />
+    </LinearLayout>
+    <FrameLayout n1:layout_gravity="end|top" n1:id="@id/p9f" n1:focusable="true" n1:clickable="true" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:foreground="?android:selectableItemBackgroundBorderless" n1:contentDescription="@null">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|top" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginTop="8.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="8.0dip" gdn="@raw/icon_x_mark_small" gdq="20.0dip" ge3="20.0dip" ggv="?a33" />
+    </FrameLayout>
+</FrameLayout>

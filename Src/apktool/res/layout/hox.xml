@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/ox9" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/oxo" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <LinearLayout n1:orientation="vertical" n1:id="@id/ox8" n1:background="@drawable/e2o" n1:paddingBottom="24.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <FrameLayout n1:id="@id/oy2" n1:layout_width="fill_parent" n1:layout_height="54.0dip">
+                <X.030i n1:textColor="?fan" n1:layout_gravity="center" n1:id="@id/oy1" n1:layout_width="wrap_content" n1:layout_height="wrap_content" style="@style/a_h" />
+                <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="end|center" n1:id="@id/oww" n1:background="@drawable/e2e" n1:padding="@dimen/b32" n1:layout_width="30.0dip" n1:layout_height="30.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="12.0dip" bzt="@raw/icon_x_mark" c0a="?fan" />
+            </FrameLayout>
+            <include n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" layout="@layout/hoy" />
+            <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/owz" n1:paddingLeft="46.0dip" n1:paddingTop="20.0dip" n1:paddingRight="46.0dip" n1:paddingBottom="36.0dip" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginTop="29.0dip" n1:layout_weight="1.0" n1:paddingHorizontal="46.0dip">
+                <FrameLayout n1:id="@id/ox_" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5e="@id/ox0" c5i="1:1" c5j="sac" c62="sac" c66="sac">
+                    <X.0353 n1:id="@id/oxk" n1:background="@drawable/e2j" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:contentDescription="@null" bc0="ff9" frv="@dimen/b35" fry="?f9k" fs0="1.0dip" />
+                    <FrameLayout n1:id="@id/ox4" n1:background="@drawable/e2i" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                        <X.01de n1:id="@id/ox3" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="fitXY" />
+                        <X.01de n1:layout_gravity="center" n1:id="@id/ox5" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="fitCenter" />
+                    </FrameLayout>
+                    <FrameLayout n1:id="@id/ox1" n1:background="@drawable/e2j" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                        <X.0353 n1:layout_gravity="center" n1:id="@id/ox2" n1:layout_width="130.0dip" n1:layout_height="96.0dip" n1:contentDescription="@null" />
+                    </FrameLayout>
+                </FrameLayout>
+                <X.030i n1:textSize="14.0dip" n1:textColor="?fap" n1:gravity="center" n1:id="@id/ox0" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" c5d="sac" c5j="sac" c62="sac" style="@style/a_y" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <LinearLayout n1:gravity="center|bottom" n1:orientation="vertical" n1:id="@id/owr" n1:paddingLeft="20.0dip" n1:paddingRight="20.0dip" n1:layout_width="fill_parent" n1:layout_height="104.0dip" n1:paddingHorizontal="20.0dip">
+                <X.0367 n1:textColor="?f_n" n1:id="@id/oy3" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="52.0dip" fp5="@dimen/b31" style="@style/a8l" />
+                <X.030i n1:textColor="?fan" n1:gravity="center" n1:id="@id/oxl" n1:background="@drawable/e2m" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="52.0dip" style="@style/a_x" />
+                <X.0367 n1:textColor="?f_n" n1:id="@id/oxa" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="52.0dip" fp5="@dimen/b31" style="@style/a8l" />
+                <X.0367 n1:textColor="?f_n" n1:id="@id/oxm" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="52.0dip" fp5="@dimen/b31" style="@style/a8l" />
+            </LinearLayout>
+        </LinearLayout>
+        <View n1:id="@id/oxn" n1:background="@drawable/e2n" n1:focusable="true" n1:visibility="gone" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <LinearLayout n1:layout_gravity="bottom" n1:orientation="vertical" n1:id="@id/ows" n1:background="@drawable/e2o" n1:paddingBottom="24.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <FrameLayout n1:layout_gravity="center_vertical" n1:layout_width="fill_parent" n1:layout_height="54.0dip">
+                <X.030i n1:textColor="?fan" n1:layout_gravity="center" n1:id="@id/owv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" style="@style/a_h" />
+                <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="end|center" n1:id="@id/owt" n1:background="@drawable/e2e" n1:padding="@dimen/b32" n1:layout_width="30.0dip" n1:layout_height="30.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="12.0dip" bzt="@raw/icon_x_mark" c0a="?fan" />
+            </FrameLayout>
+            <LinearLayout n1:layout_gravity="center_horizontal" n1:orientation="horizontal" n1:id="@id/oxj" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="45.0dip">
+                <LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/oxf" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+                    <FrameLayout n1:layout_width="126.0dip" n1:layout_height="126.0dip">
+                        <X.0353 n1:id="@id/oxg" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:contentDescription="@null" bc0="ff9" frv="@dimen/b37" />
+                        <View n1:id="@id/oxi" n1:background="@drawable/e2l" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+                    </FrameLayout>
+                    <X.030i n1:textColor="?fap" n1:id="@id/oxh" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" style="@style/a_y" />
+                </LinearLayout>
+                <LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/oxb" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="24.0dip">
+                    <FrameLayout n1:layout_width="126.0dip" n1:layout_height="126.0dip">
+                        <X.0353 n1:id="@id/oxc" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:contentDescription="@null" bc0="ff9" frv="@dimen/b37" />
+                        <View n1:id="@id/oxe" n1:background="@drawable/e2l" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+                    </FrameLayout>
+                    <X.030i n1:textColor="?fap" n1:id="@id/oxd" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" style="@style/a_y" />
+                </LinearLayout>
+            </LinearLayout>
+            <X.030i n1:textSize="14.0dip" n1:textColor="?fap" n1:gravity="center" n1:id="@id/owu" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="46.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginRight="46.0dip" n1:layout_marginHorizontal="46.0dip" style="@style/a_y" />
+            <X.0367 n1:id="@id/owx" n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:layout_marginLeft="20.0dip" n1:layout_marginTop="20.0dip" n1:layout_marginRight="20.0dip" n1:layout_marginHorizontal="20.0dip" fp5="@dimen/b31" style="@style/a_6" />
+        </LinearLayout>
+        <FrameLayout n1:id="@id/ox7" n1:background="@drawable/e2k" n1:focusable="true" n1:visibility="gone" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <X.07ZM n1:layout_gravity="center" n1:id="@id/ox6" n1:layout_width="36.0dip" n1:layout_height="36.0dip" />
+        </FrameLayout>
+    </FrameLayout>
+</FrameLayout>

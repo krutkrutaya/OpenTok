@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/u4h" n1:background="?cb" n1:paddingBottom="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/u4q" n1:background="?oe" n1:layout_width="fill_parent" n1:layout_height="0.5dip" c66="sac" />
+    <X.07cC n1:id="@id/d8j" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginStart="16.0dip" c62="sac" c66="sac" />
+    <com.bytedance.tux.input.TuxTextView n1:id="@id/title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="8.0dip" c5_="true" c5d="@id/d8j" c5k="@id/fu_" c61="@id/d8j" c66="@id/d8j" gcz="bjs" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/fu_" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:scaleType="fitCenter" n1:layout_marginEnd="16.0dip" c5j="sac" c66="@id/d8j" gdn="@raw/icon_x_mark_small" ggv="?a33" />
+    <X.031L n1:id="@id/k07" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:text="@null" n1:layout_marginStart="16.0dip" c5k="@id/vrm" c5t="yuv" c62="sac" c65="@id/d8j" gc9="qcv" gca="x7g" gcz="bka" />
+    <com.ss.android.ugc.aweme.relation.follow.ui.RelationButton n1:id="@id/vrm" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="16.0dip" c5d="sac" c5j="sac" c61="@id/k07" gc9="qcv" gca="ufs" gcz="bka" />
+</androidx.constraintlayout.widget.ConstraintLayout>

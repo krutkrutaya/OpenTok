@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatImageView n1:id="@id/du3" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="fitCenter" />
+    <com.bytedance.createx.editor.gesture.GestureLayout n1:id="@id/kue" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:layout_gravity="end|bottom" n1:id="@id/gs3" n1:padding="14.0dip" n1:visibility="gone" n1:layout_width="58.0dip" n1:layout_height="58.0dip" n1:layout_margin="0.0dip" n1:importantForAccessibility="no">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/gs2" n1:padding="6.0dip" n1:layout_width="30.0dip" n1:layout_height="30.0dip" n1:layout_margin="14.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_color_adjust_compare" />
+    </FrameLayout>
+</FrameLayout>

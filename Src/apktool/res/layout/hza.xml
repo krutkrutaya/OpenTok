@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.02Ko n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+      xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+        <X.030i android:textSize="28.0dip" android:textColor="?fan" android:id="@id/zw_" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="32.0dip" android:text="@null" android:textAlignment="center" android:paddingStart="32.0dip" android:paddingEnd="32.0dip" c5j="sac" c62="sac" c66="sac" style="@style/a_d" />
+        <X.030i android:textColor="?fan" android:id="@id/zwa" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="@null" android:textAlignment="center" android:paddingStart="32.0dip" android:paddingEnd="32.0dip" c5j="sac" c62="sac" c65="@id/zw_" style="@style/a_j" />
+        <View android:id="@id/orp" android:background="?f_0" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="@dimen/vl" android:layout_marginStart="32.0dip" android:layout_marginEnd="32.0dip" c5j="sac" c62="sac" c65="@id/zwa" />
+        <X.030i android:textColor="?fap" android:gravity="start" android:id="@id/zwb" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="@null" android:paddingStart="32.0dip" android:paddingEnd="32.0dip" c5j="sac" c62="sac" c65="@id/orp" style="@style/a_x" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/osf" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/vj" android:paddingStart="32.0dip" android:paddingEnd="32.0dip" c5j="sac" c62="sac" c65="@id/zwb">
+            <X.030i android:textSize="15.0dip" android:textColor="?fap" android:id="@id/i2j" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@null" />
+            <X.030i android:textColor="?fap" android:gravity="start" android:id="@id/roh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@null" android:layout_marginStart="12.0dip" style="@style/a_v" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/osg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/vl" android:paddingStart="32.0dip" android:paddingEnd="32.0dip" c5j="sac" c62="sac" c65="@id/osf">
+            <X.030i android:textSize="15.0dip" android:textColor="?fap" android:id="@id/i2k" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@null" />
+            <X.030i android:textColor="?fap" android:gravity="start" android:id="@id/roi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@null" android:layout_marginStart="12.0dip" style="@style/a_v" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/osh" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/vl" android:paddingStart="32.0dip" android:paddingEnd="32.0dip" c5j="sac" c62="sac" c65="@id/osg">
+            <X.030i android:textSize="15.0dip" android:textColor="?fap" android:id="@id/i2l" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@null" />
+            <X.030i android:textColor="?fap" android:gravity="start" android:id="@id/roj" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@null" android:layout_marginStart="12.0dip" style="@style/a_v" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</X.02Ko>

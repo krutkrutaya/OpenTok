@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/oi0" n1:background="?es" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0isf n1:id="@id/udw" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    <View n1:layout_gravity="top" n1:id="@id/udq" n1:background="@drawable/agg" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="108.0dip" />
+    <View n1:layout_gravity="bottom" n1:id="@id/udp" n1:background="@drawable/agh" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="200.0dip" />
+    <ImageView n1:layout_gravity="center" n1:id="@id/video_publish_preview_img" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:importantForAccessibility="no" />
+    <View n1:layout_gravity="bottom" n1:id="@id/yqc" n1:background="@color/da" n1:layout_width="fill_parent" n1:layout_height="40.0dip" />
+    <FrameLayout n1:id="@id/text_caption_container" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ViewStub n1:id="@id/z79" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ViewStub n1:id="@id/o7t" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <X.1HkW n1:id="@id/ubs" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <X.034r n1:id="@id/ubp" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <X.19NV n1:id="@id/jm1" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <View n1:id="@id/view_frame_cover" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    <FrameLayout n1:id="@id/top_bar" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="15.0dip">
+        <X.1T6c n1:layout_gravity="start|center" n1:id="@id/uaa" n1:padding="10.0dip" n1:visibility="gone" n1:layout_width="38.0dip" n1:layout_height="38.0dip" n1:layout_marginLeft="6.0dip" n1:src="@drawable/c_1" n1:contentDescription="@null" n1:layout_marginStart="6.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:layout_gravity="center" n1:id="@id/uap" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:shadowColor="?pz" n1:shadowDy="1.0" n1:shadowRadius="1.0" gcz="bjl" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|center" n1:id="@id/uaq" n1:padding="10.0dip" n1:visibility="gone" n1:layout_width="44.0dip" n1:layout_height="44.0dip" n1:contentDescription="@null" n1:layout_marginEnd="6.0dip" gdn="@raw/icon_full_screen" ggv="?f6" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|center" n1:id="@id/udg" n1:padding="10.0dip" n1:visibility="gone" n1:layout_width="44.0dip" n1:layout_height="44.0dip" n1:contentDescription="@null" n1:layout_marginEnd="6.0dip" gdn="@raw/icon_arrows_to_center" ggv="?f6" />
+    </FrameLayout>
+    <ImageView n1:layout_gravity="center" n1:id="@id/ud7" n1:visibility="invisible" n1:layout_width="72.0dip" n1:layout_height="72.0dip" n1:src="@drawable/c_2" n1:importantForAccessibility="no" />
+    <FrameLayout n1:id="@id/z3k" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <LinearLayout n1:layout_gravity="center|bottom" n1:orientation="horizontal" n1:id="@id/v2_" n1:layout_width="fill_parent" n1:layout_height="44.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="6.0dip">
+        <X.031L n1:theme="@style/yz" n1:id="@id/v2e" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_marginRight="16.0dip" n1:text="@null" n1:layout_weight="1.0" gc9="qcv" gca="x7g" gcz="bka" ge1="@raw/icon_pen" />
+        <X.031L n1:id="@id/v28" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:text="@null" n1:layout_weight="1.0" gc9="qcv" gca="ufs" gcz="bka" ge1="@raw/icon_post" />
+        <X.031L n1:id="@id/v2n" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_marginLeft="16.0dip" n1:text="@null" n1:layout_weight="1.0" gc9="qcv" gca="ufs" gcz="bka" ge1="@raw/icon_tick_fill" />
+        <ImageView n1:layout_gravity="center" n1:id="@id/v2o" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:src="@drawable/c53" n1:scaleType="centerInside" n1:contentDescription="@null" />
+    </LinearLayout>
+</FrameLayout>

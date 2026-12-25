@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/dke" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5j="sac" c5s="0.0" c62="sac" c66="sac" />
+    <X.02Ko n1:id="@id/unbind_confirm_scroll_container" n1:paddingBottom="24.0dip" n1:clipToPadding="false" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:fillViewport="true" c5e="@id/unbind_confirm_continue" c5j="sac" c62="sac" c65="@id/dke">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a1c" n1:id="@id/unbind_confirm_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="40.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginHorizontal="32.0dip" c5j="sac" c62="sac" c66="sac" gcz="bjh" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/unbind_confirm_subtitle" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginHorizontal="32.0dip" c5j="sac" c62="sac" c65="@id/unbind_confirm_title" gcz="bk_" />
+            <androidx.recyclerview.widget.RecyclerView n1:id="@id/unbind_confirm_reason_container" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="8.0dip" n1:nestedScrollingEnabled="false" n1:layout_marginVertical="8.0dip" c5j="sac" c62="sac" c65="@id/unbind_confirm_subtitle" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/unbind_confirm_conclusion" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginHorizontal="32.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/unbind_confirm_reason_container" gcz="bk_" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </X.02Ko>
+    <com.bytedance.tux.input.TuxTextView n1:gravity="center" n1:id="@id/unbind_confirm_continue" n1:background="@drawable/ahl" n1:paddingTop="13.0dip" n1:paddingBottom="13.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginBottom="32.0dip" n1:text="@null" n1:layout_marginHorizontal="32.0dip" n1:paddingVertical="13.0dip" c5d="sac" gcz="bjs" />
+</androidx.constraintlayout.widget.ConstraintLayout>

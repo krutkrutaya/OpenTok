@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:layout_width="fill_parent" n1:layout_height="44.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/trending_page_close" n1:padding="10.0dip" n1:layout_width="44.0dip" n1:layout_height="fill_parent" n1:layout_alignParentLeft="true" n1:layout_centerVertical="true" n1:contentDescription="@null" gdn="@raw/icon_chevron_left_offset_ltr" ggv="?a30" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center" n1:id="@id/trending_page_title" n1:layout_width="wrap_content" n1:layout_height="38.0dip" n1:text="@null" n1:maxLines="1" n1:layout_centerVertical="true" n1:textAlignment="textStart" n1:layout_marginEnd="8.0dip" n1:layout_toStartOf="@id/trending_page_cart" n1:layout_toEndOf="@id/trending_page_close" gcz="bje" />
+    <X.1Nff n1:id="@id/trending_page_cart" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_alignParentEnd="true" bjb="12.0dip" bjd="6.0dip" bje="12.0dip" />
+</RelativeLayout>

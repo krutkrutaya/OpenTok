@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/oqo" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    <FrameLayout n1:id="@id/oql" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vr">
+        <FrameLayout n1:layout_gravity="center" n1:id="@id/ht5" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="@dimen/vx">
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/ht6" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+            <X.0c0X n1:id="@id/qvp" n1:visibility="gone" n1:layout_width="212.0dip" n1:layout_height="wrap_content" />
+        </FrameLayout>
+        <X.039t n1:layout_gravity="center" n1:id="@id/om0" n1:background="?cf" n1:padding="@dimen/w1" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="22.0dip" gbo="y5k" />
+        <X.039t n1:layout_gravity="center" n1:id="@id/w9n" n1:background="?cf" n1:padding="@dimen/w1" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="22.0dip" gbo="y5k" />
+    </FrameLayout>
+    <LinearLayout n1:layout_gravity="center" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vi" n1:layout_marginBottom="@dimen/vi" n1:layout_marginVertical="@dimen/vi">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="@dimen/vx" gdn="@raw/icon_color_like_red_shadow_alt_1" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a31" n1:layout_gravity="center" n1:id="@id/oqn" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bjl" />
+    </LinearLayout>
+</LinearLayout>

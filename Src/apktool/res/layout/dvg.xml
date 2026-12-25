@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center" n1:layout_gravity="bottom" n1:orientation="horizontal" n1:id="@id/pfc" n1:visibility="gone" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <View n1:id="@id/omv" n1:background="?a0q" n1:layout_width="0.0dip" n1:layout_height="1.0dip" n1:layout_weight="1.0" n1:layout_marginEnd="12.0dip" />
+        <FrameLayout n1:layout_gravity="center" n1:id="@id/h7x" n1:clipChildren="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+            <LinearLayout n1:gravity="center" n1:layout_gravity="center" n1:orientation="horizontal" n1:id="@id/vg3" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+                <X.034M n1:id="@id/pff" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:layout_marginEnd="-2.0dip" />
+                <com.bytedance.tux.icon.TuxIconView n1:id="@id/m34" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:contentDescription="@null" gdn="@raw/icon_vertical_bars" ggv="?f6" />
+                <X.0Ivr n1:textColor="?f6" n1:id="@id/tv_live_tips" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="8.0dip" byb="\#CCFFFFFF,#FFFFFFFF,#CCFFFFFF" byc="1200" byd="1000" bye="0.25,0.5,0.75" byf="1" byg="64.0dip" gcz="bjl" />
+            </LinearLayout>
+            <include layout="@layout/dsx" />
+        </FrameLayout>
+        <View n1:id="@id/w_y" n1:background="?a0q" n1:layout_width="0.0dip" n1:layout_height="1.0dip" n1:layout_weight="1.0" n1:layout_marginStart="12.0dip" />
+    </LinearLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a29" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/tv_highlight_live_sub_notice_tips" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" gcz="bkh" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/ucv" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" gcz="bkc" />
+    <ViewStub n1:gravity="center_horizontal" n1:layout_gravity="bottom" n1:orientation="vertical" n1:id="@id/d5w" n1:visibility="gone" n1:layout="@layout/dqq" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+</LinearLayout>

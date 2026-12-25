@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:background="?a0z" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/us_osp_user_trust_panel_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c62="sac" c66="sac" gcz="bjl" />
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/us_osp_user_trust_panel_suffix_icon" n1:visibility="gone" n1:layout_width="38.0dip" n1:layout_height="14.0dip" n1:scaleType="centerInside" c5d="@id/us_osp_user_trust_panel_title" c61="@id/us_osp_user_trust_panel_title" c66="@id/us_osp_user_trust_panel_title" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a36" n1:id="@id/us_osp_user_trust_panel_view_all" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" c5d="@id/us_osp_user_trust_panel_title" c5j="sac" c66="@id/us_osp_user_trust_panel_title" gcz="bke" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/us_osp_user_trust_panel_sub_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" c62="sac" c65="@id/us_osp_user_trust_panel_title" gcz="bkr" />
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/us_osp_user_trust_panel_view_icon" n1:layout_width="8.0dip" n1:layout_height="wrap_content" n1:importantForAccessibility="no" c5d="@id/us_osp_user_trust_panel_sub_title" c5j="sac" c66="@id/us_osp_user_trust_panel_title" gdn="@raw/icon_chevron_right_slim_thin_ltr" gdq="16.0dip" ge3="8.0dip" ggv="?a33" />
+    <androidx.recyclerview.widget.RecyclerView n1:orientation="horizontal" n1:id="@id/us_osp_user_trust_recycler" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" c62="@id/us_osp_user_trust_panel_title" c65="@id/us_osp_user_trust_panel_sub_title" />
+    <View n1:id="@id/us_osp_user_trust_line" n1:background="?a1d" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_marginTop="8.0dip" c62="sac" c65="@id/us_osp_user_trust_recycler" />
+</merge>

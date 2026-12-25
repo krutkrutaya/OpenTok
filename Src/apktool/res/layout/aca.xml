@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/png" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layoutDirection="ltr">
+        <X.0NPG n1:id="@id/qs6" n1:layout_width="180.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="40.0dip" n1:textDirection="ltr" n1:layoutDirection="ltr" g5i="13.0sp" />
+        <X.0NPG n1:id="@id/lu9" n1:layout_width="60.0dip" n1:layout_height="wrap_content" n1:textDirection="ltr" n1:layoutDirection="ltr" g5i="16.0sp" />
+        <X.0NPG n1:id="@id/qpd" n1:layout_width="60.0dip" n1:layout_height="wrap_content" n1:textDirection="ltr" n1:layoutDirection="ltr" g5i="16.0sp" />
+    </LinearLayout>
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/pnh" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layoutDirection="ltr">
+        <X.0NPG n1:id="@id/lu_" n1:layout_width="60.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="80.0dip" n1:textDirection="ltr" n1:layoutDirection="ltr" n1:layout_marginStart="80.0dip" g5i="16.0sp" />
+        <X.0NPG n1:id="@id/qpe" n1:layout_width="60.0dip" n1:layout_height="wrap_content" n1:textDirection="ltr" n1:layoutDirection="ltr" g5i="16.0sp" />
+        <X.0NPG n1:id="@id/qs7" n1:layout_width="180.0dip" n1:layout_height="wrap_content" n1:textDirection="ltr" n1:layoutDirection="ltr" g5i="13.0sp" />
+    </LinearLayout>
+    <View n1:background="@color/cy" n1:layout_width="fill_parent" n1:layout_height="1.0px" n1:layout_marginTop="76.0dip" n1:alpha="0.12" />
+    <View n1:background="@color/cy" n1:layout_width="fill_parent" n1:layout_height="1.0px" n1:layout_marginTop="112.0dip" n1:alpha="0.12" />
+</RelativeLayout>

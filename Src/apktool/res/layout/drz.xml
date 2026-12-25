@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <include n1:id="@id/j4p" c5d="sac" c5j="sac" c62="sac" c66="sac" layout="@layout/dtq" />
+    <androidx.recyclerview.widget.RecyclerView n1:id="@id/vo3" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:overScrollMode="never" n1:paddingEnd="16.0dip" c5d="sac" c62="sac" c66="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

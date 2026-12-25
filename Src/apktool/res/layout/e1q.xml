@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:id="@id/qbc" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <include n1:id="@id/qap" layout="@layout/e1g" />
+    <include n1:id="@id/qau" layout="@layout/e1i" />
+    <X.1WHh n1:layout_gravity="center" n1:id="@id/qaq" n1:layout_width="@dimen/aan" n1:layout_height="@dimen/aan" n1:layout_marginTop="36.0dip" c5j="sac" c62="sac" c65="@id/qap" />
+</merge>

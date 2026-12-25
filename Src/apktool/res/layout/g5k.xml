@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="?a11" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/tv_video_selector_title" n1:layout_width="0.0dip" n1:layout_height="56.0dip" n1:text="@null" c5j="sac" c62="sac" c66="sac" gcz="bjl" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/eni" n1:padding="10.0dip" n1:layout_width="44.0dip" n1:layout_height="44.0dip" n1:importantForAccessibility="no" c5d="@id/tv_video_selector_title" c5j="sac" c66="@id/tv_video_selector_title" gdn="@raw/icon_x_mark_small" ggv="?a30" />
+    <FrameLayout n1:id="@id/video_selector_content" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/tv_video_selector_title">
+        <X.032S n1:id="@id/su0" n1:visibility="gone" n1:scrollbars="vertical" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:overScrollMode="never" n1:paddingStart="@dimen/apx" n1:paddingEnd="@dimen/apx" />
+        <X.07ZM n1:layout_gravity="center" n1:id="@id/video_selector_loading" n1:visibility="gone" n1:layout_width="36.0dip" n1:layout_height="36.0dip" />
+        <X.05hh n1:id="@id/video_selector_empty" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" b8j="@integer/n" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

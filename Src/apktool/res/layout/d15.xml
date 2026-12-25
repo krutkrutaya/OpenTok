@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/orn" n1:background="?oa" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginRight="28.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="28.0dip" />
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/title_layout" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="40.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:layout_gravity="bottom" n1:id="@id/title_tv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginBottom="2.0dip" n1:layout_marginStart="16.0dip" gcz="bkc" />
+        <ImageView n1:layout_gravity="bottom" n1:id="@id/mn6" n1:background="@drawable/cf5" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginLeft="2.0dip" n1:layout_marginBottom="4.0dip" n1:layout_marginStart="2.0dip" />
+    </LinearLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="start" n1:id="@id/mn_" n1:paddingLeft="16.0dip" n1:paddingTop="7.0dip" n1:paddingRight="0.0dip" n1:paddingBottom="7.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="32.0dip" n1:layout_marginTop="0.20000005dip" n1:paddingStart="16.0dip" n1:paddingEnd="0.0dip" gcz="bkc" />
+    <LinearLayout n1:layout_width="fill_parent" n1:layout_height="72.0dip">
+        <FrameLayout n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginRight="12.0dip" n1:layout_marginBottom="8.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="12.0dip">
+            <X.0339 n1:id="@id/d_s" n1:layout_width="56.0dip" n1:layout_height="56.0dip" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/verify_iv" style="@style/aen" />
+        </FrameLayout>
+        <LinearLayout n1:layout_gravity="center_vertical" n1:orientation="vertical" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginRight="30.0dip" n1:layout_weight="1.0" n1:layout_marginEnd="30.0dip">
+            <RelativeLayout n1:gravity="start" n1:layout_gravity="center_vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/r94" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginRight="4.0dip" n1:maxWidth="178.0dip" n1:maxLines="1" n1:singleLine="true" n1:layout_toLeftOf="@id/tag_tv" n1:layout_marginEnd="4.0dip" n1:layout_toStartOf="@id/tag_tv" gcz="bjs" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?f9" n1:gravity="center" n1:id="@id/tag_tv" n1:background="@drawable/cde" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:singleLine="true" n1:layout_alignParentRight="true" n1:layout_centerVertical="true" n1:paddingStart="4.0dip" n1:paddingEnd="4.0dip" n1:layout_alignParentEnd="true" gcz="bku" />
+            </RelativeLayout>
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/hqa" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxLines="1" n1:singleLine="true" gcz="bkc" />
+        </LinearLayout>
+        <X.032Z n1:layout_gravity="center_vertical" n1:id="@id/fib" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginRight="36.0dip" n1:scaleType="fitCenter" n1:contentDescription="" n1:layout_marginEnd="36.0dip" bc0="k28" bw6="k28" fn7="k28" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/kft" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:scaleType="fitXY" n1:layout_marginEnd="36.0dip" gdn="@raw/icon_person_arrow_left_right" ggv="?a33" />
+    </LinearLayout>
+</LinearLayout>

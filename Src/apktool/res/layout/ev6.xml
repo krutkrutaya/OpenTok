@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/d9w" n1:clipChildren="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/z9a" n1:visibility="gone" n1:layout_width="5.0dip" n1:layout_height="22.0dip" c5j="sac" c62="sac" c66="sac" />
+    <com.ss.android.ugc.aweme.avatar.AvatarComponentView n1:id="@id/d_v" n1:clipChildren="false" n1:layout_width="128.0dip" n1:layout_height="112.0dip" c5j="sac" c62="sac" c65="@id/z9a" gbo="y5o">
+        <FrameLayout n1:id="@id/dav" n1:visibility="gone" n1:layout_width="96.0dip" n1:layout_height="96.0dip" n1:layout_centerInParent="true" />
+        <FrameLayout n1:id="@id/dau" n1:visibility="gone" n1:clipChildren="true" n1:layout_width="96.0dip" n1:layout_height="96.0dip" n1:layout_centerInParent="true">
+            <com.bytedance.lighten.loader.SmartImageView n1:layout_gravity="center" n1:id="@id/dat" n1:visibility="gone" n1:layout_width="96.0dip" n1:layout_height="124.0dip" />
+        </FrameLayout>
+    </com.ss.android.ugc.aweme.avatar.AvatarComponentView>
+    <X.039w n1:id="@id/rkt" n1:visibility="invisible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:layout_marginEnd="2.0dip" c5j="@id/d_v" c66="sac" gg9="false" />
+    <X.0JZZ n1:id="@id/vov" n1:visibility="gone" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" c5j="@id/d_v" c62="@id/d_v" c66="sac" gg9="false" />
+</androidx.constraintlayout.widget.ConstraintLayout>

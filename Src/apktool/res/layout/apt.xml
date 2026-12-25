@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:background="?a0v" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:id="@id/eqk" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/eqi" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        <X.02Ko n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginTop="12.0dip" n1:layout_weight="1.0">
+            <LinearLayout n1:orientation="vertical" n1:id="@id/ewq" n1:paddingTop="20.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                <LinearLayout n1:layout_gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/eql" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                    <X.039t n1:layout_gravity="center_horizontal" n1:id="@id/eqh" n1:layout_width="wrap_content" n1:layout_height="wrap_content" fn6="?c6" gbo="y5o" />
+                    <com.bytedance.tux.input.TuxTextView n1:layout_gravity="center_horizontal" n1:id="@id/eq1" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" gcz="bjw" />
+                </LinearLayout>
+                <X.030r n1:id="@id/eqo" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="7.0dip" />
+                <X.030r n1:id="@id/eqj" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+                <LinearLayout n1:orientation="vertical" n1:id="@id/eqm" n1:paddingLeft="@dimen/vl" n1:paddingTop="@dimen/wb" n1:paddingRight="@dimen/vl" n1:paddingBottom="@dimen/vr" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="@dimen/vl">
+                    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" gcz="bjw" />
+                    <X.032S n1:orientation="vertical" n1:id="@id/eqn" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/wb" />
+                </LinearLayout>
+            </LinearLayout>
+        </X.02Ko>
+    </LinearLayout>
+    <X.034B n1:layout_gravity="center" n1:id="@id/eqt" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" geh="@null" />
+</FrameLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <com.bytedance.lighten.loader.SmartImageView n1:layout_gravity="center_horizontal" n1:id="@id/y95" n1:layout_width="fill_parent" n1:layout_height="100.0dip" c62="sac" c66="sac" fn6="@drawable/bbf" fn7="ff9"
+      xmlns:n1="http://schemas.android.com/apk/res/android" />
+    <View n2:id="@id/y97" n2:background="?gi" n2:layout_width="0.0dip" n2:layout_height="0.0dip" n2:alpha="0.03" c5d="@id/y95" c5j="@id/y95" c62="@id/y95" c66="@id/y95"
+      xmlns:n2="http://schemas.android.com/apk/res/android" />
+    <com.bytedance.tux.icon.TuxIconView n3:id="@id/y96" n3:layout_width="18.0dip" n3:layout_height="18.0dip" n3:layout_marginTop="4.0dip" n3:layout_marginStart="4.0dip" c62="sac" c66="sac"
+      xmlns:n3="http://schemas.android.com/apk/res/android" />
+    <LinearLayout n4:orientation="vertical" n4:id="@id/y9b" n4:paddingLeft="4.0dip" n4:paddingTop="4.0dip" n4:paddingRight="4.0dip" n4:paddingBottom="5.0dip" n4:layout_width="wrap_content" n4:layout_height="wrap_content" n4:paddingHorizontal="4.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/y95"
+      xmlns:n4="http://schemas.android.com/apk/res/android">
+        <com.bytedance.tux.input.TuxTextView n4:textColor="?a30" n4:ellipsize="end" n4:gravity="center" n4:layout_gravity="center" n4:id="@id/y9c" n4:layout_width="wrap_content" n4:layout_height="wrap_content" n4:maxWidth="100.0dip" n4:maxLines="1" gcz="bkc" />
+        <com.bytedance.tux.input.TuxTextView n4:textColor="?a39" n4:ellipsize="end" n4:gravity="center" n4:layout_gravity="center" n4:id="@id/y92" n4:layout_width="wrap_content" n4:layout_height="wrap_content" n4:layout_marginTop="2.0dip" n4:maxWidth="100.0dip" n4:maxLines="2" gcz="bkg" />
+    </LinearLayout>
+    <View n5:id="@id/y93" n5:layout_width="0.0dip" n5:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac"
+      xmlns:n5="http://schemas.android.com/apk/res/android" />
+</merge>

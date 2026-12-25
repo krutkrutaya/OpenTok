@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_gravity="end" n1:clipChildren="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:paddingEnd="3.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:id="@id/nmj" n1:visibility="gone" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:src="@drawable/azb" n1:importantForAccessibility="no" c5j="@id/emz" c62="@id/emz" c66="sac" />
+    <ImageView n1:id="@id/nzq" n1:visibility="gone" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:src="@drawable/azb" n1:importantForAccessibility="no" c5d="sac" c5j="@id/toolbar_item_text_view" c62="@id/toolbar_item_text_view" c66="sac" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:id="@id/emx" android:layout_width="wrap_content" android:layout_height="69.0dip"
+      xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+        <FrameLayout android:layout_gravity="center" android:id="@id/emz" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="34.0dip" c5j="sac" c62="sac" c66="sac">
+            <ViewStub android:layout_gravity="center" android:id="@id/view_stub_progress" android:layout="@layout/gbn" android:layout_width="24.0dip" android:layout_height="24.0dip" />
+            <com.bytedance.lighten.loader.SmartImageView android:layout_gravity="center" android:id="@id/toolbar_icon" android:focusable="true" android:layout_width="24.0dip" android:layout_height="24.0dip" android:importantForAccessibility="yes" />
+            <com.bytedance.tux.icon.TuxIconView android:layout_gravity="end|bottom" android:id="@id/toolbar_icon_tag" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="2.0dip" android:contentDescription="ai live icon tag" android:layout_marginEnd="8.0dip" gdn="@raw/icon_color_ai_alive_tag" gdq="11.0dip" ge3="15.0dip" />
+            <com.bytedance.tux.icon.TuxIconView android:layout_gravity="center" android:id="@id/toolbar_icon_selected" android:visibility="gone" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginBottom="2.0dip" android:importantForAccessibility="no" gdn="@raw/icon_color_right_bottom_checkbox" />
+        </FrameLayout>
+        <X.01de android:layout_gravity="center" android:id="@id/toolbar_icon_lottie_anim" android:visibility="gone" android:layout_width="24.0dip" android:layout_height="24.0dip" />
+        <ViewStub android:layout_gravity="center" android:id="@id/view_stub_toolbar_progress" android:layout="@layout/gc1" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <LinearLayout android:gravity="center_horizontal" android:id="@id/toolbar_item_text_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="120.0dip" c5j="sac" c62="sac" c65="@id/emz">
+            <com.bytedance.tux.icon.TuxIconView android:id="@id/toolbar_icon_before_item_text" android:visibility="gone" android:layout_width="9.0dip" android:layout_height="9.0dip" android:layout_marginTop="2.0dip" android:layout_marginEnd="1.0dip" ggv="?a0p" />
+            <com.bytedance.tux.input.TuxTextView android:textColor="?a0p" android:gravity="center_horizontal" android:id="@id/toolbar_item_text_view" android:layout_width="wrap_content" android:layout_height="23.0dip" gcz="bkv" style="@style/agp" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

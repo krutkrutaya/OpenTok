@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/q0b" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/q0a" n1:layout_width="wrap_content" n1:layout_height="18.0dip" n1:importantForAccessibility="no" c5d="sac" c5k="@id/q0_" c5s="0.0" c5t="s6t" c62="sac" c66="sac" />
+    <com.bytedance.tux.input.TuxTextView n1:ellipsize="end" n1:id="@id/q0_" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="4.0dip" c5_="true" c5d="sac" c5k="@id/q09" c61="@id/q0a" c66="sac" c6_="wrap" c6v="0.0dip" gcz="bks" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/q09" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:importantForAccessibility="no" n1:layout_marginStart="2.0dip" c5d="sac" c5j="sac" c61="@id/q0_" c66="sac" c6v="0.0dip" gdn="@raw/icon_chevron_right_slim_ltr" gdq="10.0dip" ge3="5.0dip" ggv="?a30" />
+</androidx.constraintlayout.widget.ConstraintLayout>

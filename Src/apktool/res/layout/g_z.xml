@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginStart="@dimen/vl" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:id="@id/tv_icon_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c62="sac" c66="sac" gcz="bjw" gey="9.0dip" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/nmy" n1:visibility="gone" n1:layout_width="@dimen/vj" n1:layout_height="@dimen/vj" n1:layout_marginStart="5.0dip" c5d="@id/tv_icon_title" c61="@id/tv_icon_title" c66="@id/tv_icon_title" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/tv_icon_hint" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vx" n1:layout_marginEnd="@dimen/vl" c62="sac" c65="@id/tv_icon_title" gcz="bkc" gey="9.0dip" />
+    <androidx.recyclerview.widget.RecyclerView n1:id="@id/wj4" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vf" c62="sac" c65="@id/tv_icon_hint" />
+</androidx.constraintlayout.widget.ConstraintLayout>

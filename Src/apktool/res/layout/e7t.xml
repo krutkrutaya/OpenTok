@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:paddingTop="8.0dip" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:layout_gravity="center" n1:id="@id/r0z" n1:layout_width="64.0dip" n1:layout_height="64.0dip" n1:layout_marginEnd="12.0dip" />
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="vertical" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0">
+        <LinearLayout n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+            <X.01de n1:gravity="center" n1:id="@id/pz5" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="1.5dip" n1:layout_marginEnd="4.0dip" fc_="creation_audio_wave_anim_tux_lottie.json" fcc="true" />
+            <com.bytedance.tux.input.TuxTextView n1:ellipsize="end" n1:id="@id/tv_music_name" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" gcz="bjs" />
+        </LinearLayout>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/tv_artist_name" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxLines="1" gcz="bkc" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/tv_music_duration" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxLines="1" gcz="bkc" />
+    </LinearLayout>
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/jqi" n1:background="@drawable/csh" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:scaleType="center" n1:contentDescription="@null" n1:layout_marginStart="12.0dip" gdn="@raw/icon_bookmark" gdq="16.0dip" ge3="16.0dip" ggv="?a30" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/xwf" n1:background="@drawable/csi" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:scaleType="center" n1:contentDescription="@null" n1:layout_marginStart="12.0dip" gdn="@raw/icon_video_fill" gdq="16.0dip" ge3="16.0dip" ggv="?f6" />
+</LinearLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/gzf" n1:background="@drawable/dxt" n1:layout_width="fill_parent" n1:layout_height="291.0dip" c5e="@id/tv_cover_title" c5j="sac" c62="sac" c66="sac">
+        <X.0353 n1:id="@id/ks3" n1:layout_width="fill_parent" n1:layout_height="291.0dip" n1:scaleType="centerInside" frv="8.0dip" />
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/video_view_container" n1:background="@drawable/eoo" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:clipToOutline="true" />
+        <com.bytedance.tux.status.loading.TuxSpinner n1:layout_gravity="end|bottom" n1:id="@id/kqy" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginBottom="@dimen/wb" n1:layout_marginEnd="@dimen/wb" ggv="?cce" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|bottom" n1:id="@id/lw3" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginBottom="@dimen/wb" n1:layout_marginEnd="@dimen/wb" ggv="?cce" />
+    </FrameLayout>
+    <X.030i n1:textColor="?f8i" n1:ellipsize="end" n1:gravity="start" n1:id="@id/tv_cover_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" n1:maxLines="2" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="4.0dip" c5j="sac" c62="sac" c65="@id/gzf" style="@style/a_j" />
+    <X.0353 n1:id="@id/n9z" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginTop="6.0dip" n1:layout_marginStart="4.0dip" c62="sac" c65="@id/tv_cover_title" frc="true" />
+    <X.030i n1:textColor="?faq" n1:ellipsize="end" n1:gravity="start|center" n1:id="@id/tv_anchor_name" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxHeight="17.0dip" n1:maxLines="1" n1:layout_marginStart="4.0dip" c5d="@id/n9z" c5k="@id/lx4" c61="@id/n9z" c66="@id/n9z" style="@style/a_y" />
+    <X.030i n1:textColor="?faq" n1:id="@id/tv_likes_num" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="4.0dip" c5d="@id/n9z" c5j="sac" c66="@id/n9z" style="@style/a_y" />
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:textColor="?faq" n1:id="@id/lx4" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:layout_marginEnd="2.0dip" n1:iconTint="?faq" bzt="?e3v" c5d="@id/n9z" c5k="@id/tv_likes_num" c66="@id/n9z" />
+</androidx.constraintlayout.widget.ConstraintLayout>

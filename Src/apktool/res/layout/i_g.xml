@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textColor="?f8i" n1:gravity="start" n1:id="@id/yqi" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:textDirection="locale" n1:layout_marginStart="@dimen/vl" n1:layout_marginEnd="16.0dip" c5j="sac" c62="sac" c66="sac" style="@style/a_a" />
+    <include n1:id="@id/qda" n1:layout_width="wrap_content" n1:layout_height="22.0dip" n1:layout_marginTop="6.0dip" n1:layout_marginStart="14.0dip" c62="sac" c65="@id/yqi" layout="@layout/i_2" />
+    <X.030i n1:textColor="?f8i" n1:gravity="start" n1:id="@id/yqg" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:lines="1" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="16.0dip" c5d="@id/qda" c61="@id/qda" c66="@id/qda" style="@style/a_x" />
+    <X.030i n1:textColor="?f8r" n1:gravity="start" n1:id="@id/yqo" n1:background="@drawable/fkg" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:textDirection="locale" n1:paddingStart="12.0dip" n1:paddingEnd="12.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="12.0dip" c5j="sac" c62="sac" c65="@id/yqg" style="@style/a_y" />
+    <include n1:id="@id/x84" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" c5j="sac" c62="sac" c65="@id/yqo" layout="@layout/i_h" />
+</androidx.constraintlayout.widget.ConstraintLayout>

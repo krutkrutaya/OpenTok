@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns="">
+    <item>
+        <shape n1:shape="rectangle"
+          xmlns:n1="http://schemas.android.com/apk/res/android">
+            <padding n1:left="2.0dip" n1:top="2.0dip" n1:right="2.0dip" n1:bottom="2.0dip" />
+            <solid n1:color="#0dcccccc" />
+            <corners n1:radius="8.0dip" />
+        </shape>
+    </item>
+    <item>
+        <shape n2:shape="rectangle"
+          xmlns:n2="http://schemas.android.com/apk/res/android">
+            <padding n2:left="2.0dip" n2:top="2.0dip" n2:right="2.0dip" n2:bottom="2.0dip" />
+            <solid n2:color="#10cccccc" />
+            <corners n2:radius="8.0dip" />
+        </shape>
+    </item>
+    <item>
+        <shape n3:shape="rectangle"
+          xmlns:n3="http://schemas.android.com/apk/res/android">
+            <padding n3:left="2.0dip" n3:top="2.0dip" n3:right="2.0dip" n3:bottom="2.0dip" />
+            <solid n3:color="#15cccccc" />
+            <corners n3:radius="8.0dip" />
+        </shape>
+    </item>
+    <item>
+        <shape n4:shape="rectangle"
+          xmlns:n4="http://schemas.android.com/apk/res/android">
+            <padding n4:left="2.0dip" n4:top="2.0dip" n4:right="2.0dip" n4:bottom="2.0dip" />
+            <solid n4:color="#20cccccc" />
+            <corners n4:radius="8.0dip" />
+        </shape>
+    </item>
+    <item>
+        <shape n5:shape="rectangle"
+          xmlns:n5="http://schemas.android.com/apk/res/android">
+            <padding n5:left="2.0dip" n5:top="2.0dip" n5:right="2.0dip" n5:bottom="2.0dip" />
+            <solid n5:color="#25cccccc" />
+            <corners n5:radius="8.0dip" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <solid n6:color="?ck"
+              xmlns:n6="http://schemas.android.com/apk/res/android" />
+            <corners n7:radius="5.0dip"
+              xmlns:n7="http://schemas.android.com/apk/res/android" />
+        </shape>
+    </item>
+</layer-list>

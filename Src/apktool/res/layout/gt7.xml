@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/e8_" n1:background="@drawable/e48" n1:layout_width="fill_parent" n1:layout_height="440.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:id="@id/wf1" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c66="sac">
+        <FrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <LinearLayout n1:id="@id/wf0" n1:layout_width="50.0dip" n1:layout_height="60.0dip">
+                <androidx.appcompat.widget.AppCompatImageView n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="18.0dip" n1:layout_marginStart="16.0dip" fx5="@drawable/f8h" />
+            </LinearLayout>
+            <X.030i n1:textColor="@color/a6o" n1:ellipsize="end" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/wez" n1:paddingLeft="60.0dip" n1:paddingRight="60.0dip" n1:layout_width="fill_parent" n1:layout_height="60.0dip" n1:maxLines="1" n1:paddingHorizontal="60.0dip" bdf="17.0sp" bdg="13.0sp" bdi="1.0sp" bdj="uniform" bxt="qcv" />
+        </FrameLayout>
+        <View n1:background="@color/bv" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+    </LinearLayout>
+    <X.030i n1:textAppearance="@style/sd" n1:textColor="@color/d6" n1:id="@id/wex" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="24.0dip" n1:layout_marginRight="16.0dip" n1:text="@null" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5e="@id/wew" c65="@id/wf1" />
+    <androidx.recyclerview.widget.RecyclerView n1:id="@id/wew" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginTop="8.0dip" c5d="sac" c65="@id/wex" />
+    <X.034g n1:id="@id/wey" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c65="@id/wex" />
+</androidx.constraintlayout.widget.ConstraintLayout>

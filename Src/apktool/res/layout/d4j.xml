@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="10.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:gravity="center|top" n1:id="@id/top_container_desc" n1:paddingLeft="30.0dip" n1:paddingRight="30.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="10.0dip" n1:text="Invite people and chat for 3 days to hatch a Streak Pet " n1:paddingHorizontal="30.0dip" bdg="13.0sp" bdj="uniform" gcz="bjl" />
+    <RelativeLayout n1:id="@id/kkt" n1:layout_width="fill_parent" n1:layout_height="200.0dip">
+        <X.01de n1:id="@id/csk" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c66="sac" />
+    </RelativeLayout>
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/top_container_divider" n1:paddingLeft="16.0dip" n1:paddingTop="12.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="42.0dip" n1:paddingHorizontal="16.0dip" n1:paddingVertical="12.0dip">
+        <View n1:background="?a1d" n1:layout_width="0.0dip" n1:layout_height="0.5dip" n1:layout_weight="1.0" />
+        <com.bytedance.tux.input.TuxTextView n1:id="@id/top_container_divider_text" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Select people" n1:paddingStart="12.0dip" n1:paddingEnd="12.0dip" gcz="bka" />
+        <View n1:background="?a1d" n1:layout_width="0.0dip" n1:layout_height="0.5dip" n1:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

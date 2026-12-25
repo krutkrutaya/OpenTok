@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.tux.skeleton.TuxSkeletonLayout n1:id="@id/ptu" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" gfw="true" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginLeft="4.0dip" n1:layout_marginRight="4.0dip" n1:layout_weight="1.0" n1:layout_marginHorizontal="4.0dip">
+            <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="16.0dip">
+                <X.03GZ n1:id="@id/pt2" n1:layout_width="fill_parent" n1:layout_height="244.0dip" n1:layout_marginBottom="8.0dip" gfv="244.0dip" gg1="4.0dip" gg4="q_q" />
+                <X.03GZ n1:id="@id/pu2" n1:layout_width="fill_parent" n1:layout_height="14.0dip" n1:layout_marginBottom="8.0dip" gfv="14.0dip" gg1="4.0dip" gg4="q_q" />
+                <X.03GZ n1:id="@id/pt9" n1:layout_width="fill_parent" n1:layout_height="14.0dip" gfv="14.0dip" gg1="4.0dip" gg4="q_q" />
+            </LinearLayout>
+            <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="16.0dip">
+                <X.03GZ n1:id="@id/pt4" n1:layout_width="fill_parent" n1:layout_height="244.0dip" n1:layout_marginBottom="8.0dip" gfv="244.0dip" gg1="4.0dip" gg4="q_q" />
+                <X.03GZ n1:id="@id/pu4" n1:layout_width="fill_parent" n1:layout_height="14.0dip" n1:layout_marginBottom="8.0dip" gfv="14.0dip" gg1="4.0dip" gg4="q_q" />
+                <X.03GZ n1:id="@id/pta" n1:layout_width="fill_parent" n1:layout_height="14.0dip" gfv="14.0dip" gg1="4.0dip" gg4="q_q" />
+            </LinearLayout>
+            <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="16.0dip">
+                <X.03GZ n1:id="@id/pt6" n1:layout_width="fill_parent" n1:layout_height="244.0dip" n1:layout_marginBottom="8.0dip" gfv="244.0dip" gg1="4.0dip" gg4="q_q" />
+                <X.03GZ n1:id="@id/pu6" n1:layout_width="fill_parent" n1:layout_height="14.0dip" n1:layout_marginBottom="8.0dip" gfv="14.0dip" gg1="4.0dip" gg4="q_q" />
+                <X.03GZ n1:id="@id/ptc" n1:layout_width="fill_parent" n1:layout_height="14.0dip" gfv="14.0dip" gg1="4.0dip" gg4="q_q" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginLeft="4.0dip" n1:layout_marginRight="4.0dip" n1:layout_weight="1.0" n1:layout_marginHorizontal="4.0dip">
+            <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="16.0dip">
+                <X.03GZ n1:id="@id/pt3" n1:layout_width="fill_parent" n1:layout_height="244.0dip" n1:layout_marginBottom="8.0dip" gfv="244.0dip" gg1="4.0dip" gg4="q_q" />
+                <X.03GZ n1:id="@id/pu3" n1:layout_width="fill_parent" n1:layout_height="14.0dip" n1:layout_marginBottom="8.0dip" gfv="14.0dip" gg1="4.0dip" gg4="q_q" />
+                <X.03GZ n1:id="@id/pt_" n1:layout_width="fill_parent" n1:layout_height="14.0dip" gfv="14.0dip" gg1="4.0dip" gg4="q_q" />
+            </LinearLayout>
+            <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="16.0dip">
+                <X.03GZ n1:id="@id/pt5" n1:layout_width="fill_parent" n1:layout_height="244.0dip" n1:layout_marginBottom="8.0dip" gfv="244.0dip" gg1="4.0dip" gg4="q_q" />
+                <X.03GZ n1:id="@id/pu5" n1:layout_width="fill_parent" n1:layout_height="14.0dip" n1:layout_marginBottom="8.0dip" gfv="14.0dip" gg1="4.0dip" gg4="q_q" />
+                <X.03GZ n1:id="@id/ptb" n1:layout_width="fill_parent" n1:layout_height="14.0dip" gfv="14.0dip" gg1="4.0dip" gg4="q_q" />
+            </LinearLayout>
+            <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="16.0dip">
+                <X.03GZ n1:id="@id/pt7" n1:layout_width="fill_parent" n1:layout_height="244.0dip" n1:layout_marginBottom="8.0dip" gfv="244.0dip" gg1="4.0dip" gg4="q_q" />
+                <X.03GZ n1:id="@id/pu7" n1:layout_width="fill_parent" n1:layout_height="14.0dip" n1:layout_marginBottom="8.0dip" gfv="14.0dip" gg1="4.0dip" gg4="q_q" />
+                <X.03GZ n1:id="@id/ptd" n1:layout_width="fill_parent" n1:layout_height="14.0dip" gfv="14.0dip" gg1="4.0dip" gg4="q_q" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</com.bytedance.tux.skeleton.TuxSkeletonLayout>

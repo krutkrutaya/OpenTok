@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/tako_search_right_edge_effect" n1:layout_width="16.0dip" n1:layout_height="fill_parent" />
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/tako_search_right_surface" n1:layout_width="wrap_content" n1:layout_height="fill_parent">
+        <View n1:id="@id/tako_search_right_divider" n1:layout_width="0.5dip" n1:layout_height="12.0dip" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="6.0dip" />
+        <LinearLayout n1:gravity="center" n1:orientation="horizontal" n1:id="@id/tako_search_right_button" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:paddingStart="6.0dip" n1:paddingEnd="16.0dip">
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/tako_search_right_icon" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="4.0dip" gdq="18.0dip" ge3="18.0dip" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/tako_search_right_text" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" gcz="bjs" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

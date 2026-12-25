@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/top_divider" n1:background="@drawable/b6w" n1:layout_width="fill_parent" n1:layout_height="12.0dip" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/tips_and_selling_point_container" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" c5e="@id/f07" c66="sac">
+            <RelativeLayout n1:id="@id/yz2" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:layout_marginStart="@dimen/vl" n1:layout_marginEnd="@dimen/vl" c5e="@id/ois" c5j="sac" c62="sac" c66="sac">
+                <View n1:id="@id/hy7" n1:background="?od" n1:visibility="gone" n1:layout_width="1.0dip" n1:layout_height="8.0dip" n1:layout_marginTop="6.0dip" n1:layout_centerInParent="true" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip" />
+            </RelativeLayout>
+            <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/ois" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" c5d="sac" c65="@id/yz2">
+                <com.bytedance.tux.input.TuxTextView n1:id="@id/tv_tips" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5e="@id/tv_sub_tips" c5j="sac" c62="sac" c66="sac" gcz="bka" />
+                <com.bytedance.tux.input.TuxTextView n1:id="@id/tv_sub_tips" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" c65="@id/tv_tips" gcz="bkg" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <X.0kWE n1:id="@id/f07" n1:layout_width="fill_parent" n1:layout_height="68.0dip" c5e="@id/pqv" c65="@id/tips_and_selling_point_container" />
+        <include n1:id="@id/y62" c5d="@id/f07" c5j="@id/f07" c62="@id/f07" c66="@id/f07" layout="@layout/b0x" />
+        <com.bytedance.tux.input.TuxTextView n1:ellipsize="end" n1:id="@id/tv_buyer_protection" n1:paddingBottom="20.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" c5d="sac" c5j="sac" c62="sac" c65="@id/f07" gcz="bjs" />
+        <LinearLayout n1:gravity="start" n1:orientation="horizontal" n1:id="@id/pqv" n1:paddingTop="8.0dip" n1:paddingBottom="8.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="12.0dip" n1:divider="@drawable/b6z" n1:showDividers="middle" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/f07" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

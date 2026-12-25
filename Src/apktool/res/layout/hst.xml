@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:orientation="vertical" n1:id="@id/ogh" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.034Y n1:id="@id/wix" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <RelativeLayout n1:id="@id/vg_empty" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <X.0329 n1:textColor="?fap" n1:gravity="center" n1:id="@id/tv_message" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="189.0dip" n1:text="@null" n1:layout_centerHorizontal="true" n1:paddingStart="32.0dip" n1:paddingEnd="32.0dip" style="@style/a_v" />
+        <X.0367 n1:textColor="?fan" n1:gravity="center" n1:id="@id/edx" n1:background="@drawable/ead" n1:layout_width="240.0dip" n1:layout_height="48.0dip" n1:layout_marginTop="24.0dip" n1:layout_marginBottom="16.0dip" n1:text="@null" n1:layout_below="@id/tv_message" n1:layout_centerHorizontal="true" c5d="sac" style="@style/a8j" />
+    </RelativeLayout>
+</FrameLayout>

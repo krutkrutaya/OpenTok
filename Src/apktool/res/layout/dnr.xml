@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <RelativeLayout n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:layout_weight="0.0">
+        <TextView n1:gravity="center" n1:id="@id/f5u" n1:padding="16.0dip" n1:layout_width="wrap_content" n1:layout_height="52.0dip" n1:text="@null" />
+        <TextView n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_centerInParent="true" />
+        <TextView n1:gravity="center" n1:id="@id/wmq" n1:padding="16.0dip" n1:layout_width="wrap_content" n1:layout_height="52.0dip" n1:text="@null" n1:layout_alignParentRight="true" n1:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <FrameLayout n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_weight="1.0" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip">
+        <androidx.recyclerview.widget.RecyclerView n1:id="@id/text_recyleview" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    </FrameLayout>
+</LinearLayout>

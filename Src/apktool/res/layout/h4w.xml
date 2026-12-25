@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:id="@id/zp1" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <X.1L23 n1:id="@id/wqx" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0">
+            <LinearLayout n1:orientation="vertical" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                <FrameLayout n1:background="@drawable/eeh" n1:layout_width="fill_parent" n1:layout_height="117.0dip" n1:layout_marginLeft="20.0dip" n1:layout_marginTop="24.0dip" n1:layout_marginRight="20.0dip" n1:layout_marginHorizontal="20.0dip">
+                    <ImageView n1:layout_gravity="end" n1:id="@id/lwx" n1:layout_width="350.0dip" n1:layout_height="117.0dip" />
+                    <LinearLayout n1:orientation="horizontal" n1:paddingLeft="14.0dip" n1:paddingRight="14.0dip" n1:layout_width="fill_parent" n1:layout_height="117.0dip" n1:paddingHorizontal="14.0dip">
+                        <LinearLayout n1:layout_gravity="center_vertical" n1:orientation="vertical" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0">
+                            <X.030i n1:id="@id/tv_banner_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" style="@style/a_a" />
+                            <X.030i n1:id="@id/tv_privilege_count" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" style="@style/a_j" />
+                        </LinearLayout>
+                        <View n1:layout_gravity="center_vertical" n1:layout_width="114.0dip" n1:layout_height="84.0dip" n1:layout_marginStart="12.0dip" />
+                    </LinearLayout>
+                </FrameLayout>
+                <X.08Oo n1:id="@id/ui4" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="20.0dip" n1:layout_marginTop="30.0dip" n1:layout_marginRight="20.0dip" n1:layout_marginBottom="30.0dip" n1:layout_marginHorizontal="20.0dip" n1:layout_marginVertical="30.0dip" bce="kd4" bwo="wh3" bwp="wrap" c3r="kd4" />
+            </LinearLayout>
+        </X.1L23>
+        <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <View n1:background="?f_0" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+            <X.030i n1:textColor="?faq" n1:gravity="center_horizontal" n1:layout_gravity="center_horizontal" n1:id="@id/tv_hint" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="15.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginHorizontal="16.0dip" style="@style/a_y" />
+            <X.0367 n1:id="@id/v3v" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:layout_margin="16.0dip" bky="true" style="@style/a8u" />
+        </LinearLayout>
+    </LinearLayout>
+    <X.0bzZ n1:id="@id/pur" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/jd6" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <LinearLayout n1:layout_gravity="center_vertical" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center_horizontal" n1:layout_width="72.0dip" n1:layout_height="72.0dip" bzt="?e6o" c0a="?fav" />
+            <X.030i n1:textColor="?f8i" n1:layout_gravity="center_horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="25.0dip" n1:text="@null" style="@style/a_i" />
+        </LinearLayout>
+    </FrameLayout>
+</FrameLayout>

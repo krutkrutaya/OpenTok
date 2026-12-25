@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="24.0dip" n1:layout_marginTop="210.0dip" n1:layout_marginRight="24.0dip">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_horizontal" n1:id="@id/zmr" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:layout_marginTop="68.0dip" n1:contentDescription="Tick icon" gdn="@raw/icon_color_tick_circle_green" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/thanks_message" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:text="@null" gcz="bje" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/vw0" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:text="@null" gcz="bjq" />
+    </LinearLayout>
+    <View n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+    <X.031L n1:layout_gravity="center" n1:id="@id/rsr" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="16.0dip" n1:text="@null" gc9="o7y" gca="ufs" />
+</LinearLayout>

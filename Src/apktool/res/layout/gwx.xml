@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.02Ko n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+      xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+        <X.030i android:gravity="center" android:paddingLeft="88.0dip" android:paddingRight="88.0dip" android:paddingBottom="20.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@null" android:paddingHorizontal="88.0dip" style="@style/a_a" />
+        <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:paddingLeft="32.0dip" android:paddingRight="32.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="32.0dip">
+            <com.bytedance.android.live.design.view.icon.LiveIconView android:layout_width="4.0dip" android:layout_height="4.0dip" android:layout_marginTop="7.5dip" android:layout_marginEnd="8.0dip" bzt="@drawable/ekx" />
+            <X.030i android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip" android:text="@null" style="@style/a_j" />
+        </LinearLayout>
+        <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:paddingLeft="32.0dip" android:paddingRight="32.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dip" android:paddingHorizontal="32.0dip">
+            <com.bytedance.android.live.design.view.icon.LiveIconView android:layout_width="4.0dip" android:layout_height="4.0dip" android:layout_marginTop="7.5dip" android:layout_marginEnd="8.0dip" bzt="@drawable/ekx" />
+            <X.030i android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@null" style="@style/a_j" />
+        </LinearLayout>
+    </LinearLayout>
+</X.02Ko>

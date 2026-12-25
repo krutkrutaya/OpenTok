@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:orientation="vertical" n1:id="@id/wfh" n1:layout_width="200.0dip" n1:layout_height="356.0dip" c5i="0.75" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/video_player_container" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/video_tag_container" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    <RelativeLayout n1:gravity="bottom" n1:layout_gravity="bottom" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="@dimen/wb" n1:layout_marginStart="@dimen/wb" n1:layout_marginEnd="@dimen/wb">
+        <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_alignParentBottom="true" n1:layout_marginEnd="@dimen/w5" n1:layout_toStartOf="@id/ea6" n1:layout_alignParentStart="true">
+            <X.07cC n1:id="@id/d3v" n1:layout_width="@dimen/vr" n1:layout_height="@dimen/vr" fry="?a1f" fs0="1.0dip" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:ellipsize="end" n1:id="@id/d3w" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:singleLine="true" n1:layout_marginStart="@dimen/w5" gcz="bkh" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/d49" n1:visibility="gone" n1:layout_width="@dimen/vi" n1:layout_height="@dimen/vi" n1:contentDescription="@null" n1:layout_marginStart="@dimen/w5" gdn="@raw/icon_color_verified_badge" />
+        </LinearLayout>
+        <LinearLayout n1:orientation="vertical" n1:id="@id/ea6" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_alignParentBottom="true" n1:layout_marginStart="@dimen/w5" n1:layout_alignParentEnd="true">
+            <X.032r n1:layout_gravity="center|bottom" n1:id="@id/e_w" n1:visibility="gone" n1:layout_width="20.0dip" n1:layout_height="20.0dip" bg2="rq8" bg3="@raw/icon_speaker_2_ltr" bg4="@null" bg5="?f6" bg6="@raw/icon_speaker_x_mark_ltr" bg7="@null" bg8="?f6" c5d="sac" c5j="sac" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:id="@id/d3y" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/wb" gcz="bke" />
+        </LinearLayout>
+    </RelativeLayout>
+</FrameLayout>

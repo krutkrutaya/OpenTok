@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/h3s" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:layout_gravity="center" n1:id="@id/h47" n1:background="@drawable/bi2" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:clipToOutline="true">
+        <LinearLayout n1:orientation="vertical" n1:background="@drawable/bhx" n1:paddingTop="16.0dip" n1:paddingBottom="16.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip">
+            <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="26.0dip">
+                <ImageView n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:src="@drawable/bia" n1:contentDescription="@null" />
+                <TextView n1:textSize="16.0sp" n1:textColor="@color/i5" n1:ellipsize="end" n1:id="@id/h3m" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@string/amc" n1:maxLines="1" n1:layout_weight="1.0" n1:layout_marginStart="6.0dip" n1:textFontWeight="600" />
+                <TextView n1:textSize="14.0sp" n1:textColor="@color/i7" n1:gravity="center" n1:id="@id/h48" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:text="@string/am4" n1:drawablePadding="4.0dip" n1:drawableEnd="@drawable/bi3" n1:paddingStart="8.0dip" />
+            </LinearLayout>
+            <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginTop="5.0dip" n1:layout_weight="1.0">
+                <FrameLayout n1:id="@id/h3o" n1:background="@drawable/bi5" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="2.0" n1:clipToOutline="true">
+                    <ImageView n1:id="@id/h3n" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" n1:contentDescription="@null" />
+                    <FrameLayout n1:background="@drawable/bib" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+                    <LinearLayout n1:orientation="horizontal" n1:padding="6.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                        <FrameLayout n1:background="@drawable/bic" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0" n1:layout_marginEnd="6.0dip" n1:clipToOutline="true">
+                            <ImageView n1:id="@id/h3p" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="fitCenter" n1:contentDescription="@null" />
+                        </FrameLayout>
+                        <LinearLayout n1:orientation="vertical" n1:paddingTop="4.0dip" n1:paddingBottom="4.0dip" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0">
+                            <TextView n1:textSize="10.0sp" n1:textStyle="bold" n1:textColor="#ffffffff" n1:ellipsize="end" n1:id="@id/h3r" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxLines="2" n1:includeFontPadding="false" />
+                            <TextView n1:textSize="10.0sp" n1:textColor="#bfffffff" n1:ellipsize="end" n1:id="@id/h3q" n1:paddingTop="3.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxLines="1" n1:includeFontPadding="false" />
+                            <FrameLayout n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+                            <TextView n1:textSize="10.0sp" n1:textStyle="bold" n1:textColor="#ff000000" n1:gravity="center" n1:background="@drawable/bi4" n1:paddingTop="7.0dip" n1:paddingBottom="7.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@string/alt" n1:maxLines="1" n1:includeFontPadding="false" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </FrameLayout>
+                <FrameLayout n1:id="@id/h3t" n1:background="@drawable/bi5" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0" n1:layout_marginStart="8.0dip" n1:clipToOutline="true">
+                    <ImageView n1:id="@id/h3x" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" n1:contentDescription="@null" />
+                    <TextView n1:textSize="11.0sp" n1:textStyle="bold" n1:textColor="#ffffffff" n1:gravity="center" n1:id="@id/h41" n1:background="@drawable/bii" n1:layout_width="20.0dip" n1:layout_height="20.0dip" />
+                </FrameLayout>
+                <FrameLayout n1:id="@id/h3u" n1:background="@drawable/bi5" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0" n1:layout_marginStart="8.0dip" n1:clipToOutline="true">
+                    <ImageView n1:id="@id/h3y" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" n1:contentDescription="@null" />
+                    <TextView n1:textSize="11.0sp" n1:textStyle="bold" n1:textColor="#ffffffff" n1:gravity="center" n1:id="@id/h42" n1:background="@drawable/bil" n1:layout_width="20.0dip" n1:layout_height="20.0dip" />
+                </FrameLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+</FrameLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:id="@id/v_touch_area" n1:layout_width="wrap_content" n1:layout_height="28.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/moo" n1:layout_width="wrap_content" n1:layout_height="28.0dip" n1:layout_marginEnd="34.0dip" c5d="sac" c62="sac" c66="sac">
+        <X.0AbC n1:id="@id/phu" n1:paddingTop="2.0dip" n1:paddingBottom="2.0dip" n1:layout_width="wrap_content" n1:layout_height="28.0dip" ff3="54.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center_vertical" n1:layout_gravity="center_vertical" n1:id="@id/tv_upvote" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="3.0dip" n1:layout_marginEnd="7.0dip" gcz="bke" />
+    </LinearLayout>
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/kf3" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="6.0dip" c5d="@id/moo" c61="@id/moo" c66="@id/moo">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/nu_" n1:visibility="gone" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:contentDescription="@null" gdn="@raw/icon_repost_fill" ggv="?f6" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a29" n1:id="@id/tv_quick_upvote" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="-2.0dip" n1:layout_marginEnd="6.0dip" gcz="bkc" />
+    </LinearLayout>
+</merge>

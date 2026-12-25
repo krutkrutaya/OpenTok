@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <RelativeLayout n1:orientation="horizontal" n1:id="@id/sj1" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginBottom="16.0dip" n1:layout_marginStart="24.0dip" n1:layout_marginEnd="24.0dip">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/nju" n1:layout_width="17.5dip" n1:layout_height="17.5dip" n1:layout_centerVertical="true" n1:layout_alignParentStart="true" gdn="@raw/icon_control_fill" ggv="?a30" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_gravity="center_vertical" n1:id="@id/sj2" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_centerVertical="true" n1:layout_marginStart="25.0dip" n1:layout_marginEnd="10.0dip" n1:layout_alignParentStart="true" gcz="bjq" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/s6a" n1:layout_width="17.5dip" n1:layout_height="17.5dip" n1:layout_centerVertical="true" n1:layout_alignParentEnd="true" gdn="@raw/icon_chevron_right_offset_ltr" ggv="?a30" />
+    </RelativeLayout>
+</LinearLayout>

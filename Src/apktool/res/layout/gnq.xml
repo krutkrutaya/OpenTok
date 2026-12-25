@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="bottom" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/hwn" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+    <FrameLayout n1:id="@id/h0n" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    <FrameLayout n1:orientation="horizontal" n1:id="@id/bt1" n1:visibility="gone" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="-12.0dip" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/hs2" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <X.030i n1:id="@id/deg" n1:background="@drawable/e7t" n1:layout_width="fill_parent" n1:layout_height="110.0dip" c5j="sac" c62="sac" c66="sac" />
+        <View n1:id="@id/mom" n1:background="@drawable/dwa" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginTop="16.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/cq7" />
+        <X.0385 n1:id="@id/v6q" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="21.0dip" n1:src="@drawable/f1_" n1:layout_marginEnd="17.0dip" c5j="sac" c66="sac" />
+        <ImageView n1:layout_gravity="center" n1:id="@id/cq7" n1:focusable="false" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:layout_marginTop="20.0dip" n1:src="@drawable/erw" n1:importantForAccessibility="no" n1:layout_marginStart="16.0dip" bl5="1.0dip" c62="sac" c66="sac" />
+        <LinearLayout n1:gravity="start|center" n1:orientation="horizontal" n1:id="@id/joo" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="12.0dip" c5e="@id/top_fans_container" c5k="@id/v6q" c5s="0.0" c61="@id/cq7" c66="@id/cq7">
+            <X.030i n1:textColor="?fan" n1:ellipsize="end" n1:gravity="start" n1:id="@id/jon" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" style="@style/a_d" />
+            <X.030i n1:textColor="?fan" n1:gravity="start" n1:id="@id/team_name" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginEnd="2.0dip" style="@style/a_d" />
+        </LinearLayout>
+        <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/top_fans_container" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="12.0dip" c5d="@id/cq7" c61="@id/cq7" c65="@id/joo">
+            <X.030i n1:textColor="?faq" n1:id="@id/top_fans" n1:layout_width="wrap_content" n1:layout_height="17.0dip" style="@style/a_y" />
+            <X.0385 n1:layout_gravity="center" n1:id="@id/top_fans_arrow" n1:layout_width="6.799988dip" n1:layout_height="13.599976dip" n1:src="@drawable/f18" n1:layout_marginStart="2.6999817dip" />
+        </LinearLayout>
+        <FrameLayout n1:id="@id/wqi" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5e="@id/d1v" c5j="sac" c62="sac" c66="@id/mom">
+            <X.02Ko n1:id="@id/wq9" n1:scrollbars="none" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:overScrollMode="never">
+                <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/wqb" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginBottom="@dimen/wb">
+                    <View n1:id="@id/v_top_line" n1:background="?f_0" n1:layout_width="0.0dip" n1:layout_height="0.5dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="8.0dip" c5d="@id/jor" c5k="@id/jor" c62="sac" c66="@id/jor" />
+                    <View n1:id="@id/v_bottom_line" n1:background="?f_0" n1:layout_width="0.0dip" n1:layout_height="0.5dip" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="16.0dip" c5d="@id/jor" c5j="sac" c61="@id/jor" c66="@id/jor" />
+                    <X.030i n1:textColor="?fan" n1:gravity="center" n1:id="@id/title_hint" n1:layout_width="300.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" n1:text="@null" c5e="@id/dg4" c5j="sac" c62="sac" c66="@id/wqb" style="@style/a_o" />
+                    <ImageView n1:id="@id/dg4" n1:focusable="false" n1:layout_width="210.0dip" n1:layout_height="134.0dip" n1:layout_marginTop="16.0dip" n1:importantForAccessibility="no" c5e="@id/jor" c5j="sac" c62="sac" c65="@id/title_hint" />
+                    <ImageView n1:layout_gravity="center" n1:id="@id/user_profile" n1:focusable="false" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:layout_marginTop="50.0dip" n1:src="@drawable/erw" n1:importantForAccessibility="no" n1:layout_marginStart="12.0dip" bl5="1.0dip" c62="@id/dg4" c66="@id/dg4" />
+                    <ImageView n1:id="@id/dfy" n1:layout_width="108.0dip" n1:layout_height="108.0dip" n1:layout_marginTop="13.0dip" n1:layout_marginStart="14.0dip" c62="@id/dg4" c66="@id/dg4" />
+                    <X.030i n1:textColor="?faq" n1:gravity="center" n1:id="@id/jor" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" n1:maxWidth="220.0dip" n1:text="@null" c5j="sac" c62="sac" c65="@id/dg4" style="@style/a_x" />
+                    <LinearLayout n1:gravity="center_vertical" n1:orientation="vertical" n1:id="@id/j9n" n1:clipChildren="false" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5d="sac" c5k="@id/kvz" c62="sac" c65="@id/jor">
+                        <ImageView n1:layout_gravity="center_horizontal" n1:id="@id/dje" n1:focusable="false" n1:layout_width="56.0dip" n1:layout_height="56.0dip" n1:src="@drawable/eny" n1:importantForAccessibility="no" />
+                        <X.030i n1:textColor="?fap" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/dgl" n1:layout_width="70.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:minHeight="34.0dip" n1:text="@null" style="@style/a_y" />
+                    </LinearLayout>
+                    <LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/kvz" n1:clipChildren="false" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5d="sac" c5k="@id/op_" c61="@id/j9n" c65="@id/jor">
+                        <ImageView n1:id="@id/kx_" n1:focusable="false" n1:layout_width="56.0dip" n1:layout_height="56.0dip" n1:src="@drawable/eny" n1:importantForAccessibility="no" />
+                        <X.030i n1:textColor="?fap" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/l0i" n1:layout_width="70.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:minHeight="34.0dip" n1:text="@null" style="@style/a_y" />
+                    </LinearLayout>
+                    <LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/op_" n1:clipChildren="false" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5d="sac" c5j="sac" c61="@id/kvz" c65="@id/jor">
+                        <ImageView n1:id="@id/opa" n1:focusable="false" n1:layout_width="56.0dip" n1:layout_height="56.0dip" n1:src="@drawable/eny" n1:importantForAccessibility="no" />
+                        <X.030i n1:textColor="?fap" n1:gravity="center" n1:id="@id/opf" n1:layout_width="70.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:minHeight="34.0dip" n1:text="@null" style="@style/a_y" />
+                    </LinearLayout>
+                    <LinearLayout n1:orientation="horizontal" n1:id="@id/pl6" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/jor">
+                        <include n1:id="@id/pkc" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" layout="@layout/gzd" />
+                        <include n1:id="@id/pox" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" layout="@layout/gzd" />
+                        <include n1:id="@id/pq_" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" layout="@layout/gzd" />
+                        <include n1:id="@id/pkh" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" layout="@layout/gzd" />
+                    </LinearLayout>
+                    <X.030i n1:textColor="?cb_" n1:gravity="center" n1:id="@id/tv_privilege_new_tip" n1:background="@drawable/e1q" n1:paddingLeft="4.0dip" n1:paddingRight="4.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="17.0dip" n1:paddingHorizontal="4.0dip" c62="@id/pl6" c66="@id/pl6" style="@style/aa_" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </X.02Ko>
+        </FrameLayout>
+        <View n1:id="@id/xo0" n1:background="@drawable/dwg" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="15.0dip" n1:layout_marginBottom="@dimen/vl" c5e="@id/d1v" c5j="sac" c62="sac" />
+        <X.030i n1:textColor="?faq" n1:gravity="center" n1:id="@id/d1v" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vl" n1:layout_marginBottom="12.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5e="@id/bpj" c5j="sac" c62="sac" c65="@id/wqi" style="@style/aa5" />
+        <X.030i n1:textColor="?f_n" n1:ellipsize="middle" n1:gravity="center" n1:id="@id/bpj" n1:background="@drawable/dwh" n1:layout_width="0.0dip" n1:layout_height="44.0dip" n1:layout_marginBottom="24.0dip" n1:singleLine="true" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5d="sac" c5j="sac" c62="sac" style="@style/a_o" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

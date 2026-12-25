@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:layout_width="wrap_content" n1:layout_height="120.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.03GZ n1:id="@id/mg8" n1:layout_width="66.0dip" n1:layout_height="88.0dip" c5e="@id/mg9" c5j="sac" c62="sac" c66="sac" gfv="88.0dip" gfy="?ep" gg0="?er" gg1="@dimen/d6" gg4="66.0dip" />
+    <X.030b n1:id="@id/mg5" n1:layout_width="66.0dip" n1:layout_height="88.0dip" n1:scaleType="centerCrop" c5e="@id/mg9" c5j="sac" c62="sac" c66="sac" frv="@dimen/d6" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/mg7" n1:background="@drawable/cvy" n1:layout_width="66.0dip" n1:layout_height="88.0dip" c5d="@id/mg5" c5j="@id/mg5" c62="@id/mg5" c66="@id/mg5" />
+    <X.031t n1:id="@id/mg9" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/mg5" gfx="66dp" gfy="?ep" gg0="?er" gg1="@dimen/d9">
+        <com.bytedance.tux.input.TuxTextView n1:ellipsize="marquee" n1:gravity="center" n1:id="@id/mg_" n1:focusable="true" n1:focusableInTouchMode="true" n1:layout_width="66.0dip" n1:layout_height="16.0dip" n1:scrollHorizontally="true" n1:singleLine="true" n1:marqueeRepeatLimit="marquee_forever" n1:paddingStart="-1.0dip" n1:paddingEnd="-1.0dip" gcz="bkh" />
+    </X.031t>
+</androidx.constraintlayout.widget.ConstraintLayout>

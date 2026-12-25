@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/web_automation_selection_item" n1:background="?cb" n1:paddingTop="16.0dip" n1:paddingBottom="16.0dip" n1:focusable="true" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:foreground="?ftn" n1:minHeight="64.0dip" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/web_automation_selection_card_icon" n1:visibility="gone" n1:layout_width="32.0dip" n1:layout_height="20.0dip" n1:contentDescription="@null" n1:layout_marginEnd="12.0dip" />
+    <LinearLayout n1:orientation="vertical" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:gravity="center_vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?vd" n1:ellipsize="end" n1:id="@id/web_automation_selection_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:labelFor="@id/web_automation_selection_radio" c5_="true" c5k="@id/web_automation_selection_edit" c5s="0.0" c5t="s6t" c62="sac" c66="sac" gcz="bjq" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/web_automation_selection_edit" n1:padding="2.0dip" n1:visibility="gone" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:contentDescription="@null" n1:layout_marginStart="8.0dip" c5d="@id/web_automation_selection_title" c5j="sac" c61="@id/web_automation_selection_title" c66="@id/web_automation_selection_title" gdn="@raw/icon_pen" ggv="?a1c" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?vd" n1:ellipsize="end" n1:id="@id/web_automation_selection_subtitle" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxLines="2" gcz="bjq" />
+    </LinearLayout>
+    <X.0326 n1:id="@id/web_automation_selection_radio" n1:focusable="false" n1:clickable="false" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginStart="12.0dip" />
+</LinearLayout>

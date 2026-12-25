@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/mva" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:orientation="vertical" n1:background="@drawable/dvl" n1:layout_width="108.0dip" n1:layout_height="108.0dip">
+        <X.0354 n1:layout_gravity="center" n1:id="@id/nml" n1:layout_width="94.0dip" n1:layout_height="94.0dip" n1:scaleType="fitXY" g_f="6.0dip" giv="1.0" />
+        <X.0353 n1:layout_gravity="center" n1:id="@id/nh6" n1:background="@drawable/dvm" n1:visibility="gone" n1:layout_width="94.0dip" n1:layout_height="94.0dip" n1:scaleType="fitXY" />
+        <X.030i n1:textColor="?cce" n1:ellipsize="end" n1:layout_gravity="start|bottom" n1:id="@id/d47" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="11.0dip" n1:maxLines="1" n1:layout_marginStart="13.0dip" n1:layout_marginEnd="13.0dip" style="@style/aa3" />
+    </FrameLayout>
+    <ImageView n1:id="@id/o0t" n1:layout_width="16.0dip" n1:layout_height="10.0dip" n1:layout_marginTop="-1.5dip" n1:src="@drawable/es6" />
+</LinearLayout>

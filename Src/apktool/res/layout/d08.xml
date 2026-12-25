@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ss.android.ugc.aweme.views.InterceptingConstraintLayout n1:id="@id/y7c" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" style="@style/aeo" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ViewStub n1:id="@id/fda" n1:layout="@layout/d4a" n1:inflatedId="@id/fd_" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c62="sac" c66="sac" />
+    <X.0LeJ n1:id="@id/dam" n1:clipChildren="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="8.0dip" c5d="@id/go7" c62="sac" />
+    <Space n1:id="@id/d_d" n1:layout_width="8.0dip" n1:layout_height="0.0dip" c5d="@id/dam" c61="@id/dam" c66="@id/dam" />
+    <X.01Y5 n1:id="@id/d_c" n1:layout_width="wrap_content" n1:layout_height="wrap_content" bf4="j59" boi="d_d" />
+    <ViewStub n1:id="@id/zrx" n1:layout="@layout/d4y" n1:inflatedId="@id/zrw" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginStart="@dimen/a77" c5d="@id/go7" c62="@id/go7" c66="@id/go7" />
+    <ViewStub n1:id="@id/user_name_stub" n1:inflatedId="@id/user_name" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="4.0dip" c5e="@id/v_a" c61="@id/d_c" />
+    <ViewStub n1:id="@id/v_a" n1:inflatedId="@id/v_a" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5e="@id/go7" c61="@id/d_c" />
+    <X.0LeI n1:id="@id/go7" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5e="@id/qgp" c61="@id/d_c" c6w="0.0dip">
+        <LinearLayout n1:orientation="vertical" n1:id="@id/gp0" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+    </X.0LeI>
+    <FrameLayout n1:id="@id/qh4" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="16.0dip" c5e="@id/qu5" c61="@id/d_c" />
+    <ViewStub n1:id="@id/qgg" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c62="@id/go7" c65="@id/qgp" />
+    <ViewStub n1:id="@id/pjm" n1:inflatedId="@id/pjk" n1:layout_width="wrap_content" n1:layout_height="@dimen/a6c" n1:layout_marginStart="4.0dip" c5d="@id/qgp" c62="@id/go7" />
+    <Space n1:id="@id/qgp" n1:layout_width="wrap_content" n1:layout_height="0.0dip" c5e="@id/qh4" c62="@id/go7" />
+    <ViewStub n1:id="@id/cd3" n1:layout="@layout/d26" n1:inflatedId="@id/cd2" n1:layout_width="72.0dip" n1:layout_height="72.0dip" c5d="@id/q7s" c62="@id/q7s" />
+    <X.01Y5 n1:id="@id/gq0" n1:layout_width="wrap_content" n1:layout_height="wrap_content" bf4="j59" boi="go7" />
+    <X.00H7 n1:id="@id/q7s" n1:layout_width="12.0dip" n1:layout_height="0.0dip" c5j="@id/go7" c65="@id/go7" />
+    <FrameLayout n1:id="@id/m7y" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="8.0dip" c5d="@id/go7" c61="@id/gq0" c66="@id/go7" />
+    <X.01Y5 n1:id="@id/qu5" n1:layout_width="wrap_content" n1:layout_height="wrap_content" bf4="APKTOOL_DUPLICATE_id_0x7f0a89b2" boi="qu4,mq8" />
+    <ViewStub n1:id="@id/qu4" n1:inflatedId="@id/mq8" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" />
+    <ViewStub n1:id="@id/mad" n1:inflatedId="@id/mac" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5j="sac" c66="sac" />
+    <View n1:id="@id/mav" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_marginStart="4.0dip" n1:elevation="-2.0dip" c5d="@id/go7" c5j="@id/go7" c61="@id/dam" c66="@id/go7" />
+</com.ss.android.ugc.aweme.views.InterceptingConstraintLayout>

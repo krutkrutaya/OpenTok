@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="@dimen/a_p" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:padding="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.tux.input.TuxTextView n1:id="@id/tv_size" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Container Size:" c62="sac" c66="sac" c68="s6t" gcz="bjh" />
+        <com.bytedance.tux.input.TuxTextView n1:id="@id/tv_width" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:text="Width(dp):" c5k="@id/itd" c62="sac" c65="@id/tv_size" gcz="bjm" />
+        <X.0311 n1:id="@id/itd" n1:padding="4.0dip" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:inputType="number" n1:layout_marginStart="16.0dip" c5d="@id/tv_width" c5k="@id/tv_height" c5u="1.0" c61="@id/tv_width" c66="@id/tv_width" gcz="bjm" />
+        <com.bytedance.tux.input.TuxTextView n1:id="@id/tv_height" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Height(dp):" n1:layout_marginStart="20.0dip" c5d="@id/tv_width" c5k="@id/iqd" c61="@id/itd" c66="@id/tv_width" gcz="bjm" />
+        <X.0311 n1:id="@id/iqd" n1:padding="4.0dip" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:inputType="number" n1:layout_marginStart="16.0dip" c5d="@id/tv_height" c5j="sac" c5u="1.0" c61="@id/tv_height" c66="@id/tv_height" gcz="bjm" />
+        <com.bytedance.tux.input.TuxTextView n1:id="@id/tv_card_map" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" n1:text="Card Map:" c5e="@id/iph" c62="sac" c65="@id/tv_width" gcz="bjh" />
+        <X.0311 n1:gravity="start|top" n1:id="@id/iph" n1:padding="4.0dip" n1:layout_width="fill_parent" n1:layout_height="120.0dip" n1:layout_marginTop="16.0dip" n1:hint="input json" c65="@id/tv_card_map" c69="1.0" gcz="bjm" />
+        <com.bytedance.tux.input.TuxTextView n1:id="@id/tv_dsl" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" n1:text="DSL:" c5e="@id/iq1" c62="sac" c65="@id/iph" gcz="bjh" />
+        <X.0311 n1:gravity="start|top" n1:id="@id/iq1" n1:padding="4.0dip" n1:layout_width="fill_parent" n1:layout_height="120.0dip" n1:layout_marginTop="16.0dip" n1:hint="input json" c65="@id/tv_dsl" c69="1.0" gcz="bjm" />
+        <com.bytedance.tux.input.TuxTextView n1:id="@id/tv_common_params_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" n1:text="Common Params:" c62="sac" c65="@id/iq1" gcz="bjh" />
+        <X.0311 n1:gravity="start|top" n1:id="@id/ipl" n1:padding="4.0dip" n1:layout_width="fill_parent" n1:layout_height="120.0dip" n1:layout_marginTop="20.0dip" n1:hint="input json" c62="sac" c65="@id/tv_common_params_title" c69="1.0" gcz="bjm" />
+        <X.031L n1:id="@id/ejl" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="32.0dip" n1:layout_marginBottom="20.0dip" n1:text="Open" c5j="sac" c62="sac" c65="@id/ipl" gc9="o7y" gca="ufs" gcz="bji" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

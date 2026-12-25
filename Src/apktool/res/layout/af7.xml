@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="center" n1:id="@id/text" n1:paddingLeft="8.0dip" n1:paddingTop="@dimen/km" n1:paddingRight="8.0dip" n1:paddingBottom="@dimen/km" n1:layout_width="wrap_content" n1:layout_height="28.0dip" n1:layout_marginLeft="8.0dip" n1:layout_marginTop="@dimen/k0" n1:layout_marginBottom="@dimen/k0" n1:cropToPadding="true" n1:paddingStart="8.0dip" n1:paddingEnd="8.0dip" n1:layout_marginStart="8.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android" />

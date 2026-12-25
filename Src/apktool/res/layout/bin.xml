@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.1NhK n1:id="@id/e00" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1O4F n1:id="@id/u97" n1:background="?a11" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <X.05hh n1:id="@id/yze" n1:background="?ch" n1:layout_width="fill_parent" n1:layout_height="fill_parent" gec="k2n" />
+    <LinearLayout n1:gravity="center" n1:layout_gravity="end|bottom" n1:orientation="vertical" n1:id="@id/kdt" n1:padding="@dimen/w5" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="100.0dip" />
+    <androidx.cardview.widget.CardView n1:layout_gravity="center|top" n1:id="@id/sfz" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="46.0dip" bj2="?a0k" bj3="@dimen/d5" bj4="8.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a22" n1:layout_gravity="center" n1:id="@id/sg0" n1:paddingTop="@dimen/vi" n1:paddingBottom="@dimen/vi" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:paddingStart="@dimen/vl" n1:paddingEnd="@dimen/vl" gcz="bka" />
+    </androidx.cardview.widget.CardView>
+    <LinearLayout n1:gravity="center_vertical" n1:layout_gravity="end" n1:orientation="horizontal" n1:id="@id/zrz" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="-240.0dip" n1:layout_marginEnd="-60.0dip">
+        <X.01de n1:id="@id/ku_" n1:visibility="gone" n1:layout_width="100.0dip" n1:layout_height="100.0dip" />
+        <include n1:id="@id/zs0" n1:layout_width="wrap_content" n1:layout_height="wrap_content" layout="@layout/bfu" />
+    </LinearLayout>
+    <FrameLayout n1:layout_gravity="bottom" n1:id="@id/e4q" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="32.0dip" />
+    <FrameLayout n1:layout_gravity="end|bottom" n1:id="@id/e7x" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+</X.1NhK>

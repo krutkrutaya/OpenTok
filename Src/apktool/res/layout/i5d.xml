@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/dob" n1:layout_width="65.0dip" n1:layout_height="65.0dip" />
+    <X.0354 n1:layout_gravity="center" n1:id="@id/yv1" n1:layout_width="59.0dip" n1:layout_height="59.0dip" n1:scaleType="centerCrop" frv="8.0dip" />
+</FrameLayout>

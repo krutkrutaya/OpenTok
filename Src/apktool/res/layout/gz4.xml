@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.17SX n1:orientation="vertical" n1:id="@id/o8u" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0PeA n1:id="@id/qg6" n1:layout_width="@dimen/awy" n1:layout_height="@dimen/awy" n1:layout_marginTop="8.0dip" n1:layout_marginStart="@dimen/b6f" bw5="@drawable/erv" bw6="ff9" c62="sac" c66="sac" fn6="?g9w" frc="true" />
+    <X.1bWk n1:id="@id/r8k" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="6.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginStart="6.0dip" n1:layout_marginEnd="6.0dip" c5_="true" c5k="@id/k2r" c5s="0.0" c5t="s6t" c61="@id/qg6" c66="sac">
+        <com.bytedance.android.live.design.widget.SimpleLiveTextView n1:textColor="?g9n" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/r8f" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minHeight="18.0dip" n1:singleLine="true" n1:textIsSelectable="false" n1:textAlignment="viewStart" style="@style/a_h" />
+        <X.035S n1:id="@id/dgt" n1:layout_width="wrap_content" n1:layout_height="@dimen/awz" bel="@dimen/awz" ghs="9" />
+        <X.035S n1:id="@id/dgx" n1:layout_width="wrap_content" n1:layout_height="@dimen/awz" bel="@dimen/awz" ghs="9" />
+    </X.1bWk>
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/k2r" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="@id/r8k" c5j="sac" c61="@id/r8k" c66="@id/r8k" />
+    <X.0AEV n1:textColor="?g9l" n1:id="@id/go7" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="6.0dip" n1:minHeight="18.0dip" n1:textIsSelectable="false" n1:textAlignment="viewStart" n1:layout_marginStart="6.0dip" n1:layout_marginEnd="@dimen/b6f" c5j="sac" c61="@id/qg6" c65="@id/r8k" style="@style/a_d" />
+    <FrameLayout n1:id="@id/zml" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" c62="sac" c65="@id/go7" />
+    <X.17Vy n1:id="@id/dvo" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="-2.0dip" n1:layout_marginEnd="@dimen/b6f" c5j="sac" c61="@id/qg6" c65="@id/zml" />
+    <Space n1:id="@id/e8j" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginBottom="4.0dip" c5d="sac" c5j="@id/go7" c62="@id/go7" c65="@id/dvo" />
+</X.17SX>

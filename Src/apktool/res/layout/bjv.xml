@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/uwu" n1:paddingTop="2.0dip" n1:paddingBottom="2.0dip" n1:layout_width="wrap_content" n1:layout_height="18.0dip" n1:paddingVertical="2.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.widget.RadiusLayout n1:id="@id/uxo" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:paddingEnd="3.0dip" bpc="@dimen/d9" bpd="@dimen/d9">
+        <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="fill_parent">
+            <com.bytedance.lighten.loader.SmartImageView n1:id="@id/ux6" n1:layout_width="11.0dip" n1:layout_height="11.0dip" n1:layout_marginStart="3.0dip" c6v="0.0dip" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?cb" n1:ellipsize="end" n1:id="@id/uxn" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:maxLines="1" n1:layout_marginStart="3.0dip" gcz="bks" />
+        </LinearLayout>
+    </com.bytedance.tux.widget.RadiusLayout>
+    <com.bytedance.tux.widget.RadiusLayout n1:id="@id/uwr" n1:paddingLeft="3.0dip" n1:paddingRight="3.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:paddingHorizontal="3.0dip" bpe="@dimen/d9" bpf="@dimen/d9" c61="@id/uxo" layout_constraintTop_toTopOf="parent">
+        <com.bytedance.tux.input.TuxTextView n1:id="@id/uwt" n1:layout_width="wrap_content" n1:layout_height="fill_parent" gcz="bks" />
+    </com.bytedance.tux.widget.RadiusLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

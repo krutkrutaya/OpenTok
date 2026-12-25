@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:theme="@style/yz" n1:id="@id/phv" n1:background="?a0j" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/k4i" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <ImageView n1:id="@id/nbm" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="fitXY" />
+        <View n1:id="@id/v_header_scrim" n1:background="@drawable/cpc" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <FrameLayout n1:id="@id/gp2" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?ie" n1:gravity="center" n1:id="@id/tv_content" n1:paddingTop="16.0dip" n1:paddingBottom="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="30.0dip" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" gcz="bka" />
+        </FrameLayout>
+    </FrameLayout>
+</FrameLayout>

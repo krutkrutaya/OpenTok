@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="@drawable/e05" n1:paddingLeft="16.0dip" n1:paddingTop="8.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="16.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:paddingHorizontal="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <RelativeLayout n1:id="@id/oi_" n1:background="@drawable/eex" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:minHeight="42.0dip">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/nz1" n1:padding="12.0dip" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:layout_centerVertical="true" n1:layout_alignParentEnd="true" bzt="?ez5" c0a="?fap" />
+        <X.030i n1:textColor="?fap" n1:id="@id/tv_take_stage_settlement_final_call_guide" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:layout_centerVertical="true" n1:layout_marginStart="16.0dip" n1:layout_toStartOf="@id/nz1" n1:layout_alignParentStart="true" n1:paddingVertical="12.0dip" style="@style/a_v" />
+    </RelativeLayout>
+    <X.034Y n1:id="@id/pzx" n1:background="@color/a24" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginBottom="8.0dip" c5j="sac" c62="sac" c65="@id/oi_" c6w="0.0dip" />
+    <X.0367 n1:id="@id/eid" n1:layout_width="0.0dip" n1:layout_height="48.0dip" n1:layout_marginTop="16.0dip" n1:text="@null" c5j="sac" c62="sac" c65="@id/pzx" style="@style/a9l" />
+</androidx.constraintlayout.widget.ConstraintLayout>

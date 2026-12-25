@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:paddingLeft="@dimen/vl" n1:paddingRight="@dimen/vl" n1:layout_width="fill_parent" n1:layout_height="72.0dip" n1:paddingHorizontal="@dimen/vl" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.039t n1:layout_gravity="center_vertical" n1:id="@id/eu2" n1:layout_width="56.0dip" n1:layout_height="56.0dip" />
+    <LinearLayout n1:layout_gravity="center_vertical" n1:orientation="vertical" n1:id="@id/eu3" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="@dimen/vi" n1:layout_marginRight="@dimen/vi" n1:layout_weight="1.0" n1:layout_marginHorizontal="@dimen/vi">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/eu6" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" gcz="bjw" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/eu5" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vx" n1:maxLines="1" gcz="bk_" />
+    </LinearLayout>
+    <com.ss.android.ugc.aweme.relation.follow.ui.RelationButton n1:layout_gravity="end|center" n1:id="@id/eu4" n1:layout_width="88.0dip" n1:layout_height="28.0dip" gc9="ydc" />
+</LinearLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:theme="@style/a07" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="41.0dip" c66="sac" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:theme="@style/a07" n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="40.0dip" c66="sac">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/fc3" n1:visibility="gone" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginStart="14.0dip" n1:layout_marginEnd="16.0dip" gdn="@raw/icon_block" ggv="?a0r" />
+        <View n1:id="@id/fc_" n1:background="?a1f" n1:visibility="gone" n1:layout_width="1.0dip" n1:layout_height="22.0dip" />
+        <X.1Tow n1:id="@id/template_tab_bar" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    </LinearLayout>
+    <View n1:id="@id/rjj" n1:background="?a1e" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="1.0dip" />
+</LinearLayout>

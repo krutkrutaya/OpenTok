@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/u4h" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:id="@id/grp" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/z4b" n1:background="@drawable/edd" n1:layout_width="fill_parent" n1:layout_height="52.0dip">
+            <X.030i n1:textSize="17.0sp" n1:textColor="?f8i" n1:ellipsize="end" n1:gravity="center" n1:id="@id/z4c" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:text="@null" n1:lines="1" bxt="e04" c5e="@id/hy7" c5j="sac" c62="sac" c66="sac" />
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/z4a" n1:visibility="gone" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginStart="16.0dip" c0a="?cc1" c5d="@id/z4c" c62="@id/z4c" c66="@id/z4c" />
+            <View n1:id="@id/hy7" n1:background="?f3l" n1:layout_width="0.0dip" n1:layout_height="0.5dip" c5d="sac" c5j="sac" c62="sac" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <FrameLayout n1:id="@id/yrm" n1:background="?c9l" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+        <FrameLayout n1:id="@id/z4d" n1:background="?c9l" n1:paddingLeft="16.0dip" n1:paddingTop="16.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="12.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip">
+            <X.030i n1:textSize="15.0sp" n1:textColor="?cce" n1:gravity="center" n1:id="@id/z4e" n1:background="@drawable/edi" n1:paddingTop="14.0dip" n1:paddingBottom="14.0dip" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:lines="1" />
+        </FrameLayout>
+    </LinearLayout>
+</LinearLayout>

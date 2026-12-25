@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0QhB n1:layout_gravity="bottom" n1:orientation="vertical" n1:id="@id/i3j" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:layout_gravity="bottom" n1:orientation="vertical" n1:id="@id/i3i" n1:background="@drawable/ara" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <FrameLayout n1:id="@id/qt9" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="11.5dip">
+            <LinearLayout n1:orientation="vertical" n1:id="@id/qt8" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/qsh" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="24.0dip" gcz="bjo" />
+                <androidx.recyclerview.widget.RecyclerView n1:id="@id/sng" n1:paddingLeft="12.0dip" n1:paddingRight="12.0dip" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="12.0dip" />
+                <RelativeLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="12.0dip" n1:layout_marginVertical="12.0dip">
+                    <X.039z n1:id="@id/x9m" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:checked="false" n1:layout_centerVertical="true" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="4.0dip" n1:layout_alignParentStart="true" gce="fmn" gcf="qcv" />
+                    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_gravity="start|center" n1:id="@id/x9o" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_centerVertical="true" n1:layout_toEndOf="@id/x9m" gcz="bjs" />
+                    <X.031L n1:id="@id/wnd" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@string/vc9" n1:layout_marginEnd="12.0dip" n1:layout_alignParentEnd="true" gc9="qcv" />
+                </RelativeLayout>
+            </LinearLayout>
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|top" n1:id="@id/i3h" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:layout_marginTop="13.0dip" n1:layout_marginEnd="19.0dip" gdn="@raw/icon_x_mark" ggv="?a30" />
+        </FrameLayout>
+    </LinearLayout>
+</X.0QhB>

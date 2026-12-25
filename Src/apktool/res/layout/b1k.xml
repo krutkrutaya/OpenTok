@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/ger" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="2" n1:layout_marginEnd="12.0dip" n1:labelFor="@id/gep" c5d="sac" c5k="@id/geq" c62="sac" c66="sac" gcz="bkh"
+      xmlns:n1="http://schemas.android.com/apk/res/android" />
+    <FrameLayout n2:id="@id/geq" n2:layout_width="wrap_content" n2:layout_height="wrap_content" c5d="sac" c5j="sac" c66="sac"
+      xmlns:n2="http://schemas.android.com/apk/res/android">
+        <X.03A0 n2:id="@id/gep" n2:layout_width="wrap_content" n2:layout_height="wrap_content" />
+    </FrameLayout>
+    <com.bytedance.tux.input.TuxTextView n3:textColor="?a3_" n3:id="@id/geo" n3:visibility="gone" n3:layout_width="wrap_content" n3:layout_height="wrap_content" c5d="sac" c5j="sac" c66="sac" gcz="bkh"
+      xmlns:n3="http://schemas.android.com/apk/res/android" />
+</merge>

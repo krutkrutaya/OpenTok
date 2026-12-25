@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/ewn" n1:background="?a0t" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/ewm" n1:layout_width="fill_parent" n1:layout_height="44.0dip" />
+        <X.02Kn n1:id="@id/ews" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0">
+            <X.033v n1:id="@id/ewi" n1:background="?a0t" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:stateListAnimator="@null" bu3="0.0dip">
+                <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c7g="wpw">
+                    <X.0Aev n1:id="@id/eqv" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="24.0dip" n1:layout_marginRight="24.0dip" n1:layout_marginHorizontal="24.0dip">
+                        <X.039t n1:id="@id/ewj" n1:visibility="invisible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c55="50%" fn6="?c6" gbo="y5o" />
+                        <com.bytedance.tux.input.TuxTextView n1:id="@id/ewx" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:textAlignment="center" c55="50%" c7n="ewj.bottom + 16dp" gcz="bjh" />
+                        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/eww" n1:paddingTop="4.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:textAlignment="center" c55="50%" c7n="ewx.bottom" gcz="bjq" />
+                        <com.bytedance.tux.input.TuxTextView n1:ellipsize="end" n1:id="@id/ewp" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="5" n1:textAlignment="center" c55="50%" c7n="eww.bottom + (this.gone ? 0dp : 16dp)" gcz="bjq" />
+                        <X.032S n1:id="@id/ex0" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="18.0dip" c55="50%" c7n="ewp.bottom + (this.gone ? 0dp : 12dp)" />
+                    </X.0Aev>
+                    <X.031L n1:layout_gravity="center_horizontal" n1:id="@id/ewv" n1:visibility="gone" n1:layout_width="146.0dip" n1:layout_height="44.0dip" n1:layout_marginTop="16.0dip" n1:text="@null" n1:maxLines="1" gc6="true" gc9="qcv" gca="ufs" />
+                    <X.032S n1:id="@id/ewo" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="71.0dip" n1:layout_marginTop="20.0dip" n1:layout_marginBottom="20.0dip" />
+                    <FrameLayout n1:id="@id/ex1" n1:background="?a0t" n1:paddingTop="4.0dip" n1:paddingBottom="4.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="0.0dip" n1:layout_marginRight="0.0dip" n1:layout_marginHorizontal="0.0dip" n1:paddingVertical="4.0dip">
+                        <X.032S n1:id="@id/eqw" n1:background="@null" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+                    </FrameLayout>
+                </LinearLayout>
+                <X.03G6 n1:id="@id/ewt" n1:background="?a0t" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="54.0dip" n1:layout_marginTop="4.0dip" gge="false" ggf="lyr" />
+            </X.033v>
+            <X.08Q8 n1:id="@id/ewr" n1:background="?a0t" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c53="@null" />
+        </X.02Kn>
+    </LinearLayout>
+</FrameLayout>

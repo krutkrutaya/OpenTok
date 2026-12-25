@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/wxy" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/wwa" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/wzy" n1:layout_width="32.0dip" n1:layout_height="8.0dip" n1:rotation="180.0" n1:importantForAccessibility="no" n1:layout_marginStart="90.0dip" gdn="@raw/icon_popover_caret" ggv="?a0z" />
+    </FrameLayout>
+    <LinearLayout n1:orientation="vertical" n1:id="@id/x1b" n1:background="?a0z" n1:paddingTop="12.0dip" n1:paddingBottom="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/x4l" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:textDirection="locale" n1:layout_marginStart="16.0dip" gcz="bke" />
+        <X.032S n1:id="@id/x19" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" />
+    </LinearLayout>
+</LinearLayout>

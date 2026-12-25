@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.creativex.recorder.gesture.api.VideoRecordGestureLayout n1:id="@id/kuf" n1:saveEnabled="false" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0bxe n1:id="@id/vn8" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/vly" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ViewStub n1:id="@id/f3k" n1:layout="@layout/aur" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <X.0xPP n1:id="@id/vlt" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <FrameLayout n1:id="@id/vl7" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f8" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/sn1" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="12.0dip" n1:paddingStart="32.0dip" n1:paddingEnd="32.0dip" gcz="bjh" />
+        <FrameLayout n1:id="@id/vlh" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <FrameLayout n1:id="@id/vlg" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <FrameLayout n1:id="@id/vl8" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            <FrameLayout n1:id="@id/vmm" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        </FrameLayout>
+        <FrameLayout n1:id="@id/vla" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <FrameLayout n1:id="@id/vn4" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <FrameLayout n1:id="@id/vli" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <FrameLayout n1:id="@id/vlx" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f9" n1:gravity="center" n1:layout_gravity="center|bottom" n1:id="@id/ld6" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="49.0dip" n1:layout_marginBottom="12.0dip" n1:text="@null" gcz="bjs" />
+        <FrameLayout n1:id="@id/ldg" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <X.01de n1:layout_gravity="center" n1:id="@id/ffr" n1:visibility="gone" n1:layout_width="100.0dip" n1:layout_height="100.0dip" fc2="true" fcc="true" fce="@raw/tux_lottie_common_creation_ailoading_oral_large" />
+    </X.0xPP>
+    <FrameLayout n1:id="@id/wge" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <FrameLayout n1:id="@id/og1" n1:background="@color/da" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <FrameLayout n1:id="@id/ofz" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            <FrameLayout n1:id="@id/og0" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        </FrameLayout>
+    </FrameLayout>
+    <FrameLayout n1:id="@id/vn6" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:layout_gravity="bottom" n1:id="@id/vl3" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    <FrameLayout n1:id="@id/i0f" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ViewStub n1:id="@id/vlf" n1:layout="@layout/ach" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</com.bytedance.creativex.recorder.gesture.api.VideoRecordGestureLayout>

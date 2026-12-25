@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GridLayout n1:id="@id/s60" n1:paddingLeft="4.0dip" n1:paddingRight="4.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:columnCount="2" n1:paddingHorizontal="4.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <include n1:id="@id/n6k" layout="@layout/hjf" />
+    <include n1:id="@id/n3s" layout="@layout/hjf" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/n3j" n1:paddingTop="12.0dip" n1:layout_width="140.0dip" n1:layout_height="wrap_content" n1:paddingStart="12.0dip">
+        <X.030i n1:textColor="?ccf" n1:id="@id/n3h" n1:layout_width="140.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:drawableStart="@drawable/f0u" style="@style/a_f" />
+        <X.030i n1:textColor="?cch" n1:id="@id/n3i" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:drawablePadding="4.0dip" style="@style/a_y" />
+    </LinearLayout>
+    <include n1:id="@id/n3t" layout="@layout/hjf" />
+    <include n1:id="@id/n3_" layout="@layout/hjf" />
+    <include n1:id="@id/n4b" layout="@layout/hjf" />
+</GridLayout>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/xgj" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.032Z n1:id="@id/xgd" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:contentDescription="@null" bc0="ff9" c5i="390:225" c5j="sac" c62="sac" c66="sac" />
+    <View n1:id="@id/xgf" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:alpha="0.0" c5i="390:225" c5j="sac" c62="sac" c66="sac" />
+    <X.02Kn n1:id="@id/xgc" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac">
+        <X.033v n1:id="@id/xg9" n1:background="@android:color/transparent" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:stateListAnimator="@null" bu3="0.0dip">
+            <LinearLayout n1:orientation="vertical" n1:id="@id/xge" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c7g="wpw|jgf|j8t">
+                <View n1:id="@id/xgg" n1:layout_width="fill_parent" n1:layout_height="0.0dip" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:id="@id/xgi" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" n1:text="@null" n1:maxLines="2" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" gcz="@integer/v" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?f7" n1:ellipsize="end" n1:id="@id/xgh" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:text="@null" n1:maxLines="2" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" gcz="@integer/a4" />
+                <View n1:layout_width="fill_parent" n1:layout_height="44.0dip" />
+            </LinearLayout>
+        </X.033v>
+        <X.1WEq n1:orientation="vertical" n1:id="@id/xgk" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="-16.0dip" c53="@null">
+            <LinearLayout n1:orientation="vertical" n1:id="@id/xga" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="40.0dip">
+                <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/xgb" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip">
+                    <View n1:background="@drawable/d98" n1:layout_width="60.0dip" n1:layout_height="28.0dip" />
+                    <View n1:background="@drawable/d98" n1:layout_width="60.0dip" n1:layout_height="28.0dip" n1:layout_marginStart="16.0dip" />
+                    <View n1:background="@drawable/d98" n1:layout_width="60.0dip" n1:layout_height="28.0dip" n1:layout_marginStart="16.0dip" />
+                    <View n1:background="@drawable/d98" n1:layout_width="60.0dip" n1:layout_height="28.0dip" n1:layout_marginStart="16.0dip" />
+                </LinearLayout>
+                <View n1:background="?a1e" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+            </LinearLayout>
+            <X.03G6 n1:id="@id/xg_" n1:background="?cb" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="40.0dip" gga="false" ggb="false" ggc="luy" />
+            <androidx.viewpager2.widget.ViewPager2 n1:id="@id/xgm" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+        </X.1WEq>
+    </X.02Kn>
+    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/xgl" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5j="sac" c62="sac" c66="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

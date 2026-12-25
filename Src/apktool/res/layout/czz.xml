@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ss.android.ugc.aweme.im.chatroom.quoted.area.ui.QuotedAreaOverlapLinearLayout n1:orientation="vertical" n1:id="@id/m_m" n1:paddingBottom="4.0dip" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/m_u" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="4.0dip" n1:maxLines="1" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip" gcz="bkg" />
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/m_s" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <View n1:id="@id/m_r" n1:layout_width="4.0dip" n1:layout_height="fill_parent" n1:layout_marginEnd="4.0dip" />
+        <LinearLayout n1:gravity="center_vertical" n1:id="@id/m_l" n1:paddingTop="8.0dip" n1:paddingBottom="8.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:paddingStart="12.0dip" n1:paddingEnd="12.0dip">
+            <X.0Lz7 n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/m_v" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="2" gcz="bkc" />
+            <X.0319 n1:id="@id/m_p" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="8.0dip">
+                <com.bytedance.lighten.loader.SmartImageView n1:id="@id/m_n" n1:layout_width="42.0dip" n1:layout_height="42.0dip" />
+                <View n1:id="@id/m_q" n1:layout_width="42.0dip" n1:layout_height="42.0dip" />
+                <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/m_o" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:importantForAccessibility="no" />
+            </X.0319>
+        </LinearLayout>
+        <View n1:id="@id/m_t" n1:layout_width="4.0dip" n1:layout_height="fill_parent" n1:layout_marginStart="4.0dip" />
+    </LinearLayout>
+    <ViewStub n1:id="@id/view_stub_im_item_msg_quoted_thought" n1:layout="@layout/d06" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+    <ViewStub n1:id="@id/view_stub_im_item_msg_quoted_live_comment" n1:layout="@layout/d02" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+</com.ss.android.ugc.aweme.im.chatroom.quoted.area.ui.QuotedAreaOverlapLinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/mtx" n1:background="?a11" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:layout_gravity="top" n1:id="@id/e85" n1:background="?a1e" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/text" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="15.0dip" n1:text="Tako is an AI-powered chatbot. Be among the first on TikTok to try it out." n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" gcz="bkc" />
+    <X.031L n1:layout_gravity="center_horizontal" n1:id="@id/ezg" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:layout_marginTop="15.0dip" n1:layout_marginBottom="12.0dip" n1:text="@null" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" gc9="o7y" gca="ufs" />
+</LinearLayout>

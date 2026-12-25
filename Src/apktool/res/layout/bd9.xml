@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:background="?a0z" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <X.1DMt n1:layout_gravity="center_horizontal" n1:id="@id/miv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+    </FrameLayout>
+    <X.1NmR n1:id="@id/wsu" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginStart="@dimen/ri" n1:layout_marginEnd="@dimen/ri" />
+    <X.0kPg n1:id="@id/wss" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginStart="@dimen/ri" n1:layout_marginEnd="@dimen/ri" />
+    <X.1NpD n1:id="@id/ofl" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginStart="@dimen/ri" n1:layout_marginEnd="@dimen/ri" />
+</LinearLayout>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/isd" n1:background="?g74" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/isf" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="218.0dip" n1:scaleType="centerCrop" />
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/isb" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:scaleType="centerCrop" n1:adjustViewBounds="true" n1:contentDescription="End of year background" n1:alpha="0.8" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/isc" n1:background="?vo" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <FrameLayout n1:id="@id/iv2" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        <View n1:id="@id/iuq" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="2.0dip" n1:elevation="20.0dip" />
+        <com.bytedance.tux.widget.RadiusLayout n1:id="@id/wql" n1:background="?vo" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <X.12Gy n1:id="@id/iuc" n1:layout_width="fill_parent" n1:layout_height="fill_parent" gf6="rjb" gfi="rjb">
+                <X.1WeV n1:id="@id/iub" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                    <androidx.constraintlayout.widget.ConstraintLayout n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                        <View n1:id="@id/iui" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="54.0dip" c5j="sac" c62="sac" c66="sac" />
+                        <FrameLayout n1:id="@id/iuk" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5j="sac" c62="sac" c65="@id/iui">
+                            <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip">
+                                <FrameLayout n1:id="@id/ium" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" />
+                                <View n1:id="@id/view_one" n1:layout_width="9.0dip" n1:layout_height="wrap_content" />
+                                <FrameLayout n1:id="@id/iul" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+                            </LinearLayout>
+                        </FrameLayout>
+                        <FrameLayout n1:id="@id/iun" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5j="sac" c62="sac" c65="@id/iuk">
+                            <LinearLayout n1:orientation="horizontal" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip">
+                                <FrameLayout n1:id="@id/iup" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" />
+                                <View n1:id="@id/view_two" n1:layout_width="9.0dip" n1:layout_height="84.0dip" />
+                                <FrameLayout n1:id="@id/iuo" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+                            </LinearLayout>
+                        </FrameLayout>
+                        <FrameLayout n1:id="@id/iur" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginTop="12.0dip" c5j="sac" c62="sac" c65="@id/iun" />
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+                </X.1WeV>
+            </X.12Gy>
+            <FrameLayout n1:layout_gravity="top" n1:id="@id/iuh" n1:visibility="gone" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="54.0dip" />
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|bottom" n1:id="@id/iuf" n1:background="@drawable/bsl" n1:padding="10.0dip" n1:visibility="invisible" n1:layout_width="44.0dip" n1:layout_height="44.0dip" n1:layout_marginBottom="20.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="24.0dip" gdn="@raw/icon_arrow_to_top" ggv="?a0p" />
+        </com.bytedance.tux.widget.RadiusLayout>
+    </LinearLayout>
+    <View n1:layout_gravity="bottom" n1:id="@id/h20" n1:background="?g75" n1:layout_width="fill_parent" n1:layout_height="0.0dip" />
+    <FrameLayout n1:id="@id/template_preview_root" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/cs2" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/crz" n1:layout_width="183.0dip" n1:layout_height="244.0dip" n1:scaleType="matrix" />
+    </FrameLayout>
+    <FrameLayout n1:id="@id/iue" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</FrameLayout>

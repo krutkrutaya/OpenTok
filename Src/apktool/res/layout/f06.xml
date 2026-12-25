@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:background="?a0z" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.036D n1:orientation="vertical" n1:id="@id/uon" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:overScrollMode="never">
+        <LinearLayout n1:layout_gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/uoc" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    </X.036D>
+    <X.05hh n1:id="@id/uoo" n1:layout_width="fill_parent" n1:layout_height="fill_parent" gec="k2n" />
+    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/uom" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+</FrameLayout>

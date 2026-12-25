@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:paddingLeft="16.0dip" n1:paddingTop="8.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="16.0dip" n1:paddingVertical="8.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/k43" n1:clipChildren="false" n1:layout_width="56.0dip" n1:layout_height="56.0dip" n1:layout_centerVertical="true" c5d="sac" c62="sac" c66="sac">
+        <X.08pl n1:layout_gravity="center|top" n1:id="@id/na0" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_margin="5.0dip" />
+        <X.08pU n1:layout_gravity="center" n1:id="@id/n4d" n1:padding="3.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" fbk="2.0dip" />
+        <X.0338 n1:layout_gravity="end|bottom" n1:id="@id/owh" n1:background="@drawable/doa" n1:padding="2.5dip" n1:visibility="gone" n1:layout_width="56.0dip" n1:layout_height="56.0dip" n1:layout_marginBottom="6.0dip" n1:translationY="2.5dip" n1:layout_marginEnd="6.0dip" />
+    </FrameLayout>
+    <X.039s n1:id="@id/d3t" n1:visibility="gone" n1:layout_width="56.0dip" n1:layout_height="56.0dip" n1:importantForAccessibility="no" bw5="?c_" c5d="sac" c62="sac" c66="sac" fn6="?c_" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?vd" n1:ellipsize="end" n1:gravity="start" n1:id="@id/d41" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:textDirection="locale" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="2.0dip" c5_="true" c5e="@id/xyt" c5s="0.0" c5t="s6t" c61="@id/k43" c66="sac" gcz="bjs" />
+    <LinearLayout n1:id="@id/xyt" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="12.0dip" c5d="sac" c61="@id/k43" c65="@id/d41" />
+    <ImageView n1:id="@id/video_holder_author_verified_badge" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:src="@drawable/bzx" n1:importantForAccessibility="no" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="2.0dip" c5d="@id/d41" c61="@id/d41" c66="@id/d41" />
+</androidx.constraintlayout.widget.ConstraintLayout>

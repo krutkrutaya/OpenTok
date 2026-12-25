@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:paddingLeft="20.0dip" n1:paddingTop="10.0dip" n1:paddingRight="20.0dip" n1:paddingBottom="10.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="20.0dip" n1:paddingVertical="10.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="start" n1:orientation="vertical" n1:id="@id/grc" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginEnd="10.0dip" c5k="@id/ypv" c62="sac" c66="sac">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/q4t" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="dsdsadasdsadsadadasd" n1:textAlignment="viewStart" gcz="bka" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/zh4" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" n1:text="\ 123123213123123123" n1:maxLines="1" n1:textAlignment="viewStart" gcz="bkc" />
+    </LinearLayout>
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/ypv" n1:layout_width="48.0dip" n1:layout_height="64.0dip" n1:importantForAccessibility="no" c5j="sac" c66="sac" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/ypx" n1:visibility="gone" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:scaleType="fitCenter" n1:importantForAccessibility="no" c5d="@id/ypv" c5j="@id/ypv" c62="@id/ypv" c66="@id/ypv" gdn="@raw/icon_play_fill" gdw="true" ggv="?f6" />
+</androidx.constraintlayout.widget.ConstraintLayout>

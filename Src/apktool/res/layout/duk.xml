@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/p77" n1:background="?f9g" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0353 n1:layout_gravity="center_horizontal" n1:id="@id/p78" n1:layout_width="239.0dip" n1:layout_height="108.0dip" n1:layout_marginTop="223.0dip" c5w="sac" c60="sac" c66="sac" />
+    <X.0353 n1:layout_gravity="center_vertical" n1:id="@id/p79" n1:background="@drawable/drj" n1:layout_width="61.0dip" n1:layout_height="61.0dip" n1:layout_marginTop="229.5dip" n1:scaleType="fitXY" n1:importantForAccessibility="no" c5w="sac" c60="sac" c66="sac" frc="true" />
+    <X.030i n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center" n1:id="@id/rb1" n1:layout_width="318.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="27.0dip" n1:text="@null" n1:lines="2" n1:layout_marginStart="@dimen/vt" n1:layout_marginEnd="@dimen/vt" c5j="sac" c5w="sac" c60="sac" c62="sac" c65="@id/p78" style="@style/a_i" />
+    <X.030i n1:textColor="?a33" n1:ellipsize="end" n1:gravity="center" n1:id="@id/rb0" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:text="@null" n1:layout_marginStart="@dimen/vt" n1:layout_marginEnd="@dimen/vt" c5j="sac" c5w="sac" c60="sac" c62="sac" c65="@id/rb1" style="@style/a_v" />
+</androidx.constraintlayout.widget.ConstraintLayout>

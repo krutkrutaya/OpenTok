@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center" n1:orientation="vertical" n1:paddingLeft="16.0dip" n1:paddingTop="12.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="16.0dip" n1:paddingVertical="12.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/q4t" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="Current location" n1:maxLines="1" gcz="bka" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/pvw" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:scaleType="centerCrop" c5d="sac" c62="sac" c66="sac" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/c62" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="Tokopedia Tower Ciputra World 2, Jl. Prof. DR. Satrio No.Kav. 11, RT.3/RW.3, Karet Semanggi" n1:maxLines="1" n1:layout_weight="1.0" n1:layout_marginStart="8.0dip" c5j="sac" c61="@id/pvw" gcz="bke" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:id="@id/c5y" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/w5" n1:text="Karet Semanggi, Setiabudi, South Jakarta City, Jakarta, 12950" n1:maxLines="1" n1:layout_weight="1.0" n1:layout_marginStart="8.0dip" c5j="sac" c61="@id/pvw" c65="@id/c62" gcz="bkc" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.031L n1:textColor="?a30" n1:id="@id/use_btn" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" gc6="false" gc9="ydc" gca="x7g" />
+</LinearLayout>

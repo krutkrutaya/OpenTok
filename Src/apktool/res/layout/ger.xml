@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:paddingLeft="4.0dip" n1:paddingRight="4.0dip" n1:paddingBottom="20.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="4.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textColor="?fan" n1:gravity="center" n1:id="@id/lj5" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:includeFontPadding="false" c62="sac" c66="sac" style="@style/a_n" />
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/jpj" n1:paddingTop="6.0dip" n1:paddingBottom="6.0dip" n1:layout_width="26.0dip" n1:layout_height="26.0dip" n1:paddingStart="2.0dip" n1:paddingEnd="10.0dip" n1:paddingVertical="6.0dip" bzt="?e5f" c0a="?faq" c5d="@id/lj5" c61="@id/lj5" c66="@id/lj5" />
+    <FrameLayout n1:id="@id/gp2" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:minHeight="100.0dip" c5j="sac" c62="sac" c65="@id/lj5">
+        <X.07ZM n1:layout_gravity="center" n1:id="@id/pur" n1:visibility="gone" n1:layout_width="68.0dip" n1:layout_height="68.0dip" />
+        <HorizontalScrollView n1:id="@id/n6o" n1:scrollbars="none" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:overScrollMode="never">
+            <LinearLayout n1:orientation="horizontal" n1:id="@id/n6n" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+                <include n1:id="@id/n3r" n1:visibility="invisible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" layout="@layout/gei" />
+                <include n1:id="@id/n57" n1:visibility="invisible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="10.0dip" layout="@layout/gei" />
+                <include n1:id="@id/n5u" n1:visibility="invisible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="10.0dip" layout="@layout/gei" />
+            </LinearLayout>
+        </HorizontalScrollView>
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

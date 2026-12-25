@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:id="@id/cu0" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.08Zy n1:gravity="center" n1:id="@id/ctz" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="4.0dip" />
+    <X.030e n1:id="@id/cty" n1:layout_width="270.0dip" n1:layout_height="151.0dip" n1:scaleType="fitXY" n1:layout_below="@id/ctz" n1:layout_alignParentBottom="true" frv="2.0dip" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/ctx" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="4.0dip" n1:layout_alignTop="@id/cty" n1:layout_marginEnd="4.0dip" n1:layout_alignEnd="@id/cty" gdn="@drawable/aa0" ggv="?cb" />
+</RelativeLayout>

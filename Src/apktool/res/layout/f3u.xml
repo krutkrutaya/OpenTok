@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:orientation="vertical" n1:id="@id/qjv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="12.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a1f" n1:ellipsize="end" n1:id="@id/rgg" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" gcz="bjs" />
+    <com.ss.android.ugc.aweme.relation.label.RelationLabelTextView n1:textColor="?vl" n1:layout_gravity="start|center" n1:id="@id/vrx" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="3" gcz="bkc" />
+    <com.bytedance.tux.tag.TuxTag n1:id="@id/video_reason" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gbr="?c7" ggi="ydc" ggj="?a33" />
+</LinearLayout>

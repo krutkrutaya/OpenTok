@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:focusable="true" n1:clickable="true" n1:layout_width="@dimen/b9k" n1:layout_height="@dimen/b9h" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/deg" n1:background="@drawable/dyr" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c62="sac" c66="sac" />
+    <X.01de n1:id="@id/n7l" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" n1:supportsRtl="true" fc2="false" fcc="false" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <androidx.cardview.widget.CardView n1:id="@id/n8p" n1:visibility="gone" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="3.0dip" n1:layout_marginBottom="3.0dip" n1:layout_marginVertical="3.0dip" bj3="120.0dip" bj4="0.0dip" c5j="sac" c62="sac" c66="sac">
+            <X.01de n1:id="@id/n8o" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" />
+            <View n1:background="?a1g" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:alpha="0.2" />
+        </androidx.cardview.widget.CardView>
+        <X.01de n1:id="@id/n7u" n1:visibility="gone" n1:layout_width="@dimen/b9g" n1:layout_height="60.0dip" n1:layout_marginBottom="7.0dip" n1:scaleType="centerCrop" n1:layout_marginStart="41.0dip" c5d="sac" c62="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.0353 n1:id="@id/n7z" n1:layout_width="38.0dip" n1:layout_height="38.0dip" n1:layout_centerInParent="true" n1:layout_marginStart="5.0dip" be8="@color/n0" c5d="sac" c62="sac" c66="sac" frc="true" />
+    <X.0353 n1:id="@id/n7y" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:layout_centerInParent="true" n1:layout_marginStart="5.0dip" c5d="sac" c62="sac" c66="sac" frc="true" />
+    <X.0353 n1:id="@id/n77" n1:layout_width="38.0dip" n1:layout_height="38.0dip" n1:layout_centerInParent="true" n1:layout_marginStart="5.0dip" c5d="sac" c62="sac" c66="sac" frc="true" />
+    <X.0353 n1:id="@id/n74" n1:layout_width="22.0dip" n1:layout_height="22.0dip" n1:layout_marginStart="30.0dip" c5d="@id/n7y" c62="sac" frc="true" fry="?cb" frz="2.0dip" fs0="2.0dip" />
+    <X.0353 n1:id="@id/n8a" n1:visibility="gone" n1:layout_width="22.0dip" n1:layout_height="22.0dip" n1:layout_marginStart="30.0dip" c5d="@id/n7y" c62="sac" />
+    <X.030i n1:textSize="13.0sp" n1:id="@id/tvProgress" n1:paddingLeft="2.0dip" n1:paddingRight="2.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="?a33" n1:layout_marginStart="8.0dip" n1:paddingHorizontal="2.0dip" c61="@id/n74" c66="sac" style="@style/a_f" />
+    <X.030i n1:textSize="13.0sp" n1:ellipsize="marquee" n1:id="@id/tvTitle" n1:paddingLeft="2.0dip" n1:paddingRight="2.0dip" n1:focusable="true" n1:focusableInTouchMode="true" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginBottom="6.0dip" n1:text="@null" n1:scrollHorizontally="true" n1:singleLine="true" n1:marqueeRepeatLimit="marquee_forever" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="60.0dip" n1:paddingHorizontal="2.0dip" c5d="sac" c5j="sac" c61="@id/n74" style="@style/a_f" />
+</androidx.constraintlayout.widget.ConstraintLayout>

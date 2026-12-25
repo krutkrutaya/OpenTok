@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.031L n1:id="@id/tux_button" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gc5="true" gc9="ydc" gca="ufs" />
+    <FrameLayout n1:id="@id/k5u" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+</FrameLayout>

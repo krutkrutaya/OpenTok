@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/r9c" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c66="sac" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/s77" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c65="@id/r9c">
+        <ViewStub n1:id="@id/k2t" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        <androidx.recyclerview.widget.RecyclerView n1:id="@id/dzn" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" n1:overScrollMode="never" />
+        <ViewStub n1:id="@id/k2g" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    </LinearLayout>
+    <X.05hh n1:id="@id/rkk" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

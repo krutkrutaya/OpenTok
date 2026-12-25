@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/uo1" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/deg" n1:focusable="true" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/fup" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="14.0dip" n1:layout_marginEnd="@dimen/ay4" bzt="?eza" c5j="sac" c66="sac" />
+    <X.0353 n1:id="@id/d8j" n1:background="@drawable/drj" n1:layout_width="96.0dip" n1:layout_height="96.0dip" bc0="k2b" c5d="@id/d9d" c5j="@id/d9d" c62="@id/d9d" c66="@id/d9d" frc="true" />
+    <X.0353 n1:id="@id/d9d" n1:layout_width="120.0dip" n1:layout_height="120.0dip" c5e="@id/title" c5j="sac" c62="sac" c66="sac" c68="s6t" />
+    <X.0353 n1:id="@id/yyi" n1:layout_width="@dimen/ay7" n1:layout_height="@dimen/ay5" n1:scaleX="-1.0" n1:layout_marginStart="@dimen/ay4" c5d="@id/title" c5k="@id/title" c5t="s6t" c62="sac" c66="@id/title" />
+    <X.08X6 n1:id="@id/title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="3.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginRight="3.0dip" n1:layout_marginHorizontal="3.0dip" c5e="@id/validity_period" c5k="@id/j6e" c61="@id/yyi" c65="@id/d9d" c68="s6t" />
+    <X.0353 n1:id="@id/j6e" n1:layout_width="@dimen/ay7" n1:layout_height="@dimen/ay5" n1:layout_marginEnd="@dimen/ay4" c5d="@id/title" c5j="sac" c61="@id/title" c66="@id/title" />
+    <X.030i n1:textSize="14.0dip" n1:textColor="?faq" n1:id="@id/validity_period" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="@dimen/ay4" n1:layout_marginTop="6.0dip" n1:layout_marginRight="@dimen/ay4" n1:layout_marginHorizontal="@dimen/ay4" c5_="true" c5e="@id/hmq" c5j="sac" c62="sac" c65="@id/title" style="@style/sa" />
+    <X.030i n1:textSize="14.0dip" n1:textColor="?faq" n1:ellipsize="end" n1:id="@id/hmq" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="@dimen/ay4" n1:layout_marginTop="20.0dip" n1:layout_marginRight="@dimen/ay4" n1:layout_marginBottom="12.0dip" n1:maxLines="3" n1:textAlignment="center" n1:layout_marginHorizontal="@dimen/ay4" c5_="true" c5e="@id/uni" c5j="sac" c62="sac" c65="@id/validity_period" style="@style/sa" />
+    <X.0367 n1:id="@id/uni" n1:focusable="true" n1:layout_width="0.0dip" n1:layout_height="44.0dip" n1:layout_marginLeft="@dimen/ay4" n1:layout_marginRight="@dimen/ay4" n1:layout_marginBottom="24.0dip" n1:text="@null" n1:layout_marginHorizontal="@dimen/ay4" bd8="true" c5d="sac" c5j="sac" c62="sac" style="@style/a8l" />
+</androidx.constraintlayout.widget.ConstraintLayout>

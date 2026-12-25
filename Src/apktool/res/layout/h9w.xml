@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:layout_gravity="center_vertical" n1:orientation="horizontal" n1:background="@drawable/dqv" n1:layout_width="wrap_content" n1:layout_height="31.0dip" n1:layout_marginLeft="8.0dip" n1:layout_marginTop="5.0dip" n1:layout_marginBottom="5.0dip" n1:layout_marginStart="8.0dip" n1:layout_marginVertical="5.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textSize="13.0sp" n1:textColor="@color/d1" n1:ellipsize="end" n1:gravity="center" n1:id="@id/dvu" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:includeFontPadding="false" n1:layout_marginStart="8.0dip" style="@style/aa0" />
+    <LinearLayout n1:id="@id/dvt" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:paddingStart="4.0dip" n1:paddingEnd="8.0dip">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center_vertical" n1:id="@id/dvv" n1:layout_width="12.0dip" n1:layout_height="12.0dip" bzt="?ez5" c0a="?g_b" />
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center_vertical" n1:id="@id/dvs" n1:visibility="gone" n1:layout_width="12.0dip" n1:layout_height="12.0dip" bzt="?ej0" c0a="?g_b" />
+    </LinearLayout>
+</LinearLayout>

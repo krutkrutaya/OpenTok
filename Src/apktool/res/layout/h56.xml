@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/fra" n1:background="?f9m" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/r9c" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5j="sac" c62="sac" c66="sac" />
+    <android.widget.FrameLayout n1:id="@id/kjo" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5j="sac" c62="sac" c65="@id/r9c" />
+    <androidx.viewpager2.widget.ViewPager2 n1:id="@id/view_pager_video" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/kjo" />
+</androidx.constraintlayout.widget.ConstraintLayout>

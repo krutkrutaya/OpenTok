@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:id="@id/unlive_info_container" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a0r" n1:ellipsize="end" n1:gravity="center" n1:id="@id/unlive_title_tv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="3" c5e="@id/unlive_avatar_iv" c5j="sac" c62="sac" c66="sac" gcz="bka" />
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/unlive_avatar_iv" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:layout_marginBottom="8.0dip" c5e="@id/unlive_name_tv" c5j="sac" c62="sac" frc="true" fry="?f6" fs0="1.0dip" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:gravity="center" n1:id="@id/unlive_name_tv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="8.0dip" n1:maxLines="1" c5e="@id/unlive_btn_barrier" c5j="sac" c62="sac" gcz="bkh" />
+    <X.01Y5 n1:id="@id/unlive_btn_barrier" n1:layout_width="wrap_content" n1:layout_height="wrap_content" bf4="APKTOOL_DUPLICATE_id_0x7f0a89b2" boi="unlive_follow_iv,unlive_more_video_tv" />
+    <X.031L n1:textColor="?f6" n1:id="@id/unlive_follow_iv" n1:background="@drawable/cc7" n1:layout_width="116.0dip" n1:layout_height="28.0dip" n1:layout_marginBottom="@dimen/vt" n1:text="@null" c5d="sac" c5j="sac" c62="sac" gc6="false" gc9="tiny" gca="ufs" />
+    <X.031L n1:textColor="?f6" n1:id="@id/unlive_more_video_tv" n1:background="@drawable/cc8" n1:layout_width="116.0dip" n1:layout_height="28.0dip" n1:layout_marginBottom="@dimen/vt" n1:text="@null" c5d="sac" c5j="sac" c62="sac" gc6="false" gc9="tiny" gca="rjb" />
+</merge>

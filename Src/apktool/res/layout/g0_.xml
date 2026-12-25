@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.1Hme n1:layout_gravity="center_horizontal" n1:id="@id/wfe" n1:background="@drawable/apl" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.05jq n1:id="@id/ds2" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/dsg" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <X.00DK n1:orientation="horizontal" n1:id="@id/drt" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5n="0.23" />
+    <View n1:id="@id/dru" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="@id/zrt" c5j="@id/zrt" c62="@id/zrt" c66="@id/zrt" />
+    <view n1:gravity="center" n1:id="@id/zrt" n1:layout_width="fill_parent" n1:layout_height="430.0dip" c5j="sac" c62="sac" c65="@id/drt" class="X.1MdI" />
+    <X.031L n1:id="@id/drq" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" n1:text="@null" n1:layout_marginStart="40.0dip" c5k="@id/drp" c62="sac" c65="@id/zrt" c67="1.0" gc5="true" gc9="o7y" gca="gk3" />
+    <com.ss.android.ugc.aweme.relation.follow.ui.RelationButton n1:id="@id/drp" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="40.0dip" c5j="sac" c61="@id/drq" c66="@id/drq" gc9="o7y" gca="ufs" />
+    <com.ss.android.ugc.aweme.relation.follow.ui.RelationButton n1:id="@id/drs" n1:visibility="invisible" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5j="@id/drp" c62="@id/drq" c66="@id/drq" gc9="o7y" gca="ufs" />
+    <X.0BAq n1:textColor="?f9" n1:gravity="center" n1:id="@id/tv_swipe_up" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" c5d="sac" c5j="sac" c62="sac" c65="@id/drq" c67="1.0" gcz="bk_" gdt="14.0dip" ge1="@raw/icon_chevron_up_double_fill" ge6="14.0dip" ggy="?f9" />
+    <View n1:id="@id/df7" n1:background="@drawable/b02" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:translationZ="-1.0dip" />
+    <X.032w n1:id="@id/df_" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:translationZ="-2.0dip" />
+</X.1Hme>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:padding="5.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.032Z n1:id="@id/ou6" n1:layout_width="20.0dip" n1:layout_height="20.0dip" />
+    <LinearLayout n1:layout_gravity="center_vertical" n1:orientation="vertical" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="5.0dip" n1:layout_marginStart="5.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f7" n1:ellipsize="end" n1:id="@id/otw" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="194.0dip" n1:maxLines="1" gcz="bke" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f_" n1:ellipsize="end" n1:id="@id/bzr" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="3.0dip" n1:maxWidth="194.0dip" n1:maxLines="1" gcz="bkr" />
+    </LinearLayout>
+    <ImageView n1:id="@id/ou_" n1:visibility="gone" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginLeft="12.0dip" n1:src="@drawable/cjv" n1:layout_marginStart="12.0dip" />
+</merge>

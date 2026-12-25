@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:id="@id/vri" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:gravity="center" n1:id="@id/tv_privacy_term" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginBottom="16.0dip" n1:text="" n1:maxLines="5" n1:layout_alignParentBottom="true" gcz="bkg" />
+    <RelativeLayout n1:id="@id/vrf" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="115.0dip" n1:layout_marginTop="109.0dip" n1:layout_marginRight="115.0dip" n1:layout_centerHorizontal="true">
+        <RelativeLayout n1:id="@id/vrg" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_centerHorizontal="true">
+            <X.039s n1:id="@id/ye2" n1:layout_width="54.0dip" n1:layout_height="54.0dip" n1:layout_centerInParent="true" bc0="ff9" fn6="@drawable/cr0" fn7="k28" frc="true" />
+            <X.01de n1:id="@id/pz1" n1:layout_width="100.0dip" n1:layout_height="100.0dip" n1:layout_centerInParent="true" fcc="true" />
+        </RelativeLayout>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center_horizontal" n1:id="@id/tv_minis_brand" n1:layout_width="160.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:text="" n1:maxLines="5" n1:layout_below="@id/vrg" n1:layout_centerHorizontal="true" gcz="bjh" />
+    </RelativeLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:gravity="center_horizontal" n1:id="@id/tv_minis_loading_slow_hint" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="51.0dip" n1:layout_marginTop="11.0dip" n1:layout_marginRight="51.0dip" n1:text="@null" n1:maxLines="5" n1:layout_below="@id/vrf" n1:layout_centerHorizontal="true" gcz="bjv" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:gravity="center_horizontal" n1:id="@id/tv_minis_loading_remote_debug_info" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="51.0dip" n1:layout_marginTop="11.0dip" n1:layout_marginRight="51.0dip" n1:maxLines="10" n1:layout_below="@id/tv_minis_loading_slow_hint" n1:layout_centerHorizontal="true" n1:contentDescription="debug_info" gcz="bjv" />
+</RelativeLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.1WSv n1:id="@id/wfw" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/mhf" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginBottom="1.0dip" n1:importantForAccessibility="no" bc0="ff9" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/o28" n1:visibility="gone" n1:layout_width="247.0dip" n1:layout_height="54.0dip" n1:layout_marginBottom="20.0dip" n1:importantForAccessibility="no" c5e="@id/view_more_container" c5j="sac" c62="sac" />
+    <X.11sf n1:orientation="horizontal" n1:id="@id/view_more_container" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5j="sac" c62="sac" c66="sac">
+        <X.032S n1:orientation="horizontal" n1:id="@id/video_list" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        <View n1:gravity="center" n1:orientation="vertical" n1:id="@id/j3s" n1:layout_width="15.0dip" n1:layout_height="wrap_content" />
+    </X.11sf>
+    <X.11sf n1:id="@id/llq" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="300.0dip" c5j="sac" c62="sac" c66="sac">
+        <androidx.recyclerview.widget.RecyclerView n1:id="@id/lls" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <View n1:id="@id/llr" n1:layout_width="15.0dip" n1:layout_height="fill_parent" />
+    </X.11sf>
+    <X.11xj n1:id="@id/kp8" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="26.0dip" n1:layout_marginBottom="8.0dip" n1:layout_marginEnd="12.0dip" c5d="@id/view_more_container" c5j="sac" />
+    <View n1:id="@id/q9m" n1:background="?a11" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:alpha="0.0" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+</X.1WSv>

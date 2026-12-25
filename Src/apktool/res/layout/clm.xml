@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:paddingLeft="16.0dip" n1:paddingTop="16.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="20.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/g11" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="2" n1:textAlignment="viewStart" n1:paddingEnd="8.0dip" c5_="true" c5k="@id/eif" c62="sac" c66="sac" gcz="bjg" />
+    <X.031L n1:textSize="14.0sp" n1:textColor="?a30" n1:id="@id/eif" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="120.0dip" n1:text="@null" c5j="sac" c61="@id/g11" c66="sac" gc5="true" gc6="true" gc9="tiny" gca="x7g" gcz="bka" gey="12.0sp" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/g19" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" c62="sac" c65="@id/g11" gcz="bjq" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/g10" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:maxLines="1" n1:textAlignment="viewStart" c5_="true" c5j="sac" c62="sac" c65="@id/g19" gcz="bjq" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/tv_author_dot" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="·" n1:maxLines="1" n1:layout_marginStart="4.0dip" c5d="@id/g19" c61="@id/g19" c66="@id/g19" gcz="bjq" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/tv_author" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:textAlignment="viewStart" n1:layout_marginStart="4.0dip" c5_="true" c5d="@id/g19" c5j="sac" c5s="0.0" c5t="s6t" c61="@id/tv_author_dot" c66="@id/g19" gcz="bjq" />
+</androidx.constraintlayout.widget.ConstraintLayout>

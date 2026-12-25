@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/dhb" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/dhh" n1:focusable="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <FrameLayout n1:layout_gravity="center" n1:id="@id/dhf" n1:padding="10.0dip" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <X.1SvK n1:layout_gravity="center" n1:id="@id/dhe" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                <X.1XJl n1:textColor="@android:color/white" n1:gravity="center" n1:layout_gravity="center_vertical" n1:id="@id/dhg" n1:focusable="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            </X.1SvK>
+        </FrameLayout>
+        <ImageView n1:id="@id/dhd" n1:visibility="invisible" n1:layout_width="15.0dip" n1:layout_height="10.0dip" n1:src="@drawable/anp" n1:scaleType="fitXY" n1:contentDescription="@null" n1:rotation="180.0" g6b="@android:color/black" />
+    </FrameLayout>
+</FrameLayout>

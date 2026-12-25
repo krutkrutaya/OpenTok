@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:theme="@style/yz" n1:tag="layout/commerce_review_gallery_bottom_info_0" n1:background="@drawable/b_s" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.00DK n1:orientation="vertical" n1:id="@id/ldz" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5l="16.0dip" />
+    <X.00DK n1:orientation="vertical" n1:id="@id/lcy" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5m="16.0dip" />
+    <X.00DK n1:orientation="horizontal" n1:id="@id/lc9" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5m="30.0dip" />
+    <X.0bmW n1:id="@id/db3" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="21.0dip" c5k="@id/tv_username" c5s="0.0" c5t="s6t" c62="@id/ldz" c66="sac" fn6="@drawable/fpx" />
+    <com.bytedance.tux.input.TuxTextView n1:ellipsize="end" n1:id="@id/tv_username" n1:tag="binding_1" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" c5_="true" c5d="@id/db3" c5k="@id/vd4" c5s="0.0" c5t="s6t" c61="@id/db3" c66="@id/db3" />
+    <X.0nld n1:id="@id/vd4" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="12.0dip" c5d="@id/db3" c5k="@id/opy" c5s="0.0" c5t="s6t" c61="@id/tv_username" c66="@id/db3" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/opy" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:layout_marginEnd="4.0dip" c5d="@id/db3" c5k="@id/oqf" c61="@id/vd4" c66="@id/db3" gdn="@raw/icon_thumbs_up" ggv="?a30" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/oqf" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="@id/db3" c5j="@id/lcy" c5s="1.0" c5t="s6t" c61="@id/opy" c66="@id/db3" />
+    <com.bytedance.tux.input.TuxTextView n1:id="@id/tv_sku" n1:tag="binding_2" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5j="@id/lcy" c62="@id/ldz" c65="@id/db3" />
+    <com.bytedance.tux.input.TuxTextView n1:ellipsize="end" n1:gravity="start" n1:id="@id/tv_aspect" n1:tag="binding_3" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:textAlignment="viewStart" c5j="@id/lcy" c62="@id/ldz" c65="@id/tv_sku" />
+    <com.bytedance.tux.input.TuxTextView n1:ellipsize="end" n1:id="@id/tv_content" n1:tag="binding_4" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="4" c5d="@id/lc9" c5j="@id/lcy" c62="@id/ldz" c65="@id/tv_aspect" />
+    <X.1Nqu n1:id="@id/translation_view" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="16.0dip" n1:layout_marginHorizontal="16.0dip" c5d="@id/lc9" c5j="@id/lcy" c62="@id/ldz" c65="@id/tv_content" />
+</androidx.constraintlayout.widget.ConstraintLayout>

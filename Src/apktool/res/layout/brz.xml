@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:fitsSystemWindows="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0fGe n1:id="@id/title_panel_root" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:splitMotionEvents="false">
+        <FrameLayout n1:id="@id/title_panel_click_outside" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <X.0ahQ n1:id="@id/title_panel_sheet" n1:background="?a2o" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c53="com.google.android.material.bottomsheet.TitlePanelBottomSheetBehavior">
+            <X.1LL2 n1:id="@id/title_panel_content" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:overScrollMode="never">
+                <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                    <LinearLayout n1:orientation="vertical" n1:id="@id/title_panel_top" n1:background="?a2o" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:elevation="1.0dip" n1:outlineProvider="none" />
+                    <FrameLayout n1:id="@id/title_panel_list" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.0dip" />
+                </LinearLayout>
+            </X.1LL2>
+            <androidx.constraintlayout.widget.ConstraintLayout n1:layout_gravity="top" n1:id="@id/title_panel_nav" n1:background="?a2o" n1:visibility="invisible" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="48.0dip" />
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end" n1:id="@id/title_panel_back_btn" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginTop="14.0dip" n1:scaleType="fitXY" n1:contentDescription="@null" n1:layout_marginEnd="12.0dip" gdn="@raw/icon_x_mark" gdq="20.0dip" ge3="20.0dip" ggv="?a32" />
+            <FrameLayout n1:layout_gravity="bottom" n1:id="@id/title_panel_bottom" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        </X.0ahQ>
+        <FrameLayout n1:id="@id/title_panel_top_layer" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    </X.0fGe>
+</FrameLayout>

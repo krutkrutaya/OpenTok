@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="end" n1:orientation="vertical" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/uds" n1:layout_width="fill_parent" n1:layout_height="66.0dip" n1:layout_marginLeft="12.0dip" n1:layout_marginRight="12.0dip" n1:layout_marginBottom="8.0dip" n1:layout_marginHorizontal="12.0dip">
+        <View n1:id="@id/orq" n1:background="@drawable/bpw" n1:layout_width="140.0dip" n1:layout_height="36.0dip" c62="sac" c66="sac" />
+        <View n1:id="@id/orr" n1:background="@drawable/bpw" n1:layout_width="40.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="6.0dip" c5j="sac" c66="sac" />
+        <View n1:id="@id/ors" n1:background="@drawable/bpw" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="6.0dip" n1:layout_marginEnd="4.0dip" c5k="@id/orr" c66="sac" />
+        <View n1:id="@id/ort" n1:background="@drawable/bpw" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="6.0dip" n1:layout_marginEnd="4.0dip" c5k="@id/ors" c66="sac" />
+        <View n1:id="@id/oru" n1:background="@drawable/bpw" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="6.0dip" n1:layout_marginEnd="4.0dip" c5k="@id/ort" c66="sac" />
+        <View n1:id="@id/orw" n1:background="@drawable/bpw" n1:layout_width="140.0dip" n1:layout_height="22.0dip" n1:layout_marginTop="8.0dip" c62="sac" c65="@id/orq" />
+        <View n1:id="@id/orx" n1:background="@drawable/bpw" n1:layout_width="70.0dip" n1:layout_height="22.0dip" n1:layout_marginTop="8.0dip" c5j="sac" c65="@id/orq" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.0Sst n1:id="@id/dt6" n1:visibility="gone" n1:layout_width="117.0dip" n1:layout_height="wrap_content" n1:maxHeight="196.0dip" n1:layout_marginEnd="12.0dip">
+        <X.08Q8 n1:id="@id/dta" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxHeight="196.0dip" />
+    </X.0Sst>
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/mel" n1:visibility="gone" n1:layout_width="100.0dip" n1:layout_height="wrap_content" n1:scaleType="centerInside" n1:adjustViewBounds="true" n1:layout_marginEnd="12.0dip" bc0="ffb" />
+</LinearLayout>

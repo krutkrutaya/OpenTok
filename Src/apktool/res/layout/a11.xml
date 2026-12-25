@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0Aev n1:id="@id/r_7" n1:layout_width="fill_parent" n1:layout_height="52.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/r_b" n1:layout_width="wrap_content" n1:layout_height="fill_parent" c76="8dp" />
+    <LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/r9s" c55="(r_b.right>parent.width/2)?             (r_2.left + r_b.right)/2:             ((parent.width - max(r_b.right, parent.width - r_2.left)*2)>wrap_content?             50%: (r_2.left + r_b.right)/2)" c56="50%" c6x="wrap_content" c7o="                 max(min(r_b.right>parent.width/2 ? (r_2.left - r_b.right):             (min(parent.width - max(r_b.right, parent.width - r_2.left)*2, wrap_content)>wrap_content?             (parent.width - max(r_b.right, parent.width - r_2.left)*2)             :(r_2.left - r_b.right)),wrap_content),0)" />
+    <LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/r9t" n1:visibility="gone" c55="(r_2.left - ((r_2.width>0)? 0dp : 8dp) - r_b.right - ((r_b.width>0)? 0dp : 8dp)>wrap_content)?             r_b.right + ((r_b.width>0)? 0dp : 8dp) + wrap_content/2:             (r_2.left - ((r_2.width>0)? 0dp : 8dp) + r_b.right + ((r_b.width>0)? 0dp : 8dp) )/2" c56="50%" c6x="wrap_content" c7o="max(min(r_2.left - ((r_2.width>0)? 0dp : 8dp) - r_b.right - ((r_b.width>0)? 0dp : 8dp), wrap_content),0)" />
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/r_2" n1:layout_width="wrap_content" n1:layout_height="fill_parent" c7f="100%-8dp" />
+    <View n1:id="@id/r_a" n1:layout_width="fill_parent" n1:layout_height="0.5dip" c54="100%" />
+</X.0Aev>

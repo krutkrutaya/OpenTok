@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1VqL n1:id="@id/zpq" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <View n1:id="@id/yzh" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c66="sac" />
+    <FrameLayout n1:id="@id/f5u" n1:layout_width="44.0dip" n1:layout_height="44.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginStart="4.0dip" c62="sac" c66="@id/yzh">
+        <X.0385 n1:layout_gravity="center" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:src="@drawable/c4v" />
+    </FrameLayout>
+    <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:id="@id/f3a" n1:layout_width="52.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="14.0dip" n1:layout_marginEnd="4.0dip" c5j="sac" c66="@id/yzh">
+        <X.0385 n1:id="@id/f3_" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:src="@drawable/c83" />
+        <X.030i n1:textColor="?cce" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:shadowColor="?f6f" n1:shadowDx="0.0" n1:shadowDy="1.0" n1:shadowRadius="1.0" style="@style/aa_" />
+    </LinearLayout>
+    <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:id="@id/f39" n1:layout_width="52.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="14.0dip" n1:layout_marginEnd="4.0dip" c5j="sac" c65="@id/f3a">
+        <X.0385 n1:id="@id/f38" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:src="@drawable/c7z" />
+        <X.030i n1:textColor="?cce" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:shadowColor="?f6f" n1:shadowDx="0.0" n1:shadowDy="1.0" n1:shadowRadius="1.0" style="@style/aa_" />
+    </LinearLayout>
+    <X.0cfC n1:id="@id/take_photo_btn" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="40.0dip" c5d="sac" c5j="sac" c62="sac" />
+    <ImageView n1:id="@id/ked" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:src="@drawable/bw9" c62="@id/zpq" c66="@id/zpq" />
+</androidx.constraintlayout.widget.ConstraintLayout>

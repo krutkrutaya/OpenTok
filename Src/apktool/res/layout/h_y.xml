@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textSize="12.0sp" n1:textColor="?f8r" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/tv_second_degree_relation_content" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:includeFontPadding="false" n1:layout_weight="1.0" style="@style/aa1" />
+    <FrameLayout n1:gravity="center_vertical" n1:id="@id/og4" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minHeight="14.0dip" n1:layout_marginStart="4.0dip">
+        <X.035A n1:id="@id/vrp" n1:background="@drawable/e0v" n1:visibility="gone" n1:layout_width="18.0dip" n1:layout_height="18.0dip" g_i="16.0dip" />
+        <X.035A n1:id="@id/vrq" n1:background="@drawable/e0v" n1:visibility="gone" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:layout_marginStart="12.0dip" g_i="16.0dip" />
+        <X.035A n1:id="@id/vrr" n1:background="@drawable/e0v" n1:visibility="gone" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:layout_marginStart="24.0dip" g_i="16.0dip" />
+        <X.030i n1:textColor="?f8n" n1:gravity="center_vertical" n1:id="@id/vs5" n1:background="@drawable/e0v" n1:padding="2.0dip" n1:visibility="gone" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:maxLines="1" n1:layout_marginStart="24.0dip" bdf="10.0sp" bdg="1.0sp" bdj="uniform" style="@style/aa0" />
+    </FrameLayout>
+</LinearLayout>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:background="?a2o" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:background="?a1e" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+    <LinearLayout n1:orientation="vertical" n1:paddingBottom="@dimen/bcx" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/ucp_checkout_total_row" n1:layout_width="fill_parent" n1:layout_height="60.0dip" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip">
+            <LinearLayout n1:orientation="vertical" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0">
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/ucp_checkout_pay_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="260.0dip" n1:maxLines="1" gcz="bka" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/ucp_checkout_total_label" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:text="@null" gcz="bkg" />
+            </LinearLayout>
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/ucp_checkout_total_amount" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="-" gcz="bjh" />
+            <com.bytedance.tux.status.loading.TuxSpinner n1:id="@id/ucp_checkout_total_spinner" n1:visibility="gone" n1:layout_width="20.0dip" n1:layout_height="20.0dip" ggv="?a1c" />
+        </LinearLayout>
+        <FrameLayout n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:layout_marginStart="20.0dip" n1:layout_marginEnd="20.0dip">
+            <X.031L n1:enabled="false" n1:id="@id/ucp_checkout_place_order" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:text="@null" gc9="o7y" gca="ufs" gdq="16.0dip" ge1="@raw/icon_shield_tick" ge3="16.0dip" />
+            <ImageView n1:layout_gravity="center" n1:id="@id/ucp_checkout_brand_icon" n1:visibility="gone" n1:layout_width="120.0dip" n1:layout_height="48.0dip" n1:scaleType="fitCenter" n1:importantForAccessibility="no" />
+        </FrameLayout>
+        <LinearLayout n1:gravity="center" n1:orientation="horizontal" n1:id="@id/o8y" n1:paddingLeft="20.0dip" n1:paddingRight="20.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:paddingHorizontal="20.0dip">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:gravity="center" n1:id="@id/tvBottomDisclaimer" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="290.0dip" n1:maxLines="1" gcz="bkc" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/n78" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:contentDescription="@null" n1:importantForAccessibility="no" n1:layout_marginStart="4.0dip" gdn="@raw/icon_info_circle" gdq="16.0dip" ge3="16.0dip" ggv="?a33" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

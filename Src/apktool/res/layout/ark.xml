@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:id="@id/rni" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.09Tm n1:id="@id/k95" n1:layout_width="54.0dip" n1:layout_height="54.0dip" n1:layout_marginTop="7.0dip" n1:layout_marginBottom="7.0dip" n1:layout_marginStart="13.0dip" n1:layout_marginEnd="9.0dip">
+        <X.039t n1:layout_gravity="center" n1:id="@id/rmi" n1:layout_width="48.0dip" n1:layout_height="48.0dip" />
+    </X.09Tm>
+    <LinearLayout n1:orientation="vertical" n1:id="@id/pmr" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:layout_marginBottom="10.0dip" n1:minHeight="48.0dip" n1:layout_marginEnd="12.0dip" n1:layout_toStartOf="@id/wby" n1:layout_toEndOf="@id/k95">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/title_container" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/tv_username" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:breakStrategy="simple" c5d="sac" c5s="0.0" c5t="s6t" c62="sac" c66="sac" c6_="wrap" gcz="bka" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <com.ss.android.ugc.aweme.relation.label.RelationLabelTextView n1:textColor="?vl" n1:id="@id/vrx" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:maxLines="2" gcz="bkc" />
+        <com.bytedance.tux.input.TuxTextView n1:id="@id/tv_desc" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_below="@id/tv_username" gcz="bk_" />
+    </LinearLayout>
+    <RelativeLayout n1:id="@id/wby" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="3.0dip" n1:minHeight="48.0dip" n1:layout_alignTop="@id/k95" n1:layout_alignParentEnd="true">
+        <X.031L n1:id="@id/eb_" n1:layout_width="64.0dip" n1:layout_height="28.0dip" n1:text="@string/hmr" n1:layout_centerVertical="true" n1:layout_marginEnd="8.0dip" gc9="tiny" gca="x7g" />
+        <X.031L n1:id="@id/eaz" n1:layout_width="64.0dip" n1:layout_height="28.0dip" n1:text="@null" n1:layout_centerVertical="true" n1:layout_marginEnd="16.0dip" n1:layout_toEndOf="@id/eb_" gc9="ydc" gca="ufs" />
+        <com.ss.android.ugc.aweme.relation.follow.ui.RelationButton n1:id="@id/ebd" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="28.0dip" n1:layout_centerVertical="true" n1:layout_marginEnd="16.0dip" bxw="88.0dip" />
+    </RelativeLayout>
+</RelativeLayout>

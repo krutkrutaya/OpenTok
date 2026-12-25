@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="horizontal" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:layout_marginBottom="10.0dip" n1:layout_marginVertical="10.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/r2f" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0">
+        <FrameLayout n1:layout_gravity="center" n1:id="@id/r23" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="@dimen/vt" n1:layout_height="@dimen/vt" n1:layout_marginEnd="4.0dip">
+            <X.039t n1:layout_gravity="center" n1:id="@id/r22" n1:layout_width="@dimen/vt" n1:layout_height="@dimen/vt" gbo="y5f" />
+            <X.08pU n1:layout_gravity="center" n1:id="@id/r2j" n1:padding="5.0dip" n1:visibility="gone" n1:layout_width="36.0dip" n1:layout_height="36.0dip" />
+        </FrameLayout>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:layout_gravity="center" n1:id="@id/r2i" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_weight="1.0" n1:layout_marginEnd="6.0dip" gcz="bka" />
+        <ImageView n1:layout_gravity="center" n1:id="@id/r4b" n1:visibility="gone" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:src="@drawable/csk" n1:layout_marginEnd="6.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:layout_gravity="center" n1:id="@id/r2g" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bka" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/r2e" n1:layout_width="12.0dip" n1:layout_height="12.0dip" gdn="@raw/icon_chevron_right_offset_ltr" gdq="12.0dip" ge3="12.0dip" ggv="?a30" />
+    </LinearLayout>
+    <X.038K n1:layout_gravity="center" n1:id="@id/r2d" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="2.0dip" />
+</LinearLayout>

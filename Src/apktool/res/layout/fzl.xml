@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:background="@drawable/dge" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:minHeight="56.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColorHint="?flc" n1:gravity="start" n1:id="@id/mn9" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="10.0dip" c5d="sac" c62="sac" c66="sac" style="@style/le" />
+    <View n1:id="@id/ose" n1:background="?fl2" n1:layout_width="@dimen/vp" n1:layout_height="0.0dip" n1:layout_marginStart="8.0dip" c5d="@id/mn9" c61="@id/mn9" c66="@id/mn9" />
+    <X.0311 n1:textColor="?flc" n1:textColorHint="?fld" n1:gravity="start|center" n1:layout_gravity="start|center" n1:id="@id/u1m" n1:background="@null" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:singleLine="true" n1:imeOptions="actionSend|flagNoExtractUi" n1:textCursorDrawable="@drawable/df7" n1:textAlignment="viewStart" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip" c5d="sac" c5k="@id/hj_" c61="@id/ose" c66="sac" gcz="bjq" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/hj_" n1:layout_width="15.0dip" n1:layout_height="15.0dip" n1:layout_marginEnd="12.0dip" c5d="sac" c5j="sac" c66="sac" gdn="?fks" ggv="?flc" />
+</androidx.constraintlayout.widget.ConstraintLayout>

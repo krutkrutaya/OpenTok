@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.1bmN n1:gravity="center" n1:id="@id/wdc" n1:background="?f8z" n1:paddingLeft="8.0dip" n1:paddingTop="20.0dip" n1:paddingRight="8.0dip" n1:paddingBottom="20.0dip" n1:layout_width="120.0dip" n1:layout_height="81.0dip" n1:paddingHorizontal="8.0dip" n1:paddingVertical="20.0dip" fp5="8.0dip" g04="?f_0" g07="1.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0cFn n1:textSize="20.0sp" n1:textColor="?g_a" n1:gravity="center" n1:id="@id/tv_package_count" n1:layout_width="fill_parent" n1:layout_height="25.0dip" n1:maxWidth="104.0dip" n1:textAlignment="center" n1:letterSpacing="0.015" style="@style/a_f" />
+    <X.030i n1:textSize="12.0dip" n1:textColor="?faq" n1:gravity="center" n1:layout_gravity="start" n1:id="@id/tv_price" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxWidth="104.0dip" n1:layout_below="@id/tv_package_count" n1:textAlignment="center" n1:letterSpacing="0.0134" c8d="15.599976dip" style="@style/aa3" />
+    <X.0Jtx n1:textSize="12.0dip" n1:textColor="?faq" n1:gravity="center" n1:id="@id/tv_price_switch" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="15.0dip" n1:maxWidth="120.0dip" n1:layout_below="@id/tv_package_count" n1:textAlignment="center" n1:letterSpacing="0.0134" style="@style/aa3" />
+</X.1bmN>

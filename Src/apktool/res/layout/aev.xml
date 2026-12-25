@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginLeft="32.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c5w="sac" c60="sac" c62="sac" c66="sac" c67="0.34">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_horizontal" n1:id="@id/mhr" n1:layout_width="72.0dip" n1:layout_height="72.0dip" gdn="@raw/icon_large_private_account" ggv="?a30" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_gravity="center_horizontal" n1:id="@id/tips1" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" n1:text="@null" gcz="bjl" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:gravity="center" n1:layout_gravity="center_horizontal" n1:id="@id/tips2" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:text="@null" gcz="bk_" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:gravity="center" n1:layout_gravity="center_horizontal" n1:id="@id/tips_fr" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:text="@null" gcz="bk_" />
+    </LinearLayout>
+    <X.031L n1:id="@id/kui" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="16.0dip" n1:text="@null" c5d="sac" gc9="o7y" gca="ufs" />
+</androidx.constraintlayout.widget.ConstraintLayout>

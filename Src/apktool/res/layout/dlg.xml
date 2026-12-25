@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:layout_gravity="center" n1:id="@id/wf8" n1:background="@drawable/avi" n1:paddingLeft="20.0dip" n1:paddingRight="20.0dip" n1:paddingBottom="15.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minWidth="150.0dip" n1:layoutDirection="ltr" n1:paddingStart="20.0dip" n1:paddingEnd="20.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <RelativeLayout n1:id="@id/h9a" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="19.0dip" n1:layout_centerHorizontal="true">
+        <X.1TF8 n1:id="@id/np2" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:layout_centerInParent="true" bq7="true" bqb="@color/aah" bqc="true" bqd="100.0" bqg="2.0dip" />
+        <TextView n1:textSize="11.0sp" n1:textColor="@color/aah" n1:gravity="center" n1:id="@id/utw" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="0%" n1:layout_centerInParent="true" />
+    </RelativeLayout>
+    <TextView n1:textSize="15.0sp" n1:textColor="@color/aah" n1:gravity="center" n1:id="@id/qfv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:layout_below="@id/h9a" n1:layout_centerHorizontal="true" />
+</RelativeLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="start|top" n1:orientation="vertical" n1:paddingLeft="@dimen/alm" n1:paddingTop="@dimen/alw" n1:paddingRight="@dimen/alm" n1:paddingBottom="@dimen/alw" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="@dimen/alm" n1:paddingVertical="@dimen/alw" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/w3s" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="@dimen/vi" gcz="bjl" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?vd" n1:id="@id/w3p" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="@dimen/vi" n1:text="AI was unable to generate an answer." gcz="bjq" />
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/w3j" n1:layout_width="fill_parent" n1:layout_height="@dimen/vo">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/w3r" n1:layout_width="@dimen/vj" n1:layout_height="@dimen/vj" n1:importantForAccessibility="no" n1:layout_marginEnd="@dimen/w5" gdn="@raw/icon_arrow_clockwise_fill" ggv="?bq" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?bq" n1:id="@id/w41" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Retry" gcz="bjs" />
+    </LinearLayout>
+    <Space n1:layout_width="fill_parent" n1:layout_height="@dimen/alv" />
+</LinearLayout>

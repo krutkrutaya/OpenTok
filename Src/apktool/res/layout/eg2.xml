@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_gravity="center_vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.031L n1:textColor="?a22" n1:layout_gravity="center_vertical" n1:id="@id/td3" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c66="sac" gc5="true" gc9="qcv" gca="x7g" ge1="@raw/icon_bookmark" gey="12.0dip" />
+</androidx.constraintlayout.widget.ConstraintLayout>

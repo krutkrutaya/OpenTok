@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="horizontal" n1:paddingTop="2.0dip" n1:paddingBottom="2.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="70.0dip" n1:paddingEnd="10.0dip" n1:paddingVertical="2.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.ss.android.ugc.aweme.avatar.AvatarComponentView n1:layout_gravity="start|top" n1:id="@id/vwy" n1:layout_width="38.0dip" n1:layout_height="38.0dip" gbo="y5g" />
+    <LinearLayout n1:gravity="center_vertical" n1:layout_gravity="center_vertical" n1:orientation="vertical" n1:id="@id/qk0" n1:paddingTop="5.0dip" n1:paddingBottom="5.0dip" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:layout_marginStart="3.0dip" n1:paddingVertical="5.0dip">
+        <X.0d3d n1:id="@id/r8m" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?vd" n1:ellipsize="end" n1:id="@id/username" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Hawe" n1:maxLines="1" gcz="bjs" />
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/nv8" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:contentDescription="@null" gdn="@raw/icon_arrow_triangle_right_fill_ltr" ggv="?a30" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?vd" n1:ellipsize="end" n1:id="@id/to_name" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Hawe" n1:maxLines="1" gcz="bjs" />
+        </X.0d3d>
+        <com.bytedance.tux.input.TuxTextView n1:id="@id/g9b" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:textDirection="locale" gcz="bjq" />
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/qjx" n1:paddingTop="2.5dip" n1:paddingBottom="2.5dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:paddingVertical="2.5dip">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a38" n1:id="@id/timestamp" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="3d ago" n1:layout_marginEnd="12.0dip" gcz="bkg" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?vm" n1:id="@id/vv5" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bkh" />
+        </LinearLayout>
+    </LinearLayout>
+    <X.1MZ2 n1:layout_gravity="end|top" n1:id="@id/vyb" n1:paddingTop="9.5dip" n1:paddingBottom="6.5dip" n1:visibility="gone" n1:layout_width="48.0dip" n1:layout_height="wrap_content" n1:paddingStart="12.0dip" />
+</LinearLayout>

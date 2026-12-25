@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="375.0dip" n1:layout_height="375.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:background="@drawable/d_o" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_weight="1.0">
+        <X.039s n1:layout_gravity="center" n1:id="@id/pbs" n1:layout_width="127.5dip" n1:layout_height="127.5dip" n1:layout_marginTop="24.0dip" fn6="@raw/icon_color_default_avatar" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center" n1:id="@id/pbt" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:text="\@Tony Scott" n1:maxLines="1" gcz="bjg" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:gravity="center" n1:id="@id/pbu" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:text="@null" n1:maxLines="3" n1:maxEms="100" gcz="bjl" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a38" n1:gravity="center|bottom" n1:id="@id/pbv" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="16.0dip" n1:text="@null" n1:layout_weight="1.0" gcz="bjl" />
+    </LinearLayout>
+    <LinearLayout n1:orientation="vertical" n1:background="@drawable/d_n" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <ImageView n1:layout_gravity="center" n1:id="@id/pbp" n1:layout_width="104.0dip" n1:layout_height="25.0dip" n1:layout_marginTop="20.0dip" n1:layout_marginBottom="20.0dip" fx5="@drawable/da6" />
+    </LinearLayout>
+</LinearLayout>

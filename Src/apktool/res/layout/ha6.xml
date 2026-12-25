@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_gravity="center" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center" n1:layout_gravity="center" n1:orientation="vertical" n1:paddingTop="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <X.030i n1:textColor="?f8n" n1:gravity="center" n1:id="@id/tv_kyc_view_detail_message" n1:paddingLeft="8.0dip" n1:paddingRight="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="8.0dip" n1:paddingEnd="8.0dip" bxt="vr4" style="@style/aeh" />
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/pqz" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip">
+            <X.030i n1:textSize="15.0sp" n1:textColor="?f5k" n1:ellipsize="end" n1:layout_gravity="center_vertical" n1:id="@id/tv_kyc_view_detail" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" style="@style/a_l" />
+            <X.0385 n1:layout_gravity="center_vertical" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:src="@drawable/etm" g6b="?f8i" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

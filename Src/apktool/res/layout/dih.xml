@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:layout_width="fill_parent" n1:layout_height="49.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/nhh" n1:layout_width="23.0dip" n1:layout_height="36.0dip" n1:scaleType="centerCrop" n1:layout_marginStart="16.0dip" c5d="sac" c62="sac" c66="sac" frv="@dimen/d9" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?ie" n1:id="@id/tv_entertainment_bottom_banner_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:singleLine="true" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" c5_="true" c5e="@id/tv_entertainment_bottom_banner_desc" c5k="@id/tv_entertainment_bottom_banner_cta" c5s="0.0" c61="@id/nhh" c66="@id/nhh" c68="s6t" gcz="bjp" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?ig" n1:id="@id/tv_entertainment_bottom_banner_desc" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:singleLine="true" n1:layout_marginEnd="12.0dip" c5_="true" c5d="@id/nhh" c5k="@id/tv_entertainment_bottom_banner_cta" c5s="0.0" c62="@id/tv_entertainment_bottom_banner_title" c65="@id/tv_entertainment_bottom_banner_title" gcz="bk_" />
+    <X.031L n1:id="@id/tv_entertainment_bottom_banner_cta" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="16.0dip" c5d="sac" c5j="sac" c66="sac" gc9="qcv" gca="ufs" />
+</merge>

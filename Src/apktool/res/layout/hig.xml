@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:theme="@style/vv" n1:layout_gravity="center_horizontal" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/ttlive_greeting_anim_icon_shadow_background_layout" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5j="sac" c62="sac" c66="sac">
+        <View n1:id="@id/ttlive_greeting_anim_anchor_avatar_shadow_background" n1:background="@drawable/epr" n1:layout_width="72.0dip" n1:layout_height="72.0dip" />
+        <View n1:background="@drawable/epr" n1:layout_width="72.0dip" n1:layout_height="72.0dip" n1:layout_marginStart="46.0dip" />
+    </FrameLayout>
+    <FrameLayout n1:id="@id/ttlive_greeting_anim_icon_layout" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5j="sac" c62="sac" c66="sac">
+        <X.0353 n1:id="@id/ttlive_greeting_anim_anchor_avatar" n1:layout_width="64.0dip" n1:layout_height="64.0dip" bw5="@drawable/f61" bw6="ff9" c62="sac" c66="sac" fn6="?g9w" frc="true" />
+        <FrameLayout n1:id="@id/ttlive_greeting_anim_wave_layout" n1:background="@drawable/fmw" n1:layout_width="64.0dip" n1:layout_height="64.0dip" n1:layout_marginStart="47.0dip" c62="sac" c66="sac">
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center" n1:id="@id/rfx" n1:layout_width="42.0dip" n1:layout_height="42.0dip" n1:tint="?fan" bzt="?e3i" />
+            <FrameLayout n1:id="@id/rt6" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                <ImageView n1:id="@id/ttlive_greeting_anim_wave_line_view" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:src="@drawable/fmy" />
+                <ImageView n1:layout_gravity="center" n1:id="@id/ttlive_greeting_anim_wave_hand_view" n1:layout_width="35.0dip" n1:layout_height="35.0dip" n1:src="@drawable/fmv" />
+            </FrameLayout>
+        </FrameLayout>
+    </FrameLayout>
+    <X.030i n1:textColor="?cce" n1:gravity="center_horizontal" n1:layout_gravity="center_horizontal" n1:id="@id/ttlive_greeting_anim_info_view" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:shadowColor="?cha" n1:shadowDy="0.5" n1:shadowRadius="0.5" c5j="sac" c62="sac" c65="@id/ttlive_greeting_anim_icon_layout" style="@style/a_k" />
+    <X.030i n1:textColor="?cce" n1:gravity="center_horizontal" n1:layout_gravity="center_horizontal" n1:id="@id/ttlive_greeting_anim_desc_view" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:text="@null" n1:shadowColor="?cha" n1:shadowDy="0.5" n1:shadowRadius="0.5" c5j="sac" c62="sac" c65="@id/ttlive_greeting_anim_info_view" style="@style/a_k" />
+</androidx.constraintlayout.widget.ConstraintLayout>

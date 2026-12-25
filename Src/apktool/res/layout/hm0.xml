@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <View n1:tag="layout/ttlive_layout_pcs_onboarding_header_0" n1:background="@drawable/axp" n1:layout_width="fill_parent" n1:layout_height="51.0dip"
+      xmlns:n1="http://schemas.android.com/apk/res/android" />
+    <X.030i n2:textAppearance="@style/sk" n2:textColor="?c9l" n2:id="@id/tv_service_title" n2:tag="layout/ttlive_layout_pcs_onboarding_header_1" n2:layout_width="130.0dip" n2:layout_height="wrap_content" n2:layout_marginTop="6.0dip" n2:text="@null" n2:layout_marginStart="15.0dip" c62="sac" c66="sac" c8d="14.0dip"
+      xmlns:n2="http://schemas.android.com/apk/res/android" />
+</merge>

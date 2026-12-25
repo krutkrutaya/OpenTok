@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat n1:orientation="vertical" n1:id="@id/oel" style="@style/ahk" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.ss.android.ugc.aweme.tako.common.ui.bubble.TakoBubbleBackgroundLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/go4" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5_="true" c5j="@id/gq1" c5s="0.0" c62="sac" c66="sac" c6w="0.0dip" style="@style/ahi">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/huv" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" gcz="bju" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="center" n1:id="@id/huc" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" gcz="bkg" />
+    </com.ss.android.ugc.aweme.tako.common.ui.bubble.TakoBubbleBackgroundLayout>
+</androidx.appcompat.widget.LinearLayoutCompat>

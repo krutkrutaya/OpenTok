@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:id="@id/kcm" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.179F n1:id="@id/ttlive_flash_view_list_header" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5j="sac" c62="sac" c66="sac" />
+    <androidx.recyclerview.widget.RecyclerView n1:id="@id/ttlive_flash_view_list_body_list" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c59="true" c5e="@id/ttlive_flash_view_list_footer" c5j="sac" c62="sac" c65="@id/ttlive_flash_view_list_header" />
+    <X.179F n1:id="@id/ttlive_flash_view_list_footer" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="72.0dip" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/tako_inspiration_template_thumbnail" n1:layout_width="56.0dip" n1:layout_height="56.0dip" n1:scaleType="centerCrop" />
+    <LinearLayout n1:orientation="vertical" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/tako_inspiration_template_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxLines="1" gcz="bjs" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:id="@id/tako_inspiration_template_subtitle" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:maxLines="2" gcz="bkg" />
+    </LinearLayout>
+    <LinearLayout n1:gravity="center" n1:orientation="horizontal" n1:id="@id/tako_inspiration_template_try_btn" n1:background="@drawable/dhr" n1:focusable="true" n1:clickable="true" n1:layout_width="wrap_content" n1:layout_height="28.0dip" n1:paddingStart="9.0dip" n1:paddingEnd="9.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a21" n1:ellipsize="end" n1:id="@id/tako_inspiration_template_try_btn_text" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:textAlignment="center" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="4.0dip" gcz="bkh" />
+    </LinearLayout>
+</LinearLayout>

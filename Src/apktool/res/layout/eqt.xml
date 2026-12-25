@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.tux.skeleton.TuxSkeletonLayout n1:id="@id/wga" n1:layout_width="fill_parent" n1:layout_height="wrap_content" gfw="true" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <X.03GZ n1:layout_width="109.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginBottom="8.0dip" n1:layout_marginStart="16.0dip" gfv="24.0dip" gg1="2.0dip" gg4="109.0dip" />
+        <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="8.0dip" n1:paddingEnd="8.0dip">
+            <include layout="@layout/eqx" />
+            <include layout="@layout/eqx" />
+            <include layout="@layout/eqx" />
+            <include layout="@layout/eqx" />
+        </LinearLayout>
+    </LinearLayout>
+</com.bytedance.tux.skeleton.TuxSkeletonLayout>

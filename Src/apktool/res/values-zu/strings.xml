@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gi_">Nika amandla</string>
+    <string name="gia">I-%1$s ngeke isebenze ngaphandle kokuthi unike amandla amasevisi we-Google Play.</string>
+    <string name="gib">Nika amandla amasevisi we-Google Play</string>
+    <string name="gic">Faka</string>
+    <string name="gid">I-%1$s ngeke ize iqalise ngaphandle kwamasevisi we-Google Play, angekho kusukela kudivayisi yakho.</string>
+    <string name="gie">Thola amasevisi we-Google Play</string>
+    <string name="gif">Ukungatholakali kwamasevisi e-Google Play</string>
+    <string name="gig">Iphutha lamasevisi we-Google Play</string>
+    <string name="gih">%1$s inenkinga ngamasevisi e-Google Play. Sicela uzame futhi.</string>
+    <string name="gii">%1$s ngeke isebenze ngaphandle kwamasevisi e-Google Play, angasekelwa idivayisi yakho.</string>
+    <string name="gij">Isibuyekezo</string>
+    <string name="gik">I-%1$s ngeke ize iqalise ngaphandle kokuthi ubuyekeze i-Google Play.</string>
+    <string name="gil">Buyekeza amasevisi we-Google Play</string>
+    <string name="gim">I-%1$s ngeke ize iqalise ngaphandle kwamasevisi we-Google Play, okwamanje abuyekezwayo.</string>
+    <string name="gin">Kudingeka inguqulo entsha yamasevisi we-Google Play. Izozibuyekeza ngokwayo maduze.</string>
+    <string name="nqs">@android:string/ok</string>
+</resources>

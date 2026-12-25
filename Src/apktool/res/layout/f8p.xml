@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.02Kn n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.035B n1:layout_gravity="center|bottom" n1:id="@id/rz8" n1:paddingTop="6.5dip" n1:paddingBottom="6.5dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="280.0dip" n1:paddingStart="12.0dip" n1:paddingEnd="12.0dip" g8_="@color/yv" g8p="24.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:id="@id/s9x" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" gcz="bke" gey="17.0sp" />
+    </X.035B>
+    <X.035B n1:id="@id/of2" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_alignParentBottom="true" bfn="true" bfq="0.0dip" c53="com.google.android.material.bottomsheet.BottomSheetBehavior" g8_="@color/yv" g8p="@dimen/j0" g8z="true">
+        <FrameLayout n1:id="@id/ryw" n1:background="@color/yw" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_below="@id/rz6" n1:layout_centerInParent="true" />
+    </X.035B>
+</X.02Kn>

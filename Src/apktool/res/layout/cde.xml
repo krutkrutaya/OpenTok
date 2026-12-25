@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:layout_gravity="bottom" n1:orientation="horizontal" n1:id="@id/ltv" n1:background="@drawable/bq_" n1:layout_width="wrap_content" n1:layout_height="16.0dip" n1:layout_marginBottom="@dimen/w1" n1:paddingStart="@dimen/xj" n1:paddingEnd="@dimen/y4" n1:layout_marginStart="11.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center_vertical" n1:layout_gravity="center_vertical" n1:id="@id/lu3" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:shadowColor="?pz" n1:shadowDx="0.0" n1:shadowDy="1.0" n1:shadowRadius="1.0" gcz="bkb" gey="9.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:gravity="center_vertical" n1:layout_gravity="center_vertical" n1:id="@id/ltx" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:shadowColor="?pz" n1:shadowDx="0.0" n1:shadowDy="1.0" n1:shadowRadius="1.0" gcz="bkb" gey="9.0dip" />
+    </LinearLayout>
+    <androidx.appcompat.widget.AppCompatImageView n1:layout_width="22.0dip" n1:layout_height="22.0dip" fx5="@drawable/c2f" />
+</FrameLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.android.live.publicscreen.api.metrics.PSMetricsLinearLayout n1:orientation="vertical" n1:id="@id/o8u" n1:background="@drawable/efg" n1:paddingLeft="@dimen/b6f" n1:paddingTop="10.0dip" n1:paddingRight="@dimen/b6f" n1:paddingBottom="10.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="@dimen/b6f" n1:layout_marginRight="@dimen/b6f" n1:layout_marginHorizontal="@dimen/b6f" n1:paddingHorizontal="@dimen/b6f" n1:paddingVertical="10.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/tips_interaction_goal_title_row" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="8.0dip">
+        <ImageView n1:id="@id/tips_interaction_goal_avatar" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:importantForAccessibility="no" />
+        <X.0AES n1:textColor="?f_u" n1:ellipsize="end" n1:gravity="start|center" n1:id="@id/tips_interaction_goal_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_weight="1.0" n1:textDirection="locale" n1:textAlignment="viewStart" n1:layout_marginStart="6.0dip" style="@style/a_k" />
+    </LinearLayout>
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/tips_content_row" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <X.0AES n1:textColor="?g9l" n1:ellipsize="end" n1:gravity="start|center" n1:id="@id/tips_text" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:minHeight="20.0dip" n1:maxLines="3" n1:layout_weight="1.0" n1:textIsSelectable="false" n1:textDirection="locale" n1:textAlignment="viewStart" bdf="17.0dip" bdg="15.0dip" bdi="1.0dip" bdj="uniform" style="@style/a_h" />
+        <X.031L n1:layout_gravity="center_vertical" n1:id="@id/tips_extend_action_button" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="100.0dip" n1:minWidth="60.0dip" n1:layout_marginStart="8.0dip" gc6="true" gc9="tiny" gca="ufs" gcz="bke" />
+    </LinearLayout>
+    <FrameLayout n1:id="@id/zml" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" />
+</com.bytedance.android.live.publicscreen.api.metrics.PSMetricsLinearLayout>

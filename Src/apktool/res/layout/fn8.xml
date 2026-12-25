@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.02Ko n1:id="@id/wqx" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" c66="sac" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:paddingBottom="10.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:paddingStart="10.0dip" n1:paddingEnd="10.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:text="Tell us why you choose to turn off notifications？？？" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" c5j="sac" c62="sac" c66="sac" gcz="bjh" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/hmq" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:text="This helps us improve the notifications experience for everyone." n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" c5j="sac" c62="sac" c65="@id/title" gcz="bjq" />
+        <LinearLayout n1:orientation="vertical" n1:id="@id/rqb" n1:background="@drawable/d9l" n1:paddingTop="6.0dip" n1:paddingBottom="14.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip" c5j="sac" c62="sac" c65="@id/hmq">
+            <androidx.recyclerview.widget.RecyclerView n1:id="@id/l20" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5j="sac" c62="sac" />
+            <X.030r n1:id="@id/muz" n1:paddingTop="0.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" b3i="@integer/q" c65="@id/l20" />
+        </LinearLayout>
+        <X.031L n1:enabled="false" n1:id="@id/zhm" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="28.0dip" n1:layout_marginBottom="12.0dip" n1:text="@null" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5d="sac" c65="@id/rqb" gc9="o7y" gca="ufs" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</X.02Ko>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:gravity="center" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="68.0dip" n1:layout_marginLeft="4.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginRight="4.0dip" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="4.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_gravity="bottom" n1:id="@id/pij" n1:background="@drawable/ebd" n1:layout_width="fill_parent" n1:layout_height="64.0dip" n1:importantForAccessibility="no">
+        <X.030i n1:textColor="#ffa47908" n1:id="@id/l21" n1:background="@drawable/dz0" n1:paddingLeft="5.0dip" n1:paddingRight="5.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:importantForAccessibility="no" n1:paddingHorizontal="5.0dip" c5j="sac" c66="sac" style="@style/aa3" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f8i" n1:gravity="center_vertical" n1:id="@id/hsr" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:drawablePadding="2.0dip" n1:importantForAccessibility="no" c5j="sac" c62="sac" fq3="true" gcz="bjl" gg9="false" />
+        <X.030i n1:textSize="12.0sp" n1:textColor="?f8r" n1:gravity="center_horizontal" n1:id="@id/uei" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:importantForAccessibility="no" c5j="sac" c62="sac" fq3="true" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f8r" n1:gravity="center_horizontal" n1:id="@id/ufm" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:importantForAccessibility="no" c5j="sac" c62="sac" fq3="true" gcz="bkg" gg9="false" />
+        <X.0245 n1:orientation="vertical" n1:layout_width="0.0dip" n1:layout_height="wrap_content" boi="hsr,uei,ufm,o9d" bxd="s6t" bxe="rjb" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+        <ViewStub n1:id="@id/o9d" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5j="sac" c62="sac" c65="@id/hsr" />
+        <X.0385 n1:id="@id/nuy" n1:visibility="gone" n1:layout_width="32.0dip" n1:layout_height="30.0dip" n1:src="@drawable/fms" n1:scaleType="fitEnd" n1:importantForAccessibility="no" c5d="sac" c62="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

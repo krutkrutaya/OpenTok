@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/kp7" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.00DK n1:orientation="vertical" n1:id="@id/lff" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5n="0.5" />
+    <X.00DK n1:orientation="horizontal" n1:id="@id/lfd" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5n="0.5" />
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/n6z" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:scaleType="centerCrop" c5d="sac" c5k="@id/lff" c62="sac" c66="sac" />
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/n75" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:scaleType="centerCrop" c5e="@id/lfd" c5j="sac" c62="@id/lff" c66="sac" />
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/n7a" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:scaleType="centerCrop" c5d="sac" c5j="sac" c62="@id/lff" c65="@id/lfd" />
+</androidx.constraintlayout.widget.ConstraintLayout>

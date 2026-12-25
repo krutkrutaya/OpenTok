@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:fillViewport="true" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ScrollView n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5d="sac" c66="sac">
+        <LinearLayout n1:layout_gravity="center" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginHorizontal="32.0dip">
+            <ImageView n1:id="@id/q4e" n1:paddingTop="16.0dip" n1:paddingBottom="16.0dip" n1:layout_width="wrap_content" n1:layout_height="170.0dip" n1:paddingVertical="16.0dip" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/title_text" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" gcz="bje" />
+            <LinearLayout n1:orientation="vertical" n1:id="@id/hnk" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginTop="32.0dip" n1:layout_weight="1.0" />
+            <X.031L n1:id="@id/xky" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="12.0dip" n1:text="@null" gc9="o7y" gca="ufs" />
+            <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/x7p" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/ol6" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="12.0dip" n1:text="@null" c5d="sac" c5j="sac" c62="sac" c66="sac" gcz="bjs" />
+                <X.031L n1:id="@id/x5x" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" c66="sac" gc9="o7y" gca="x7g" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </LinearLayout>
+    </ScrollView>
+    <X.034B n1:id="@id/psk" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_centerInParent="true" />
+</RelativeLayout>

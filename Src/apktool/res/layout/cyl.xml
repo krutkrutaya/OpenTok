@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0Xb1 n1:id="@id/m_5" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="56.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:layout_gravity="left" n1:id="@id/m_6" n1:background="?a1t" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <LinearLayout n1:gravity="center_vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <X.00H7 n1:layout_width="8.0dip" n1:layout_height="0.0dip" />
+        <X.0bxD n1:id="@id/m_9" n1:layout_width="0.0dip" n1:layout_height="30.0dip" n1:layout_weight="1.0" />
+        <X.0cD2 n1:id="@id/m_7" n1:layout_width="0.0dip" n1:layout_height="30.0dip" n1:layout_weight="1.0" />
+        <X.00H7 n1:layout_width="8.0dip" n1:layout_height="0.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a3a" n1:id="@id/m_8" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minWidth="40.0dip" gcz="bka" />
+        <X.00H7 n1:layout_width="8.0dip" n1:layout_height="0.0dip" />
+    </LinearLayout>
+</X.0Xb1>

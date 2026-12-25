@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="64.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <RelativeLayout n1:background="#ffeeeeee" n1:layout_width="fill_parent" n1:layout_height="64.0dip">
+        <ImageView n1:id="@id/mhr" n1:layout_width="114.0dip" n1:layout_height="fill_parent" n1:scaleType="centerCrop" />
+        <ImageView n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:layout_marginLeft="41.0dip" n1:layout_marginTop="16.0dip" n1:src="@drawable/cx4" />
+        <ImageView n1:layout_width="10.0dip" n1:layout_height="10.0dip" n1:layout_marginLeft="100.0dip" n1:layout_marginTop="4.0dip" n1:src="@mipmap/c" />
+        <TextView n1:textSize="10.0dip" n1:textColor="@color/no" n1:gravity="center_vertical" n1:id="@id/time" n1:layout_width="wrap_content" n1:layout_height="13.0dip" n1:layout_marginLeft="19.0dip" n1:layout_marginTop="5.0dip" n1:layout_marginRight="16.0dip" n1:layout_alignParentRight="true" />
+        <TextView n1:textSize="10.0dip" n1:textColor="@color/no" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/title" n1:layout_width="wrap_content" n1:layout_height="13.0dip" n1:layout_marginLeft="8.0dip" n1:layout_marginTop="4.0dip" n1:maxLines="1" n1:layout_toLeftOf="@id/time" n1:layout_toRightOf="@id/mhr" />
+        <FrameLayout n1:layout_width="fill_parent" n1:layout_height="38.0dip" n1:layout_marginLeft="8.0dip" n1:layout_marginRight="12.0dip" n1:layout_marginBottom="7.0dip" n1:layout_toRightOf="@id/mhr" n1:layout_alignParentBottom="true">
+            <TextView n1:textSize="14.0dip" n1:textColor="?es" n1:ellipsize="end" n1:layout_gravity="center_vertical" n1:id="@id/APKTOOL_DUPLICATE_id_0x7f0a9711" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxLines="2" />
+        </FrameLayout>
+    </RelativeLayout>
+</FrameLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:id="@id/tool_container" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/nmj" n1:visibility="gone" n1:layout_width="48.0dip" n1:layout_height="48.0dip" be8="@drawable/azb" c5j="@id/n40" c62="@id/n40" c66="sac" />
+        <LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/n40" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c66="sac">
+            <FrameLayout n1:layout_gravity="center" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:scaleType="centerInside">
+                <com.bytedance.lighten.loader.SmartImageView n1:layout_gravity="center" n1:id="@id/nma" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:layout_marginBottom="2.0dip" n1:scaleType="centerInside" n1:importantForAccessibility="no" />
+                <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/nwp" n1:visibility="gone" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:layout_marginBottom="2.0dip" n1:scaleType="centerInside" gdn="@raw/icon_color_right_bottom_checkbox" />
+                <X.01de n1:layout_gravity="center" n1:id="@id/pza" n1:layout_width="32.0dip" n1:layout_height="32.0dip" />
+            </FrameLayout>
+            <com.bytedance.tux.input.TuxTextView n1:id="@id/tv_icon_desc" gcz="bkv" style="@style/agp" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.0bxe n1:id="@id/o0e" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="18.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="2.0dip" fn6="@drawable/c59" />
+</RelativeLayout>

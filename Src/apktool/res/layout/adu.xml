@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:background="?cb" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/c8r" n1:layout_width="fill_parent" n1:layout_height="44.0dip" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/l8q" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" c66="sac">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/l8r" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:contentDescription="@null" c62="sac" c66="sac" gdn="@raw/icon_tick_circle_fill" ggv="?a1v" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/l8s" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="@dimen/wb" c5j="sac" c61="@id/l8r" c66="sac" gcz="bka" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout n1:gravity="center_horizontal" n1:layout_gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/c8m" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/c8f" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="32.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" gcz="bk0" />
+        <ImageView n1:id="@id/c8t" n1:visibility="visible" n1:layout_width="120.0dip" n1:layout_height="80.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="12.0dip" n1:src="@drawable/a21" n1:layout_weight="1.0" n1:importantForAccessibility="no" />
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/y2d" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a3_" n1:gravity="center" n1:id="@id/c8l" n1:background="?cb" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="You entered an age of 1 year old. Enter your real date of birth." n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5e="@id/wheelPicker" c5j="sac" c62="sac" gbr="?cb" gcz="@integer/a7" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="center" n1:id="@id/rwq" n1:background="?cb" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5e="@id/wheelPicker" c5j="sac" c62="sac" gcz="@integer/a7" />
+            <X.1b28 n1:id="@id/wheelPicker" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="32.0dip" n1:layout_marginStart="-16.0dip" n1:layout_marginEnd="-16.0dip" c5e="@id/c8i" c5j="sac" c62="sac" />
+            <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/c8i" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="16.0dip" n1:layout_marginHorizontal="16.0dip" c5e="@id/c8q" c5j="sac" c62="sac">
+                <com.bytedance.tux.icon.TuxIconView n1:id="@id/c8h" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" c5k="@id/c8e" c5s="0.5" c5t="s6t" c62="sac" c66="sac" gdn="@raw/icon_shield_plus_fill" ggv="?a33" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:gravity="start|top" n1:id="@id/c8e" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="2" n1:layout_marginStart="4.0dip" c5j="sac" c61="@id/c8h" c66="sac" gcz="bk_" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <X.031L n1:enabled="false" n1:id="@id/c8q" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:layout_marginBottom="12.0dip" n1:text="@null" c5d="sac" c5j="sac" c62="sac" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <FrameLayout n1:gravity="center" n1:layout_gravity="center" n1:id="@id/c8d" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginTop="11.0dip" n1:layout_marginBottom="35.0dip" n1:layout_weight="1.0" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" />
+    </LinearLayout>
+</LinearLayout>

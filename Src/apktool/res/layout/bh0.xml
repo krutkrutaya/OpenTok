@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:gravity="center_vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/vqv" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="14.0dip" n1:layout_marginBottom="14.0dip" n1:layout_marginEnd="40.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/vr2" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_weight="1.0" gcz="bk_" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/m01" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginStart="4.0dip" gdn="@raw/icon_chevron_down_thin" ggv="?a30" />
+    </LinearLayout>
+    <X.0331 n1:textColor="?a30" n1:id="@id/zipcode_edit_text" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginEnd="16.0dip" n1:layout_toStartOf="@id/vqy" gcz="bk_" />
+    <RelativeLayout n1:id="@id/vqy" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_centerVertical="true" n1:layout_alignParentEnd="true">
+        <X.0326 n1:id="@id/vqx" n1:background="@drawable/b6b" n1:clickable="false" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:checked="false" n1:button="@null" />
+    </RelativeLayout>
+</RelativeLayout>

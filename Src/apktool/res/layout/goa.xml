@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:orientation="vertical" n1:id="@id/of3" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:layout_gravity="center" n1:orientation="vertical" n1:id="@id/o_g" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <FrameLayout n1:layout_gravity="center" n1:layout_width="fill_parent" n1:layout_height="210.0dip">
+            <X.034a n1:layout_gravity="center" n1:id="@id/psg" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+            <X.01de n1:id="@id/pyy" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        </FrameLayout>
+        <FrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="85.0dip" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip">
+            <X.030i n1:textSize="30.0dip" n1:textColor="@color/a_5" n1:gravity="center" n1:layout_gravity="center" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" style="@style/sh" />
+        </FrameLayout>
+    </LinearLayout>
+</FrameLayout>

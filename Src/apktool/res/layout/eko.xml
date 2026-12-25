@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/tff" n1:background="?es" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:alpha="0.0" />
+    <androidx.viewpager.widget.ViewPager n1:id="@id/tg4" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5e="@id/tft" c66="sac" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/tfk" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:alpha="0.0">
+        <FrameLayout n1:gravity="center_vertical" n1:id="@id/tfz" n1:layout_width="0.0dip" n1:layout_height="@dimen/bdc" c5j="sac" c62="sac" c66="sac">
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="start|center" n1:id="@id/tfe" n1:layout_width="44.0dip" n1:layout_height="44.0dip" gdn="@raw/icon_x_mark" ggv="?f6" style="@style/am6" />
+            <X.11O4 n1:layout_gravity="center" n1:id="@id/tg0" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|center" n1:id="@id/tfy" n1:padding="10.0dip" n1:visibility="gone" n1:layout_width="44.0dip" n1:layout_height="44.0dip" n1:contentDescription="@null" n1:layout_marginEnd="6.0dip" gdn="@raw/icon_ellipsis_horizontal_fill" ggv="?f6" />
+        </FrameLayout>
+        <X.0c2D n1:id="@id/tfi" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5e="@id/tft" c5j="sac" c62="sac" c66="sac" c67="0.85" />
+        <LinearLayout n1:orientation="vertical" n1:id="@id/tft" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac">
+            <X.11AS n1:id="@id/tpc" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="12.0dip" n1:layout_marginHorizontal="16.0dip" n1:layout_marginVertical="12.0dip" />
+            <X.031L n1:id="@id/tfg" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="16.0dip" n1:layout_marginHorizontal="16.0dip" n1:layout_marginVertical="16.0dip" gc9="o7y" gca="ufs" />
+        </LinearLayout>
+        <FrameLayout n1:id="@id/tfx" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

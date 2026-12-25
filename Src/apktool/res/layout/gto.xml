@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/hwo" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+    <LinearLayout n1:layout_gravity="bottom" n1:orientation="vertical" n1:background="@drawable/duj" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <X.030i n1:textColor="@color/cy" n1:layout_gravity="center" n1:id="@id/vgl" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" style="@style/aa0" />
+        <androidx.recyclerview.widget.RecyclerView n1:id="@id/d_x" n1:layout_width="fill_parent" n1:layout_height="84.0dip" n1:layout_marginTop="8.0dip" />
+        <View n1:background="@color/cy" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="@dimen/w7" n1:layout_marginRight="16.0dip" n1:alpha="0.12" n1:layout_marginHorizontal="16.0dip" />
+        <LinearLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <com.bytedance.android.live.design.widget.LiveEditText n1:textColor="@color/cy" n1:layout_gravity="center" n1:id="@id/isg" n1:background="@null" n1:focusable="true" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_margin="16.0dip" n1:text="@null" n1:layout_weight="1.0" n1:focusedByDefault="true" style="@style/a_j" />
+            <ImageView n1:id="@id/s67" n1:layout_width="42.0dip" n1:layout_height="56.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="16.0dip" n1:layout_marginHorizontal="16.0dip" n1:layout_marginVertical="16.0dip" />
+        </LinearLayout>
+        <X.030i n1:textColor="@color/au" n1:gravity="center" n1:id="@id/xd_" n1:layout_width="fill_parent" n1:layout_height="44.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="16.0dip" n1:text="@null" n1:layout_marginHorizontal="16.0dip" style="@style/a_l" />
+    </LinearLayout>
+</LinearLayout>

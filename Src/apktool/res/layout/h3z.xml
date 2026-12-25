@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:background="@drawable/dq6" n1:padding="9.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0354 n1:id="@id/nsu" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:scaleType="centerCrop" />
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginStart="6.0dip">
+        <X.0329 n1:textColor="?g9k" n1:ellipsize="end" n1:id="@id/tv_playbook_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxLines="1" n1:lineSpacingMultiplier="0.9" bdg="10.0dip" bdj="uniform" style="@style/aa0" />
+        <X.0329 n1:textColor="?g9m" n1:ellipsize="end" n1:id="@id/tv_playbook_desc" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxLines="1" n1:lineSpacingMultiplier="0.9" bdg="12.0dip" bdj="uniform" style="@style/aa3" />
+    </LinearLayout>
+</LinearLayout>

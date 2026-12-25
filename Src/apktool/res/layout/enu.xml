@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:layout_gravity="center_horizontal" n1:orientation="horizontal" n1:id="@id/ror" n1:background="@drawable/bcy" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f8" n1:ellipsize="end" n1:id="@id/rot" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="5.0dip" n1:layout_marginBottom="5.0dip" n1:maxWidth="310.0dip" n1:text="@null" n1:lines="1" n1:layout_marginStart="12.0dip" n1:layout_marginVertical="5.0dip" gcz="bka" />
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/ros" n1:layout_width="12.0dip" n1:layout_height="10.0dip" n1:layout_marginTop="1.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="8.0dip" gdn="@raw/icon_chevron_right_offset_fill_ltr" ggv="?f7" />
+</LinearLayout>

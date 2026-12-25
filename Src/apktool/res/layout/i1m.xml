@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:paddingTop="@dimen/vi" n1:paddingBottom="@dimen/vi" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:paddingVertical="@dimen/vi" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textColor="?faq" n1:id="@id/topic_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" style="@style/aa3" />
+    <X.030i n1:textColor="?fan" n1:id="@id/topic_content_first" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/w5" style="@style/a_v" />
+    <X.030i n1:textColor="?fan" n1:id="@id/topic_content_second" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vi" style="@style/a_v" />
+    <X.030i n1:textColor="?fan" n1:id="@id/topic_content_third" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vi" style="@style/a_v" />
+</LinearLayout>

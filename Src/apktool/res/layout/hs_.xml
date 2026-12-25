@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:clipChildren="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.00DK n1:orientation="vertical" n1:id="@id/yx9" n1:layout_width="wrap_content" n1:layout_height="fill_parent" c5l="2.0dip" />
+    <X.00DK n1:orientation="horizontal" n1:id="@id/top_guideline" n1:layout_width="wrap_content" n1:layout_height="fill_parent" c5l="2.0dip" />
+    <X.00DK n1:orientation="horizontal" n1:id="@id/e5_" n1:layout_width="wrap_content" n1:layout_height="fill_parent" c5m="2.0dip" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/cod" n1:background="@drawable/efz" n1:layout_width="0.0dip" n1:layout_height="36.0dip" n1:maxWidth="@dimen/bbu" n1:paddingStart="@dimen/ar4" n1:paddingEnd="12.0dip" c5d="sac" c5j="sac" c5s="0.0" c62="sac" c66="sac" c6_="wrap">
+        <X.037n n1:layout_gravity="center_vertical" n1:id="@id/lij" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:scaleType="fitXY" c5d="sac" c62="sac" c66="sac" />
+        <LinearLayout n1:gravity="center_vertical" n1:orientation="vertical" n1:id="@id/r8w" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_marginLeft="4.0dip" n1:layout_marginTop="2.0dip" n1:layout_marginBottom="2.0dip" n1:layout_marginStart="4.0dip" c5_="true" c5d="sac" c5j="sac" c5s="0.0" c61="@id/lij" c66="sac" c6_="wrap" c6a="76.0dip">
+            <LinearLayout n1:gravity="center_vertical" n1:layout_width="wrap_content" n1:layout_height="17.0dip">
+                <X.030i n1:textColor="@color/bd" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/user_name" n1:layout_width="0.0dip" n1:layout_height="35.0dip" n1:singleLine="true" n1:includeFontPadding="false" n1:shadowColor="@color/co" n1:shadowDx="1.0" n1:shadowDy="2.0" n1:shadowRadius="1.0" n1:layout_weight="1.0" fq3="true" style="@style/a_x" />
+                <ImageView n1:id="@id/d3q" n1:visibility="gone" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:scaleType="centerCrop" n1:contentDescription="authentication badge icon" n1:layout_marginStart="4.0dip" />
+            </LinearLayout>
+            <FrameLayout n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+                <FrameLayout n1:id="@id/rk3" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+                    <X.0Sch n1:textColor="@color/bf" n1:ellipsize="end" n1:gravity="center" n1:id="@id/oqf" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:singleLine="true" n1:includeFontPadding="false" n1:shadowColor="#26000000" n1:shadowDx="1.0" n1:shadowDy="2.0" n1:shadowRadius="1.0" fq3="true" style="@style/aa3" />
+                </FrameLayout>
+            </FrameLayout>
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

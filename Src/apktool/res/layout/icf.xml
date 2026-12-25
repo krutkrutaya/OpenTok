@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0bwP n1:layout_gravity="top" n1:id="@id/kx7" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="5.0dip" n1:layout_marginBottom="5.0dip">
+        <X.17W9 n1:id="@id/ttlive_recycler_view_gift_history" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    </X.0bwP>
+    <X.02Ko n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <X.030i n1:textSize="10.0dip" n1:textColor="@color/bf" n1:gravity="start" n1:layout_gravity="start|top" n1:id="@id/ttlive_gift_history_empty" n1:paddingLeft="8.0dip" n1:paddingTop="4.0dip" n1:paddingRight="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="50.0dip" n1:text="@null" n1:paddingHorizontal="8.0dip" style="@style/aa_" />
+    </X.02Ko>
+    <X.030i n1:textSize="10.0dip" n1:textColor="?g9l" n1:ellipsize="end" n1:gravity="start" n1:id="@id/kx8" n1:paddingLeft="12.0dip" n1:paddingRight="12.0dip" n1:paddingBottom="6.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="5.0dip" n1:textAlignment="viewStart" n1:paddingHorizontal="12.0dip" c5_="true" c62="sac" c66="sac" style="@style/aa0" />
+    <X.030i n1:textSize="10.0dip" n1:textColor="@color/a71" n1:gravity="center" n1:layout_gravity="start|bottom" n1:id="@id/qhf" n1:background="@drawable/e5b" n1:visibility="invisible" n1:layout_width="wrap_content" n1:layout_height="17.0dip" n1:layout_marginBottom="8.0dip" n1:text="@null" n1:includeFontPadding="false" n1:paddingStart="6.0dip" n1:paddingEnd="6.0dip" n1:layout_marginStart="8.0dip" style="@style/aa0" />
+</FrameLayout>

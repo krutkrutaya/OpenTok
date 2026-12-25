@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="top" n1:layout_gravity="center" n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="4.0dip">
+        <FrameLayout n1:id="@id/vmy" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginEnd="6.0dip">
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/vmz" n1:visibility="gone" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_spinner_fill" gdq="20.0dip" ge3="20.0dip" ggv="?a0r" />
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/vmx" n1:visibility="gone" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_info_circle_fill" ggv="?a0r" />
+        </FrameLayout>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a0r" n1:id="@id/vn0" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bjh" gg9="false" />
+    </LinearLayout>
+</FrameLayout>

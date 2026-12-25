@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/volume_panel_layout_new" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.19MH n1:layout_gravity="center_vertical" n1:orientation="vertical" n1:id="@id/iu4" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="start|center" n1:id="@id/tv_people" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="" n1:layout_marginStart="16.0dip" gcz="bjs" />
+        <X.19MF n1:id="@id/x8t" n1:layout_width="fill_parent" n1:layout_height="46.0dip" n1:max="200" n1:layout_below="@id/tv_people" n1:layout_marginStart="6.0dip" n1:mirrorForRtl="true" n1:min="0" fh_="@raw/icon_speaker_1_fill_ltr" fha="20.0dip" fhb="?ep" fhc="?f7" fhd="46.0dip" fhe="8.0dip" fhf="?f6" fhg="55.0dip" fhh="19.0dip" fhi="8.0dip" fhj="46.0dip" fhk="?c4" fhl="16.0dip" fhm="@null" fhn="true" />
+    </X.19MH>
+</LinearLayout>

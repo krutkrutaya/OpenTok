@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="sp">20.0dip</dimen>
+    <dimen name="sq">24.0dip</dimen>
+    <dimen name="sr">12.0dip</dimen>
+    <dimen name="abg">24.0dip</dimen>
+    <dimen name="abj">24.0dip</dimen>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="72.0dip" n1:layout_height="72.0dip" n1:layout_marginLeft="6.0dip" n1:layout_marginRight="6.0dip" n1:layout_marginHorizontal="6.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:theme="@style/yz" n1:layout_gravity="center" n1:id="@id/p_z" n1:layout_width="64.0dip" n1:layout_height="64.0dip" bc0="ff9" bw5="@drawable/cn8" fn6="@drawable/cn8" frv="@dimen/d6" />
+    <View n1:layout_gravity="center" n1:id="@id/pa6" n1:background="@drawable/cn_" n1:visibility="gone" n1:layout_width="64.0dip" n1:layout_height="64.0dip" n1:importantForAccessibility="no" />
+    <com.bytedance.tux.input.TuxTextView n1:theme="@style/yz" n1:textColor="?a32" n1:gravity="center" n1:layout_gravity="center|bottom" n1:id="@id/pa1" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="8.0dip" n1:layout_marginRight="8.0dip" n1:layout_marginBottom="8.0dip" n1:letterSpacing="0.0" n1:layout_marginHorizontal="8.0dip" gcz="bks" />
+    <View n1:id="@id/pa2" n1:background="@drawable/cn7" n1:visibility="gone" n1:layout_width="72.0dip" n1:layout_height="72.0dip" />
+</FrameLayout>

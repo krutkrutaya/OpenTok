@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/m_z" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:layout_gravity="start|top" n1:orientation="vertical" n1:id="@id/ma0" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <X.0M87 n1:layout_gravity="center_vertical" n1:id="@id/ma1" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+    </LinearLayout>
+</FrameLayout>

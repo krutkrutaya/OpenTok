@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.039s n1:id="@id/q50" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="8.0dip" n1:layout_marginStart="12.0dip" n1:layout_marginVertical="8.0dip" c5d="sac" c62="sac" c66="sac" />
+    <X.039q n1:id="@id/q54" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="12.0dip" n1:layout_marginRight="12.0dip" n1:layout_marginHorizontal="12.0dip" c5_="true" c5e="@id/q5_" c5k="@id/q51" c5s="0.0" c61="@id/q50" c66="sac" c68="s6t">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/q55" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" gcz="bka" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/q58" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bke" />
+    </X.039q>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/q5_" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="12.0dip" n1:layout_marginTop="1.0dip" n1:layout_marginRight="12.0dip" n1:maxLines="1" n1:layout_marginHorizontal="12.0dip" c5_="true" c5d="sac" c5k="@id/q51" c5s="0.0" c61="@id/q50" c65="@id/q54" gcz="bk_" />
+    <FrameLayout n1:id="@id/q51" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginBottom="16.0dip" n1:layout_marginEnd="12.0dip" n1:layout_marginVertical="16.0dip" c5d="sac" c5j="sac" c66="sac">
+        <X.031L n1:id="@id/q59" n1:visibility="gone" n1:layout_width="88.0dip" n1:layout_height="wrap_content" n1:text="@string/ux1" gc6="true" gc9="ydc" gca="x7g" />
+        <com.ss.android.ugc.aweme.relation.follow.ui.RelationButton n1:id="@id/q57" n1:visibility="gone" n1:layout_width="88.0dip" n1:layout_height="wrap_content" gc6="true" gc9="ydc" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

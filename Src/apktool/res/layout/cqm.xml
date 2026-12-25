@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:id="@id/w77" n1:paddingBottom="@dimen/a2g" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="@dimen/a20" n1:paddingEnd="@dimen/a20" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/w7f" n1:layout_width="fill_parent" n1:layout_height="@dimen/a25" n1:layout_marginBottom="@dimen/a2g" c5e="@id/w78" c5j="sac" c62="sac">
+        <X.0bip n1:layout_gravity="center" n1:id="@id/w7g" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+    </FrameLayout>
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/w78" n1:layout_width="0.0dip" n1:layout_height="@dimen/a23" c5d="sac" c5j="sac" c62="sac">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/w79" n1:layout_width="@dimen/a20" n1:layout_height="@dimen/a20" n1:layout_marginStart="@dimen/a2b" ggv="?f6" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/w7_" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="@dimen/a28" style="@style/k0" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

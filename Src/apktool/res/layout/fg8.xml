@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="67.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/tv_sub_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginBottom="4.0dip" n1:maxLines="1" n1:textDirection="locale" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="8.0dip" c5_="true" c5e="@id/tv_snippet" c5k="@id/i13" c62="sac" c66="sac" gcz="bjs" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a31" n1:ellipsize="end" n1:layout_gravity="start" n1:id="@id/tv_snippet" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="2" n1:textDirection="locale" c5_="true" c5d="sac" c5j="@id/tv_sub_title" c62="@id/tv_sub_title" c65="@id/tv_sub_title" gcz="bjq" />
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/i13" n1:layout_width="48.0dip" n1:layout_height="64.0dip" n1:layout_marginEnd="24.0dip" c5d="sac" c5j="sac" c66="sac" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/i19" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:contentDescription="play" c5d="@id/i13" c5j="@id/i13" c62="@id/i13" c66="@id/i13" gdn="@raw/icon_play_fill" gdw="true" ggv="?f6" />
+    <View n1:id="@id/i14" n1:layout_width="5.0dip" n1:layout_height="58.0dip" c5d="@id/i13" c61="@id/i13" c66="@id/i13" />
+    <View n1:id="@id/i15" n1:layout_width="5.0dip" n1:layout_height="48.0dip" c5d="@id/i13" c61="@id/i14" c66="@id/i13" />
+</androidx.constraintlayout.widget.ConstraintLayout>

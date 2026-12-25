@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/ucp_cart_product_container" n1:background="?a11" n1:padding="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/ucp_cart_product_image" n1:background="@drawable/fp4" n1:layout_width="104.0dip" n1:layout_height="104.0dip" n1:scaleType="centerCrop" c62="sac" c66="sac" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/ucp_cart_product_info" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="8.0dip" c5j="sac" c61="@id/ucp_cart_product_image" c66="@id/ucp_cart_product_image">
+        <LinearLayout n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:baselineAligned="true">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a34" n1:id="@id/ucp_cart_product_discount" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bjm" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/ucp_cart_product_price" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="3.0dip" gcz="bjo" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/ucp_cart_product_original_price" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="3.0dip" gcz="bks" />
+        </LinearLayout>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/ucp_cart_product_seller_text" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:maxLines="1" gcz="bkg" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/ucp_cart_product_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxLines="2" gcz="bkc" />
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/ucp_cart_product_sku" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/ucp_cart_product_sku_text" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" c5_="true" c5d="sac" c5k="@id/ucp_cart_product_sku_chevron" c5s="0.0" c5t="s6t" c62="sac" c66="sac" gcz="bkc" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/ucp_cart_product_sku_chevron" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="4.0dip" c5d="@id/ucp_cart_product_sku_text" c5j="sac" c61="@id/ucp_cart_product_sku_text" c66="@id/ucp_cart_product_sku_text" gdn="@raw/icon_chevron_down" gdq="12.0dip" ge3="12.0dip" ggv="?a30" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?gv" n1:ellipsize="end" n1:id="@id/ucp_cart_product_tag" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxLines="1" gcz="bkh" />
+    </LinearLayout>
+    <X.01Y5 n1:id="@id/ucp_cart_product_top_row_bottom" n1:layout_width="wrap_content" n1:layout_height="wrap_content" bf4="e21" boi="ucp_cart_product_image,ucp_cart_product_info" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/ucp_cart_product_actions" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" c5j="sac" c62="sac" c65="@id/ucp_cart_product_top_row_bottom">
+        <X.10LZ n1:id="@id/ucp_cart_quantity_stepper" n1:layout_width="104.0dip" n1:layout_height="32.0dip" c5d="@id/ucp_cart_delete" c62="sac" c66="@id/ucp_cart_delete" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a34" n1:id="@id/ucp_cart_quantity_limit" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" c62="@id/ucp_cart_quantity_stepper" c65="@id/ucp_cart_quantity_stepper" gcz="bkg" />
+        <X.031L n1:id="@id/ucp_cart_delete" n1:layout_width="wrap_content" n1:layout_height="32.0dip" n1:minWidth="32.0dip" c5j="sac" c66="sac" gc6="false" gc9="ydc" gca="x7g" ge1="@raw/icon_trash_bin" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

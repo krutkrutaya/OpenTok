@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/wf8" n1:background="?cb" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="60.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:layout_gravity="center|top" n1:id="@id/hxq" n1:background="?a1e" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.5dip" c5j="sac" c62="sac" c66="sac" />
+    <FrameLayout n1:id="@id/ywz" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_marginStart="@dimen/vl" n1:layout_marginEnd="@dimen/vl" c5d="sac" c5k="@id/j5j" c5u="0.33" c62="sac" c66="sac" />
+    <LinearLayout n1:id="@id/j5j" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_marginEnd="@dimen/vl" c5d="sac" c5j="sac" c5u="0.66" c61="@id/ywz" c66="sac" />
+    <FrameLayout n1:id="@id/jqp" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_marginStart="@dimen/wb" c5_="true" c5j="@id/j5j" c61="@id/xph" />
+    <FrameLayout n1:id="@id/xph" n1:layout_width="0.0dip" n1:layout_height="fill_parent" c5_="true" c5k="@id/jqp" c62="@id/j5j" />
+    <FrameLayout n1:id="@id/jqw" n1:layout_width="0.0dip" n1:layout_height="fill_parent" c5_="true" c5j="@id/ywz" c62="@id/ywz" />
+    <FrameLayout n1:id="@id/k0k" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_marginEnd="@dimen/wb" c5_="true" c5k="@id/x62" c62="@id/ywz" />
+    <FrameLayout n1:id="@id/x62" n1:layout_width="0.0dip" n1:layout_height="fill_parent" c5_="true" c5j="@id/ywz" c61="@id/k0k" />
+</androidx.constraintlayout.widget.ConstraintLayout>

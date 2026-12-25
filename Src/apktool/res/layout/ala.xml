@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0c15 n1:orientation="horizontal" n1:paddingTop="4.0dip" n1:paddingBottom="4.0dip" n1:layout_width="wrap_content" n1:layout_height="48.0dip" n1:minWidth="100.0dip" n1:paddingStart="4.0dip" n1:paddingEnd="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/d8s" n1:layout_width="40.0dip" n1:layout_height="40.0dip" bw5="@drawable/fpx" fn6="@drawable/fpx" fn7="ff9" />
+    <LinearLayout n1:orientation="vertical" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="6.0dip">
+        <LinearLayout n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="1.0dip">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f9" n1:ellipsize="end" n1:id="@id/r8h" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxLines="1" n1:layout_weight="1.0" gcz="bkh" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f9" n1:id="@id/timeTv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxLines="1" gcz="bkh" />
+        </LinearLayout>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/grg" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="1.0dip" n1:lineSpacingExtra="3.0sp" n1:layout_marginEnd="12.0dip" gcz="bka" />
+        <X.1Mj6 n1:ellipsize="end" n1:id="@id/hkp" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="0.0dip" n1:maxLines="2" />
+        <X.08Zy n1:layout_gravity="start|center" n1:id="@id/s9o" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:layout_marginBottom="4.0dip" />
+        <X.0bwF n1:id="@id/bvd" n1:paddingTop="1.0dip" n1:paddingBottom="1.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="4.0dip" n1:paddingStart="4.0dip" n1:paddingEnd="4.0dip" gcz="bke" />
+        <X.0fkO n1:id="@id/eon" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="4.0dip" />
+        <X.1IpP n1:id="@id/eob" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="4.0dip" />
+        <X.1Mk8 n1:id="@id/twl" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="4.0dip" n1:layout_marginStart="-4.0dip" />
+        <X.1MkV n1:id="@id/qxz" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="4.0dip" n1:layout_marginStart="-4.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:id="@id/cfh" n1:background="@drawable/ajm" n1:paddingLeft="5.0dip" n1:paddingTop="1.0dip" n1:paddingRight="5.0dip" n1:paddingBottom="1.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:layout_marginBottom="4.0dip" n1:maxLines="1" n1:paddingStart="5.0dip" n1:paddingEnd="5.0dip" gcz="bkh" />
+        <X.10qn n1:id="@id/hdm" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="4.0dip" n1:layout_marginEnd="5.0dip" />
+    </LinearLayout>
+</X.0c15>

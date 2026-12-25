@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/gp2" n1:paddingLeft="32.0dip" n1:paddingRight="32.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="32.0dip">
+        <androidx.cardview.widget.CardView n1:id="@id/k5i" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="36.0dip" n1:layout_marginBottom="20.0dip" bj3="@dimen/d9" bj4="6.0dip">
+            <com.bytedance.lighten.loader.SmartImageView n1:id="@id/nen" n1:layout_width="120.0dip" n1:layout_height="120.0dip" n1:scaleType="fitXY" n1:importantForAccessibility="no" fn6="?od" />
+            <LinearLayout n1:gravity="center_vertical" n1:layout_gravity="start|bottom" n1:orientation="horizontal" n1:id="@id/ibl" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="7.0dip" n1:layout_marginStart="10.0dip">
+                <FrameLayout n1:layout_width="14.0dip" n1:layout_height="14.0dip">
+                    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/nqo" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:contentDescription="@null" gdn="@raw/icon_pause_fill" ggv="?f7" />
+                    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/nqj" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:importantForAccessibility="no" gdn="@raw/icon_spinner_normal" ggv="?f7" />
+                    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/nqn" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:contentDescription="@null" gdn="@raw/icon_play_fill" ggv="?f7" />
+                </FrameLayout>
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/tv_timestamp" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxHeight="18.0dip" n1:layout_marginStart="8.0dip" gcz="bkh" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/tv_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="4.0dip" n1:maxLines="2" n1:textAlignment="center" gcz="bjl" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:gravity="center" n1:id="@id/tv_subtitle" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="36.0dip" n1:maxLines="2" n1:textAlignment="center" gcz="bkc" />
+        <X.031L n1:id="@id/c3e" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="8.0dip" gc9="o7y" gca="x7g" />
+        <X.031L n1:id="@id/l3l" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="8.0dip" gc9="o7y" gca="x7g" />
+    </LinearLayout>
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|top" n1:id="@id/ndg" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_margin="16.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_x_mark_small" ggv="?a30" />
+    <X.05hh n1:layout_gravity="center" n1:id="@id/z0u" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="400.0dip" />
+</FrameLayout>

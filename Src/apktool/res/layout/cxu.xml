@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/fep" n1:paddingLeft="@dimen/vl" n1:paddingTop="@dimen/vi" n1:paddingRight="@dimen/vl" n1:paddingBottom="@dimen/vi" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="@dimen/vl" n1:paddingVertical="@dimen/vi" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:paddingEnd="12.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="All" gcz="bjw" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/zh4" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vx" n1:text="Notify for all messages" gcz="bkc" />
+    </LinearLayout>
+    <X.0326 n1:id="@id/v_z" n1:focusable="false" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:checked="false" n1:contentDescription="@null" />
+</LinearLayout>

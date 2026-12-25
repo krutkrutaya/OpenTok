@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:background="?ftn" n1:focusable="true" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <RelativeLayout n1:layout_width="fill_parent" n1:layout_height="56.0dip" n1:layout_marginTop="6.0dip" n1:layout_marginBottom="6.0dip">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/m6f" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_centerInParent="true" n1:importantForAccessibility="no" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="12.0dip" n1:layout_alignParentStart="true" gdn="@raw/icon_color_contact_circle" gdq="36.0dip" ge3="36.0dip" />
+        <LinearLayout n1:orientation="vertical" n1:id="@id/text_container" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="155.0dip" n1:layout_centerVertical="true" n1:layout_toStartOf="@id/j5k" n1:layout_toEndOf="@id/m6f">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/title_tv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="2" gcz="bjw" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?vl" n1:ellipsize="end" n1:id="@id/hnp" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="1.0dip" n1:text="Tell friends to scan QR code to connect" n1:maxLines="1" gcz="bkc" />
+        </LinearLayout>
+        <FrameLayout n1:id="@id/j5k" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_centerInParent="true" n1:layout_alignParentEnd="true">
+            <X.031L n1:layout_gravity="end" n1:id="@id/gji" n1:visibility="gone" n1:layout_width="120.0dip" n1:layout_height="32.0dip" n1:text="@null" n1:layout_marginEnd="16.0dip" gc9="ydc" gca="ufs" />
+            <LinearLayout n1:id="@id/gt8" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="16.0dip">
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/guu" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="1.0dip" gcz="bkc" />
+                <com.bytedance.tux.icon.TuxIconView n1:id="@id/w_q" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:importantForAccessibility="no" gdn="@raw/icon_chevron_right_ltr" gdq="16.0dip" ge3="16.0dip" ggv="?a33" />
+            </LinearLayout>
+        </FrameLayout>
+    </RelativeLayout>
+</FrameLayout>

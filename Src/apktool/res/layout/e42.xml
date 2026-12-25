@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/m0u" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="14.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="16.0dip" c5j="sac" c66="sac" gdn="@raw/icon_x_mark_small" gdq="24.0dip" ge3="24.0dip" ggv="?a30" />
+    <X.02Ko n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_marginTop="14.0dip" n1:layout_marginBottom="44.0dip" n1:fillViewport="true" c5e="@id/tv_service_link" c5j="sac" c62="sac" c65="@id/m0u">
+        <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <LinearLayout n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+                <androidx.appcompat.widget.AppCompatImageView n1:layout_gravity="bottom" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginBottom="6.0dip" n1:src="@raw/icon_bitmap_beans" n1:layout_marginEnd="8.0dip" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_beans_amount" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:textFontWeight="900" />
+            </LinearLayout>
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tv_currency_amount" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" gcz="bjw" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/tv_sandbox_hint" n1:visibility="invisible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:text="[environment:sandbox]" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center_horizontal" n1:id="@id/tv_desc" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:paddingStart="32.0dip" n1:paddingEnd="32.0dip" gcz="bjv" />
+            <RelativeLayout n1:id="@id/vrd" n1:background="@drawable/cvl" n1:paddingLeft="12.0dip" n1:paddingTop="8.0dip" n1:paddingRight="12.0dip" n1:paddingBottom="8.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip">
+                <com.bytedance.tux.icon.TuxIconView n1:id="@id/lzp" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:layout_centerVertical="true" n1:importantForAccessibility="no" gdn="@raw/icon_info_circle" ggv="?a33" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tv_access_pass_note" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_centerVertical="true" n1:layout_marginStart="8.0dip" n1:layout_toEndOf="@id/lzp" gcz="bkc" />
+            </RelativeLayout>
+        </LinearLayout>
+    </X.02Ko>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="none" n1:gravity="start" n1:id="@id/tv_service_link" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginBottom="16.0dip" n1:paddingStart="1.0dip" n1:paddingEnd="1.0dip" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" n1:labelFor="@id/fk4" c5e="@id/eff" c5j="sac" c62="sac" gcz="bkc" />
+    <X.039z n1:id="@id/fk4" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="3.0dip" n1:checked="true" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="8.0dip" c62="sac" c66="@id/tv_service_link" gce="fmn" gcf="ydc" />
+    <X.031L n1:textColor="?a1g" n1:id="@id/eff" n1:layout_width="0.0dip" n1:layout_height="52.0dip" n1:layout_marginBottom="16.0dip" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" c5d="sac" c5j="sac" c62="sac" gc6="true" />
+</androidx.constraintlayout.widget.ConstraintLayout>

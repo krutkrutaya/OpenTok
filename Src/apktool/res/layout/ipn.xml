@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="?a0z" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:textDirection="locale" n1:layoutDirection="locale" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:id="@id/o92" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c65="@id/toolbar">
+        <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0">
+            <com.bytedance.tux.icon.TuxIconView n1:layout_width="130.0dip" n1:layout_height="96.0dip" n1:importantForAccessibility="no" gdn="@drawable/fpi" gdq="96.0dip" ge3="130.0dip" />
+            <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:paddingTop="16.0dip" n1:paddingBottom="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="48.0dip" n1:paddingEnd="48.0dip">
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@string/o2x" n1:textAlignment="center" gcz="bk_" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tvErrorMessage" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:text="@null" n1:textAlignment="center" gcz="bk_" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout n1:orientation="vertical" n1:id="@id/o93" n1:paddingTop="16.0dip" n1:paddingBottom="@dimen/bcx" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <LinearLayout n1:gravity="center" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="20.0dip" n1:paddingEnd="20.0dip">
+                <X.031L n1:id="@id/ect" n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:text="@null" gc9="o7y" gca="x7g" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <X.01VJ n1:id="@id/toolbar" n1:background="?a11" n1:layout_width="fill_parent" n1:layout_height="@dimen/bdb" n1:layoutDirection="locale" bor="0.0dip" bos="0.0dip" c66="sac">
+        <include layout="@layout/iry" />
+    </X.01VJ>
+    <X.10LI n1:id="@id/goc" n1:background="?a0z" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5e="@id/e24" c65="@id/toolbar">
+        <LinearLayout n1:orientation="vertical" n1:id="@id/goh" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <include n1:id="@id/o99" n1:layout_width="fill_parent" n1:layout_height="wrap_content" layout="@layout/iri" />
+            <LinearLayout n1:orientation="vertical" n1:id="@id/uiv" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <include layout="@layout/is3" />
+                <include layout="@layout/is2" />
+                <include layout="@layout/is1" />
+            </LinearLayout>
+            <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:id="@id/uit" n1:paddingTop="24.0dip" n1:paddingBottom="24.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tvProductError" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:textAlignment="center" gcz="bk_" />
+                <X.031L n1:id="@id/ecp" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:text="@null" gca="x7g" />
+            </LinearLayout>
+            <include n1:id="@id/o8z" n1:layout_width="fill_parent" n1:layout_height="60.0dip" n1:layout_marginTop="-16.0dip" layout="@layout/isa" />
+            <LinearLayout n1:orientation="vertical" n1:background="@drawable/fok" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="-20.0dip">
+                <include n1:id="@id/o9d" n1:layout_width="fill_parent" n1:layout_height="wrap_content" layout="@layout/irk" />
+                <include n1:id="@id/o9y" n1:layout_width="fill_parent" n1:layout_height="wrap_content" layout="@layout/irv" />
+                <include n1:id="@id/o9t" n1:layout_width="fill_parent" n1:layout_height="wrap_content" layout="@layout/iru" />
+            </LinearLayout>
+        </LinearLayout>
+    </X.10LI>
+    <LinearLayout n1:orientation="vertical" n1:id="@id/e24" n1:tag="4992:105830" n1:background="?a11" n1:paddingBottom="@dimen/bcx" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layoutDirection="locale" c5d="sac">
+        <View n1:background="?a1e" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+        <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:gravity="center" n1:id="@id/tvRetryMessage" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="16.0dip" n1:text="@null" gcz="bk_" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a34" n1:gravity="center" n1:id="@id/tvOutOfStockMessage" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="16.0dip" n1:text="@null" gcz="bk_" />
+            <X.036W n1:id="@id/ucp_cart_feedback_bar" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+            <LinearLayout n1:orientation="horizontal" n1:id="@id/ucp_layout_legacy_bottom_buttons" n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:layout_marginStart="20.0dip" n1:layout_marginEnd="20.0dip">
+                <FrameLayout n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0">
+                    <X.031L n1:gravity="center" n1:id="@id/ec9" n1:tag="I4992:105830;511:59400;8080:64400" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:text="@null" gc9="o7y" gca="ufs" />
+                    <ProgressBar n1:layout_gravity="center" n1:id="@id/ec_" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:indeterminate="true" n1:indeterminateTint="@android:color/white" style="?android:progressBarStyleSmall" />
+                </FrameLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <FrameLayout n1:id="@id/ucp_platform_coupon_bar_host" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginBottom="8.0dip" c5e="@id/e24" c5j="sac" c62="sac" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/ucp_back_to_top" n1:background="@drawable/foi" n1:padding="10.0dip" n1:focusable="true" n1:visibility="gone" n1:clickable="true" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="32.0dip" n1:contentDescription="@null" c5e="@id/e24" c60="sac" gdn="@raw/icon_arrow_to_top" gdq="20.0dip" ge3="20.0dip" ggv="?a32" />
+    <FrameLayout n1:id="@id/ucp_half_top_bar" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/bd1" c66="sac">
+        <include layout="@layout/irf" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

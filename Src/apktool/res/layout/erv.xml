@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/tyj" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="22.0dip"
+      xmlns:n1="http://schemas.android.com/apk/res/android">
+        <FrameLayout n1:id="@id/tyi" n1:layout_width="22.0dip" n1:layout_height="22.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="4.0dip" c5d="@id/tyg" c5k="@id/tyg" c5s="0.0" c5t="s6t" c62="sac" c66="@id/tyg">
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/tyk" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            <com.bytedance.lighten.loader.SmartImageView n1:id="@id/tyh" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        </FrameLayout>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a31" n1:id="@id/tyg" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginEnd="6.0dip" c5d="sac" c5k="@id/tyf" c61="@id/tyi" c66="sac" gcz="bje" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a31" n1:ellipsize="end" n1:id="@id/tyf" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginEnd="3.0dip" c5_="true" c5b="@id/tyg" c5k="@id/tyc" c61="@id/tyg" gcz="bjp" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/tyc" n1:layout_width="7.0dip" n1:layout_height="14.0dip" n1:importantForAccessibility="no" c5d="@id/tyf" c5j="sac" c61="@id/tyf" c66="@id/tyf" gdn="@raw/icon_chevron_right_slim_thin_ltr" ggv="?a33" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.0380 n2:textColor="?a30" n2:gravity="start" n2:id="@id/tye" n2:visibility="gone" n2:layout_width="fill_parent" n2:layout_height="wrap_content" n2:lineSpacingMultiplier="1.3" n2:textDirection="locale" n2:textAlignment="viewStart" bls="7" fv7="false" gcz="bk_"
+      xmlns:n2="http://schemas.android.com/apk/res/android" />
+    <androidx.constraintlayout.widget.ConstraintLayout n3:id="@id/tyn" n3:visibility="gone" n3:layout_width="fill_parent" n3:layout_height="wrap_content" n3:minHeight="20.0dip"
+      xmlns:n3="http://schemas.android.com/apk/res/android">
+        <com.bytedance.tux.input.TuxTextView n3:textColor="?a33" n3:ellipsize="end" n3:id="@id/tym" n3:layout_width="wrap_content" n3:layout_height="wrap_content" n3:maxLines="1" c5_="true" c5d="sac" c5k="@id/tyd" c5s="0.0" c5t="s6t" c62="sac" c66="sac" gcz="bkg" />
+        <X.031h n3:id="@id/tyd" n3:layout_width="wrap_content" n3:layout_height="wrap_content" n3:layout_marginStart="4.0dip" c5d="sac" c5j="sac" c61="@id/tym" c66="sac" gbq="x_small" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</merge>

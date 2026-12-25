@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:orientation="horizontal" n1:id="@id/md7" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/mdb" n1:background="@drawable/cf1" n1:layout_width="1.0dip" n1:layout_height="1.0dip" />
+    <LinearLayout n1:gravity="center_vertical" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <com.bytedance.tux.input.TuxTextView n1:gravity="center" n1:id="@id/md8" n1:background="@drawable/cf0" n1:paddingLeft="24.0dip" n1:paddingTop="4.0dip" n1:paddingRight="24.0dip" n1:paddingBottom="4.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="😍" n1:paddingHorizontal="24.0dip" n1:paddingVertical="4.0dip" gcz="@integer/k" />
+        <LinearLayout n1:gravity="center" n1:orientation="horizontal" n1:id="@id/md9" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minWidth="88.0dip">
+            <ImageView n1:layout_gravity="center" n1:id="@id/md_" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+            <com.bytedance.tux.input.TuxTextView n1:id="@id/mda" n1:background="@drawable/cf0" n1:paddingLeft="0.0dip" n1:paddingTop="0.0dip" n1:paddingRight="0.0dip" n1:paddingBottom="0.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:paddingHorizontal="0.0dip" n1:paddingVertical="0.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/hp6" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.02Ko n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:overScrollMode="never">
+        <FrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <X.03G6 n1:id="@id/hpd" n1:layout_width="fill_parent" n1:layout_height="54.0dip" n1:elevation="0.0dip" gga="false" ggb="false" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="start|center" n1:id="@id/hpb" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="54.0dip" n1:paddingStart="24.0dip" gcz="bjw" />
+        </FrameLayout>
+    </X.02Ko>
+    <View n1:id="@id/hpc" n1:background="?a1e" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+    <X.08Q8 n1:id="@id/hpa" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+</LinearLayout>

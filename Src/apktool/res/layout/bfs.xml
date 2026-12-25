@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.tux.widget.RadiusLayout n1:layout_width="124.0dip" n1:layout_height="200.0dip" bpb="@dimen/wb" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/zl1" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:contentDescription="@null" />
+    <FrameLayout n1:id="@id/zl5" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/zl2" n1:padding="8.0dip" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:scaleType="centerCrop" gdn="@raw/icon_play_fill" ggv="?f6" />
+    <LinearLayout n1:layout_gravity="bottom" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="4.0dip" n1:layout_marginRight="4.0dip" n1:layout_marginHorizontal="4.0dip">
+        <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="6.0dip">
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:scaleType="fitCenter" gdn="@raw/icon_music_note" ggv="?f6" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:layout_gravity="center" n1:id="@id/zl3" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:scrollHorizontally="true" n1:singleLine="true" n1:marqueeRepeatLimit="marquee_forever" />
+        </LinearLayout>
+        <X.031L n1:layout_gravity="center" n1:id="@id/zl4" n1:paddingTop="8.199982dip" n1:paddingBottom="8.199982dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="8.0dip" n1:layout_marginRight="8.0dip" n1:layout_marginBottom="8.0dip" n1:layout_marginHorizontal="8.0dip" n1:paddingVertical="8.199982dip" gc9="ydc" gca="ufs" gdn="@raw/icon_video_fill" ggv="@android:color/white" />
+    </LinearLayout>
+</com.bytedance.tux.widget.RadiusLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.030o n1:gravity="center_vertical" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_alignParentTop="true" by6="true" ft0="true" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <RelativeLayout n1:layout_width="fill_parent" n1:layout_height="52.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:id="@id/f5n" n1:paddingLeft="12.0dip" n1:paddingRight="12.0dip" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:text="@string/fs2" n1:layout_alignParentLeft="true" n1:layout_alignParentStart="true" n1:paddingHorizontal="12.0dip" gcz="bjv" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:id="@id/zpe" n1:paddingLeft="12.0dip" n1:paddingRight="12.0dip" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:text="@string/vc9" n1:layout_alignParentRight="true" n1:layout_alignParentEnd="true" n1:paddingHorizontal="12.0dip" gcz="bjw" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/ipg" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:shadowColor="#26000000" n1:shadowRadius="2.0" n1:layout_centerInParent="true" gcz="bjl" />
+    </RelativeLayout>
+    <X.033b n1:id="@id/irv" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</X.030o>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="45.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/n3z" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:contentDescription="@null" n1:layout_marginStart="20.0dip" c5d="@id/n5q" c62="sac" c66="@id/n5q" ggv="?a33" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/n5q" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:textAlignment="viewStart" gcz="bjw" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/n5r" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:textAlignment="viewEnd" n1:paddingStart="12.0dip" n1:layout_marginEnd="8.0dip" c5d="sac" c5k="@id/n4w" c66="sac" c6s="8.0dip" gcz="bkc" />
+    <View n1:id="@id/n4w" n1:background="@drawable/bz6" n1:visibility="gone" n1:layout_width="8.0dip" n1:layout_height="8.0dip" n1:layout_marginEnd="8.0dip" c5d="sac" c5k="@id/n31" c66="sac" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/n5p" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="3" n1:textAlignment="viewStart" gcz="bkc" />
+    <X.01Y5 n1:id="@id/n5n" n1:layout_width="wrap_content" n1:layout_height="wrap_content" bf3="false" bf4="ywk" boi="n5r,n4w,n31" />
+    <X.0245 n1:orientation="horizontal" n1:id="@id/n5o" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="12.0dip" n1:layout_marginStart="10.0dip" n1:layout_marginEnd="8.0dip" boi="n5q,n5p" bx2="0.0" bx3="8.0dip" bx4="s6t" bxa="ff8" bxc="4.0dip" bxd="s6t" bxe="fg5" c5d="sac" c5k="@id/n5n" c61="@id/n3z" c66="sac" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/n31" n1:layout_width="8.0dip" n1:layout_height="16.0dip" n1:contentDescription="@null" n1:layout_marginEnd="20.0dip" c5d="sac" c5j="sac" c66="sac" gdn="@raw/icon_chevron_right_slim_thin_ltr" ggv="?a33" />
+</androidx.constraintlayout.widget.ConstraintLayout>

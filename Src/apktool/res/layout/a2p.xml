@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:orientation="vertical" n1:background="?f6" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <ViewStub n1:layout_gravity="top" n1:id="@id/zcr" n1:layout_width="fill_parent" n1:layout_height="48.0dip" />
+        <RelativeLayout n1:id="@id/ff1" n1:background="@drawable/ann" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="@dimen/i2" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="4.0dip">
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/wzk" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginLeft="4.0dip" n1:layout_centerVertical="true" n1:layout_marginStart="4.0dip" n1:layout_alignParentStart="true" gdn="@raw/icon_magnifying_glass" ggv="?a33" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="@color/d6" n1:id="@id/txt_element_search_hint" n1:background="@null" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="4.0dip" n1:layout_toRightOf="@id/wzk" n1:layout_centerVertical="true" gcz="bjq" />
+        </RelativeLayout>
+        <X.034Z n1:id="@id/psr" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <X.0FN4 n1:id="@id/pue" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip">
+            <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <androidx.recyclerview.widget.RecyclerView n1:orientation="vertical" n1:id="@id/vo3" n1:clipToPadding="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            </LinearLayout>
+        </X.0FN4>
+    </LinearLayout>
+    <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:id="@id/oci" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="@color/cy" n1:id="@id/txt_empty1" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bjo" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="@color/d6" n1:id="@id/txt_empty2" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:text="@null" gcz="bk_" />
+    </LinearLayout>
+</FrameLayout>

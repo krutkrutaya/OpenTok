@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="start" n1:id="@id/tvTitle" n1:paddingTop="16.0dip" n1:paddingBottom="8.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="40.0dip" gcz="bjs" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/fnf" n1:paddingLeft="16.0dip" n1:paddingTop="8.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="16.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="16.0dip">
+        <X.1DJP n1:id="@id/wbt" n1:layout_width="114.0dip" n1:layout_height="152.0dip" c62="sac" c66="sac" />
+        <X.039t n1:id="@id/n7v" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginStart="12.0dip" c5d="@id/wbt" c61="@id/wbt" gbo="y5d" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/tvFirstVideoAuthorName" n1:layout_width="0.0dip" n1:layout_height="16.0dip" n1:maxLines="1" n1:layout_marginStart="4.0dip" c5d="@id/n7v" c5j="sac" c5u="1.0" c61="@id/n7v" c66="@id/n7v" gcz="bkg" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/tvFirstVideoTitle" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="5" n1:layout_marginStart="12.0dip" c5e="@id/n7v" c5j="sac" c61="@id/wbt" c66="@id/wbt" c67="0.0" gcz="bkc" />
+        <X.01Y7 n1:id="@id/k08" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" boi="tvFirstVideoTitle,n7v,tvFirstVideoAuthorName" />
+        <X.1DJP n1:id="@id/wbu" n1:visibility="gone" n1:layout_width="114.0dip" n1:layout_height="152.0dip" n1:layout_marginStart="8.0dip" c61="@id/wbt" c66="@id/wbt" />
+        <X.1DJP n1:id="@id/wbv" n1:visibility="gone" n1:layout_width="114.0dip" n1:layout_height="152.0dip" n1:layout_marginStart="8.0dip" c5j="sac" c61="@id/wbu" c66="@id/wbu" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.recyclerview.widget.RecyclerView n1:id="@id/wi2" n1:paddingTop="8.0dip" n1:paddingBottom="16.0dip" n1:visibility="gone" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:overScrollMode="always" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" />
+</LinearLayout>

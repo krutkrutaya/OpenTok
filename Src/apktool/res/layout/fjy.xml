@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/k65" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.05ms n1:layout_width="100.0dip" n1:layout_height="100.0dip" n1:layout_marginTop="-50.0dip" n1:layout_marginEnd="-50.0dip" gc4="0.2" gcv="0.0" gfs="?es" gg7="v_p" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:layout_gravity="end" n1:id="@id/tv_video_duration" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:shadowColor="?a1e" n1:shadowDx="0.0" n1:shadowDy="0.0" n1:shadowRadius="2.0" n1:layout_marginEnd="8.0dip" gcz="bkh" />
+</FrameLayout>

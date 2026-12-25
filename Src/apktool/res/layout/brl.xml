@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/ful" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="8.0dip" n1:contentDescription="@null" n1:layout_marginEnd="8.0dip" c5j="sac" c66="sac" gdn="@raw/icon_x_mark_small" ggv="?a30" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/title_tv" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="32.0dip" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" c5j="sac" c62="sac" c66="sac" gcz="bjh" />
+    <ListView n1:id="@id/hb7" n1:layout_width="0.0dip" n1:layout_height="160.0dip" n1:layout_marginTop="20.0dip" n1:listSelector="@color/da" n1:divider="@null" n1:choiceMode="singleChoice" c5j="@id/title_tv" c62="@id/title_tv" c65="@id/title_tv" />
+    <X.0335 n1:id="@id/zhl" n1:visibility="invisible" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="32.0dip" c5d="sac" c5j="@id/title_tv" c62="@id/title_tv" c65="@id/hb7" gc9="o7y" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.034Y n1:id="@id/vo3" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" c4h="rank" />
+    <FrameLayout n1:id="@id/k4k" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="64.0dip" n1:layout_marginBottom="0.0dip" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/xcg" n1:layout_width="fill_parent" n1:layout_height="64.0dip" n1:minHeight="64.0dip">
+        <View n1:background="@color/a4g" n1:layout_width="0.0dip" n1:layout_height="0.5dip" c5e="sac" c5j="sac" c62="sac" />
+        <FrameLayout n1:id="@id/vc7" n1:layout_width="42.0dip" n1:layout_height="0.0dip" n1:layout_marginTop="@dimen/b83" n1:layout_marginBottom="@dimen/b83" c5d="sac" c62="sac" c66="sac">
+            <ImageView n1:layout_gravity="center" n1:id="@id/vc6" n1:visibility="invisible" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:src="@drawable/exg" />
+            <X.030i n1:textSize="15.0dip" n1:textColor="?a38" n1:ellipsize="end" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/vc5" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="38.0dip" n1:maxLines="2" n1:includeFontPadding="false" n1:layoutDirection="ltr" bxt="e04" style="@style/a_l" />
+        </FrameLayout>
+        <FrameLayout n1:id="@id/kjf" n1:layout_width="@dimen/b7v" n1:layout_height="@dimen/b7v" n1:layout_marginStart="34.0dip" c5d="sac" c62="sac" c66="sac">
+            <ImageView n1:layout_gravity="center" n1:id="@id/user_avatar" n1:padding="3.0dip" n1:layout_width="@dimen/b7x" n1:layout_height="@dimen/b7x" n1:scaleType="fitXY" />
+            <X.0353 n1:layout_gravity="center" n1:id="@id/na7" n1:layout_width="@dimen/b7v" n1:layout_height="@dimen/b7v" />
+        </FrameLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/wct" n1:layout_width="0.0dip" n1:layout_height="fill_parent" c5j="sac" c61="@id/kjf">
+            <LinearLayout n1:orientation="vertical" n1:id="@id/pld" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="@dimen/b8c" n1:layout_marginEnd="@dimen/b8b" c59="true" c5_="true" c5d="sac" c5k="@id/ticket_count" c5s="0.0" c62="sac" c66="sac">
+                <LinearLayout n1:orientation="horizontal" n1:id="@id/po9" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+                    <X.030i n1:textSize="15.0dip" n1:textColor="?f8i" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/r8f" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:includeFontPadding="false" n1:layout_weight="1.0" n1:layout_marginEnd="8.0dip" style="@style/a_x" />
+                    <X.035W n1:layout_gravity="center" n1:orientation="horizontal" n1:id="@id/h34" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="6.0dip" />
+                    <X.034Y n1:layout_gravity="center" n1:id="@id/wk9" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="2.0dip" />
+                </LinearLayout>
+                <X.030i n1:textColor="?fax" n1:ellipsize="end" n1:gravity="center" n1:id="@id/tv_bottom_bar_label" n1:background="@drawable/eav" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="20.0dip" n1:layout_marginTop="4.0dip" n1:maxLines="1" n1:paddingStart="6.0dip" n1:paddingEnd="2.0dip" style="@style/aa3" />
+                <FrameLayout n1:id="@id/k6z" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+                    <X.030i n1:textSize="@dimen/b7a" n1:textColor="?f5s" n1:ellipsize="end" n1:id="@id/tv_gap_description" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxLines="2" n1:includeFontPadding="false" style="@style/aa3" />
+                    <X.030i n1:textSize="@dimen/b7a" n1:textColor="?f5s" n1:ellipsize="end" n1:id="@id/tv_gap_description_loop" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxLines="2" n1:includeFontPadding="false" fq3="true" style="@style/aa3" />
+                </FrameLayout>
+                <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/pi7" n1:background="@drawable/eak" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="24.0dip" n1:layout_marginTop="6.0dip">
+                    <X.0353 n1:id="@id/na5" n1:visibility="gone" n1:layout_width="@dimen/b7w" n1:layout_height="@dimen/b7w" n1:scaleType="fitXY" />
+                    <X.030i n1:textColor="?faq" n1:ellipsize="end" n1:gravity="start|center" n1:id="@id/tv_user_reputation_name" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="24.0dip" n1:maxLines="1" n1:textAlignment="viewStart" n1:layout_marginStart="2.0dip" c5p="@dimen/b8f" style="@style/aa1" />
+                </LinearLayout>
+            </LinearLayout>
+            <X.030i n1:textColor="@color/d6" n1:gravity="end" n1:id="@id/ticket_count" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="100.0dip" n1:layout_marginStart="24.0dip" n1:layout_marginEnd="16.0dip" c5d="sac" c5k="@id/elp" c66="sac" style="@style/aa3" />
+            <X.0367 n1:id="@id/elp" n1:visibility="invisible" n1:layout_width="wrap_content" n1:layout_height="28.0dip" n1:maxWidth="124.0dip" n1:minWidth="70.0dip" n1:text="@null" n1:layout_marginEnd="@dimen/b8a" bd8="true" bdg="14.0dip" bky="true" c5d="sac" c5j="sac" c66="sac" style="@style/a95" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <View n1:id="@id/view_red_dot" n1:background="@drawable/exz" n1:visibility="gone" n1:layout_width="8.0dip" n1:layout_height="8.0dip" n1:layout_marginEnd="32.0dip" c5d="sac" c5j="sac" c66="sac" />
+        <X.0353 n1:id="@id/nun" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:scaleType="fitCenter" n1:layout_marginEnd="16.0dip" c5d="sac" c5j="sac" c66="sac" />
+        <X.030i n1:textColor="?a33" n1:id="@id/tv_info" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="16.0dip" c5d="sac" c5j="sac" c5s="0.0" c61="@id/kjf" c66="sac" style="@style/aa1" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

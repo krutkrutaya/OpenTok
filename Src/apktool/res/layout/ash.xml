@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:layout_gravity="center_vertical" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="start|center" n1:id="@id/rm1" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:textDirection="locale" n1:textAlignment="viewStart" gcz="bk_" />
+    <include n1:layout_width="wrap_content" n1:layout_height="wrap_content" layout="@layout/art" />
+    <X.08Vv n1:id="@id/r6w" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:layout_marginBottom="2.0dip" />
+    <com.ss.android.ugc.aweme.relation.label.RelationLabelTextView n1:textColor="?vl" n1:id="@id/vrx" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:layout_marginBottom="2.0dip" n1:maxLines="1" gcz="bkc" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="start|center" n1:id="@id/rmb" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:textDirection="locale" n1:textAlignment="viewStart" gcz="bk_" />
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/rna" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip">
+        <ImageView n1:layout_gravity="center_vertical" n1:id="@id/vva" n1:layout_width="2.0dip" n1:layout_height="14.0dip" n1:layout_marginTop="0.8000001dip" n1:src="@drawable/am0" n1:scaleType="fitXY" n1:contentDescription="@null" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:layout_gravity="center_vertical" n1:id="@id/rnb" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="6.0dip" n1:maxLines="1" n1:layout_marginStart="6.0dip" gcz="bk_" />
+    </LinearLayout>
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/v82" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/qjw" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="7.0dip" />
+    <X.032b n1:id="@id/rmd" n1:layout_width="42.0dip" n1:layout_height="56.0dip" n1:layout_marginTop="4.0dip" fn6="?c6" />
+    <X.032b n1:id="@id/rmq" n1:visibility="gone" n1:layout_width="30.0dip" n1:layout_height="30.0dip" n1:layout_marginTop="4.0dip" />
+    <X.032d n1:id="@id/rmy" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" />
+</LinearLayout>

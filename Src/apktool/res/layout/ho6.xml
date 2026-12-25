@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0P1A n1:id="@id/toolbar_icon_bg" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:layout_marginStart="8.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/toolbar_icon_container" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <X.0353 n1:id="@id/toolbar_icon" n1:layout_width="24.0dip" n1:layout_height="24.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</X.0P1A>

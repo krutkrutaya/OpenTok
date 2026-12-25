@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/foh" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/glc" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c62="sac" c66="sac" />
+    <View n1:id="@id/wfb" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c62="sac" c66="sac" />
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/wtf" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c62="sac" c66="sac" />
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/wtg" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c62="sac" c66="sac" />
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/wth" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c62="sac" c66="sac" />
+    <FrameLayout n1:id="@id/btd" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c62="sac" c66="sac" />
+    <ViewStub n1:id="@id/y7y" n1:layout="@layout/c84" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c62="sac" c66="sac" />
+    <FrameLayout n1:id="@id/wxs" n1:fitsSystemWindows="true" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5e="@id/ify" c5j="sac" c62="sac" c66="sac">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/pwt" n1:background="@color/da" n1:focusable="true" n1:focusableInTouchMode="true" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <FrameLayout n1:id="@id/wvo" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c66="sac" />
+            <View n1:id="@id/gpb" n1:background="?od" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.5dip" c65="@id/wvo" />
+            <X.0ykg n1:id="@id/zgf" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c65="@id/wvo">
+                <FrameLayout n1:id="@id/w2f" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+                <FrameLayout n1:id="@id/znm" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+                <FrameLayout n1:id="@id/zne" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            </X.0ykg>
+            <androidx.viewpager2.widget.ViewPager2 n1:id="@id/ih2" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c65="@id/wvo" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <ViewStub n1:layout_gravity="end|bottom" n1:id="@id/qjs" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="80.0dip" n1:layout_marginEnd="16.0dip" />
+    </FrameLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a1g" n1:id="@id/hd4" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Refactor page" c62="sac" c66="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

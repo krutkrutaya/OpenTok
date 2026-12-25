@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.035H n1:id="@id/uhg" n1:layout_width="fill_parent" n1:layout_height="wrap_content" b_h="?a30" gcb="hux" gdn="@raw/icon_plus" gh0="@null" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/grs" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="48.0dip" n1:layout_marginRight="18.0dip" n1:layout_below="@id/uhg" n1:layout_marginStart="48.0dip" n1:layout_marginEnd="18.0dip">
+        <View n1:id="@id/j4p" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="11.0dip" />
+        <LinearLayout n1:gravity="center_vertical" n1:orientation="vertical" n1:id="@id/ugy" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    </LinearLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a1g" n1:id="@id/uh1" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_centerVertical="true" n1:layout_marginEnd="32.0dip" n1:layout_alignParentEnd="true" gcz="bjq" />
+</RelativeLayout>

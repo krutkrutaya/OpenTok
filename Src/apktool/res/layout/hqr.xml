@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/fqg" n1:background="@drawable/dt8" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="108.0dip" n1:layout_marginLeft="20.0dip" n1:layout_marginRight="20.0dip" n1:layout_marginBottom="14.0dip" n1:paddingStart="16.0dip" n1:paddingEnd="8.0dip" n1:layout_marginHorizontal="20.0dip" n1:paddingVertical="12.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:id="@id/tv_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:textAlignment="viewStart" n1:layout_marginEnd="8.0dip" c5e="@id/tv_rule_subtitle" c62="sac" c66="sac" c68="s6t" style="@style/a_n" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="8.0dip" c5d="@id/tv_title" c61="@id/tv_title" c66="@id/tv_title">
+        <X.036N n1:id="@id/eg9" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c62="sac" c66="sac" />
+        <com.bytedance.tux.tag.TuxTag n1:id="@id/tv_new_tag" n1:paddingTop="1.0dip" n1:paddingBottom="1.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:paddingStart="4.0dip" n1:paddingEnd="4.0dip" n1:layout_marginStart="4.0dip" c62="sac" c66="sac" gbr="?f_5" ggh="true" ggi="tiny" ggj="?f_2" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.030i n1:textColor="?fap" n1:id="@id/tv_rule_subtitle" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:textAlignment="viewStart" c5d="sac" c5k="@id/nvp" c62="@id/tv_title" c65="@id/tv_title" style="@style/aa1" />
+    <X.0353 n1:id="@id/nvp" n1:visibility="visible" n1:layout_width="94.0dip" n1:layout_height="84.0dip" c5d="sac" c5j="sac" c66="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

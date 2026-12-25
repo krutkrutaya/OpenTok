@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/x1s" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/fhb" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/x1p" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_gravity="center_vertical" n1:orientation="vertical" n1:id="@id/x59" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="16.0dip" n1:visibility="gone" n1:clickable="true" n1:longClickable="true" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/x5a" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:singleLine="true" n1:layout_centerVertical="true" c5e="@id/x5_" c5w="sac" c62="sac" c66="sac" c68="s6t" gcz="bjp" />
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/x5_" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" c5d="sac" c65="@id/x5a" c68="s6t">
+            <com.bytedance.tux.widget.RadiusLayout n1:id="@id/x5c" n1:layout_width="64.0dip" n1:layout_height="64.0dip" bpb="@dimen/cz" c5d="sac" c5w="sac" c62="sac" c65="@id/x5a" c68="s6t" fp6="?a1e" fp9="0.5dip">
+                <com.bytedance.lighten.loader.SmartImageView n1:id="@id/x5b" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            </com.bytedance.tux.widget.RadiusLayout>
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/x5e" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginBottom="2.0dip" n1:maxLines="1" n1:singleLine="true" c5e="@id/x5d" c5j="sac" c5s="0.0" c5t="s6t" c5x="@id/x5c" c60="sac" c61="@id/x5c" c66="@id/x5c" c68="s6t" gcz="bka" />
+            <X.0RNQ n1:textColor="?a32" n1:id="@id/x5d" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" c5d="@id/x5c" c5j="sac" c5s="0.0" c5t="s6t" c5x="@id/x5c" c60="sac" c61="@id/x5c" c65="@id/x5e" c68="s6t" gcz="bkc" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

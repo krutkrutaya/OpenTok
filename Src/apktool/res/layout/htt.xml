@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:background="@drawable/f_d" n1:layout_width="75.0dip" n1:layout_height="100.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="8.0dip" n1:layout_marginStart="16.0dip" c5d="sac" c62="sac" c66="sac" />
+    <X.0353 n1:id="@id/t5_" n1:layout_width="75.0dip" n1:layout_height="100.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="8.0dip" n1:layout_marginStart="16.0dip" c5d="sac" c62="sac" c66="sac" frv="12.0dip" />
+    <FrameLayout n1:layout_width="75.0dip" n1:layout_height="100.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="8.0dip" n1:layout_marginStart="16.0dip" c5d="sac" c62="sac" c66="sac">
+        <LinearLayout n1:layout_gravity="start|top" n1:orientation="horizontal" n1:id="@id/t56" n1:background="@drawable/fdv" n1:paddingTop="3.0dip" n1:paddingBottom="3.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_margin="5.0dip" n1:paddingStart="6.0dip" n1:paddingEnd="6.0dip">
+            <X.0353 n1:layout_gravity="center_vertical" n1:id="@id/t57" n1:layout_width="10.0dip" n1:layout_height="10.0dip" n1:layout_marginEnd="2.0dip" />
+            <X.030i n1:textColor="?f9a" n1:layout_gravity="center_vertical" n1:id="@id/t58" n1:layout_width="wrap_content" n1:layout_height="wrap_content" style="@style/aa8" />
+        </LinearLayout>
+    </FrameLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="0.0dip" n1:layout_height="100.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5d="sac" c5k="@id/t5c" c61="@id/t5_" c66="sac">
+        <X.030i n1:textColor="?fan" n1:ellipsize="end" n1:id="@id/t5b" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="2" n1:textAlignment="viewStart" c62="sac" c66="sac" c68="s6t" style="@style/a_n" />
+        <X.030i n1:textColor="?fap" n1:ellipsize="end" n1:id="@id/t55" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxLines="2" n1:textAlignment="viewStart" c62="sac" c65="@id/t5b" style="@style/a_y" />
+        <X.030i n1:textColor="?fap" n1:ellipsize="end" n1:id="@id/t59" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" n1:maxLines="1" c5d="sac" c62="sac" c65="@id/t55" style="@style/a_y" />
+        <X.030i n1:textColor="?fap" n1:ellipsize="end" n1:id="@id/t5a" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:maxLines="1" c5d="sac" c62="sac" c65="@id/t55" style="@style/a_y" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.0367 n1:id="@id/t5c" n1:layout_width="64.0dip" n1:layout_height="32.0dip" n1:text="@null" n1:layout_marginEnd="16.0dip" c5d="sac" c5j="sac" c66="sac" style="@style/a9l" />
+</androidx.constraintlayout.widget.ConstraintLayout>

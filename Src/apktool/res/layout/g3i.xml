@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.tux.widget.RadiusLayout n1:background="?a0v" n1:paddingTop="11.0dip" n1:paddingBottom="11.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" bpb="@dimen/d3" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_csp_query_text" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginEnd="12.0dip" c5d="sac" c5k="@id/lwm" c62="sac" c66="sac" gcz="bk_" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/lwm" n1:focusable="false" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" c5d="sac" c5j="sac" c66="sac" gdn="@raw/icon_arrow_right_ltr" ggv="?a30" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.bytedance.tux.widget.RadiusLayout>

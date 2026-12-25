@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ss.android.ugc.aweme.base.widget.FixedRatioFrameLayout n1:id="@id/wfp" n1:background="?vg" n1:layout_width="fill_parent" n1:layout_height="0.0dip" bxz="k2u" gjp="0.63" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0RF8 n1:id="@id/cover" n1:layout_width="fill_parent" n1:layout_height="fill_parent" bc0="ke9" bui="?a2n" c88="180.0dip" />
+    <ViewStub n1:id="@id/vk5" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <LinearLayout n1:layout_gravity="bottom" n1:orientation="vertical" n1:id="@id/pi5" n1:background="@drawable/d7b" n1:paddingLeft="7.0dip" n1:paddingRight="7.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="7.0dip" n1:paddingEnd="7.0dip">
+        <ViewStub n1:id="@id/zbu" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="6.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:id="@id/desc" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="4.0dip" n1:maxLines="3" gcz="bk_" />
+        <LinearLayout n1:layout_gravity="bottom" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="6.0dip">
+            <X.039s n1:id="@id/d3t" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:layout_marginRight="3.0dip" n1:layout_marginEnd="3.0dip" fn6="?c_" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f8" n1:ellipsize="end" n1:layout_gravity="center_vertical" n1:id="@id/d41" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginRight="10.0dip" n1:maxLines="1" n1:layout_weight="1.0" n1:layout_marginEnd="10.0dip" gcz="bkg" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f8" n1:layout_gravity="center_vertical" n1:id="@id/oqf" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:drawablePadding="2.0dip" n1:drawableStart="@drawable/cj5" gcz="bkg" />
+        </LinearLayout>
+    </LinearLayout>
+</com.ss.android.ugc.aweme.base.widget.FixedRatioFrameLayout>

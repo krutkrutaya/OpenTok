@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/oq4" n1:focusable="true" n1:visibility="gone" n1:layout_width="24.0dip" n1:layout_height="17.0dip" n1:contentDescription="@null" n1:paddingStart="2.0dip" n1:paddingEnd="2.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.ss.android.ugc.aweme.base.ui.SmartAvatarImageView n1:layout_gravity="start|top" n1:id="@id/oq3" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginEnd="2.0dip" fn6="@color/ap" fn7="ff9" frc="true" />
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="start|top" n1:id="@id/oq6" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:layout_marginTop="6.0dip" n1:layout_marginStart="8.0dip" />
+</FrameLayout>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:orientation="vertical" n1:id="@id/x5g" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:id="@id/gp3" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.ss.android.ugc.aweme.base.widget.FixedRatioFrameLayout n1:id="@id/wfp" n1:background="?c_" n1:layout_width="fill_parent" n1:layout_height="0.0dip" bxz="k2u" gjp="0.61">
+            <ViewStub n1:id="@id/video_holder_video_view_stub" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            <X.0RF8 n1:id="@id/cover" n1:layout_width="fill_parent" n1:layout_height="fill_parent" bc0="ff9" frv="@dimen/d9" />
+            <FrameLayout n1:id="@id/tt_search_media_full_slot" n1:focusable="false" n1:visibility="gone" n1:clickable="false" n1:longClickable="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            <LinearLayout n1:orientation="vertical" n1:id="@id/wu3" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            <com.bytedance.tux.widget.RadiusLayout n1:layout_gravity="bottom" n1:id="@id/video_holder_tux_mask_container" n1:layout_width="fill_parent" n1:layout_height="wrap_content" bpc="@dimen/d9" bpe="@dimen/d9">
+                <X.05ms n1:id="@id/video_holder_tux_mask" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="32.0dip" gc4="0.0" gcv="0.3" gfs="#ff000000" gft="osr" />
+            </com.bytedance.tux.widget.RadiusLayout>
+            <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/fs7" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:gravity="center" n1:id="@id/video_holder_tag_text" n1:paddingLeft="4.0dip" n1:paddingTop="1.0dip" n1:paddingRight="4.0dip" n1:paddingBottom="1.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:maxLines="1" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="24.0dip" n1:paddingHorizontal="4.0dip" n1:paddingVertical="1.0dip" c5_="true" c5j="sac" c5s="0.0" c62="sac" c66="sac" gcz="bkh" />
+                <com.bytedance.tux.icon.TuxIconView n1:id="@id/ii_" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="8.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="8.0dip" c5_="true" c5j="sac" c5s="0.0" c62="sac" c66="sac" gdn="@raw/icon_bag_fill" gdw="true" ggv="?f6" />
+                <include n1:id="@id/video_cell_when_pause_show_info_layout" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5e="@id/e2p" c5j="sac" c62="sac" layout="@layout/fk2" />
+                <RelativeLayout n1:id="@id/wtk" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" />
+                <com.bytedance.tux.status.loading.TuxSpinner n1:id="@id/video_buffering_spinner_ad" n1:visibility="gone" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginEnd="8.0dip" c5j="@id/wtk" c66="@id/wtk" gdn="@raw/icon_spinner_normal" ggv="?f6" />
+                <include n1:id="@id/e2p" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c5s="0.0" c62="sac" layout="@layout/fjv" />
+                <include n1:id="@id/video_cell_when_play_show_info_layout" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5e="@id/e2p" c5j="sac" layout="@layout/fk3" />
+                <include n1:id="@id/k65" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5j="sac" c66="sac" layout="@layout/fjy" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <FrameLayout n1:id="@id/video_mask_layer_container" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:importantForAccessibility="noHideDescendants">
+                <com.bytedance.tux.widget.RadiusLayout n1:id="@id/video_mask_layer" n1:background="@drawable/bct" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" bpb="@dimen/d9">
+                    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_eye_slash" ggv="?f6" />
+                </com.bytedance.tux.widget.RadiusLayout>
+            </FrameLayout>
+            <ViewStub n1:id="@id/vk5" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        </com.ss.android.ugc.aweme.base.widget.FixedRatioFrameLayout>
+        <FrameLayout n1:id="@id/video_holder_anchor_enhanced_view_container" n1:paddingTop="6.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="4.0dip" n1:paddingEnd="4.0dip" />
+        <FrameLayout n1:id="@id/video_holder_bottom_anchor" n1:paddingTop="6.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="4.0dip" n1:paddingEnd="4.0dip" />
+        <include n1:visibility="gone" n1:layout_marginTop="8.0dip" layout="@layout/fat" />
+        <LinearLayout n1:orientation="vertical" n1:id="@id/hla" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:paddingStart="4.0dip">
+            <FrameLayout n1:id="@id/wvt" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <include n1:id="@id/wwq" layout="@layout/fc8" />
+            </FrameLayout>
+            <FrameLayout n1:id="@id/tt_search_normal_card_desc_slot" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+            <include n1:id="@id/do8" layout="@layout/far" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/desc" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="4.0dip" n1:maxLines="3" n1:importantForAccessibility="no" n1:textDirection="locale" n1:layout_marginEnd="4.0dip" gcz="bjs" />
+            <FrameLayout n1:id="@id/o4s" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <ViewStub n1:id="@id/vs_exposed_4_frames" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="6.0dip" n1:layout_marginEnd="4.0dip" />
+            </FrameLayout>
+            <androidx.constraintlayout.widget.ConstraintLayout n1:gravity="center_vertical" n1:layout_gravity="bottom" n1:id="@id/d40" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="8.0dip" n1:importantForAccessibility="noHideDescendants">
+                <FrameLayout n1:id="@id/d3u" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c62="sac" c66="sac">
+                    <X.039s n1:id="@id/d3t" n1:visibility="gone" n1:layout_width="24.0dip" n1:layout_height="24.0dip" bw5="?c_" fn6="?c_" />
+                    <FrameLayout n1:id="@id/k43" n1:visibility="gone" n1:clipChildren="false" n1:layout_width="24.0dip" n1:layout_height="24.0dip">
+                        <X.08pl n1:layout_gravity="center" n1:id="@id/na0" n1:layout_width="18.0dip" n1:layout_height="18.0dip" />
+                        <X.08pU n1:layout_gravity="center" n1:id="@id/n4d" n1:padding="3.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" fbk="2.0dip" />
+                    </FrameLayout>
+                </FrameLayout>
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:gravity="start" n1:id="@id/d41" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="2.0dip" c5_="true" c5d="sac" c5k="@id/video_holder_author_verified_badge" c5s="0.0" c5t="s6t" c61="@id/d3u" c66="sac" gcz="bke" />
+                <include n1:visibility="gone" layout="@layout/fbz" />
+                <ImageView n1:id="@id/video_holder_author_verified_badge" n1:layout_width="10.0dip" n1:layout_height="10.0dip" n1:src="@drawable/bzx" n1:layout_marginEnd="2.0dip" c5d="@id/d41" c5k="@id/opz" c61="@id/d41" c66="@id/d41" />
+                <com.bytedance.tux.icon.TuxIconView n1:id="@id/bxi" n1:visibility="gone" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="2.0dip" c5d="sac" c5k="@id/opz" c61="@id/d41" c66="sac" gdn="@raw/icon_link" ggv="?a33" />
+                <FrameLayout n1:id="@id/ozs" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="24.0dip" c5d="sac" c5k="@id/opz" c62="sac" c66="sac" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/opz" n1:paddingTop="2.5dip" n1:paddingBottom="2.5dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:textDirection="locale" n1:paddingStart="4.0dip" n1:paddingEnd="4.0dip" c5d="sac" c5j="sac" c66="sac" gcz="bke" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </LinearLayout>
+        <FrameLayout n1:id="@id/ihv" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" />
+        <TextView n1:id="@id/x46" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="4.0dip" />
+        <FrameLayout n1:layout_gravity="end|bottom" n1:id="@id/ypj" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+        <TextView n1:id="@id/video_holder_time_label" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+        <TextView n1:id="@id/video_holder_bobc_label" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+        <ImageView n1:id="@id/r6j" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+    </LinearLayout>
+</FrameLayout>

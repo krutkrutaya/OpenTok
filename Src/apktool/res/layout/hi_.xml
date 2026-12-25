@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:visibility="gone" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/f8v" n1:background="@drawable/epa" n1:layout_width="fill_parent" n1:layout_height="46.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_gravity="center_horizontal" n1:id="@id/lc2" n1:layout_width="313.0dip" n1:layout_height="46.0dip">
+        <X.033t n1:textSize="14.0dip" n1:id="@id/wqp" n1:layout_width="255.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="58.0dip" bxt="qcv" c5d="sac" c62="sac" c66="sac" />
+        <X.01de n1:id="@id/kwo" n1:layout_width="313.0dip" n1:layout_height="46.0dip" c5d="sac" c62="sac" c66="sac" />
+        <View n1:id="@id/wqq" n1:background="@drawable/ep_" n1:layout_width="20.0dip" n1:layout_height="0.0dip" c5d="@id/wqp" c62="@id/wqp" c66="@id/wqp" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/kp9" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="46.0dip" n1:paddingStart="12.0dip" n1:paddingEnd="8.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip">
+        <X.0353 n1:id="@id/njd" n1:visibility="gone" n1:layout_width="34.0dip" n1:layout_height="34.0dip" n1:layout_marginTop="9.0dip" n1:layout_marginEnd="10.0dip" c62="sac" c66="sac" />
+        <FrameLayout n1:id="@id/k6y" n1:layout_width="83.0dip" n1:layout_height="83.0dip" n1:layout_marginBottom="6.5dip" n1:layout_marginStart="2.0dip" c5d="@id/njd" c5j="@id/njd" c62="@id/njd" c66="@id/njd" />
+        <ViewStub n1:id="@id/vs_gallery_gold_vault_icon_all_lit" n1:layout="@layout/hia" n1:inflatedId="@id/nje" n1:layout_width="51.5dip" n1:layout_height="51.5dip" c5d="@id/njd" c5j="@id/njd" c62="@id/njd" c66="@id/njd" />
+        <X.00DK n1:orientation="vertical" n1:id="@id/yx8" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5l="0.0dip" c61="@id/njd" />
+        <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/tv_gallery_badge_container" n1:visibility="visible" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="9.0dip" n1:layout_marginBottom="9.0dip" n1:layout_marginEnd="20.0dip" c5k="@id/nj8" c61="@id/yx8" c66="sac">
+            <FrameLayout n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+                <X.0Muw n1:textSize="12.0dip" n1:textColor="?f8m" n1:ellipsize="end" n1:id="@id/tv_gallery_progress" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:singleLine="true" />
+                <X.0Muw n1:textSize="12.0dip" n1:textColor="?f8m" n1:ellipsize="end" n1:id="@id/tv_gallery_champion_title" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:singleLine="true" />
+            </FrameLayout>
+            <X.17Gs n1:gravity="center" n1:orientation="horizontal" n1:id="@id/clh" n1:paddingLeft="3.0dip" n1:paddingRight="3.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="15.0dip" n1:minWidth="36.0dip" n1:layout_marginStart="6.0dip" n1:paddingHorizontal="3.0dip">
+                <X.0Mv1 n1:id="@id/cli" n1:visibility="gone" n1:layout_width="5.5dip" n1:layout_height="11.0dip" n1:layout_marginStart="1.0dip" n1:layout_marginEnd="1.0dip" />
+                <X.0Muw n1:textSize="10.0dip" n1:id="@id/clk" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:includeFontPadding="false" n1:textAlignment="center" style="@style/sn" />
+                <X.0Mv1 n1:id="@id/clj" n1:visibility="gone" n1:layout_width="5.5dip" n1:layout_height="11.0dip" n1:layout_marginStart="1.0dip" n1:layout_marginEnd="1.0dip" />
+            </X.17Gs>
+            <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/dg0" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="14.0dip" n1:layout_marginStart="6.0dip">
+                <X.0353 n1:id="@id/dg4" n1:layout_width="13.0dip" n1:layout_height="13.0dip" n1:layout_marginStart="2.0dip" />
+                <X.030i n1:textSize="10.0dip" n1:id="@id/dgc" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:includeFontPadding="false" n1:layout_marginStart="1.0dip" n1:layout_marginEnd="4.0dip" style="@style/so" />
+            </LinearLayout>
+        </LinearLayout>
+        <X.0NWk n1:id="@id/njh" n1:background="@drawable/epd" n1:layout_width="158.0dip" n1:layout_height="3.0dip" n1:layout_marginTop="4.0dip" c61="@id/yx8" c65="@id/tv_gallery_badge_container" />
+        <X.0NWk n1:id="@id/njg" n1:background="@drawable/epc" n1:layout_width="158.0dip" n1:layout_height="3.0dip" n1:layout_marginTop="4.0dip" c61="@id/yx8" c65="@id/tv_gallery_badge_container" />
+        <X.0353 n1:id="@id/nj8" n1:layout_width="26.0dip" n1:layout_height="26.0dip" n1:layout_marginEnd="4.0dip" c5d="sac" c5k="@id/nja" c66="sac" />
+        <X.036H n1:id="@id/nj_" n1:visibility="gone" n1:layout_width="26.0dip" n1:layout_height="26.0dip" c5d="@id/nj8" c5w="@id/nj8" c60="@id/nj8" c66="@id/nj8" />
+        <ViewStub n1:id="@id/vs_gallery_gift_preview_0_next" n1:layout="@layout/hib" n1:inflatedId="@id/nj9" n1:layout_width="26.0dip" n1:layout_height="26.0dip" c5d="@id/nj8" c5w="@id/nj8" c60="@id/nj8" c66="@id/nj8" />
+        <X.0353 n1:id="@id/nja" n1:layout_width="26.0dip" n1:layout_height="26.0dip" n1:layout_marginEnd="2.0dip" c5d="sac" c5k="@id/nk5" c66="sac" />
+        <X.036H n1:id="@id/njc" n1:visibility="gone" n1:layout_width="26.0dip" n1:layout_height="26.0dip" c5d="@id/nja" c5w="@id/nja" c60="@id/nja" c66="@id/nja" />
+        <ViewStub n1:id="@id/vs_gallery_gift_preview_1_next" n1:layout="@layout/hib" n1:inflatedId="@id/njb" n1:layout_width="26.0dip" n1:layout_height="26.0dip" c5d="@id/nja" c5w="@id/nja" c60="@id/nja" c66="@id/nja" />
+        <FrameLayout n1:id="@id/nk5" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginEnd="4.0dip" c5d="sac" c5j="sac" c66="sac">
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="end|center" n1:layout_width="10.669983dip" n1:layout_height="10.669983dip" bzt="?d8h" c0a="?faq" />
+        </FrameLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

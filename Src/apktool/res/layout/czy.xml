@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ss.android.ugc.aweme.im.chatroom.quoted.area.ui.QuotedAreaOverlapLinearLayout n1:orientation="vertical" n1:clipChildren="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:translationZ="-1.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/v_l" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="4.0dip" n1:maxLines="1" gcz="bkg" />
+    <FrameLayout n1:id="@id/v_i" n1:clipChildren="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="4.0dip">
+        <ViewFlipper n1:id="@id/v_j" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+            <Space n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+            <ViewStub n1:id="@id/view_stub_im_item_msg_quoted_text" n1:layout="@layout/d05" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+            <ViewStub n1:id="@id/view_stub_im_item_msg_quoted_media" n1:layout="@layout/d03" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+            <ViewStub n1:id="@id/view_stub_im_item_msg_quoted_preview" n1:layout="@layout/d04" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+            <ViewStub n1:id="@id/view_stub_im_item_msg_quoted_thought" n1:layout="@layout/d06" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+        </ViewFlipper>
+        <ViewStub n1:id="@id/vfb" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+    </FrameLayout>
+</com.ss.android.ugc.aweme.im.chatroom.quoted.area.ui.QuotedAreaOverlapLinearLayout>

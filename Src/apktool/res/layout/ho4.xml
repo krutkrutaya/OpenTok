@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:layout_marginStart="2.0dip" n1:layout_marginEnd="2.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0P1A n1:layout_gravity="center" n1:id="@id/toolbar_icon_bg" n1:layout_width="36.0dip" n1:layout_height="36.0dip" />
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center" n1:id="@id/toolbar_icon" n1:layout_width="24.0dip" n1:layout_height="24.0dip" />
+    <View n1:layout_gravity="end|top" n1:id="@id/toolbar_red_dot" n1:background="@drawable/exz" n1:visibility="gone" n1:layout_width="8.0dip" n1:layout_height="8.0dip" n1:layout_marginTop="2.0dip" n1:layout_marginEnd="2.0dip" />
+</FrameLayout>

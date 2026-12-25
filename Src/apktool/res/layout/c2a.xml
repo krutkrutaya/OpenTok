@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.tux.icon.TuxIconView n1:padding="@dimen/v_" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:elevation="3.0dip" c5d="sac" c5j="sac" c66="sac" gdn="@raw/icon_flag" gdq="24.0dip" ge3="24.0dip" ggv="?f6" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android" />

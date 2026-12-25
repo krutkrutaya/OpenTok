@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/pm0" n1:background="@drawable/d7c" n1:paddingLeft="6.0dip" n1:paddingRight="6.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minHeight="20.0dip" n1:paddingHorizontal="6.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a22" n1:id="@id/nol" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bke" />
+    </LinearLayout>
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/pr6" n1:background="?a0n" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minHeight="20.0dip">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="3.0dip" n1:layout_marginEnd="1.0dip" gdn="@raw/icon_person_fill" ggv="?a0p" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:id="@id/tv_watching_count" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:textDirection="locale" n1:layout_marginEnd="6.0dip" gcz="bke" />
+    </LinearLayout>
+</LinearLayout>

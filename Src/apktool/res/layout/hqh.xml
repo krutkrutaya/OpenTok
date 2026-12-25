@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="@drawable/e51" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="12.0dip" n1:paddingEnd="10.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/dan" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c62="sac" c66="sac">
+        <X.035A n1:id="@id/zo3" n1:background="@drawable/e0x" n1:layout_width="24.0dip" n1:layout_height="24.0dip" g_i="20.0dip" />
+        <X.035A n1:id="@id/zo4" n1:background="@drawable/e0x" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginStart="-4.0dip" g_i="20.0dip" />
+        <X.035A n1:id="@id/zo5" n1:background="@drawable/e0x" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginStart="-4.0dip" g_i="20.0dip" />
+    </LinearLayout>
+    <X.030i n1:textColor="?f8r" n1:ellipsize="end" n1:id="@id/tv_suggestion_text" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:singleLine="true" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip" c5d="sac" c5k="@id/ncx" c61="@id/dan" c66="sac" style="@style/a_y" />
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/ncx" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:importantForAccessibility="no" bzt="?d8e" c0a="?f8r" c5d="sac" c5j="sac" c66="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

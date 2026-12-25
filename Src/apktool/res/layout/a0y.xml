@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:gravity="center" n1:layout_gravity="center" n1:id="@id/title_tv" n1:focusable="true" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="12.0dip" />
+    <ScrollView n1:scrollbarThumbVertical="@drawable/a6t" n1:scrollbarAlwaysDrawVerticalTrack="false" n1:scrollbarStyle="outsideInset" n1:id="@id/wr6" n1:scrollbars="vertical" n1:fadingEdge="none" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="18.0dip" n1:scrollbarFadeDuration="0" n1:fadeScrollbars="false" n1:overScrollMode="never">
+        <com.bytedance.tux.input.TuxTextView n1:gravity="center" n1:layout_gravity="center_horizontal" n1:id="@id/grl" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/fpp" n1:padding="4.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/k7l" n1:focusable="true" n1:clickable="true" n1:layout_width="0.0dip" n1:layout_height="42.0dip" n1:layout_weight="1.0">
+        <X.0QeQ n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/plr" n1:background="@drawable/d7j" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:foreground="@drawable/d7v" frx="@dimen/d8">
+            <FrameLayout n1:id="@id/kcb" n1:layout_width="42.0dip" n1:layout_height="42.0dip">
+                <ImageView n1:id="@id/o1p" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" n1:contentDescription="@null" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a22" n1:layout_gravity="center|bottom" n1:id="@id/tv_video_timing" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="2.0dip" gcz="bks" />
+            </FrameLayout>
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a22" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/tv_text_chip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="4.0dip" n1:layout_marginRight="4.0dip" n1:maxLines="2" n1:layout_marginHorizontal="4.0dip" gcz="bkh" />
+        </X.0QeQ>
+    </FrameLayout>
+    <FrameLayout n1:id="@id/k7m" n1:focusable="true" n1:clickable="true" n1:layout_width="42.0dip" n1:layout_height="42.0dip" n1:layout_marginStart="3.0dip">
+        <com.ss.android.ugc.aweme.views.RoundedFrameLayout n1:id="@id/k79" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:foreground="@drawable/d7v" frx="@dimen/d8">
+            <ImageView n1:id="@id/nmo" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:foreground="@drawable/d7j" n1:scaleType="centerCrop" n1:contentDescription="@null" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a22" n1:layout_gravity="center" n1:id="@id/tv_image_count" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bke" />
+        </com.ss.android.ugc.aweme.views.RoundedFrameLayout>
+    </FrameLayout>
+</LinearLayout>

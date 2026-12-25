@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="@drawable/cwy" n1:layout_width="fill_parent" n1:layout_height="48.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.032K n1:id="@id/sx5" n1:paddingTop="8.0dip" n1:paddingBottom="8.0dip" n1:layout_width="32.0dip" n1:layout_height="40.0dip" n1:paddingStart="4.0dip" n1:paddingEnd="2.0dip" n1:layout_marginStart="12.0dip" c5d="sac" c62="sac" c66="sac" gcw="@drawable/c57" gfk="@drawable/c3r" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?b6x" n1:gravity="center" n1:id="@id/sxb" n1:layout_width="50.0dip" n1:layout_height="wrap_content" n1:text="00:00" n1:maxLines="1" bdf="12.0dip" bdg="10.0dip" bdj="uniform" c5d="sac" c61="@id/sx5" c66="sac" gcz="?b75" style="@style/alz" />
+    <X.0OsA n1:id="@id/yc0" n1:layout_width="0.0dip" n1:layout_height="40.0dip" n1:paddingStart="3.0dip" n1:paddingEnd="3.0dip" c5d="sac" c5k="@id/video_duration" c61="@id/sxb" c66="sac" gbr="?a0r" gf9="?a0r" gf_="12.0dip" gfj="?a0r" ggo="?f6" ggp="1.0" ggu="20.0dip" />
+    <X.0bfn n1:id="@id/qrz" n1:layout_width="0.0dip" n1:layout_height="8.0dip" n1:paddingStart="3.0dip" n1:paddingEnd="3.0dip" c5d="@id/yc0" c5j="@id/yc0" c62="@id/yc0" c66="@id/yc0" />
+    <ImageView n1:id="@id/knp" n1:paddingTop="8.0dip" n1:paddingBottom="8.0dip" n1:layout_width="32.0dip" n1:layout_height="40.0dip" n1:src="@drawable/c27" n1:contentDescription="full screen" n1:paddingStart="4.0dip" n1:paddingEnd="4.0dip" n1:layout_marginEnd="12.0dip" c5d="sac" c5j="sac" c66="sac" />
+    <X.032K n1:id="@id/yc5" n1:paddingTop="8.0dip" n1:paddingBottom="8.0dip" n1:visibility="gone" n1:layout_width="32.0dip" n1:layout_height="40.0dip" n1:paddingStart="4.0dip" n1:paddingEnd="4.0dip" n1:layout_marginEnd="4.0dip" c5d="sac" c5k="@id/knp" c66="sac" gcw="@drawable/c50" gfk="@drawable/c51" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?b6x" n1:gravity="center" n1:id="@id/video_duration" n1:layout_width="50.0dip" n1:layout_height="wrap_content" n1:text="00:00" n1:maxLines="1" bdf="12.0dip" bdg="10.0dip" bdj="uniform" c5d="sac" c5k="@id/yc5" c66="sac" gcz="?b75" style="@style/alz" />
+</androidx.constraintlayout.widget.ConstraintLayout>

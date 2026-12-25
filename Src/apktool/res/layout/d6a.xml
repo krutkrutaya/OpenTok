@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_horizontal" n1:id="@id/l3d" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:layout_gravity="center_horizontal" n1:id="@id/mcl" n1:background="@drawable/cex" n1:layout_width="240.0dip" n1:layout_height="wrap_content">
+        <LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/l3e" n1:paddingTop="10.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="12.0dip" n1:paddingEnd="12.0dip">
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/lyr" n1:layout_width="56.0dip" n1:layout_height="56.0dip" n1:layout_marginTop="7.0dip" n1:layout_marginBottom="7.0dip" n1:layout_marginVertical="7.0dip" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/title" n1:layout_width="216.0dip" n1:layout_height="wrap_content" n1:maxLines="2" gcz="bjw" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="center" n1:id="@id/go7" n1:layout_width="216.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxLines="2" n1:lineSpacingMultiplier="1.3" gcz="bkg" />
+            <X.031L n1:id="@id/en8" n1:paddingLeft="@dimen/vf" n1:paddingTop="@dimen/wb" n1:paddingRight="@dimen/vf" n1:paddingBottom="@dimen/wb" n1:layout_width="fill_parent" n1:layout_height="40.0dip" n1:layout_marginTop="12.0dip" n1:paddingHorizontal="@dimen/vf" n1:paddingVertical="@dimen/wb" gc6="false" gc9="qcv" gca="x7g" />
+        </LinearLayout>
+        <FrameLayout n1:layout_gravity="end|top" n1:id="@id/efc" n1:background="@drawable/cey" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="10.0dip" n1:layout_marginEnd="12.0dip">
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/efa" n1:padding="4.0dip" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:contentDescription="@null" gdn="@raw/icon_x_mark_small" ggv="?a33" />
+        </FrameLayout>
+    </FrameLayout>
+</LinearLayout>

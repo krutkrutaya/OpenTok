@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0Aev n1:id="@id/z0y" n1:paddingLeft="48.0dip" n1:paddingRight="48.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/top_margin_view" n1:layout_width="wrap_content" n1:layout_height="0.0dip" c6x="this.tag==0?         (0.4*parent.height-(m2p.visible?114dp:(dih.visible?222dp:42dp)))         :(this.tag==1?         (0.5*(parent.height-m2p.height-dih.height-m7g.height-title_tv.height-message_tv.height-e67.height-ezg.height         -((m2p.visible||dih.visible||m7g.visible)?16dp:0dp)-(message_tv.visible?(title_tv.visible?8dp:0dp):0dp)-(ezg.visible?24dp:0dp)))         :0.5*(parent.height-m2p.height-dih.height-m7g.height-title_tv.height-message_tv.height-e67.height         -((m2p.visible||dih.visible||m7g.visible)?16dp:0dp)-(message_tv.visible?(title_tv.visible?8dp:0dp):0dp)))" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/m2p" n1:visibility="gone" n1:layout_width="72.0dip" n1:layout_height="72.0dip" n1:contentDescription="@null" c55="50%" c7n="prev.bottom" />
+    <ImageView n1:id="@id/dih" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:contentDescription="@null" c55="50%" c6x="180dp" c7n="prev.bottom" />
+    <ImageView n1:id="@id/m7g" n1:visibility="gone" n1:layout_width="130.0dip" n1:layout_height="96.0dip" n1:contentDescription="@null" c55="50%" c7n="prev.bottom" />
+    <com.bytedance.tux.input.TuxTextView n1:gravity="center" n1:id="@id/title_tv" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c55="50%" c7n="prev.bottom+((m2p.visible||dih.visible||m7g.visible)?16dp:0dp)" />
+    <com.bytedance.tux.input.TuxTextView n1:gravity="center" n1:id="@id/message_tv" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c55="50%" c7n="prev.bottom+(message_tv.visible?(title_tv.visible?8dp:0dp):0dp)" />
+    <View n1:id="@id/e67" n1:layout_width="wrap_content" n1:layout_height="0.0dip" c6x="top_margin_view.tag==2?         (parent.height>parent.width?120dp:0dp)         :0dp" />
+    <X.031L n1:id="@id/ezg" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c55="50%" c7n="top_margin_view.tag==0?70%+42dp:(         top_margin_view.tag==1?message_tv.bottom+24dp:(parent.height-48dp-this.height))" c7o="top_margin_view.tag==1?wrap_content:parent.width" />
+</X.0Aev>

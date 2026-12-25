@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:theme="@style/yz" n1:layout_gravity="center" n1:background="@drawable/co4" n1:padding="@dimen/vl" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="@dimen/vl" n1:layout_marginRight="@dimen/vl" n1:layout_marginHorizontal="@dimen/vl" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center" n1:orientation="horizontal" n1:id="@id/p69" n1:background="@drawable/co3" n1:paddingLeft="6.0dip" n1:paddingTop="@dimen/vx" n1:paddingRight="6.0dip" n1:paddingBottom="@dimen/vx" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:paddingHorizontal="6.0dip" n1:paddingVertical="@dimen/vx" c5e="@id/tv_play_card_title" c62="sac" c66="sac">
+        <X.034M n1:id="@id/pff" n1:visibility="gone" n1:layout_width="@dimen/vi" n1:layout_height="@dimen/vi" n1:layout_marginEnd="2.0dip" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/pfg" n1:visibility="visible" n1:layout_width="@dimen/vi" n1:layout_height="@dimen/vi" n1:importantForAccessibility="no" n1:layout_marginEnd="2.0dip" gdn="@raw/icon_vertical_bars" ggv="?og" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center" n1:id="@id/tv_live_label" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:textDirection="locale" n1:layoutDirection="inherit" gcz="bkh" />
+    </LinearLayout>
+    <LinearLayout n1:gravity="start" n1:orientation="horizontal" n1:id="@id/swn" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginEnd="@dimen/w5" c5d="@id/p69" c5k="@id/yrp" c5s="0.0" c61="@id/p69" c66="@id/p69" c6s="44.0dip" />
+    <LinearLayout n1:gravity="center" n1:layout_gravity="center" n1:id="@id/yrp" n1:background="@drawable/cnp" n1:visibility="gone" n1:layout_width="24.0dip" n1:layout_height="24.0dip" c5j="sac" c66="sac">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/yro" n1:layout_width="@dimen/vi" n1:layout_height="@dimen/vi" bzt="?eow" c0a="?a0p" c5h="@dimen/vn" />
+    </LinearLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="start" n1:id="@id/tv_play_card_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vi" n1:maxLines="2" n1:textDirection="locale" n1:layoutDirection="inherit" c5e="@id/svu" c5j="sac" c62="sac" c65="@id/p69" gcz="bjl" />
+    <FrameLayout n1:id="@id/svu" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vi" n1:layout_marginBottom="@dimen/vi" c5e="@id/ehx" c62="sac" c65="@id/tv_play_card_title">
+        <LinearLayout n1:gravity="start|center" n1:orientation="horizontal" n1:id="@id/kmg" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+            <X.0rwr n1:layout_gravity="center" n1:id="@id/kmh" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a3b" n1:ellipsize="middle" n1:gravity="start" n1:id="@id/tv_friends_link_info" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Your friend JunoJunoJu... is chatting" n1:maxLines="1" n1:textDirection="locale" n1:layoutDirection="inherit" n1:layout_marginStart="@dimen/wb" gcz="bk_" />
+        </LinearLayout>
+        <X.1KcL n1:layout_gravity="center" n1:id="@id/svv" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+    </FrameLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:gravity="start" n1:id="@id/tv_play_card_user_info" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:textDirection="locale" n1:layoutDirection="inherit" n1:layout_marginEnd="2.0dip" c5d="@id/ehx" c5k="@id/ehx" c62="sac" c66="@id/ehx" gcz="bk_" />
+    <FrameLayout n1:id="@id/ehx" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c65="@id/svu">
+        <LinearLayout n1:gravity="center" n1:layout_gravity="center" n1:orientation="horizontal" n1:id="@id/t7o" n1:background="@drawable/cnp" n1:paddingLeft="@dimen/vj" n1:paddingRight="@dimen/vj" n1:visibility="visible" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:paddingHorizontal="@dimen/vj">
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/lzr" n1:layout_width="@dimen/vi" n1:layout_height="@dimen/vi" bzt="?ej1" c0a="?a0p" c5h="@dimen/vn" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/tv_join" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:alpha="0.0" n1:textDirection="locale" n1:layoutDirection="inherit" n1:paddingStart="@dimen/vx" gcz="bjw" />
+        </LinearLayout>
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

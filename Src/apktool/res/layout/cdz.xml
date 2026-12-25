@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.17Cr n1:id="@id/f8d" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" bzf="@id/f8f" c62="sac" c66="sac">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:id="@id/f8e" n1:layout_width="239.0dip" n1:layout_height="wrap_content" n1:layout_marginBottom="20.0dip" n1:text="@null" c5e="@id/f8f" c5j="@id/f8f" c62="@id/f8f" gcz="bji" />
+        <RelativeLayout n1:gravity="center" n1:id="@id/f8f" n1:background="@color/da" n1:layout_width="fill_parent" n1:layout_height="344.0dip" n1:layout_below="@id/f8e" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+        <X.172d n1:layout_gravity="center" n1:id="@id/gt9" n1:background="@drawable/bpi" n1:visibility="gone" n1:layout_width="100.0dip" n1:layout_height="100.0dip" bpr="3000" c5d="@id/f8f" c5j="@id/f8f" c62="@id/f8f" c66="@id/f8f" fq8="false" />
+    </X.17Cr>
+    <X.17Cp n1:id="@id/j9n" n1:layout_width="fill_parent" n1:layout_height="fill_parent" bsr="@id/j9k" bzf="@id/i7j" c62="sac" c66="sac" fdy="@color/da">
+        <RelativeLayout n1:id="@id/i7j" n1:background="@color/da" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="@dimen/wz" n1:layout_marginBottom="@dimen/wz" c62="sac" c66="sac" />
+        <ImageButton n1:id="@id/j9k" n1:background="@color/da" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:layout_marginTop="8.0dip" n1:scaleType="fitCenter" n1:layout_marginEnd="8.0dip" c5j="@id/i7j" c66="@id/i7j" />
+    </X.17Cp>
+</androidx.constraintlayout.widget.ConstraintLayout>

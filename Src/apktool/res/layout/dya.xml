@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/pcr" n1:background="@drawable/cjz" n1:layout_width="fill_parent" n1:layout_height="73.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.17co n1:gravity="center" n1:id="@id/pcq" n1:layout_width="80.0dip" n1:layout_height="73.0dip" c5d="@id/pcu" c5j="sac" c66="@id/pcv">
+        <X.0353 n1:layout_gravity="center" n1:id="@id/pcp" n1:layout_width="73.0dip" n1:layout_height="80.0dip" c5d="sac" c5j="sac" c66="sac" />
+        <X.00DK n1:orientation="vertical" n1:id="@id/pcw" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5m="20.0dip" />
+        <X.0353 n1:id="@id/p7b" n1:layout_width="19.0dip" n1:layout_height="19.0dip" n1:layout_marginTop="1.5dip" n1:scaleType="fitXY" n1:importantForAccessibility="no" n1:layout_marginStart="2.0dip" c62="@id/p7c" c66="@id/p7c" frc="true" />
+        <X.0353 n1:id="@id/p7c" n1:layout_width="23.0dip" n1:layout_height="24.0dip" c62="@id/pcw" c66="sac" />
+    </X.17co>
+    <X.00DK n1:orientation="horizontal" n1:id="@id/pcu" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5m="0.0dip" />
+    <X.00DK n1:orientation="horizontal" n1:id="@id/pcv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5l="0.0dip" />
+    <X.1avb n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/pd5" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="3" n1:layout_marginStart="10.0dip" n1:layout_marginEnd="4.0dip" c5_="true" c5d="sac" c5k="@id/pcq" c5s="0.0" c5t="s6t" c62="sac" c66="sac" c6a="wrap" style="@style/aa0" />
+    <X.0353 n1:id="@id/p7d" n1:layout_width="26.0dip" n1:layout_height="26.0dip" n1:layout_marginTop="2.5dip" n1:scaleType="fitXY" n1:importantForAccessibility="no" n1:layout_marginStart="2.5dip" c62="@id/p7e" c66="@id/p7e" frc="true" />
+    <X.0353 n1:id="@id/p7e" n1:layout_width="31.0dip" n1:layout_height="33.0dip" n1:layout_marginTop="14.0dip" n1:layout_marginStart="29.0dip" c62="@id/pcq" c66="sac" />
+    <X.0353 n1:id="@id/p7_" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginBottom="6.5dip" n1:scaleType="fitXY" n1:importantForAccessibility="no" n1:layout_marginStart="5.5dip" c5d="sac" c62="@id/pcq" frc="true" />
+    <X.0353 n1:id="@id/p7a" n1:layout_width="19.0dip" n1:layout_height="19.5dip" n1:layout_marginBottom="4.0dip" n1:layout_marginStart="4.0dip" c5d="sac" c62="@id/pcq" />
+</androidx.constraintlayout.widget.ConstraintLayout>

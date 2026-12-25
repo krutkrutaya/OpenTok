@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:layout_width="fill_parent" n1:layout_height="48.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.031L n1:gravity="center" n1:id="@id/tv_not_now" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:text="@null" n1:layout_weight="1.0" gc9="o7y" gca="x7g" gcz="bjw" />
+    <X.031L n1:gravity="center" n1:id="@id/tv_allow" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:text="@null" n1:layout_weight="1.0" n1:layout_marginStart="10.0dip" gc9="o7y" gca="ufs" gcz="bjw" />
+</LinearLayout>

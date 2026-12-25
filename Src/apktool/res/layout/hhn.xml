@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/wge" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:id="@id/uun" n1:visibility="gone" n1:layout_width="38.0dip" n1:layout_height="39.0dip" n1:scaleType="fitCenter" n1:importantForAccessibility="no" n1:layout_marginStart="36.0dip" c5d="sac" c62="sac" c66="sac" />
+    <X.030i n1:textSize="15.0dip" n1:textColor="?faq" n1:ellipsize="end" n1:gravity="start" n1:layout_gravity="start" n1:id="@id/title_text" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_weight="1.0" n1:layout_marginEnd="36.0dip" c5e="@id/pm1" c5j="sac" c61="@id/uun" c66="sac" c6v="36.0dip" style="@style/a_l" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/uue" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="0.0dip" n1:layout_height="10.0dip" n1:translationY="-4.0dip" n1:layout_marginEnd="11.0dip" c5d="@id/pm1" c5k="@id/pm1" c61="@id/uun" c6v="36.0dip">
+        <ProgressBar n1:layout_gravity="center_vertical" n1:id="@id/task_progress_bar" n1:layout_width="0.0dip" n1:layout_height="10.0dip" n1:max="100" n1:progress="0" n1:progressDrawable="@drawable/en4" n1:layout_weight="1.0" c5d="sac" c5j="sac" c62="sac" c66="sac" style="?android:progressBarStyleHorizontal" />
+        <ProgressBar n1:layout_gravity="center_vertical" n1:id="@id/zgz" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="10.0dip" n1:max="100" n1:progress="0" n1:progressDrawable="@drawable/fj8" c5d="sac" c5j="sac" c62="sac" c66="sac" style="?android:progressBarStyleHorizontal" />
+        <View n1:id="@id/uuc" n1:visibility="invisible" n1:layout_width="1.0dip" n1:layout_height="1.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/pm1" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="36.0dip" n1:layout_alignParentEnd="true" c5d="sac" c5j="sac">
+        <X.030i n1:textSize="22.0dip" n1:textColor="?f2f" n1:id="@id/p19" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" />
+        <X.030i n1:textSize="18.0dip" n1:textColor="?f9d" n1:id="@id/p1c" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

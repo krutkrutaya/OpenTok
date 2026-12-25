@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="@drawable/doj" n1:paddingLeft="@dimen/vl" n1:paddingRight="@dimen/vl" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="75.0dip" n1:paddingHorizontal="@dimen/vl" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <RelativeLayout n1:id="@id/xsw" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_marginEnd="8.0dip" c5d="sac" c5u="1.0" c62="sac" c66="sac">
+        <X.0353 n1:id="@id/xsu" n1:background="@drawable/ery" n1:visibility="visible" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:layout_marginTop="10.0dip" n1:layout_centerVertical="true" n1:importantForAccessibility="no" n1:layout_alignParentStart="true" bc0="k2b" frc="true" />
+        <X.030i n1:textColor="?fan" n1:ellipsize="end" n1:gravity="center" n1:id="@id/xsx" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="14.0dip" n1:maxWidth="167.0dip" n1:maxLines="1" n1:layout_marginStart="10.0dip" n1:layout_toEndOf="@id/xsu" style="@style/a_m" />
+        <X.030i n1:textColor="?fap" n1:ellipsize="end" n1:id="@id/pbq" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="3.0dip" n1:layout_marginBottom="14.0dip" n1:text="@null" n1:maxLines="1" n1:layout_below="@id/xsx" n1:layout_marginStart="10.0dip" n1:layout_toEndOf="@id/xsu" style="@style/a_y" />
+    </RelativeLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

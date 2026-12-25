@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:background="@drawable/aya" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/x80" n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginBottom="4.0dip">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/n4_" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:contentDescription="@null" n1:layout_marginEnd="10.0dip" ggv="?a33" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:layout_gravity="center_vertical" n1:id="@id/n5l" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_weight="1.0" n1:textAlignment="viewStart" gcz="bjw" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/n5i" n1:layout_width="8.0dip" n1:layout_height="16.0dip" n1:contentDescription="Mini's Icon" n1:layout_marginStart="12.0dip" gdn="@raw/icon_chevron_right_slim_thin_ltr" ggv="?a33" />
+    </LinearLayout>
+</LinearLayout>

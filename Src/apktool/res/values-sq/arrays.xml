@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="u">
+        <item>Në tendencë</item>
+        <item>Të fundit</item>
+        <item>...</item>
+        <item>...</item>
+        <item>...</item>
+    </string-array>
+    <string-array name="af">
+        <item>Jan</item>
+        <item>Shk</item>
+        <item>Mar</item>
+        <item>Pri</item>
+        <item>Maj</item>
+        <item>Qer</item>
+        <item>Korr</item>
+        <item>Gush</item>
+        <item>Sht</item>
+        <item>Tet</item>
+        <item>Nën</item>
+        <item>Dhj</item>
+    </string-array>
+</resources>

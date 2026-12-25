@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/tako_image_edit_bottom_input_prompt_item_root" n1:layout_width="wrap_content" n1:layout_height="32.0dip" n1:maxWidth="256.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/tako_image_edit_bottom_input_prompt_item_avatar" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:layout_marginEnd="2.0dip" frv="@dimen/d6" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/tako_image_edit_bottom_input_prompt_item_icon" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:layout_marginStart="10.0dip" />
+    </FrameLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tako_image_edit_bottom_input_prompt_item_name" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="6.0dip" n1:layout_marginEnd="4.0dip" gcz="bk_" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/tako_image_edit_bottom_input_prompt_item_arrow" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="10.0dip" gdn="@raw/icon_chevron_down" ggv="?a33" />
+</LinearLayout>

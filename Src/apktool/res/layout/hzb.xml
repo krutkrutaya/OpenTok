@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:id="@id/r6n" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <X.030i n1:textColor="?faq" n1:gravity="center_vertical" n1:id="@id/r5t" n1:paddingTop="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:paddingStart="28.0dip" n1:paddingEnd="28.0dip" style="@style/a_x" />
+        <androidx.recyclerview.widget.RecyclerView n1:id="@id/r6m" n1:paddingTop="12.0dip" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" n1:paddingStart="12.0dip" n1:paddingEnd="12.0dip" />
+        <X.0367 n1:id="@id/c3d" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:layout_marginBottom="4.0dip" n1:text="@null" n1:layout_marginStart="@dimen/vl" n1:layout_marginEnd="@dimen/vl" style="@style/a8l" />
+    </LinearLayout>
+    <LinearLayout n1:orientation="vertical" n1:id="@id/r6k" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <X.030i n1:textColor="?fan" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="151.0dip" n1:text="@null" n1:textAlignment="center" style="@style/a_i" />
+        <X.030i n1:textColor="?fap" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/wb" n1:text="@null" n1:textAlignment="center" style="@style/a_v" />
+        <View n1:layout_width="1.0dip" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+        <X.0367 n1:id="@id/j2x" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:layout_marginBottom="72.0dip" n1:text="@null" n1:layout_marginStart="75.0dip" n1:layout_marginEnd="75.0dip" style="@style/a8l" />
+    </LinearLayout>
+    <X.034a n1:id="@id/pur" n1:focusable="true" n1:visibility="gone" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</FrameLayout>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="u">
+        <item>Populiaru</item>
+        <item>Naujausi</item>
+        <item>...</item>
+        <item>...</item>
+        <item>...</item>
+    </string-array>
+    <string-array name="af">
+        <item>Sau</item>
+        <item>Vas</item>
+        <item>Kov</item>
+        <item>Bal</item>
+        <item>Geg</item>
+        <item>Bir</item>
+        <item>Lie</item>
+        <item>Rgp</item>
+        <item>Rug</item>
+        <item>Spa</item>
+        <item>Lap</item>
+        <item>Gru</item>
+    </string-array>
+</resources>

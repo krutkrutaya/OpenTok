@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <X.030i n1:textColor="?f8n" n1:gravity="center" n1:id="@id/tv_add_tax" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="20.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginRight="20.0dip" n1:layout_marginBottom="20.0dip" n1:layout_marginHorizontal="20.0dip" c66="sac" style="@style/a_j" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

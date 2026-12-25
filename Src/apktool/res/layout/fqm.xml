@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:layout_gravity="bottom" n1:orientation="horizontal" n1:id="@id/yhw" n1:paddingTop="0.0dip" n1:paddingBottom="0.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="10.0dip" n1:paddingEnd="8.0dip" n1:paddingVertical="0.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/yhs" n1:layout_width="wrap_content" n1:layout_height="32.0dip">
+        <X.1Meh n1:id="@id/yhu" n1:layout_width="24.0dip" n1:layout_height="24.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/yht" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="4.0dip" gcz="bke" />
+    </LinearLayout>
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/yhk" n1:layout_width="wrap_content" n1:layout_height="32.0dip" n1:layout_marginStart="20.0dip">
+        <X.1Meh n1:id="@id/yhm" n1:layout_width="24.0dip" n1:layout_height="24.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/yhl" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="4.0dip" gcz="bke" />
+    </LinearLayout>
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/yi6" n1:layout_width="wrap_content" n1:layout_height="32.0dip" n1:layout_marginStart="20.0dip">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/yi_" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_ai_sparkles" gdq="24.0dip" ge3="24.0dip" ggv="?a32" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/yi9" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="4.0dip" gcz="bke" />
+    </LinearLayout>
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/yhh" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="32.0dip" n1:layout_marginStart="20.0dip">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/yhi" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_full_screen" gdq="24.0dip" ge3="24.0dip" ggv="?a32" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/yhj" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="4.0dip" gcz="bke" />
+    </LinearLayout>
+    <Space n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+    <LinearLayout n1:gravity="center" n1:orientation="horizontal" n1:id="@id/yhg" n1:background="@drawable/db3" n1:paddingLeft="12.0dip" n1:paddingRight="12.0dip" n1:layout_width="wrap_content" n1:layout_height="32.0dip" n1:paddingHorizontal="12.0dip">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_full_screen" gdq="16.0dip" ge3="16.0dip" ggv="?a32" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="4.0dip" gcz="bkb" />
+    </LinearLayout>
+    <LinearLayout n1:gravity="center" n1:orientation="horizontal" n1:id="@id/yi7" n1:background="@drawable/db3" n1:paddingLeft="12.0dip" n1:paddingRight="12.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="35.0dip" n1:minWidth="80.0dip" n1:paddingHorizontal="12.0dip">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_ai_sparkles" gdq="16.0dip" ge3="16.0dip" ggv="?a30" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/yi8" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="4.0dip" gcz="bkb" />
+    </LinearLayout>
+</LinearLayout>

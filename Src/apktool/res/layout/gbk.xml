@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="4.0dip" gdn="@raw/icon_arrow_clockwise" ggv="?a30" />
+    <TextView n1:textSize="13.0dip" n1:textColor="?a30" n1:gravity="center" n1:id="@id/tv_panel_error_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+</LinearLayout>

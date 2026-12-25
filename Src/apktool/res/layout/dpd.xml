@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/top_space" n1:background="?es" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5j="sac" c62="sac" c66="sac" />
+    <FrameLayout n1:id="@id/g48" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5e="@id/e3w" c5j="sac" c62="sac" c65="@id/lkt" />
+    <LinearLayout n1:gravity="bottom" n1:orientation="vertical" n1:id="@id/e3w" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:alpha="0.0" c5d="sac" c5j="sac" c62="sac">
+        <FrameLayout n1:layout_gravity="bottom" n1:id="@id/g3y" n1:layout_width="fill_parent" n1:layout_height="52.0dip" />
+    </LinearLayout>
+    <ViewStub n1:id="@id/vs_report_mask" n1:layout="@layout/bqz" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5j="sac" c62="sac" c66="sac" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/jhv" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <ImageView n1:id="@id/jiq" n1:layout_width="15.0dip" n1:layout_height="15.0dip" n1:layout_marginTop="10.5dip" n1:scaleType="fitCenter" n1:alpha="0.0" n1:layout_marginEnd="10.5dip" n1:elevation="2.0dip" c5j="@id/jhs" c66="@id/jhs" />
+        <ImageView n1:id="@id/jhs" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:scaleType="fitCenter" n1:alpha="0.0" c5e="@id/jhu" c5j="sac" c62="sac" c66="sac" />
+        <FrameLayout n1:id="@id/jhu" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:alpha="0.0" c5d="sac" c5j="sac" c62="sac" c65="@id/jhs">
+            <ImageView n1:layout_gravity="top" n1:id="@id/jht" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="fitStart" />
+        </FrameLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.031L n1:textColor="?a30" n1:id="@id/h77" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="16.0dip" n1:text="@null" c5e="@id/e3w" c5j="sac" c62="sac" gc9="o7y" gca="rjb" />
+</androidx.constraintlayout.widget.ConstraintLayout>

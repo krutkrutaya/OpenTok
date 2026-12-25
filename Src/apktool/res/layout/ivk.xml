@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.ss.android.ugc.aweme.shortvideo.cut.videoeditv2.InterceptFrameLayout n1:id="@id/vnw" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <X.034u n1:id="@id/y44" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        <X.034u n1:id="@id/kl7" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    </com.ss.android.ugc.aweme.shortvideo.cut.videoeditv2.InterceptFrameLayout>
+    <X.1T6N n1:id="@id/h8o" n1:layout_width="20.0dip" n1:layout_height="wrap_content">
+        <ImageView n1:id="@id/h8n" n1:layout_width="wrap_content" n1:layout_height="fill_parent" />
+    </X.1T6N>
+</merge>

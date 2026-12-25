@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView n1:id="@id/h6y" n1:layout_width="@dimen/w8" n1:layout_height="wrap_content" bj2="?a11" bj3="@dimen/d_" bj4="0.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <FrameLayout n1:layout_width="fill_parent" n1:layout_height="@dimen/w8">
+            <com.bytedance.lighten.loader.SmartImageView n1:id="@id/h6z" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" bc0="ff9" />
+            <View n1:background="@drawable/dhm" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:importantForAccessibility="no" />
+        </FrameLayout>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center" n1:id="@id/h70" n1:paddingLeft="4.0dip" n1:paddingRight="4.0dip" n1:paddingBottom="4.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxLines="1" n1:paddingHorizontal="4.0dip" gcz="bkv" />
+    </LinearLayout>
+    <View n1:background="@drawable/dhl" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:importantForAccessibility="no" />
+</androidx.cardview.widget.CardView>

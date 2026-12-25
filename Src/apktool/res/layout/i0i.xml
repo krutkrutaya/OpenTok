@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="88.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textColor="?f_m" n1:ellipsize="end" n1:id="@id/xkc" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:text="@null" n1:lines="1" n1:paddingStart="@dimen/vr" c62="sac" c66="sac" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/verified_badge" n1:paddingLeft="@dimen/vn" n1:paddingRight="@dimen/vn" n1:visibility="invisible" n1:layout_width="wrap_content" n1:layout_height="36.0dip" n1:paddingHorizontal="@dimen/vn" c5_="true" c5j="sac" c66="sac">
+        <X.030i n1:textColor="?f_u" n1:ellipsize="end" n1:id="@id/verified_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:lines="1" n1:textAlignment="textEnd" n1:layout_marginEnd="@dimen/vx" c5_="true" c5d="sac" c5k="@id/verified_icon" c62="sac" c66="sac" style="@style/a_j" />
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/verified_icon" n1:layout_width="@dimen/vj" n1:layout_height="@dimen/vj" c0a="?f_u" c5d="@id/verified_title" c5j="sac" c66="@id/verified_title" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

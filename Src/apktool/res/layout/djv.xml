@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.widget.RadiusLayout n1:background="?a2q" n1:layout_width="fill_parent" n1:layout_height="54.0dip" n1:layout_marginStart="58.0dip" n1:layout_marginEnd="58.0dip" bpd="@dimen/e1" bpf="@dimen/e1">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:layout_gravity="center_horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vn" n1:text="@null" gcz="bkq" />
+    </com.bytedance.tux.widget.RadiusLayout>
+    <View n1:id="@id/cwm" n1:layout_width="fill_parent" n1:layout_height="37.0dip" n1:layout_marginTop="100.0dip" n1:layout_marginStart="58.0dip" n1:layout_marginEnd="58.0dip" />
+    <RelativeLayout n1:layout_gravity="center_horizontal" n1:id="@id/cwo" n1:background="?a0x" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="54.0dip" n1:layout_marginStart="37.0dip" n1:layout_marginEnd="37.0dip">
+        <com.bytedance.tux.widget.RadiusLayout n1:id="@id/cwp" n1:background="?a19" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:layout_marginTop="5.0dip" n1:layout_marginBottom="5.0dip" n1:layout_centerVertical="true" n1:layout_marginStart="10.0dip" n1:layout_marginEnd="6.0dip" n1:layout_alignParentStart="true" bpb="@dimen/e3">
+            <com.bytedance.tux.icon.TuxIconView n1:theme="@style/yl" n1:layout_gravity="center" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:importantForAccessibility="no" gdn="@raw/icon_archive_box_fill" gdq="20.0dip" ge3="20.0dip" ggv="?a21" />
+        </com.bytedance.tux.widget.RadiusLayout>
+        <LinearLayout n1:orientation="vertical" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_centerVertical="true" n1:layout_toEndOf="@id/cwp">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bkh" />
+            <com.bytedance.tux.widget.RadiusLayout n1:background="?a1f" n1:layout_width="@dimen/wa" n1:layout_height="@dimen/vf" n1:layout_marginTop="6.0dip" bpb="@dimen/e7" />
+        </LinearLayout>
+        <X.039x n1:id="@id/cwn" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_centerVertical="true" n1:layout_marginEnd="17.0dip" n1:layout_alignParentEnd="true" />
+    </RelativeLayout>
+</FrameLayout>

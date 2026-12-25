@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/trending_voucher_root_view" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?ie" n1:ellipsize="end" n1:gravity="left|center" n1:id="@id/trending_subtitle" n1:layout_width="fill_parent" n1:layout_height="34.0dip" n1:text="@null" n1:maxLines="2" n1:layout_marginStart="@dimen/vl" n1:layout_marginEnd="@dimen/vl" gcz="bk_" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/trending_voucher_view" n1:layout_width="fill_parent" n1:layout_height="63.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="16.0dip" n1:layout_marginStart="@dimen/vl" n1:layout_marginEnd="@dimen/vl">
+        <LinearLayout n1:gravity="left|center" n1:orientation="vertical" n1:id="@id/hv9" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:layout_marginTop="@dimen/vi" n1:layout_marginBottom="@dimen/vi" n1:paddingStart="@dimen/vi" n1:paddingEnd="@dimen/vi" n1:layout_marginVertical="@dimen/vi" c5d="sac" c62="sac" c66="sac">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?gi" n1:gravity="start|center" n1:id="@id/hvj" n1:layout_width="fill_parent" n1:layout_height="wrap_content" gcz="bjh" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?gi" n1:gravity="start|center" n1:id="@id/hvk" n1:layout_width="fill_parent" n1:layout_height="wrap_content" gcz="bkr" />
+        </LinearLayout>
+        <X.031L n1:id="@id/trending_claim_button" n1:layout_width="wrap_content" n1:layout_height="@dimen/vv" n1:layout_marginEnd="@dimen/vi" c60="sac" c66="@id/hv9" gc9="qcv" gca="ufs" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

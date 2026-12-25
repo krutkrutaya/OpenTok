@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/mro" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1Wxo n1:layout_gravity="center" n1:id="@id/g7x" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <X.0321 n1:layout_gravity="center" n1:id="@id/g5j" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:importantForAccessibility="no" bc0="k28" bw3="0" />
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/g6c" n1:background="@color/da" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <FrameLayout n1:id="@id/g6b" n1:background="@color/da" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+            <include c62="sac" c66="sac" layout="@layout/ay0" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </X.1Wxo>
+    <X.05hh n1:id="@id/z0u" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</FrameLayout>

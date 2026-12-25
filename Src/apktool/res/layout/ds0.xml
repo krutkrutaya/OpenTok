@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <include n1:id="@id/j4p" c5d="sac" c5j="sac" c62="sac" c66="sac" layout="@layout/dtq" />
+    <androidx.viewpager2.widget.ViewPager2 n1:id="@id/view_pager" n1:layout_width="0.0dip" n1:layout_height="320.0dip" c5e="@id/d7v" c5j="sac" c62="sac" c66="sac" c68="s6t" />
+    <X.031L n1:textColor="?a30" n1:gravity="center" n1:id="@id/d7v" n1:layout_width="250.0dip" n1:layout_height="48.0dip" n1:layout_marginTop="24.0dip" n1:text="@null" c5d="sac" c5j="sac" c62="sac" c65="@id/view_pager" gc5="false" gc6="true" gca="rjb" gcz="bjw" gdq="@dimen/vr" ge1="@raw/icon_trash_bin" ge3="@dimen/vr" ggv="?a30" />
+</androidx.constraintlayout.widget.ConstraintLayout>

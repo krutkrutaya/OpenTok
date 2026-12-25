@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/jv9" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/ya5" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <X.05pv n1:id="@id/y_z" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <include layout="@layout/bmt" />
+    </X.05pv>
+    <View n1:layout_gravity="bottom" n1:id="@id/y_u" n1:background="?es" n1:layout_width="fill_parent" n1:layout_height="0.0dip" />
+    <FrameLayout n1:id="@id/x5n" n1:visibility="gone" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/hs2" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <include n1:id="@id/x4g" n1:visibility="gone" layout="@layout/bp8" />
+    <LinearLayout n1:layout_gravity="end" n1:orientation="horizontal" n1:id="@id/prg" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="98.0dip" n1:layout_marginEnd="12.0dip">
+        <include n1:id="@id/t0m" n1:visibility="gone" layout="@layout/bqp" />
+        <FrameLayout n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+            <include n1:id="@id/d6g" n1:visibility="gone" layout="@layout/bl5" />
+            <include n1:id="@id/d6h" n1:visibility="gone" layout="@layout/bl5" />
+        </FrameLayout>
+    </LinearLayout>
+    <FrameLayout n1:id="@id/uvl" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</FrameLayout>

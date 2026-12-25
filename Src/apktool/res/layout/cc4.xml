@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:paddingTop="8.0dip" n1:paddingBottom="8.0dip" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:alpha="0.0" n1:layoutDirection="ltr" n1:paddingStart="10.0dip" n1:paddingEnd="10.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:id="@id/lbq" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="240.0dip" n1:alpha="0.0" c5d="sac" c62="sac" c66="sac">
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/lbo" n1:paddingTop="5.0dip" n1:paddingBottom="5.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layoutDirection="locale" n1:paddingStart="10.0dip" n1:paddingEnd="12.0dip">
+            <ImageView n1:layout_gravity="center_vertical" n1:id="@id/lbr" n1:layout_width="38.0dip" n1:layout_height="38.0dip" n1:contentDescription="tip image" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:layout_gravity="center_vertical" n1:id="@id/lbs" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="187.0dip" n1:minWidth="12.0dip" n1:text="shop here" n1:maxLines="1" n1:layout_marginStart="6.0dip" gcz="bka" />
+        </LinearLayout>
+        <ImageView n1:id="@id/lbp" n1:layout_width="26.0dip" n1:layout_height="8.0dip" n1:src="@drawable/bnw" n1:scaleType="fitXY" n1:contentDescription="tip arrow" n1:layoutDirection="locale" n1:layout_marginStart="10.0dip" />
+    </LinearLayout>
+    <androidx.cardview.widget.CardView n1:id="@id/lbk" n1:layout_width="50.0dip" n1:layout_height="50.0dip" n1:layout_marginStart="6.0dip" bj2="?vo" bj3="@dimen/d7" bj4="0.0dip" c5d="sac" c61="@id/lbh" c66="sac">
+        <X.1L4s n1:id="@id/lbl" n1:layout_width="fill_parent" n1:layout_height="fill_parent" bga="?a21" bgc="1.0dip" fp5="@dimen/d7" />
+        <X.1L4s n1:id="@id/lbm" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:alpha="0.0" bga="?a21" bgc="2.0dip" fdy="?a0h" fp5="@dimen/d7" />
+    </androidx.cardview.widget.CardView>
+    <androidx.cardview.widget.CardView n1:id="@id/lbh" n1:layout_width="50.0dip" n1:layout_height="50.0dip" n1:layout_marginStart="6.0dip" bj2="?vo" bj3="@dimen/d7" bj4="0.0dip" c5d="sac" c61="@id/lbf" c66="sac">
+        <X.1L4s n1:id="@id/lbi" n1:layout_width="fill_parent" n1:layout_height="fill_parent" bga="?a21" bgc="1.0dip" fp5="@dimen/d7" />
+        <X.1L4s n1:id="@id/lbj" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:alpha="0.0" bga="?a21" bgc="2.0dip" fdy="?a2n" fp5="@dimen/d7" />
+    </androidx.cardview.widget.CardView>
+    <androidx.cardview.widget.CardView n1:id="@id/lbf" n1:layout_width="50.0dip" n1:layout_height="50.0dip" bj2="?vo" bj3="@dimen/d7" bj4="6.0dip" c5d="sac" c62="sac" c66="sac">
+        <X.1L4s n1:id="@id/lbg" n1:layout_width="fill_parent" n1:layout_height="fill_parent" bga="?a21" bgc="1.0dip" fp5="@dimen/d7" />
+    </androidx.cardview.widget.CardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

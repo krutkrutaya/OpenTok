@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="60.0dip" n1:layout_height="60.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/g6m" n1:layout_width="60.0dip" n1:layout_height="60.0dip" n1:scaleType="center" frv="@dimen/d9" />
+    <FrameLayout n1:layout_gravity="end|bottom" n1:id="@id/g6l" n1:visibility="gone" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:layout_marginBottom="4.0dip" n1:layout_marginEnd="4.0dip">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/g6j" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:contentDescription="@null" gdn="@raw/icon_live_photo" ggv="?a0p" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/g6k" n1:visibility="gone" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:contentDescription="@null" gdn="@raw/icon_live_photo_slash" ggv="?a0p" />
+    </FrameLayout>
+    <FrameLayout n1:layout_gravity="end|top" n1:id="@id/g6i" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="-8.0dip" n1:contentDescription="@null" n1:layout_marginEnd="-8.0dip">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:background="@drawable/ajn" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:contentDescription="@null" gdn="@raw/icon_x_mark_small" ggv="?f6" />
+    </FrameLayout>
+</FrameLayout>

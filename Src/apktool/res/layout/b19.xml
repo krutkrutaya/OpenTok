@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/gl6" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/r9c" n1:layout_width="fill_parent" n1:layout_height="@dimen/bdc" c5j="sac" c62="sac" c66="sac" />
+    <ScrollView n1:id="@id/fdt" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5e="@id/eb7" c5j="sac" c5k="sac" c65="@id/r9c">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:paddingLeft="28.0dip" n1:paddingTop="16.0dip" n1:paddingRight="28.0dip" n1:paddingBottom="33.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/fdv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c62="sac" c66="sac" gcz="bjh" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?vm" n1:id="@id/fdu" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" c62="sac" c65="@id/fdv" gcz="bk_" />
+            <X.034G n1:id="@id/fds" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" c62="sac" c65="@id/fdu" ge8="o6c" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+    <X.031L n1:enabled="false" n1:id="@id/eb7" n1:focusable="false" n1:focusableInTouchMode="false" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginBottom="12.0dip" n1:text="@null" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" c5d="sac" c5j="sac" c62="sac" gc5="false" gc9="o7y" gca="ufs" gcz="bjs" />
+</androidx.constraintlayout.widget.ConstraintLayout>

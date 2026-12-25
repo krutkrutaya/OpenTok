@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ss.android.ugc.feed.platform.componentmanager.view.InteractAreaRootLayout n1:id="@id/widget_container" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/knt" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginBottom="47.0dip" n1:layout_alignParentBottom="true" />
+    <include n1:id="@id/jq4" layout="@layout/bmd" />
+    <com.ss.android.ugc.feed.platform.cell.interact.view.InteractCheckDrawRelativeLayout n1:id="@id/top_widget_container" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_above="@id/mxd">
+        <X.05uE n1:id="@id/videomusiccoverblock" n1:layout_width="95.0dip" n1:layout_height="95.0dip" n1:layout_alignParentBottom="true" n1:importantForAccessibility="no" n1:layout_alignParentEnd="true" />
+        <FrameLayout n1:id="@id/video_caption_layout" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_above="@id/dcc" n1:layout_alignWithParentIfMissing="true" />
+        <include n1:id="@id/du5" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:layout_above="@id/dcc" n1:layout_alignWithParentIfMissing="true" layout="@layout/bl8" />
+        <include n1:id="@id/dcc" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_above="@id/so9" n1:layout_alignWithParentIfMissing="true" n1:layout_alignParentStart="true" layout="@layout/bn7" />
+        <FrameLayout n1:id="@id/so9" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_above="@id/k3i" n1:layout_alignParentBottom="true" n1:layout_centerHorizontal="true" />
+        <FrameLayout n1:id="@id/ad_feed_card_container_v2" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_above="@id/k3i" n1:layout_marginStart="12.0dip" />
+        <X.05uE n1:id="@id/o7o" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_centerHorizontal="true">
+            <include n1:id="@id/ycu" n1:layout_width="wrap_content" n1:layout_height="30.0dip" layout="@layout/boz" />
+        </X.05uE>
+        <X.05uE n1:id="@id/knu" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <X.065R n1:gravity="end" n1:orientation="vertical" n1:id="@id/mxp" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="78.0dip" n1:layout_alignParentBottom="true" n1:layout_alignParentEnd="true" />
+        <FrameLayout n1:id="@id/k3i" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_alignParentBottom="true" />
+    </com.ss.android.ugc.feed.platform.cell.interact.view.InteractCheckDrawRelativeLayout>
+    <X.065d n1:orientation="vertical" n1:id="@id/mxd" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="47.0dip" n1:layout_alignParentBottom="true" n1:layout_alignParentStart="true" />
+    <ViewStub n1:id="@id/vs_tako_entrance" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="47.0dip" n1:layout_alignParentBottom="true" n1:layout_alignParentEnd="true" />
+    <FrameLayout n1:id="@id/mxk" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_alignBottom="@id/mxd" />
+    <X.00TR n1:layout_width="0.0dip" n1:layout_height="0.0dip" bcl="com.ss.android.ugc.aweme.experiment.ViewStubOptExperimentV2" bcm="@id/vs_debugInfoContainer" bcn="@id/hcs" bco="@layout/bsk" />
+    <X.00TR n1:layout_width="0.0dip" n1:layout_height="0.0dip" bcl="com.ss.android.ugc.aweme.experiment.ViewStubOptExperimentV2" bcm="@id/vs_tv_restrict" bcn="@id/tv_restrict" bco="@layout/bsp" />
+    <X.00TR n1:layout_width="0.0dip" n1:layout_height="0.0dip" bcl="com.ss.android.ugc.aweme.experiment.ViewStubOptExperimentV2" bcm="@id/vs_txt_prohibited" bcn="@id/txt_prohibited" bco="@layout/bsq" />
+    <X.00TR n1:layout_width="0.0dip" n1:layout_height="0.0dip" bcl="com.ss.android.ugc.aweme.experiment.ViewStubOptExperimentV2" bcm="@id/vs_bottom_widget_container" bcn="@id/e9h" bco="@layout/bsj" />
+    <X.05uE n1:id="@id/knq" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginBottom="47.0dip" n1:layout_alignParentBottom="true" />
+</com.ss.android.ugc.feed.platform.componentmanager.view.InteractAreaRootLayout>

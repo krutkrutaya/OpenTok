@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="35.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:id="@id/tv_tab_title" n1:paddingLeft="4.0dip" n1:paddingRight="4.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="3.0dip" n1:maxLines="1" n1:paddingHorizontal="4.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" gcz="bjs" />
+    <X.0PXH n1:id="@id/n_e" n1:visibility="gone" n1:layout_width="9.0dip" n1:layout_height="5.0dip" c5d="sac" c5j="sac" c62="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

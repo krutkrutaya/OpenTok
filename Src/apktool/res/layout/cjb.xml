@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_gravity="top" n1:id="@id/j1o" n1:background="?eu" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:layout_gravity="end|top" n1:id="@id/tv_emoji_slider_done" n1:paddingTop="13.0dip" n1:paddingBottom="13.0dip" n1:layout_width="wrap_content" n1:layout_height="45.0dip" n1:layout_marginTop="44.0dip" n1:text="@string/jki" n1:paddingStart="12.0dip" n1:paddingEnd="16.0dip" n1:paddingVertical="13.0dip" gcz="bjs" />
+    <FrameLayout n1:layout_gravity="center" n1:id="@id/k6c" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_weight="1.0" />
+</FrameLayout>

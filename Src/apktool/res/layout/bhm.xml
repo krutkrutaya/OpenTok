@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:padding="16.0dip" n1:focusable="true" n1:focusableInTouchMode="true" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a31" n1:ellipsize="end" n1:id="@id/us_order_submit_aggregation_order_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="2" c5k="@id/us_order_submit_aggregation_shop_notes" c62="sac" c66="sac" gcz="bjl" />
+    <ViewStub n1:id="@id/jf4" n1:layout="@layout/b2l" n1:inflatedId="@id/jf4" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5k="@id/us_order_submit_aggregation_shop_notes" c62="sac" c66="sac" />
+    <X.01Y5 n1:id="@id/us_order_submit_aggregation_shop_note_bottom_barrier" n1:layout_width="wrap_content" n1:layout_height="wrap_content" bf3="false" bf4="e21" boi="jf4,us_order_submit_aggregation_order_title" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/us_order_submit_aggregation_order_subtitle" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" c62="sac" c65="@id/us_order_submit_aggregation_shop_note_bottom_barrier" gcz="bkc" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a36" n1:id="@id/us_order_submit_aggregation_shop_notes" n1:layout_width="wrap_content" n1:layout_height="17.0dip" c5d="@id/us_order_submit_aggregation_shop_note_bottom_barrier" c5j="sac" c66="sac" gcz="bke" />
+    <ViewStub n1:id="@id/jf8" n1:layout="@layout/b2m" n1:inflatedId="@id/jf8" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" c62="sac" c65="@id/jf4" />
+    <X.01Y5 n1:id="@id/us_order_submit_aggregation_shop_title_bottom_barrier" n1:layout_width="wrap_content" n1:layout_height="wrap_content" bf3="false" bf4="e21" boi="jf8,us_order_submit_aggregation_order_title,us_order_submit_aggregation_order_subtitle" />
+    <X.0jxf n1:id="@id/y9g" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" c5j="sac" c62="sac" c65="@id/us_order_submit_aggregation_shop_title_bottom_barrier" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/px_" n1:background="@drawable/b6k" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" c5j="sac" c62="sac" c65="@id/y9g">
+        <X.0k0N n1:id="@id/us_order_submit_aggregation_order_logistic_view" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        <ViewStub n1:id="@id/px9" n1:background="?a1e" n1:layout="@layout/bgy" n1:inflatedId="@id/px9" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_marginLeft="8.0dip" n1:layout_marginRight="8.0dip" n1:layout_marginHorizontal="8.0dip" />
+        <X.0k0D n1:id="@id/us_order_submit_aggregation_order_addon_view" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        <ViewStub n1:id="@id/us_order_submit_aggregation_order_purchase_reward_view" n1:visibility="gone" n1:layout="@layout/bha" n1:inflatedId="@id/us_order_submit_aggregation_order_purchase_reward_view" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

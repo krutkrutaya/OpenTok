@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:id="@id/hbv" n1:layout_width="48.0dip" n1:layout_height="26.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/hbw" n1:background="@drawable/dtw" n1:layout_width="48.0dip" n1:layout_height="26.0dip" />
+    <View n1:id="@id/hbu" n1:background="@drawable/dtx" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginLeft="1.0dip" n1:layout_marginTop="1.0dip" n1:layout_marginStart="1.0dip" />
+</RelativeLayout>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/nn_" n1:paddingTop="20.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.037n n1:id="@id/nn5" n1:background="@drawable/dpp" n1:padding="0.5dip" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:src="@drawable/drj" n1:layout_marginStart="12.0dip" c5d="sac" c62="sac" c66="sac" c6r="10.0dip" fn6="@drawable/erw" frc="true" />
+    <X.0385 n1:id="@id/kf7" n1:background="@drawable/eij" n1:visibility="visible" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="27.0dip" c5j="@id/nn5" c62="@id/nn5" c66="@id/nn5" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/ojc" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="6.0dip" c5d="@id/nn5" c5k="@id/ebp" c61="@id/nn5" c66="@id/nn5" c6s="110.0dip">
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/oj9" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c62="sac" c66="sac">
+            <X.030i n1:textColor="?f8i" n1:ellipsize="end" n1:gravity="center_vertical" n1:layout_gravity="center_vertical" n1:id="@id/tv_invite_list_username" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:maxLines="1" n1:includeFontPadding="false" n1:layout_weight="1.0" style="@style/a_x" />
+            <androidx.appcompat.widget.AppCompatImageView n1:layout_gravity="center_vertical" n1:id="@id/nn6" n1:visibility="gone" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:layout_marginStart="4.0dip" fx5="@drawable/eqg" />
+            <X.030i n1:textSize="13.0sp" n1:textColor="?f8p" n1:gravity="center_vertical" n1:id="@id/tv_invite_list_username_dot" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="2.0dip" n1:layout_marginEnd="2.0dip" />
+            <X.030i n1:textSize="12.0sp" n1:textColor="?f8r" n1:gravity="center_vertical" n1:layout_gravity="center_vertical" n1:id="@id/tv_invite_list_username_tag" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:includeFontPadding="false" style="@style/aa1" />
+        </LinearLayout>
+        <X.030i n1:textColor="?fap" n1:layout_gravity="center_vertical" n1:id="@id/tv_history_list_match_points" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:maxLines="1" n1:includeFontPadding="false" c62="sac" c65="@id/oj9" c6w="2.0dip" style="@style/aa1" />
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/oeq" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" c62="sac" c65="@id/tv_history_list_match_points" c6w="2.0dip">
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:gravity="center_vertical" n1:layout_gravity="center_vertical" n1:id="@id/nw1" n1:visibility="visible" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:layout_marginEnd="1.0dip" bzt="?dpr" c0a="?f8r" />
+            <X.030i n1:textColor="?f8r" n1:ellipsize="end" n1:gravity="center_vertical" n1:layout_gravity="center_vertical" n1:id="@id/tv_screenshare_info" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:includeFontPadding="false" n1:layout_weight="1.0" style="@style/aa1" />
+            <X.030i n1:textColor="?f8r" n1:ellipsize="end" n1:gravity="center_vertical" n1:layout_gravity="center_vertical" n1:id="@id/tv_cohost_info" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:includeFontPadding="false" n1:layout_weight="1.0" style="@style/aa1" />
+            <FrameLayout n1:gravity="center_vertical" n1:layout_gravity="center_vertical" n1:id="@id/oer" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minHeight="14.0dip" n1:layout_marginStart="2.0dip">
+                <X.035A n1:id="@id/fw1" n1:background="@drawable/drj" n1:visibility="gone" n1:layout_width="18.0dip" n1:layout_height="18.0dip" g_i="16.0dip" />
+                <X.035A n1:id="@id/fw2" n1:background="@drawable/drj" n1:visibility="gone" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:layout_marginStart="12.0dip" g_i="16.0dip" />
+                <X.035A n1:id="@id/fw3" n1:background="@drawable/drj" n1:visibility="gone" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:layout_marginStart="24.0dip" g_i="16.0dip" />
+            </FrameLayout>
+        </LinearLayout>
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/ogp" n1:background="@drawable/e0w" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="20.0dip" n1:layout_marginTop="2.0dip" c62="sac" c65="@id/oeq" c6w="2.0dip">
+            <X.030i n1:textSize="12.0sp" n1:textColor="?f8r" n1:ellipsize="end" n1:gravity="center_vertical" n1:layout_gravity="center_vertical" n1:id="@id/tv_second_degree_relation_content" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:layout_marginBottom="2.0dip" n1:includeFontPadding="false" n1:layout_weight="1.0" n1:layout_marginStart="5.0dip" style="@style/aa3" />
+            <FrameLayout n1:gravity="center_vertical" n1:layout_gravity="center_vertical" n1:id="@id/og4" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minHeight="14.0dip" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="5.0dip">
+                <X.035A n1:id="@id/vrp" n1:background="@drawable/e0v" n1:visibility="gone" n1:layout_width="18.0dip" n1:layout_height="18.0dip" g_i="16.0dip" />
+                <X.035A n1:id="@id/vrq" n1:background="@drawable/e0v" n1:visibility="gone" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:layout_marginStart="12.0dip" g_i="16.0dip" />
+                <X.035A n1:id="@id/vrr" n1:background="@drawable/e0v" n1:visibility="gone" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:layout_marginStart="24.0dip" g_i="16.0dip" />
+                <X.030i n1:textColor="?f8n" n1:gravity="center_vertical" n1:id="@id/vs5" n1:background="@drawable/e0v" n1:padding="2.0dip" n1:visibility="gone" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:maxLines="1" n1:layout_marginStart="24.0dip" bdf="10.0sp" bdg="1.0sp" bdj="uniform" style="@style/aa0" />
+            </FrameLayout>
+        </LinearLayout>
+        <X.030i n1:textSize="12.0sp" n1:textColor="?f8r" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/tv_invite_list_reason" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:lines="1" c5w="sac" c62="sac" c65="@id/ogp" c6w="2.0dip" />
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/od5" n1:background="@drawable/e0w" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="20.0dip" n1:layout_marginTop="2.0dip" c62="sac" c65="@id/ogp" c6w="2.0dip">
+            <X.030i n1:textColor="?f8r" n1:ellipsize="end" n1:gravity="center_vertical" n1:layout_gravity="center_vertical" n1:id="@id/tv_follow_info" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="5.0dip" n1:layout_marginEnd="5.0dip" bdf="12.0sp" bdg="10.0sp" bdj="uniform" c62="sac" c66="sac" style="@style/aa3" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.0367 n1:id="@id/ebp" n1:layout_width="88.0dip" n1:layout_height="32.0dip" n1:text="@null" n1:layout_marginEnd="12.0dip" c5d="@id/nn5" c5j="sac" c66="@id/nn5" style="@style/a95" />
+    <X.0367 n1:id="@id/ebq" n1:visibility="gone" n1:layout_width="88.0dip" n1:layout_height="32.0dip" n1:text="@null" n1:layout_marginEnd="12.0dip" c5d="@id/nn5" c5j="sac" c66="@id/nn5" style="@style/a95" />
+</androidx.constraintlayout.widget.ConstraintLayout>

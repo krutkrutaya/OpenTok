@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/tako_comment_quote_card" n1:background="@drawable/dhi" n1:paddingLeft="12.0dip" n1:paddingTop="10.0dip" n1:paddingRight="12.0dip" n1:paddingBottom="10.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginEnd="4.0dip" n1:paddingHorizontal="12.0dip" n1:paddingVertical="10.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/tako_comment_quote_header" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <X.039t n1:id="@id/tako_comment_quote_avatar" n1:layout_width="16.0dip" n1:layout_height="16.0dip" gbo="y5d" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tako_comment_quote_author" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_weight="1.0" n1:layout_marginStart="4.0dip" gcz="bk_" />
+    </LinearLayout>
+    <LinearLayout n1:gravity="end|top" n1:orientation="horizontal" n1:id="@id/tako_comment_quote_body" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/tako_comment_quote_text" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="3" n1:layout_weight="1.0" gcz="bjq" />
+        <com.bytedance.tux.widget.RadiusLayout n1:id="@id/tako_comment_quote_image_container" n1:layout_width="64.0dip" n1:layout_height="64.0dip" n1:layout_marginStart="4.0dip" bpb="@dimen/d6" fp6="?a1f" fp9="0.5dip">
+            <com.bytedance.lighten.loader.SmartImageView n1:id="@id/tako_comment_quote_image" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" n1:importantForAccessibility="no" bc0="ff9" fn6="?a1e" />
+        </com.bytedance.tux.widget.RadiusLayout>
+    </LinearLayout>
+</LinearLayout>

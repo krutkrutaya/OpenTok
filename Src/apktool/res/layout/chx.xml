@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.1WbI n1:id="@id/tv_time_container" n1:layout_width="fill_parent" n1:layout_height="20.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:layout_gravity="center" n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <View n1:id="@id/l4k" n1:background="@drawable/atf" n1:layout_width="28.0dip" n1:layout_height="fill_parent" />
+        <LinearLayout n1:layout_gravity="center" n1:orientation="horizontal" n1:background="?c1" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:paddingStart="5.0dip" n1:paddingEnd="5.0dip">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f8" n1:id="@id/tv_middle_current_time" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="00:00" n1:contentDescription="@null" gcz="bke" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f9" n1:id="@id/tv_middle_time_split" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:importantForAccessibility="no" n1:layout_marginStart="1.0dip" n1:layout_marginEnd="1.0dip" gcz="bke" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f9" n1:id="@id/tv_middle_total_time" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="00:30" n1:contentDescription="@null" gcz="bke" />
+        </LinearLayout>
+        <View n1:id="@id/l4j" n1:background="@drawable/atd" n1:layout_width="28.0dip" n1:layout_height="fill_parent" />
+    </LinearLayout>
+</X.1WbI>

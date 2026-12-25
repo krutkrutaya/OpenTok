@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/hwp" n1:layout_width="@dimen/vr" n1:layout_height="@dimen/vr" n1:layout_marginTop="@dimen/vr" n1:importantForAccessibility="no" n1:layout_marginEnd="@dimen/vv" c5j="sac" c66="sac" gdn="@raw/icon_x_mark" ggv="?a32" />
+    <X.030b n1:id="@id/det" n1:layout_width="110.0dip" n1:layout_height="140.0dip" n1:layout_marginTop="40.0dip" n1:scaleType="centerCrop" c5j="sac" c62="sac" c66="sac" />
+    <FrameLayout n1:id="@id/xc7" n1:layout_width="@dimen/w6" n1:layout_height="@dimen/w6" n1:layout_marginBottom="@dimen/vv" n1:layout_marginEnd="80.0dip" c5d="@id/det" c5j="@id/det">
+        <X.030b n1:layout_gravity="center" n1:id="@id/xc6" n1:layout_width="42.0dip" n1:layout_height="42.0dip" frc="true" />
+    </FrameLayout>
+    <FrameLayout n1:id="@id/sgv" n1:layout_width="@dimen/w6" n1:layout_height="@dimen/w6" n1:layout_marginTop="@dimen/vv" n1:layout_marginStart="80.0dip" c62="@id/det" c66="@id/det">
+        <X.030b n1:layout_gravity="center" n1:id="@id/sgu" n1:layout_width="42.0dip" n1:layout_height="42.0dip" frc="true" />
+    </FrameLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/n0m" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="@dimen/vv" n1:layout_marginTop="@dimen/vr" n1:layout_marginRight="@dimen/vv" n1:layout_marginHorizontal="@dimen/vv" c5j="sac" c62="sac" c65="@id/det" gcz="bk1" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/n0i" n1:paddingLeft="@dimen/vv" n1:paddingRight="@dimen/vv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vi" n1:paddingHorizontal="@dimen/vv" c5e="@id/xd_" c5j="@id/n0m" c62="@id/n0m" c65="@id/n0m" gcz="bjv" />
+    <X.031L n1:id="@id/xd_" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vt" n1:layout_marginBottom="@dimen/vv" c5d="sac" c5j="sac" c62="sac" c65="@id/n0i" gc6="false" gc9="o7y" gca="ufs" ge1="@raw/icon_paperplane_fill" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/kpm" n1:background="@drawable/f7n" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:overScrollMode="never" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textSize="@dimen/vj" n1:textColor="?f8r" n1:gravity="center" n1:id="@id/jf_" n1:background="@drawable/f82" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="42.0dip" n1:layout_marginTop="@dimen/vr" n1:text="@null" n1:maxLines="2" n1:singleLine="false" n1:layout_marginStart="@dimen/vr" n1:layout_marginEnd="@dimen/vr" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/u_0" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/zy5" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="20.0dip">
+        <X.05hh n1:id="@id/qpx" n1:background="?c9l" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="400.0dip" gec="k2n" />
+        <FrameLayout n1:background="@drawable/ep0" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <X.1Wwy n1:textSize="15.0dip" n1:id="@id/kpt" n1:layout_width="fill_parent" n1:layout_height="42.0dip" n1:layout_marginLeft="0.0dip" n1:layout_marginRight="0.0dip" n1:layout_marginStart="@dimen/vr" n1:layout_marginEnd="@dimen/vr" n1:layout_marginHorizontal="0.0dip" g14="jxf" g1_="?fan" g1e="2.0dip" g1g="0.0dip" g1h="0.0dip" g1i="wqy" g1l="0.0dip" g1m="0.0dip" g5r="@style/a3q" />
+        </FrameLayout>
+        <X.0P1Q n1:id="@id/kpu" n1:background="@drawable/f7n" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+    </LinearLayout>
+    <FrameLayout n1:id="@id/qq5" n1:background="@drawable/f7n" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+</LinearLayout>

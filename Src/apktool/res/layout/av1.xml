@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/translation_feedback_container" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/ofy" n1:paddingLeft="16.0dip" n1:paddingTop="6.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="6.0dip" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="16.0dip" n1:paddingVertical="6.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_gravity="center_vertical" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginBottom="16.0dip" n1:text="@null" n1:layout_weight="1.0" n1:textAlignment="viewStart" n1:layout_marginVertical="16.0dip" gcz="bjw" />
+        <FrameLayout n1:id="@id/emr" n1:layout_width="40.0dip" n1:layout_height="40.0dip">
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/emq" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:contentDescription="Thumb Up" gdn="@raw/icon_thumbs_up_fill" gdw="true" ggv="?a33" />
+        </FrameLayout>
+        <FrameLayout n1:id="@id/emp" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:layout_marginStart="12.0dip">
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/emo" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:contentDescription="Thumb Down" gdn="@raw/icon_thumbs_down_fill" gdw="true" ggv="?a33" />
+        </FrameLayout>
+    </LinearLayout>
+    <LinearLayout n1:orientation="vertical" n1:id="@id/od6" n1:padding="16.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="start" n1:id="@id/text_follow_up_quest" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="16.0dip" n1:text="@null" n1:layout_weight="1.0" n1:textAlignment="viewStart" gcz="bjw" />
+        <X.0348 n1:id="@id/translated_element_flow_container" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="16.0dip" bwp="wrap" />
+        <LinearLayout n1:gravity="center_horizontal" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <X.031L n1:textColor="?a1f" n1:layout_gravity="center_horizontal" n1:id="@id/eel" n1:clickable="true" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_weight="1.0" n1:layout_marginEnd="8.0dip" gc9="qcv" gca="x7g" gcz="bjw" />
+            <X.031L n1:enabled="false" n1:textColor="?a1f" n1:layout_gravity="center_horizontal" n1:id="@id/em7" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_weight="1.0" gc9="qcv" gca="ufs" gcz="bjw" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

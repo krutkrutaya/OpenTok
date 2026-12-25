@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:id="@id/osy" n1:background="?a2m" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:layout_toLeftOf="@id/hd9" n1:layout_alignParentLeft="true">
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/otj" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <LinearLayout n1:orientation="vertical" n1:id="@id/zwz" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0">
+                <X.030i n1:textColor="?f3v" n1:layout_gravity="center_horizontal" n1:id="@id/tv_tab_basic" n1:paddingTop="2.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:paddingStart="5.0dip" n1:paddingEnd="5.0dip" style="@style/a_v" />
+                <View n1:layout_gravity="center_horizontal" n1:id="@id/os_" n1:background="?f3v" n1:layout_width="30.0dip" n1:layout_height="2.0dip" n1:layout_marginTop="2.0dip" n1:layout_marginBottom="2.0dip" />
+            </LinearLayout>
+            <LinearLayout n1:orientation="vertical" n1:id="@id/zy8" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0">
+                <X.030i n1:textColor="?f3v" n1:gravity="center" n1:layout_gravity="center_horizontal" n1:id="@id/tv_tab_performance" n1:paddingTop="2.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:paddingStart="5.0dip" n1:paddingEnd="5.0dip" style="@style/a_v" />
+                <View n1:layout_gravity="center_horizontal" n1:id="@id/osj" n1:background="?f3v" n1:layout_width="30.0dip" n1:layout_height="2.0dip" n1:layout_marginTop="2.0dip" n1:layout_marginBottom="2.0dip" />
+            </LinearLayout>
+            <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:id="@id/zy2" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0">
+                <X.030i n1:textColor="?f3v" n1:gravity="center" n1:layout_gravity="center_horizontal" n1:id="@id/tv_tab_linkmic" n1:paddingTop="2.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:paddingStart="5.0dip" n1:paddingEnd="5.0dip" style="@style/a_v" />
+                <View n1:layout_gravity="center_horizontal" n1:id="@id/osi" n1:background="?f3v" n1:layout_width="30.0dip" n1:layout_height="2.0dip" n1:layout_marginTop="2.0dip" n1:layout_marginBottom="2.0dip" />
+            </LinearLayout>
+        </LinearLayout>
+        <ScrollView n1:scrollbars="none" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <X.030i n1:textColor="?ch" n1:gravity="left" n1:id="@id/tv_debug_info_content" n1:padding="4.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:includeFontPadding="false" style="@style/a_v" />
+        </ScrollView>
+    </LinearLayout>
+    <X.0388 n1:id="@id/hd9" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:checked="false" n1:layout_alignParentRight="true" />
+</RelativeLayout>

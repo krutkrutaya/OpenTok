@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gi_">Dayakan</string>
+    <string name="gia">%1$s tidak akan berfungsi melainkan anda mendayakan perkhidmatan Google Play.</string>
+    <string name="gib">Dayakan perkhidmatan Google Play</string>
+    <string name="gic">Pasang</string>
+    <string name="gid">%1$s tidak akan berfungsi tanpa perkhidmatan Google Play dan perkhidmatan ini tiada pada peranti anda.</string>
+    <string name="gie">Dapatkan perkhidmatan Google Play</string>
+    <string name="gif">Ketersediaan perkhidmatan Google Play</string>
+    <string name="gig">Ralat perkhidmatan Google Play</string>
+    <string name="gih">%1$s menghadapi masalah berhubung perkhidmatan Google Play. Sila cuba lagi.</string>
+    <string name="gii">%1$s tidak akan berfungsi tanpa perkhidmatan Google Play dan perkhidmatan ini tidak disokong oleh peranti anda.</string>
+    <string name="gij">Kemas kini</string>
+    <string name="gik">%1$s tidak akan berfungsi kecuali anda mengemas kini perkhidmatan Google Play.</string>
+    <string name="gil">Kemaskinikan perkhidmatan Google Play</string>
+    <string name="gim">%1$s tidak akan berfungsi tanpa perkhidmatan Google Play dan perkhidmatan ini sedang dikemaskinikan.</string>
+    <string name="gin">Versi baharu perkhidmatan Google Play diperlukan. Kemas kini automatik akan dijalankan sebentar lagi.</string>
+    <string name="nqs">@android:string/ok</string>
+</resources>

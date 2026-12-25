@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/sz2" n1:padding="@dimen/aka" n1:layout_width="@dimen/akb" n1:layout_height="@dimen/akb" n1:importantForAccessibility="no" gdn="@raw/icon_at" ggv="?f6" />
+    <FrameLayout n1:id="@id/szh" n1:layout_width="@dimen/ak6" n1:layout_height="@dimen/ak4" n1:layout_marginStart="@dimen/akc">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/szi" n1:layout_width="@dimen/ak5" n1:layout_height="@dimen/ak5" n1:importantForAccessibility="no" gdn="@raw/icon_story_star" ggv="?f6" />
+        <ProgressBar n1:layout_gravity="center" n1:id="@id/szj" n1:visibility="gone" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:indeterminateTint="?f6" />
+    </FrameLayout>
+</LinearLayout>

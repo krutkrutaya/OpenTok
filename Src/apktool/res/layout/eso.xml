@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/pj1" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:layout_gravity="center_horizontal" n1:background="@drawable/cfx" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:backgroundTint="?a1q">
+        <X.032Z n1:id="@id/nqd" n1:layout_width="32.0dip" n1:layout_height="32.0dip" bc0="ff9" bw5="@color/ar" fn6="@color/ar" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a24" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/tv_popup_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="8.0dip" n1:layout_marginRight="7.0dip" n1:text="@string/d1i" n1:maxLines="2" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="7.0dip" gcz="bke" />
+    </LinearLayout>
+</FrameLayout>

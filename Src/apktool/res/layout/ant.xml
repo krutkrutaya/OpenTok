@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/koo" n1:paddingLeft="12.0dip" n1:paddingRight="12.0dip" n1:paddingBottom="8.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:paddingHorizontal="12.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/kol" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c66="sac">
+        <FrameLayout n1:id="@id/koh" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginEnd="22.0dip">
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/koi" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/koj" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        </FrameLayout>
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/kof" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_chevron_collapse_fill" ggv="?a30" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/quh" n1:paddingLeft="@dimen/acp" n1:paddingTop="@dimen/adi" n1:paddingRight="@dimen/acp" n1:paddingBottom="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1WGu n1:id="@id/qus" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <X.1WHc n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:hint="@null" n1:inputType="date" n1:imeOptions="flagNoExtractUi" />
+    </X.1WGu>
+</FrameLayout>

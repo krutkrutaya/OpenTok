@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/x1q" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/ov7" n1:background="@color/da" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0">
+        <X.1P6A n1:id="@id/rbv" n1:background="@color/da" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <View n1:id="@id/x2p" n1:background="@drawable/d8b" n1:layout_width="fill_parent" n1:layout_height="88.0dip" />
+            <X.1P6H n1:id="@id/sn3" n1:background="@color/da" n1:fadingEdge="none" n1:layout_width="fill_parent" n1:layout_height="wrap_content" bu3="0.0dip" c53="com.ss.android.ugc.aweme.visualsearch.components.widget.PhotoSearchAppbarLayout$Behavior" c89="true">
+                <LinearLayout n1:id="@id/sn9" n1:background="@color/da" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c7g="wpw|j8t|yeu" />
+            </X.1P6H>
+            <com.bytedance.tux.widget.RadiusLayout n1:id="@id/snc" n1:background="?a2o" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:animateLayoutChanges="true" bpd="@dimen/d0" bpf="@dimen/d0" c53="@null">
+                <View n1:layout_gravity="center|top" n1:background="@drawable/cvw" n1:layout_width="36.0dip" n1:layout_height="4.0dip" n1:layout_marginTop="@dimen/w7" />
+                <X.02Ko n1:layout_width="fill_parent" n1:layout_height="@dimen/vj" n1:overScrollMode="never">
+                    <View n1:layout_width="@dimen/vd" n1:layout_height="@dimen/vd" />
+                </X.02Ko>
+            </com.bytedance.tux.widget.RadiusLayout>
+            <FrameLayout n1:id="@id/jue" n1:background="@color/da" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c53="@null" />
+        </X.1P6A>
+        <X.0aTL n1:id="@id/yz6" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="52.0dip" />
+    </FrameLayout>
+</LinearLayout>

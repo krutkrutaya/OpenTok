@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="24.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:id="@id/title_tv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:textAlignment="viewStart" gcz="bke" />
+    <X.1WGa n1:theme="@style/tx" n1:id="@id/d9w" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginStart="4.0dip" bj3="@dimen/d1" bj4="0.0dip">
+        <X.030e n1:id="@id/d_s" n1:layout_width="fill_parent" n1:layout_height="fill_parent" frc="true" />
+    </X.1WGa>
+    <View n1:background="?a0r" n1:layout_width="1.5dip" n1:layout_height="14.0dip" n1:layout_marginStart="8.0dip" />
+    <X.032S n1:id="@id/v6y" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0" n1:layout_marginStart="8.0dip" />
+</LinearLayout>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:theme="@style/yz" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginTop="148.0dip" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" c5e="@id/f07" c66="sac">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_horizontal" n1:id="@id/ckn" n1:visibility="gone" n1:layout_width="52.0dip" n1:layout_height="52.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="12.0dip" n1:contentDescription="Amber Alert Icon" gdn="@raw/icon_exclamation_mark_triangle_fill" gdq="52.0dip" ge3="52.0dip" ggv="?a15" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/ckp" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="12.0dip" gcz="bje" />
+        <LinearLayout n1:gravity="center_horizontal" n1:orientation="horizontal" n1:id="@id/spc" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip">
+            <com.bytedance.tux.widget.RadiusLayout n1:id="@id/sp_" n1:layout_width="0.0dip" n1:layout_height="204.0dip" n1:layout_weight="1.0" bpb="2.0dip">
+                <com.bytedance.lighten.loader.SmartImageView n1:id="@id/sp8" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:layout_gravity="bottom" n1:id="@id/sph" n1:background="?a0n" n1:layout_width="fill_parent" n1:layout_height="28.0dip" gcz="bke" />
+            </com.bytedance.tux.widget.RadiusLayout>
+            <com.bytedance.tux.widget.RadiusLayout n1:id="@id/spa" n1:layout_width="0.0dip" n1:layout_height="204.0dip" n1:layout_weight="1.0" n1:layout_marginStart="10.0dip" bpb="2.0dip">
+                <com.bytedance.lighten.loader.SmartImageView n1:id="@id/sp9" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:layout_gravity="bottom" n1:id="@id/spi" n1:background="?a0n" n1:layout_width="fill_parent" n1:layout_height="28.0dip" gcz="bke" />
+            </com.bytedance.tux.widget.RadiusLayout>
+        </LinearLayout>
+        <View n1:layout_width="fill_parent" n1:layout_height="24.0dip" />
+        <androidx.recyclerview.widget.RecyclerView n1:id="@id/ckl" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    </LinearLayout>
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/f07" n1:paddingTop="16.0dip" n1:paddingBottom="20.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" c5d="sac">
+        <X.031L n1:id="@id/hoh" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" gc9="o7y" gca="x7g" />
+        <X.031L n1:id="@id/f2s" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:layout_marginStart="8.0dip" gc9="o7y" gca="ufs" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

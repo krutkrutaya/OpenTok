@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1bmO n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/vfy" n1:paddingTop="7.0dip" n1:paddingBottom="7.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:startColor="?f99" n1:endColor="?f99" n1:paddingStart="19.0dip" n1:paddingEnd="12.0dip" n1:layout_marginEnd="48.0dip" n1:paddingVertical="7.0dip" bgh="50.0dip" bgr="0.0dip" g7f="50.0dip" g7m="0.0dip">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/cxz" n1:layout_width="18.0dip" n1:layout_height="18.0dip" bzt="?d85" c62="sac" g6b="?f9a" />
+        <X.030i n1:gravity="center_vertical" n1:layout_gravity="center_vertical" n1:id="@id/text" n1:focusable="true" n1:focusableInTouchMode="true" n1:fadingEdge="horizontal" n1:fadingEdgeLength="30.0dip" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:singleLine="true" n1:includeFontPadding="false" n1:layout_weight="1.0" n1:marqueeRepeatLimit="1" n1:requiresFadingEdge="horizontal" n1:textAlignment="viewStart" n1:layout_marginStart="10.0dip" c5j="sac" c61="@id/cxz" fq3="true" />
+    </X.1bmO>
+</FrameLayout>

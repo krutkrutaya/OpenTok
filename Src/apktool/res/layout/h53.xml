@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <RelativeLayout n1:layout_gravity="center" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="140.0dip" n1:layout_marginLeft="33.0dip" n1:layout_marginRight="33.0dip" n1:layout_marginHorizontal="33.0dip"
+      xmlns:n1="http://schemas.android.com/apk/res/android">
+        <View n1:layout_gravity="center_horizontal" n1:id="@id/view_match_recommend_notification_bg" n1:background="@drawable/eo_" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_marginLeft="23.0dip" n1:layout_marginRight="23.0dip" n1:layout_alignStart="@id/nps" n1:layout_alignEnd="@id/nps" n1:layout_marginHorizontal="23.0dip" />
+        <View n1:id="@id/view_match_recommend_notification_elevated_shadow" n1:layout_width="0.0dip" n1:layout_height="47.0dip" n1:layout_marginLeft="14.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginRight="14.0dip" n1:layout_alignTop="@id/nps" n1:layout_centerHorizontal="true" n1:layout_alignStart="@id/nps" n1:layout_alignEnd="@id/nps" n1:layout_marginHorizontal="14.0dip" />
+        <RelativeLayout n1:id="@id/nps" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="53.0dip" n1:layout_marginTop="32.0dip">
+            <View n1:background="@drawable/eoa" n1:layout_width="48.0dip" n1:layout_height="8.0dip" n1:layout_marginTop="15.0dip" n1:layout_alignParentTop="true" n1:layout_marginStart="7.0dip" n1:layout_toEndOf="@id/npt" />
+            <View n1:background="@drawable/eoa" n1:layout_width="100.0dip" n1:layout_height="8.0dip" n1:layout_marginTop="29.0dip" n1:layout_marginStart="7.0dip" n1:layout_toEndOf="@id/npt" />
+            <X.0353 n1:id="@id/npt" n1:layout_width="39.0dip" n1:layout_height="39.0dip" n1:layout_centerVertical="true" n1:importantForAccessibility="no" n1:layout_marginStart="6.0dip" n1:layout_alignParentStart="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+</merge>

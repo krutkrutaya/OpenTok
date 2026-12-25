@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="@drawable/e48" n1:paddingBottom="20.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/ddr" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="10.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="10.0dip" n1:importantForAccessibility="no" n1:layout_marginHorizontal="16.0dip" n1:layout_marginVertical="10.0dip" c62="sac" c66="sac" gdn="@raw/icon_chevron_left_offset_ltr" ggv="?f8i" />
+    <X.030i n1:textSize="16.0sp" n1:textColor="?g_a" n1:gravity="center" n1:id="@id/s7g" n1:layout_width="wrap_content" n1:layout_height="52.0dip" n1:text="@null" c5d="@id/ddr" c5j="sac" c62="sac" c66="@id/ddr" style="@style/a_h" />
+    <X.01Y5 n1:id="@id/djl" n1:layout_width="wrap_content" n1:layout_height="wrap_content" bf4="e21" boi="ddr,s7g" />
+    <View n1:id="@id/osn" n1:background="?f8i" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:alpha="0.2" c65="@id/djl" />
+    <X.0388 n1:id="@id/xm0" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginHorizontal="16.0dip" c5j="sac" c65="@id/osn" />
+    <X.030i n1:textColor="?g_a" n1:gravity="start" n1:id="@id/xm1" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip" n1:text="@null" n1:layout_marginHorizontal="16.0dip" c5d="@id/xm0" c62="sac" c66="@id/xm0" style="@style/a_j" />
+    <X.030i n1:textColor="?f8q" n1:gravity="start" n1:id="@id/xl4" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="5.0dip" n1:layout_marginBottom="5.0dip" n1:text="@null" n1:layout_marginVertical="5.0dip" n1:paddingHorizontal="16.0dip" c5j="sac" c62="sac" c65="@id/xm1" style="@style/aa1" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:layout_gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/deg" n1:layout_width="fill_parent" n1:layout_height="72.0dip" n1:layout_marginTop="9.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:id="@id/yw3" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip">
+        <ImageView n1:id="@id/lyr" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginStart="12.0dip" />
+        <X.030i n1:textColor="?f8n" n1:id="@id/title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="6.0dip" style="@style/a_i" />
+        <LinearLayout n1:gravity="end|center" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0" n1:layout_marginEnd="12.0dip">
+            <X.030i n1:id="@id/fwk" n1:background="@drawable/f0k" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:layout_marginEnd="4.0dip" style="@style/a_g" />
+            <X.15iq n1:id="@id/fww" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+    <X.030i n1:textColor="?f8p" n1:gravity="center" n1:id="@id/lq3" n1:layout_width="wrap_content" n1:layout_height="24.0dip" n1:layout_marginTop="5.0dip" n1:layout_marginStart="12.0dip" style="@style/a_v" />
+</LinearLayout>

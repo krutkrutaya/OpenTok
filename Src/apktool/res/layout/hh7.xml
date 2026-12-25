@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="@drawable/dv8" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="12.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginRight="12.0dip" n1:layout_marginHorizontal="12.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textColor="?g_a" n1:id="@id/tv_word" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="14.0dip" n1:layout_marginStart="10.0dip" c62="sac" c66="sac" style="@style/a_l" />
+    <X.030i n1:textColor="?g_d" n1:id="@id/tv_guess_result" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="8.0dip" c5d="@id/tv_word" c61="@id/tv_word" c66="@id/tv_word" style="@style/aa1" />
+    <X.030i n1:textColor="?g_d" n1:id="@id/k0q" n1:paddingBottom="17.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:text="@null" c62="@id/tv_word" c65="@id/tv_word" style="@style/aa1" />
+    <X.037n n1:layout_gravity="center" n1:id="@id/k1y" n1:background="@drawable/drj" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:layout_marginTop="3.0dip" n1:scaleType="fitXY" n1:layout_marginStart="7.0dip" c61="@id/k0q" c66="@id/k0q" />
+    <X.030i n1:textColor="?g_d" n1:id="@id/k21" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="3.0dip" c61="@id/k1y" c66="@id/k0q" style="@style/aa3" />
+    <ImageView n1:id="@id/i_c" n1:layout_width="68.0dip" n1:layout_height="68.0dip" c5d="sac" c5j="sac" c66="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

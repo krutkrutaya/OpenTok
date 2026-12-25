@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="@drawable/dsb" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxHeight="160.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textColor="?cbl" n1:ellipsize="end" n1:id="@id/tv_eoy_rank_list_title" n1:layout_width="0.0dip" n1:layout_height="30.0dip" n1:layout_marginTop="24.0dip" n1:maxLines="1" n1:layout_marginStart="24.0dip" n1:autoSizeTextType="uniform" n1:autoSizeMinTextSize="15.0sp" n1:autoSizeMaxTextSize="24.0sp" c5k="@id/nhn" c62="sac" c66="sac" style="@style/rr" />
+    <X.030i n1:textSize="12.0sp" n1:textColor="?cbl" n1:ellipsize="end" n1:id="@id/tv_eoy_rank_list_subtitle" n1:layout_width="0.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="2.0dip" n1:maxLines="1" n1:layout_marginStart="24.0dip" c5k="@id/nhn" c62="sac" c65="@id/tv_eoy_rank_list_title" style="@style/si" />
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/nhn" n1:visibility="visible" n1:layout_width="122.0dip" n1:layout_height="88.0dip" c5j="sac" c66="sac" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/ocp" n1:layout_width="0.0dip" n1:layout_height="70.0dip" n1:layout_marginTop="82.0dip" n1:layout_marginStart="24.0dip" n1:layout_marginEnd="24.0dip" c5j="sac" c62="sac" c66="sac">
+        <ProgressBar n1:id="@id/uvi" n1:layout_width="0.0dip" n1:layout_height="8.0dip" n1:layout_marginTop="48.0dip" n1:progressDrawable="@drawable/dsd" c5j="sac" c62="sac" c66="sac" style="@style/a31" />
+        <X.030i n1:textSize="16.0sp" n1:textColor="?cbm" n1:gravity="center" n1:id="@id/tv_eoy_rank_list_progress_point1" n1:background="@drawable/ds_" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="40.0dip" n1:includeFontPadding="false" n1:layout_marginStart="25.0dip" n1:textFontWeight="900" c62="sac" c66="sac" />
+        <X.030i n1:textSize="16.0sp" n1:textColor="?cbm" n1:gravity="center" n1:id="@id/tv_eoy_rank_list_progress_point2" n1:background="@drawable/ds_" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="40.0dip" n1:includeFontPadding="false" n1:textFontWeight="900" c5j="sac" c62="sac" c66="sac" />
+        <X.030i n1:textSize="16.0sp" n1:textColor="?cbm" n1:gravity="center" n1:id="@id/tv_eoy_rank_list_progress_point3" n1:background="@drawable/ds_" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="40.0dip" n1:includeFontPadding="false" n1:layout_marginEnd="25.0dip" n1:textFontWeight="900" c5j="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/ocq" n1:layout_width="fill_parent" n1:layout_height="32.0dip" n1:layout_marginTop="88.0dip" c5j="sac" c62="sac" c66="sac">
+        <LinearLayout n1:id="@id/ocr" n1:background="@drawable/dvz" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:layout_marginStart="26.0dip" c62="sac">
+            <X.030i n1:textSize="12.0sp" n1:textColor="?cbm" n1:id="@id/tv_winning_streak_point1" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:includeFontPadding="false" n1:layout_marginStart="8.0dip" n1:textFontWeight="900" />
+            <X.030i n1:textSize="10.0sp" n1:textColor="?cbm" n1:id="@id/tv_winning_streak_text1" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:text="@null" n1:includeFontPadding="false" n1:layout_marginStart="2.0dip" n1:layout_marginEnd="8.0dip" style="@style/sm" />
+        </LinearLayout>
+        <LinearLayout n1:id="@id/ocs" n1:background="@drawable/dvz" n1:layout_width="wrap_content" n1:layout_height="fill_parent" c5j="sac" c62="sac">
+            <X.030i n1:textSize="12.0sp" n1:textColor="?cbm" n1:id="@id/tv_winning_streak_point2" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:includeFontPadding="false" n1:layout_marginStart="8.0dip" n1:textFontWeight="900" />
+            <X.030i n1:textSize="10.0sp" n1:textColor="?cbm" n1:id="@id/tv_winning_streak_text2" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:text="@null" n1:includeFontPadding="false" n1:layout_marginStart="2.0dip" n1:layout_marginEnd="8.0dip" style="@style/sm" />
+        </LinearLayout>
+        <LinearLayout n1:id="@id/oct" n1:background="@drawable/dvz" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:layout_marginEnd="26.0dip" c5j="sac">
+            <X.030i n1:textSize="12.0sp" n1:textColor="?cbm" n1:id="@id/tv_winning_streak_point3" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:includeFontPadding="false" n1:layout_marginStart="8.0dip" n1:textFontWeight="900" />
+            <X.030i n1:textSize="10.0sp" n1:textColor="?cbm" n1:id="@id/tv_winning_streak_text3" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:text="@null" n1:includeFontPadding="false" n1:layout_marginStart="2.0dip" n1:layout_marginEnd="8.0dip" style="@style/sm" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/nho" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="160.0dip" bzt="@drawable/dsc" c66="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

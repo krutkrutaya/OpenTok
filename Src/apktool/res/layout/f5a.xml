@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:orientation="vertical" n1:background="?a0g" n1:fitsSystemWindows="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030b n1:id="@id/deg" n1:background="?a0g" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <include layout="@layout/f8m" />
+    <View n1:id="@id/ftj" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ViewStub n1:id="@id/rh7" n1:layout="@layout/ach" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</FrameLayout>

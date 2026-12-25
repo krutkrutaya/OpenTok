@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/user_panel" n1:layout_width="fill_parent" n1:layout_height="28.0dip" n1:layout_marginTop="24.0dip" c62="sac" c66="sac">
+        <X.0353 n1:id="@id/d8j" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:layout_marginStart="16.0dip" bw5="@drawable/f61" bw6="ff9" c5d="sac" c62="sac" c66="sac" fn6="?cce" frc="true" />
+        <X.030i n1:textColor="?f8i" n1:ellipsize="end" n1:gravity="start" n1:id="@id/tv_nick_name" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:lines="1" n1:layout_marginStart="6.0dip" n1:layout_marginEnd="6.0dip" c5d="sac" c5k="@id/egh" c61="@id/d8j" c66="sac" style="@style/a_l" />
+        <X.0367 n1:id="@id/egh" n1:layout_width="wrap_content" n1:layout_height="28.0dip" n1:text="@null" n1:layout_marginEnd="16.0dip" bd8="true" c5d="sac" c5j="sac" c66="sac" style="@style/a9s" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.030i n1:textColor="?fan" n1:ellipsize="end" n1:gravity="start" n1:id="@id/tv_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:text="@null" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5j="sac" c62="sac" c65="@id/user_panel" style="@style/a_h" />
+    <X.030i n1:textColor="?f8n" n1:ellipsize="end" n1:gravity="start" n1:id="@id/tv_timer" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:minWidth="41.0dip" c62="@id/tv_title" c65="@id/tv_title" style="@style/a_v" />
+    <View n1:id="@id/hxq" n1:background="?f3l" n1:layout_width="1.0dip" n1:layout_height="12.0dip" n1:layout_marginStart="8.0dip" c5d="@id/tv_timer" c61="@id/tv_timer" c66="@id/tv_timer" />
+    <X.030i n1:textColor="?f8n" n1:ellipsize="end" n1:gravity="start" n1:id="@id/tv_vote_count" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="8.0dip" c5d="@id/tv_timer" c61="@id/hxq" c66="@id/tv_timer" style="@style/a_v" />
+</androidx.constraintlayout.widget.ConstraintLayout>

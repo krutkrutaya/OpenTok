@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:background="@drawable/cwq" n1:layout_width="fill_parent" n1:layout_height="@dimen/aja" n1:clipToOutline="true" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:id="@id/sys" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" />
+    <View n1:id="@id/syw" n1:background="?a0j" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <View n1:id="@id/syv" n1:background="?ah2" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <View n1:id="@id/syt" n1:background="?a0j" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <View n1:layout_gravity="end|top" n1:id="@id/syr" n1:background="@drawable/cwr" n1:visibility="gone" n1:layout_width="@dimen/aj9" n1:layout_height="@dimen/aj9" n1:layout_margin="@dimen/aj8" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:layout_gravity="end|top" n1:id="@id/syu" n1:background="@drawable/cwp" n1:visibility="gone" n1:layout_width="@dimen/aj9" n1:layout_height="@dimen/aj9" n1:layout_margin="@dimen/aj8" n1:maxLines="1" gcz="bka" />
+</FrameLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <include n1:id="@id/feb" layout="@layout/bln" />
+    <X.1USM n1:layout_gravity="bottom" n1:id="@id/feh" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="40.0dip" />
+</FrameLayout>

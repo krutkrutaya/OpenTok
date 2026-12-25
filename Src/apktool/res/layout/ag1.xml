@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/kl2" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.02Kn n1:gravity="bottom" n1:layout_gravity="bottom" n1:id="@id/gsj" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="@dimen/jv">
+        <LinearLayout n1:orientation="vertical" n1:id="@id/wf8" n1:background="@drawable/ahv" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c53="com.ss.android.ugc.aweme.account.login.ViewPagerBottomSheetBehavior">
+            <FrameLayout n1:id="@id/y38" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        </LinearLayout>
+    </X.02Kn>
+</FrameLayout>

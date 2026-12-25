@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0Rqo n1:id="@id/gl6" n1:background="@color/b7" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:keepScreenOn="true" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <SurfaceView n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="0.0dip" />
+    <X.0Rqr n1:id="@id/viewpager" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</X.0Rqo>

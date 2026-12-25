@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/sdv" n1:paddingTop="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/se7" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tvPaymentMethod" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" c62="sac" c66="sac" gcz="bjs" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/x_l" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:text="@null" c65="@id/tvPaymentMethod" c6w="0.0dip" gcz="bkc" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.0jQS n1:id="@id/dfw" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/sdp" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <LinearLayout n1:orientation="vertical" n1:id="@id/pgl" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" />
+        <X.03GZ n1:id="@id/s0l" n1:layout_width="fill_parent" n1:layout_height="24.0dip" n1:layout_marginTop="12.0dip" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" gfv="24.0dip" gfw="true" gg1="2.0dip" gg4="294.0dip" />
+        <X.03GZ n1:id="@id/s0m" n1:layout_width="fill_parent" n1:layout_height="24.0dip" n1:layout_marginTop="8.0dip" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" c6w="16.0dip" gfv="24.0dip" gfw="true" gg1="2.0dip" gg4="211.0dip" />
+        <X.03GZ n1:id="@id/s0n" n1:layout_width="fill_parent" n1:layout_height="24.0dip" n1:layout_marginTop="8.0dip" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" c6w="16.0dip" gfv="24.0dip" gfw="true" gg1="2.0dip" gg4="349.0dip" />
+        <X.03GZ n1:id="@id/s0o" n1:layout_width="fill_parent" n1:layout_height="24.0dip" n1:layout_marginTop="8.0dip" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" c6w="16.0dip" gfv="24.0dip" gfw="true" gg1="2.0dip" gg4="q_q" />
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/o8w" n1:background="@drawable/bbu" n1:layout_width="fill_parent" n1:layout_height="70.0dip" n1:paddingStart="@dimen/ri" n1:paddingEnd="@dimen/ri" n1:layout_marginStart="@dimen/ri" n1:layout_marginEnd="@dimen/ri">
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/lyx" n1:layout_width="20.0dip" n1:layout_height="20.0dip" c5d="@id/tvAddPaymentMethod" c5k="@id/tvAddPaymentMethod" c5t="s6t" c62="sac" c66="@id/tvAddPaymentMethod" gdn="@raw/icon_plus" ggv="?a33" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:layout_gravity="center_vertical" n1:id="@id/tvAddPaymentMethod" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="283.0dip" n1:text="@null" n1:paddingStart="12.0dip" n1:paddingEnd="0.0dip" c5d="sac" c61="@id/lyx" c66="sac" gcz="bjs" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <X.0jQh n1:id="@id/j2w" n1:padding="@dimen/vl" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tvPaymentMethodsDesc" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" gcz="bkg" />
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/pgj" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" />
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/e9c" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="57.0dip" n1:layout_marginStart="@dimen/ri" n1:layout_marginEnd="@dimen/ri">
+            <View n1:background="?od" n1:layout_width="fill_parent" n1:layout_height="0.5dip" c5j="sac" c62="sac" c66="sac" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="start" n1:id="@id/tvViewAllMethods" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginEnd="@dimen/vj" c5d="sac" c5k="@id/viewAllIcons" c62="sac" c66="sac" gcz="bjs" />
+            <LinearLayout n1:id="@id/viewAllIcons" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="@dimen/wb" c5d="sac" c5k="@id/lzj" c66="sac" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/lzj" n1:focusable="false" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:importantForAccessibility="no" c5d="sac" c5j="sac" c66="sac" gdn="@raw/icon_chevron_right_offset_ltr" ggv="?a33" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+</LinearLayout>

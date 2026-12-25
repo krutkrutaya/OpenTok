@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/hxk" n1:background="?oa" n1:layout_width="fill_parent" n1:layout_height="1.0dip" c66="sac" />
+    <FrameLayout n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginLeft="@dimen/vi" n1:layout_marginRight="@dimen/vi" n1:layout_marginHorizontal="@dimen/vi" c5e="@id/p28" c66="sac">
+        <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/p29" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="@dimen/vl" n1:layout_marginTop="@dimen/vl" n1:layout_marginRight="@dimen/vl" n1:layout_marginBottom="@dimen/vl" n1:layout_marginHorizontal="@dimen/vl" c66="sac">
+                <com.bytedance.tux.icon.TuxIconView n1:id="@id/p2_" n1:layout_width="@dimen/vl" n1:layout_height="@dimen/vl" n1:contentDescription="@null" c5j="sac" c66="sac" gdn="@raw/icon_x_mark" ggv="?vd" />
+                <com.bytedance.tux.input.TuxTextView n1:id="@id/p2c" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" c62="sac" c66="sac" gcz="bjs" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/p2b" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vx" n1:text="@null" c62="sac" c65="@id/p2c" gcz="bkc" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?pb" n1:id="@id/p2a" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/wb" n1:text="@null" c62="sac" c65="@id/p2b" gcz="bjw" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <ViewStub n1:id="@id/pt8" n1:visibility="gone" n1:layout="@layout/dyi" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            <ViewStub n1:id="@id/rc9" n1:visibility="gone" n1:layout="@layout/dyj" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            <ViewStub n1:id="@id/j4n" n1:visibility="gone" n1:layout="@layout/dyf" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            <ViewStub n1:id="@id/video_list_page" n1:visibility="gone" n1:layout="@layout/dyh" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        </LinearLayout>
+    </FrameLayout>
+    <X.031L n1:id="@id/p28" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="@dimen/vi" n1:text="@null" n1:layout_marginStart="@dimen/vl" n1:layout_marginEnd="@dimen/vl" c5d="sac" gc9="o7y" gca="ufs" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/wfn" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/det" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" fn6="@drawable/d5h" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:gravity="center" n1:id="@id/title_text" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="80.0dip" n1:maxLines="1" n1:layout_marginStart="@dimen/zb" n1:layout_marginEnd="@dimen/zb" c5j="sac" c62="sac" c66="sac" gcz="bjs" />
+    <include n1:id="@id/k0e" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_marginTop="@dimen/ze" n1:layout_marginStart="@dimen/zb" n1:layout_marginEnd="@dimen/zb" c5e="@id/x5y" c5j="sac" c5q="@dimen/za" c62="sac" c65="@id/title_text" c67="0.0" c68="yuv" layout="@layout/f3_" />
+    <include n1:id="@id/x5y" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_marginTop="@dimen/zc" n1:layout_marginStart="@dimen/zb" n1:layout_marginEnd="@dimen/zb" c5e="@id/third_card_view" c5j="sac" c5q="@dimen/za" c62="sac" c65="@id/k0e" layout="@layout/f3_" />
+    <include n1:id="@id/third_card_view" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_marginTop="@dimen/zc" n1:layout_marginBottom="@dimen/zd" n1:layout_marginStart="@dimen/zb" n1:layout_marginEnd="@dimen/zb" c5e="@id/zs_" c5j="sac" c5q="@dimen/za" c62="sac" c65="@id/x5y" layout="@layout/f3_" />
+    <X.0BAq n1:textColor="?f9" n1:gravity="center" n1:id="@id/zs_" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="@dimen/z4" n1:text="@null" n1:maxLines="1" c5d="sac" c5j="sac" c62="sac" gcz="bk_" gdt="@dimen/z5" ge1="@raw/icon_chevron_up_double_fill" ge6="@dimen/z5" ggy="?f9" />
+    <X.05hh n1:id="@id/z0u" n1:background="?es" n1:visibility="visible" n1:layout_width="0.0dip" n1:layout_height="0.0dip" b8g="?f6" b8i="?f6" c5d="sac" c5j="sac" c62="sac" c66="sac" gec="luy" />
+</androidx.constraintlayout.widget.ConstraintLayout>

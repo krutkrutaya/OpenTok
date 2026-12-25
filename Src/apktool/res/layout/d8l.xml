@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:paddingTop="8.0dip" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="72.0dip" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.03GZ n1:layout_gravity="center_vertical" n1:id="@id/mqi" n1:layout_width="56.0dip" n1:layout_height="56.0dip" gfv="56.0dip" gg1="99999.0dip" gg4="56.0dip" />
+    <LinearLayout n1:gravity="start" n1:layout_gravity="center_vertical" n1:orientation="vertical" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:layout_marginStart="12.0dip">
+        <X.031t n1:layout_width="wrap_content" n1:layout_height="wrap_content" gfx="80dp" gg1="4.0dip">
+            <com.bytedance.tux.input.TuxTextView n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bjs" />
+        </X.031t>
+        <X.031t n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" gfx="159dp" gg1="4.0dip">
+            <com.bytedance.tux.input.TuxTextView n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bkc" />
+        </X.031t>
+    </LinearLayout>
+</LinearLayout>

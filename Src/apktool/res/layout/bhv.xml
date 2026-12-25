@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:paddingTop="8.0dip" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:layout_gravity="top" n1:id="@id/s3w" n1:focusable="false" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="8.0dip" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a3_" n1:ellipsize="end" n1:id="@id/uwi" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="Apply available deals" n1:maxLines="2" n1:layout_weight="1.0" n1:layout_marginEnd="16.0dip" gcz="bke" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a3_" n1:id="@id/uws" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="8.0dip" gcz="bke" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/uwg" n1:layout_width="10.0dip" n1:layout_height="10.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_chevron_right_offset_fill_ltr" ggv="?a3_" />
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/uwh" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_x_mark" ggv="?a3_" />
+</LinearLayout>

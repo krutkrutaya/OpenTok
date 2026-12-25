@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:theme="@style/a07" n1:layout_gravity="bottom" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/o0u" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:layout_marginTop="@dimen/w9" n1:contentDescription="@null" n1:layout_marginStart="@dimen/wb" c62="sac" c66="sac" gdn="@raw/icon_scissors" gdq="@dimen/vt" ge3="@dimen/vt" ggv="?a30" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center" n1:id="@id/tv_title" n1:layout_width="@dimen/vd" n1:layout_height="@dimen/vd" bx2="1.0" c5d="@id/o0u" c5k="@id/n_c" c61="@id/o0u" c66="@id/o0u" gcz="bjl" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/n_c" n1:layout_width="40.0dip" n1:layout_height="52.0dip" n1:contentDescription="@null" n1:layout_marginEnd="@dimen/wb" c5d="@id/o0u" c5j="sac" c61="@id/tv_title" c66="@id/o0u" gdn="@raw/icon_tick" gdq="@dimen/vr" ge3="@dimen/vr" ggv="?a30" />
+    <androidx.recyclerview.widget.RecyclerView n1:id="@id/whu" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginBottom="@dimen/vl" n1:overScrollMode="never" c5j="sac" c62="sac" c65="@id/n_c" />
+    <X.19Jk n1:id="@id/v_panel_status" n1:layout_width="@dimen/vd" n1:layout_height="@dimen/vd" c5d="sac" c5j="sac" c62="sac" c65="@id/n_c" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:paddingLeft="16.0dip" n1:paddingTop="6.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="6.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="16.0dip" n1:paddingVertical="6.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/t83" n1:background="@drawable/cx_" n1:layout_width="72.0dip" n1:layout_height="72.0dip" n1:clipToOutline="true">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/t82" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    </FrameLayout>
+    <LinearLayout n1:orientation="vertical" n1:id="@id/t88" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:layout_marginStart="12.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/t89" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxLines="2" n1:labelFor="@id/t85" gcz="bjs" />
+        <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/t87" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="@android:color/white" n1:gravity="center" n1:id="@id/t81" n1:background="@drawable/cxa" n1:visibility="gone" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:text="E" n1:importantForAccessibility="no" n1:layout_marginEnd="5.0dip" gcz="bkv" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/t7z" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bkc" />
+            <View n1:id="@id/t80" n1:background="?a33" n1:layout_width="2.0dip" n1:layout_height="2.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="6.0dip" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/t86" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="6.0dip" gcz="bkc" />
+        </LinearLayout>
+    </LinearLayout>
+    <X.0326 n1:id="@id/t85" n1:focusable="false" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="12.0dip" />
+</LinearLayout>

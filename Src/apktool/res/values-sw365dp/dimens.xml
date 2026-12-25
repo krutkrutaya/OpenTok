@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="pi">393.0dip</dimen>
+    <dimen name="pj">323.0dip</dimen>
+    <dimen name="pk">120.0dip</dimen>
+    <dimen name="pq">160.0dip</dimen>
+</resources>

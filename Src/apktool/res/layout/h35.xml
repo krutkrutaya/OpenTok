@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView n1:background="?c9e" n1:focusable="true" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="324.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:id="@id/fvv" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <FrameLayout n1:orientation="horizontal" n1:id="@id/k3s" n1:background="?c9e" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="52.0dip">
+            <X.0388 n1:gravity="start" n1:layout_gravity="end|center" n1:id="@id/zsx" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:checked="true" n1:layout_marginEnd="16.0dip" />
+            <View n1:layout_gravity="end|center" n1:id="@id/zsy" n1:clickable="true" n1:layout_width="110.0dip" n1:layout_height="52.0dip" />
+            <X.030i n1:textSize="15.0sp" n1:textColor="?f4x" n1:gravity="start" n1:layout_gravity="start|center" n1:id="@id/tv_allow_co_host_suggestions_from_audience" n1:paddingTop="17.0dip" n1:paddingBottom="17.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="78.0dip" />
+        </FrameLayout>
+        <FrameLayout n1:orientation="horizontal" n1:id="@id/k3t" n1:background="?c9e" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="52.0dip">
+            <X.0388 n1:gravity="start" n1:layout_gravity="end|center" n1:id="@id/zsz" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:checked="true" n1:layout_marginEnd="16.0dip" />
+            <View n1:layout_gravity="end|center" n1:id="@id/zt0" n1:clickable="true" n1:layout_width="110.0dip" n1:layout_height="52.0dip" />
+            <X.030i n1:textSize="15.0sp" n1:textColor="?f4x" n1:gravity="start" n1:layout_gravity="start|center" n1:id="@id/tv_allow_connection_from_friends" n1:paddingTop="17.0dip" n1:paddingBottom="17.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="78.0dip" />
+        </FrameLayout>
+        <FrameLayout n1:orientation="horizontal" n1:id="@id/k3u" n1:background="?c9e" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="52.0dip">
+            <X.0388 n1:gravity="start" n1:layout_gravity="end|center" n1:id="@id/zt1" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:checked="true" n1:layout_marginEnd="16.0dip" />
+            <View n1:layout_gravity="end|center" n1:id="@id/zt2" n1:clickable="true" n1:layout_width="110.0dip" n1:layout_height="52.0dip" />
+            <X.030i n1:textSize="15.0sp" n1:textColor="?f4x" n1:gravity="start" n1:layout_gravity="start|center" n1:paddingTop="17.0dip" n1:paddingBottom="17.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="78.0dip" />
+        </FrameLayout>
+        <FrameLayout n1:orientation="horizontal" n1:id="@id/k3v" n1:background="?c9e" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="52.0dip">
+            <X.0388 n1:gravity="start" n1:layout_gravity="end|center" n1:id="@id/zt3" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:checked="true" n1:layout_marginEnd="16.0dip" />
+            <View n1:layout_gravity="end|center" n1:id="@id/zt4" n1:clickable="true" n1:layout_width="110.0dip" n1:layout_height="52.0dip" />
+            <X.030i n1:textSize="15.0sp" n1:textColor="?f4x" n1:gravity="start" n1:layout_gravity="start|center" n1:id="@id/tv_allow_connection_from_suggested" n1:paddingTop="17.0dip" n1:paddingBottom="17.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="78.0dip" />
+        </FrameLayout>
+        <View n1:background="?f3g" n1:layout_width="fill_parent" n1:layout_height="8.0dip" />
+        <include n1:id="@id/clo" n1:visibility="gone" layout="@layout/h33" />
+        <FrameLayout n1:id="@id/k3w" n1:background="?c9e" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/wb" n1:minHeight="52.0dip">
+            <X.0388 n1:gravity="start" n1:layout_gravity="end|center" n1:id="@id/zt5" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:checked="false" n1:layout_marginEnd="16.0dip" />
+            <View n1:layout_gravity="end|center" n1:id="@id/zt6" n1:clickable="true" n1:layout_width="110.0dip" n1:layout_height="52.0dip" />
+            <X.030i n1:textSize="15.0sp" n1:textColor="?f4x" n1:gravity="start" n1:layout_gravity="start|center" n1:paddingTop="17.0dip" n1:paddingBottom="17.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="78.0dip" />
+        </FrameLayout>
+    </LinearLayout>
+</ScrollView>

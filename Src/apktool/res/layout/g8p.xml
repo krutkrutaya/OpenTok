@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/tako_image_edit_select_and_preview_root" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/tako_image_edit_select_and_preview_image_preview_placeholder_1" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+    <FrameLayout n1:layout_gravity="center" n1:id="@id/tako_image_edit_select_and_preview_image_preview_container" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <FrameLayout n1:layout_gravity="center" n1:id="@id/tako_image_edit_select_and_preview_image_add_container" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/tako_image_edit_select_and_preview_image_add_icon" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?uf" n1:layout_gravity="center" n1:id="@id/tako_image_edit_select_and_preview_image_add_text" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" gcz="bjs" />
+            </LinearLayout>
+        </FrameLayout>
+        <FrameLayout n1:id="@id/tako_image_edit_select_and_preview_image_preview_view" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <com.bytedance.lighten.loader.SmartImageView n1:id="@id/tako_image_edit_select_and_preview_image_preview_image_view" n1:layout_width="fill_parent" n1:layout_height="fill_parent" frv="@dimen/d0" />
+            <LinearLayout n1:gravity="center" n1:layout_gravity="center" n1:id="@id/tako_image_edit_select_and_preview_image_preview_image_change_container" n1:background="?a0i" n1:focusable="false" n1:visibility="gone" n1:clickable="false" n1:descendantFocusability="blocksDescendants" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                <LinearLayout n1:layout_gravity="center" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_horizontal" n1:id="@id/tako_image_edit_select_and_preview_image_preview_image_change_icon" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_arrow_double_direction_fill" ggv="?a21" />
+                    <com.bytedance.tux.input.TuxTextView n1:textColor="?a21" n1:layout_gravity="center_horizontal" n1:id="@id/tako_image_edit_select_and_preview_image_preview_image_change_text" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:text="@null" gcz="bka" />
+                </LinearLayout>
+            </LinearLayout>
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|bottom" n1:id="@id/tako_image_edit_select_and_preview_image_preview_image_delete_icon" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:layout_marginBottom="10.0dip" n1:layout_marginEnd="10.0dip" />
+        </FrameLayout>
+    </FrameLayout>
+    <View n1:id="@id/tako_image_edit_select_and_preview_image_preview_placeholder_2" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+    <FrameLayout n1:id="@id/tako_image_edit_select_and_preview_image_select_container" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <X.032S n1:layout_gravity="center_vertical" n1:id="@id/tako_image_edit_select_and_preview_image_select_power_list" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="12.0dip" />
+        <View n1:id="@id/tako_image_edit_select_and_preview_image_select_mask" n1:background="@drawable/di5" n1:layout_width="32.0dip" n1:layout_height="48.0dip" />
+    </FrameLayout>
+    <View n1:id="@id/tako_image_edit_select_and_preview_image_preview_placeholder_3" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+</LinearLayout>

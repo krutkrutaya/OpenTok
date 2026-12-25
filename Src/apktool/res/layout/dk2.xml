@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:id="@id/sq1" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/sqf" n1:layout_width="fill_parent" n1:layout_height="68.0dip">
+        <SeekBar n1:layout_gravity="center" n1:id="@id/sqe" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="48.0dip" n1:layout_marginRight="48.0dip" n1:maxHeight="3.0dip" n1:progressDrawable="@drawable/adc" n1:minHeight="3.0dip" n1:thumb="@drawable/add" />
+    </FrameLayout>
+    <View n1:id="@id/spp" n1:background="@color/bt" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_below="@id/sqf" />
+    <LinearLayout n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:layout_below="@id/spp">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f9" n1:gravity="center" n1:id="@id/sps" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:text="@null" n1:layout_weight="1.0" gcz="bjq" />
+        <View n1:layout_gravity="center_vertical" n1:background="?f9" n1:layout_width="0.5dip" n1:layout_height="16.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:id="@id/sqg" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:text="@null" n1:layout_weight="1.0" gcz="bjq" />
+    </LinearLayout>
+</RelativeLayout>

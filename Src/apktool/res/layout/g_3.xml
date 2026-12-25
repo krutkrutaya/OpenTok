@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ss.android.ugc.aweme.views.RoundingCornerLayout n1:id="@id/text_2_image_intro_layout" n1:paddingBottom="20.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end" n1:id="@id/text_2_image_intro_close" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="4.0dip" n1:contentDescription="close intro" n1:layout_marginEnd="6.0dip" gdn="@raw/icon_x_mark_small" ggv="?ayo" />
+        <ScrollView n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0">
+            <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <X.01de n1:id="@id/pza" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:scaleType="fitXY" n1:layout_weight="1.0" />
+                <com.bytedance.lighten.loader.SmartImageView n1:id="@id/ldb" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:scaleType="fitXY" n1:layout_weight="1.0" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?ayo" n1:gravity="center" n1:layout_gravity="center_horizontal" n1:id="@id/lei" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:text="@null" n1:layout_marginStart="36.0dip" n1:layout_marginEnd="36.0dip" gcz="bk0" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?ayo" n1:gravity="center" n1:layout_gravity="center_horizontal" n1:id="@id/ldo" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginBottom="16.0dip" n1:text="@null" n1:layout_marginStart="48.0dip" n1:layout_marginEnd="48.0dip" gcz="bjv" />
+            </LinearLayout>
+        </ScrollView>
+        <X.031L n1:layout_gravity="center_horizontal" n1:orientation="horizontal" n1:id="@id/text_2_image_intro_button" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:text="@null" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" gc9="o7y" gca="ufs" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?ayr" n1:gravity="center" n1:layout_gravity="center_horizontal" n1:id="@id/text_2_image_disclaimer" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:text="@null" gcz="bkg" />
+    </LinearLayout>
+    <FrameLayout n1:layout_gravity="end" n1:id="@id/text_2_image_intro_ai_close" n1:background="@drawable/dk2" n1:visibility="gone" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:layout_marginTop="24.0dip" n1:layout_marginEnd="24.0dip">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:contentDescription="close ai intro" gdn="@raw/icon_x_mark_small" ggv="?ayq" />
+    </FrameLayout>
+</com.ss.android.ugc.aweme.views.RoundingCornerLayout>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.tux.widget.RadiusLayout n1:background="?a2u" n1:layout_width="fill_parent" n1:layout_height="fill_parent" bpd="@dimen/d2" bpf="@dimen/d2" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/title_skeleton" n1:layout_width="fill_parent" n1:layout_height="58.0dip" c66="sac">
+            <View n1:id="@id/title_text_skeleton" n1:background="@drawable/ba7" n1:layout_width="97.0dip" n1:layout_height="21.0dip" n1:layout_marginTop="7.0dip" c5j="sac" c62="sac" c66="sac" />
+            <View n1:id="@id/zh7" n1:background="@drawable/ba7" n1:layout_width="274.0dip" n1:layout_height="14.0dip" n1:layout_marginTop="2.0dip" c5j="sac" c62="sac" c65="@id/title_text_skeleton" />
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/title_close_skeleton" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="16.0dip" c5d="sac" c5j="sac" c66="sac" gdn="@raw/icon_x_mark_small" ggv="?a30" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/gr7" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginLeft="8.0dip" n1:layout_marginRight="8.0dip" n1:layout_marginHorizontal="8.0dip" c5d="sac" c65="@id/title_skeleton">
+            <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/l5v" n1:background="@drawable/b9h" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c66="sac">
+                <View n1:id="@id/ukv" n1:background="@drawable/ba7" n1:layout_width="88.0dip" n1:layout_height="88.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginStart="12.0dip" bc0="ff9" c62="sac" c66="sac" />
+                <View n1:id="@id/ukz" n1:background="@drawable/ba7" n1:layout_width="174.0dip" n1:layout_height="23.0dip" n1:layout_marginStart="11.0dip" c61="@id/ukv" c66="@id/ukv" />
+                <View n1:id="@id/ukt" n1:background="@drawable/ba7" n1:layout_width="90.0dip" n1:layout_height="18.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginStart="11.0dip" c61="@id/ukv" c65="@id/ukz" />
+                <View n1:id="@id/ukw" n1:background="@drawable/ba7" n1:layout_width="112.0dip" n1:layout_height="28.0dip" n1:layout_marginStart="11.0dip" c5d="@id/ukv" c61="@id/ukv" />
+                <View n1:id="@id/uku" n1:background="@drawable/ba7" n1:layout_width="fill_parent" n1:layout_height="1.0dip" n1:layout_marginTop="18.0dip" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" c5j="sac" c62="sac" c65="@id/ukv" />
+                <View n1:id="@id/ukx" n1:background="@drawable/ba7" n1:layout_width="112.0dip" n1:layout_height="28.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="12.0dip" n1:layout_marginEnd="12.0dip" c5d="sac" c5j="sac" c65="@id/uku" />
+                <View n1:id="@id/uky" n1:background="@drawable/ba7" n1:layout_width="90.0dip" n1:layout_height="18.0dip" n1:layout_marginStart="12.0dip" c5d="@id/ukx" c62="sac" c66="@id/ukx" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <LinearLayout n1:orientation="vertical" n1:id="@id/l5w" n1:background="@drawable/b9h" n1:padding="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" c5j="sac" c62="sac" c65="@id/l5v">
+                <View n1:id="@id/title_address_skeleton" n1:background="@drawable/ba7" n1:layout_width="90.0dip" n1:layout_height="14.0dip" />
+                <View n1:id="@id/ho2" n1:background="@drawable/ba7" n1:layout_width="227.0dip" n1:layout_height="30.0dip" n1:layout_marginTop="4.0dip" />
+                <View n1:id="@id/title_shipping_skeleton" n1:background="@drawable/ba7" n1:layout_width="90.0dip" n1:layout_height="14.0dip" n1:layout_marginTop="20.0dip" />
+                <View n1:id="@id/hpw" n1:background="@drawable/ba7" n1:layout_width="227.0dip" n1:layout_height="30.0dip" n1:layout_marginTop="4.0dip" />
+                <View n1:id="@id/title_total_skeleton" n1:background="@drawable/ba7" n1:layout_width="90.0dip" n1:layout_height="14.0dip" n1:layout_marginTop="20.0dip" />
+                <View n1:id="@id/hq9" n1:background="@drawable/ba7" n1:layout_width="227.0dip" n1:layout_height="30.0dip" n1:layout_marginTop="4.0dip" c62="sac" c65="@id/title_address_skeleton" />
+            </LinearLayout>
+            <LinearLayout n1:orientation="vertical" n1:id="@id/l5x" n1:background="@drawable/b9h" n1:padding="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" c5j="sac" c62="sac" c65="@id/l5w">
+                <View n1:id="@id/title_address_skeleton_1" n1:background="@drawable/ba7" n1:layout_width="90.0dip" n1:layout_height="14.0dip" />
+                <View n1:id="@id/ho3" n1:background="@drawable/ba7" n1:layout_width="227.0dip" n1:layout_height="30.0dip" n1:layout_marginTop="4.0dip" />
+                <View n1:id="@id/title_shipping_skeleton_1" n1:background="@drawable/ba7" n1:layout_width="90.0dip" n1:layout_height="14.0dip" n1:layout_marginTop="20.0dip" />
+                <View n1:id="@id/hpx" n1:background="@drawable/ba7" n1:layout_width="227.0dip" n1:layout_height="30.0dip" n1:layout_marginTop="4.0dip" />
+                <View n1:id="@id/title_total_skeleton_1" n1:background="@drawable/ba7" n1:layout_width="90.0dip" n1:layout_height="14.0dip" n1:layout_marginTop="20.0dip" />
+                <View n1:id="@id/hq_" n1:background="@drawable/ba7" n1:layout_width="227.0dip" n1:layout_height="30.0dip" n1:layout_marginTop="4.0dip" c62="sac" c65="@id/title_address_skeleton" />
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout n1:background="?a11" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac">
+            <View n1:background="@drawable/ba7" n1:layout_width="fill_parent" n1:layout_height="0.5dip" c66="sac" />
+            <View n1:id="@id/e3a" n1:background="@drawable/ba4" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5j="sac" c62="sac" c66="sac" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.bytedance.tux.widget.RadiusLayout>

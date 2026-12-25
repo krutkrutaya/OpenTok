@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/ysq" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/ry3" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5j="sac" c62="sac" c66="sac">
+        <X.0Jtz n1:id="@id/x97" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" c5j="sac" c62="sac" c66="sac" />
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/ful" n1:visibility="gone" n1:layout_width="48.0dip" n1:layout_height="48.0dip" c5j="sac" c66="sac">
+            <View n1:background="@drawable/bs_" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:layout_marginTop="10.0dip" n1:layout_marginStart="10.0dip" c62="sac" c66="sac" />
+            <com.bytedance.tux.icon.TuxIconView n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginTop="14.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="14.0dip" c62="sac" c66="sac" gdn="@raw/icon_x_mark_small" ggv="?f8" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <FrameLayout n1:id="@id/ryc" n1:visibility="gone" n1:layout_width="48.0dip" n1:layout_height="48.0dip" c5j="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.viewpager2.widget.ViewPager2 n1:id="@id/viewPager" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" c65="@id/ry3" />
+    <FrameLayout n1:id="@id/j4z" n1:background="?vo" n1:visibility="gone" n1:clickable="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:splitMotionEvents="false" n1:windowEnableSplitTouch="false" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/t6j" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_alignParentTop="true" />
+    <FrameLayout n1:id="@id/t6h" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_above="@id/t6g" n1:layout_below="@id/t6j" />
+    <FrameLayout n1:layout_gravity="bottom" n1:id="@id/t6g" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_alignParentBottom="true" />
+    <X.05hh n1:id="@id/t6i" n1:background="?cb" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_below="@id/t6j" gec="luy" />
+</RelativeLayout>

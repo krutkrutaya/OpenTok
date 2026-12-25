@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0353 n1:id="@id/mix" n1:visibility="visible" n1:layout_width="76.0dip" n1:layout_height="76.0dip" n1:scaleType="centerInside" c5j="sac" c62="sac" c66="sac" frv="2.0dip" />
+    <View n1:id="@id/nwo" n1:background="@drawable/dpo" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="@id/mix" c5j="@id/mix" c62="@id/mix" c66="@id/mix" />
+    <ImageView n1:id="@id/np4" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:src="@drawable/eyv" c5d="@id/mix" c5j="@id/mix" c62="@id/mix" c66="@id/mix" />
+    <X.0329 n1:textColor="@color/bd" n1:ellipsize="end" n1:gravity="center" n1:id="@id/r8x" n1:visibility="visible" n1:layout_width="76.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:text="@null" n1:maxLines="1" bdf="14.0sp" bdg="6.0sp" bdj="uniform" c5j="sac" c62="sac" c65="@id/mix" fq3="true" style="@style/a_c" />
+</androidx.constraintlayout.widget.ConstraintLayout>

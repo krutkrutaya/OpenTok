@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:orientation="vertical" n1:id="@id/tako_image_edit_bottom_input_root_layout" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/tako_image_edit_bottom_input_container" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="12.0dip" n1:layout_marginRight="12.0dip" n1:layout_marginHorizontal="12.0dip">
+        <LinearLayout n1:id="@id/tako_image_edit_bottom_input_title_container" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip">
+            <com.bytedance.lighten.loader.SmartImageView n1:layout_gravity="center_vertical" n1:id="@id/tako_image_edit_bottom_input_title_icon" n1:layout_width="32.0dip" n1:layout_height="32.0dip" frv="@dimen/cy" fry="?a1e" fs0="0.5dip" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_gravity="center_vertical" n1:id="@id/tako_image_edit_bottom_input_title_text" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="4.0dip" gcz="bk_" />
+            <View n1:layout_gravity="center_vertical" n1:id="@id/tako_image_edit_bottom_input_title_divider" n1:background="?a1d" n1:layout_width="1.5dip" n1:layout_height="12.0dip" n1:layout_marginStart="12.0dip" />
+        </LinearLayout>
+        <X.032S n1:id="@id/tako_image_edit_bottom_input_power_list" n1:layout_width="wrap_content" n1:layout_height="32.0dip" n1:layout_marginTop="16.0dip" />
+    </LinearLayout>
+    <View n1:id="@id/tako_image_edit_bottom_input_divider" n1:background="?a1e" n1:layout_width="fill_parent" n1:layout_height="0.5px" n1:layout_marginLeft="12.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginRight="12.0dip" n1:layout_marginHorizontal="12.0dip" />
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/tako_image_edit_bottom_input_edit_container" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="12.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginRight="12.0dip" n1:layout_marginBottom="12.0dip" n1:minHeight="32.0dip" n1:layout_marginHorizontal="12.0dip" n1:layout_marginVertical="12.0dip">
+        <com.ss.android.ugc.aweme.tako.botpage.bottombox.view.TakoEditText n1:textColor="?a30" n1:textColorHint="?a38" n1:gravity="start|center" n1:layout_gravity="center_vertical" n1:id="@id/tako_image_edit_bottom_input_edit_text" n1:background="@null" n1:focusableInTouchMode="true" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxHeight="95.0dip" n1:hint="@null" n1:layout_weight="1.0" n1:fadeScrollbars="true" n1:textCursorDrawable="@drawable/dig" n1:textDirection="firstStrong" gcz="bjm" />
+        <FrameLayout n1:id="@id/tako_image_edit_bottom_input_send_container" n1:layout_width="wrap_content" n1:layout_height="fill_parent">
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="top" n1:id="@id/tako_image_edit_bottom_input_expand_btn" n1:visibility="gone" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:layout_marginStart="12.0dip" />
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="bottom" n1:id="@id/tako_image_edit_bottom_input_send_btn" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:layout_marginStart="12.0dip" />
+        </FrameLayout>
+    </LinearLayout>
+</LinearLayout>

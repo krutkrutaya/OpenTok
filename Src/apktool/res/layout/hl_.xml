@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/task_guide_container" n1:layout_width="fill_parent" n1:layout_height="48.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/nau" n1:background="?f53" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <androidx.appcompat.widget.AppCompatImageView n1:id="@id/npn" n1:visibility="visible" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:layout_marginLeft="@dimen/vi" n1:scaleType="centerCrop" c5d="sac" c5w="sac" c66="sac" />
+    <View n1:id="@id/dur" n1:visibility="invisible" n1:layout_width="6.0dip" n1:layout_height="fill_parent" c5z="sac" />
+    <X.038L n1:id="@id/npo" n1:visibility="visible" n1:layout_width="68.0dip" n1:layout_height="68.0dip" n1:scaleType="fitXY" c5d="sac" c5w="@id/dur" c66="sac" />
+    <X.0353 n1:id="@id/r76" n1:visibility="gone" n1:layout_width="14.0dip" n1:layout_height="25.0dip" n1:scaleType="fitXY" c5d="sac" c60="@id/npn" />
+    <X.0329 n1:textColor="?g9k" n1:ellipsize="end" n1:id="@id/tv_match_item_guide_title" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="8.0dip" n1:layout_marginTop="7.0dip" n1:layout_marginRight="6.0dip" n1:maxLines="1" c5x="@id/npn" c5z="@id/ehg" c66="sac" style="@style/sb" />
+    <X.0329 n1:textColor="?g9k" n1:ellipsize="end" n1:id="@id/tv_match_item_guide_desc" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="8.0dip" n1:layout_marginRight="6.0dip" n1:maxLines="1" c5x="@id/npn" c5z="@id/ehg" c65="@id/tv_match_item_guide_title" style="@style/sg" />
+    <X.0329 n1:textColor="?g9k" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/tv_match_item_guide" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_marginLeft="8.0dip" n1:layout_marginRight="6.0dip" n1:maxLines="1" c5d="sac" c5x="@id/npn" c5z="@id/ehg" c66="sac" style="@style/si" />
+    <X.0367 n1:textColor="?g9k" n1:layout_gravity="center_vertical" n1:id="@id/ehg" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginRight="@dimen/vi" n1:text="@null" bp6="@style/iw" c5d="sac" c60="sac" c66="sac" style="@style/a9b" />
+    <View n1:id="@id/glf" n1:background="@drawable/eq4" n1:visibility="gone" n1:layout_width="300.0dip" n1:layout_height="1.0dip" c5d="sac" c5w="sac" c60="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

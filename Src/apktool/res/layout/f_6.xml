@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/wyf" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <View n1:id="@id/yzf" n1:layout_width="fill_parent" n1:layout_height="0.0dip" />
+        <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/title_bar" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        <androidx.recyclerview.widget.RecyclerView n1:id="@id/ouy" n1:paddingTop="8.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c4y="androidx.recyclerview.widget.LinearLayoutManager" />
+    </LinearLayout>
+    <ViewStub n1:layout_gravity="center" n1:id="@id/i2v" n1:layout="@layout/fka" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+</FrameLayout>

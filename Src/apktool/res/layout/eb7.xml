@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/sdv" n1:paddingLeft="16.0dip" n1:paddingTop="0.0dip" n1:paddingRight="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center_vertical" n1:id="@id/tvPaymentMethod" n1:layout_width="fill_parent" n1:layout_height="50.0dip" gcz="bjl" />
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/pgh" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/n8f" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="6.0dip" gdn="@raw/icon_exclamation_mark_triangle" ggv="?a15" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a15" n1:id="@id/tvNoSelectionHint" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bk_" />
+    </LinearLayout>
+    <LinearLayout n1:orientation="vertical" n1:id="@id/pgl" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/view_all_ll" n1:paddingTop="8.0dip" n1:paddingBottom="16.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <View n1:id="@id/view_all_divider" n1:background="?a1e" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+        <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/view_all_content" n1:layout_width="fill_parent" n1:layout_height="24.0dip" n1:layout_marginTop="16.0dip">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/tvViewAll" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_weight="1.0" gcz="bke" />
+            <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/view_all_logo_container" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:importantForAccessibility="no" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/lzk" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:scaleType="centerInside" n1:importantForAccessibility="no" gdn="@raw/icon_chevron_right_ltr" ggv="?a30" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.1KvA n1:id="@id/het" n1:background="@drawable/du6" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:clipToOutline="true" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/hfx" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <View n1:layout_gravity="bottom" n1:background="@drawable/du5" n1:layout_width="fill_parent" n1:layout_height="58.0dip" />
+    <LinearLayout n1:gravity="center_vertical" n1:layout_gravity="bottom" n1:orientation="horizontal" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="8.0dip" n1:paddingEnd="8.0dip">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/hez" n1:background="@drawable/du7" n1:padding="8.0dip" n1:visibility="gone" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:layout_marginEnd="8.0dip" bzt="?evz" c0a="?f_n" />
+        <FrameLayout n1:id="@id/hej" n1:background="@drawable/du4" n1:layout_width="0.0dip" n1:layout_height="32.0dip" n1:layout_weight="1.0" n1:paddingStart="8.0dip" n1:paddingEnd="8.0dip">
+            <X.030i n1:textSize="15.0dip" n1:textColor="?f_m" n1:layout_gravity="center" n1:id="@id/hel" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" style="@style/a_l" />
+            <com.bytedance.tux.status.loading.TuxSpinner n1:layout_gravity="center" n1:id="@id/hek" n1:visibility="gone" n1:layout_width="14.0dip" n1:layout_height="14.0dip" gdn="@raw/icon_spinner_normal" ggv="?f_m" />
+        </FrameLayout>
+    </LinearLayout>
+</X.1KvA>

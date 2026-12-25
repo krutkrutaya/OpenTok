@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.02Kn n1:id="@id/snb" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/ea4" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <X.07ZM n1:layout_gravity="center_horizontal" n1:id="@id/ih4" n1:visibility="gone" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:layout_marginTop="10.0dip" />
+    <FrameLayout n1:id="@id/x5f" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <FrameLayout n1:id="@id/wze" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <LinearLayout n1:orientation="vertical" n1:id="@id/z7i" n1:background="?a0t" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+            <X.05hh n1:id="@id/ih5" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" gec="k2n" />
+            <X.0b7T n1:id="@id/ig4" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            <FrameLayout n1:layout_gravity="end|bottom" n1:id="@id/x5l" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+        </FrameLayout>
+    </FrameLayout>
+    <FrameLayout n1:id="@id/fwg" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/v_search_third_layer" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/v_search_fourth_layer" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</X.02Kn>

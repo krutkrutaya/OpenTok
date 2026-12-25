@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:background="@drawable/dq6" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <X.030i n1:textSize="12.0dip" n1:textColor="@color/bf" n1:gravity="start" n1:id="@id/ro_" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:layout_marginBottom="10.0dip" n1:lineSpacingExtra="3.0dip" n1:alpha="0.9" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="4.0dip" c5d="sac" c5k="@id/ro4" c62="sac" c66="sac" fq3="true" />
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/ro4" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="2.0dip" n1:layout_marginEnd="2.0dip" bzt="?eza" c0a="@color/be" c5j="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

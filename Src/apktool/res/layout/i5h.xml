@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="horizontal" n1:id="@id/rp8" n1:visibility="gone" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="22.0dip" n1:paddingStart="4.0dip" n1:paddingEnd="6.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center_vertical" n1:id="@id/rp_" n1:layout_width="wrap_content" n1:layout_height="22.0dip" n1:layout_marginEnd="@dimen/b8e" />
+    <FrameLayout n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:orientation="horizontal" n1:id="@id/text_group" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <X.030i n1:textSize="12.0dip" n1:textColor="?cfu" n1:ellipsize="none" n1:gravity="center_vertical" n1:id="@id/rpc" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:singleLine="true" bxt="qcv" c62="sac" fq3="true" />
+            <FrameLayout n1:id="@id/k97" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="fill_parent" c61="@id/rpc">
+                <X.030i n1:textSize="12.0dip" n1:textColor="?cfu" n1:ellipsize="none" n1:gravity="center_vertical" n1:id="@id/rpd" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:singleLine="true" bxt="qcv" fq3="true" />
+                <X.030i n1:textSize="12.0dip" n1:textColor="?cfu" n1:ellipsize="none" n1:gravity="center_vertical" n1:id="@id/rpi" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:singleLine="true" bxt="qcv" fq3="true" />
+            </FrameLayout>
+            <X.030i n1:textSize="12.0dip" n1:textColor="?cfu" n1:ellipsize="none" n1:gravity="center_vertical" n1:id="@id/rph" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:singleLine="true" bxt="qcv" c61="@id/k97" fq3="true" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <X.0353 n1:layout_gravity="center_vertical" n1:id="@id/nvs" n1:visibility="gone" n1:layout_width="12.0dip" n1:layout_height="12.0dip" />
+    </FrameLayout>
+</LinearLayout>

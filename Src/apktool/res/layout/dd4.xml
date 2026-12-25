@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginStart="24.0dip" n1:layout_marginEnd="24.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/bvq" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:text="@null" gcz="bke" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:layout_marginBottom="4.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:id="@id/bvn" n1:background="@drawable/bvl" n1:layout_width="3.0dip" n1:layout_height="3.0dip" n1:layout_marginTop="7.0dip" c62="sac" c66="sac" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/bvp" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="9.0dip" c61="@id/bvn" c66="sac" gcz="bjq" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/bvw" n1:paddingTop="4.0dip" n1:visibility="gone" n1:layout_width="16.5dip" n1:layout_height="16.5dip" n1:paddingStart="2.0dip" c61="@id/bvp" c66="sac" gdn="@raw/icon_question_mark_circle_fill_ltr" ggv="?a38" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/bvo" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text=":" n1:paddingStart="2.0dip" c61="@id/bvw" c66="sac" gcz="bjq" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/bvu" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:paddingStart="4.0dip" n1:paddingEnd="20.0dip" c5j="sac" c61="@id/bvo" c66="sac" gcz="bjq" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <View n1:id="@id/bvv" n1:background="?od" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_marginTop="10.0dip" n1:layout_marginBottom="6.0dip" />
+</LinearLayout>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/gl6" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1WxG android:orientation="vertical" android:id="@id/wfw" android:layout_width="fill_parent" android:layout_height="fill_parent" android:translationY="500.0dip"
+      xmlns:android="http://schemas.android.com/apk/res/android">
+        <X.0b03 android:id="@id/s51" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+        <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/hrq" android:background="@drawable/d7l" android:layout_width="fill_parent" android:layout_height="300.0dip">
+            <RelativeLayout android:orientation="horizontal" android:id="@id/title_container" android:layout_width="fill_parent" android:layout_height="53.0dip">
+                <androidx.appcompat.widget.AppCompatTextView android:textSize="15.0dip" android:textColor="?a30" android:id="@id/fuv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_alignParentLeft="true" android:layout_centerVertical="true" android:layout_alignParentStart="true" android:autoSizeTextType="uniform" android:autoSizeStepGranularity="2.0dip" android:autoSizeMinTextSize="11.0dip" android:autoSizeMaxTextSize="15.0dip" />
+                <com.bytedance.tux.input.TuxTextView android:textColor="?a30" android:id="@id/hsn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_centerInParent="true" gcz="bjo" />
+                <androidx.appcompat.widget.AppCompatTextView android:textSize="15.0dip" android:textColor="?a30" android:gravity="end" android:id="@id/gj7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:maxWidth="110.0dip" android:maxLines="1" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" android:autoSizeTextType="uniform" android:autoSizeStepGranularity="2.0dip" android:autoSizeMinTextSize="13.0dip" android:autoSizeMaxTextSize="15.0dip" />
+            </RelativeLayout>
+            <View android:id="@id/view_divider" android:background="?oa" android:layout_width="fill_parent" android:layout_height="0.5dip" android:alpha="0.2" />
+            <X.1WLB android:id="@id/hs3" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </LinearLayout>
+    </X.1WxG>
+</FrameLayout>

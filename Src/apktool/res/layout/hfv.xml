@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:clipChildren="false" n1:layout_width="wrap_content" n1:layout_height="36.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/zri" n1:background="@drawable/e2_" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="36.0dip" c5w="sac" c62="sac" c66="sac">
+        <X.030i n1:textSize="12.0dip" n1:textColor="@color/bd" n1:ellipsize="end" n1:id="@id/zrj" n1:paddingLeft="40.0dip" n1:paddingRight="12.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="175.0dip" n1:maxLines="2" n1:paddingStart="40.0dip" n1:paddingEnd="12.0dip" bxt="qcv" c5d="sac" c5w="sac" c62="sac" c66="sac" />
+        <X.037n n1:id="@id/zrh" n1:background="@drawable/drj" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:layout_marginLeft="2.0dip" n1:scaleType="fitXY" n1:layout_marginStart="2.0dip" c5d="sac" c5w="sac" c62="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <ProgressBar n1:id="@id/utw" n1:layout_width="45.0dip" n1:layout_height="6.0dip" n1:layout_marginLeft="33.0dip" n1:layout_marginTop="24.0dip" n1:progressDrawable="@drawable/f7g" n1:alpha="0.0" n1:layout_marginStart="33.0dip" c5w="sac" c62="sac" c66="sac" style="@android:style/Widget.ProgressBar.Horizontal" />
+    <X.01de n1:id="@id/eou" n1:visibility="gone" n1:layout_width="50.0dip" n1:layout_height="50.0dip" c5d="@id/lmb" c5j="@id/lmb" c5w="@id/lmb" c60="@id/lmb" c62="@id/lmb" c66="@id/lmb" />
+    <X.0353 n1:layout_gravity="center" n1:id="@id/eov" n1:visibility="gone" n1:layout_width="50.0dip" n1:layout_height="50.0dip" c5d="@id/lmb" c5j="@id/lmb" c5w="@id/lmb" c60="@id/lmb" c62="@id/lmb" c66="@id/lmb" />
+    <X.0385 n1:id="@id/lmb" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="18.0dip" n1:layout_marginTop="16.0dip" n1:src="@drawable/eq8" n1:scaleX="0.0" n1:scaleY="0.0" n1:layout_marginStart="18.0dip" c5w="sac" c62="sac" c66="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

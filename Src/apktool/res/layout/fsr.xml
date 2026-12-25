@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/u4n" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/u4g" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:contentDescription="@null" />
+    <X.02Kn n1:id="@id/u4i" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <LinearLayout n1:layout_gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/u4h" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c53="com.bytedance.hybrid.spark.anim.BottomSheetBehavior">
+            <FrameLayout n1:layout_gravity="center" n1:id="@id/u4p" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+            <X.10Zf n1:layout_gravity="center_horizontal" n1:id="@id/u4l" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                <FrameLayout n1:layout_gravity="center" n1:id="@id/j6h" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+                <ViewStub n1:layout_gravity="center|top" n1:id="@id/lgo" n1:layout="@layout/fst" n1:inflatedId="@id/xuv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" />
+            </X.10Zf>
+        </LinearLayout>
+    </X.02Kn>
+</FrameLayout>

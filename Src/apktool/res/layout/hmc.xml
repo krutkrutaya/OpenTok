@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="start|bottom" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0IXz n1:id="@id/qge" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <X.034S n1:id="@id/text_message_layout" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0">
+        <X.0SsE n1:id="@id/vph" n1:fadingEdgeLength="24.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:requiresFadingEdge="vertical" fbh="true">
+            <X.0SsN n1:id="@id/qhh" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                <X.0SsS n1:id="@id/qhg" n1:fadingEdgeLength="24.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:requiresFadingEdge="vertical" c53="com.bytedance.android.livesdk.chatroom.behavior.ScrollHeaderBehavior" fyx="true" />
+                <com.bytedance.android.live.publicscreen.api.binder.PublicScreenMetricsLayout n1:id="@id/kei" n1:tag="suctionBottomView" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" bfo="rjn" c53="com.bytedance.android.livesdk.chatroom.behavior.SuctionBottomBehavior" />
+            </X.0SsN>
+        </X.0SsE>
+        <ViewStub n1:layout_gravity="start|bottom" n1:id="@id/qhf" n1:visibility="invisible" n1:layout="@layout/hme" n1:layout_width="wrap_content" n1:layout_height="24.0dip" n1:layout_marginStart="@dimen/b6f" style="@style/aa0" />
+        <ViewStub n1:layout_gravity="start|bottom" n1:id="@id/qha" n1:layout="@layout/hmd" n1:layout_width="wrap_content" n1:layout_height="24.0dip" n1:layout_marginStart="@dimen/b6f" />
+    </X.034S>
+    <X.0IXz n1:layout_gravity="start|bottom" n1:id="@id/lf7" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+    <ViewStub n1:layout_gravity="start|bottom" n1:id="@id/warning_info" n1:visibility="gone" n1:layout="@layout/hmf" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="@dimen/b6f" n1:layout_marginTop="10.0dip" n1:layout_marginRight="@dimen/b6f" n1:layout_marginHorizontal="@dimen/b6f" />
+</LinearLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/lvf" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="12.0dip" n1:layout_marginStart="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:id="@id/oi3" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/zvd" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bkg" />
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/o_h" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip">
+            <RadioGroup n1:orientation="horizontal" n1:id="@id/va3" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <com.ss.android.ugc.aweme.base.widget.CanCancelRadioButton n1:id="@id/ei6" n1:layout_width="44.0dip" n1:layout_height="44.0dip" n1:button="@null" n1:layout_marginEnd="16.0dip" />
+                <com.ss.android.ugc.aweme.base.widget.CanCancelRadioButton n1:id="@id/eih" n1:layout_width="44.0dip" n1:layout_height="44.0dip" n1:button="@null" n1:layout_marginEnd="16.0dip" />
+                <com.ss.android.ugc.aweme.base.widget.CanCancelRadioButton n1:id="@id/eld" n1:layout_width="44.0dip" n1:layout_height="44.0dip" n1:button="@null" n1:layout_marginEnd="16.0dip" />
+            </RadioGroup>
+            <X.00H7 n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+        </LinearLayout>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/ttv_save_to_device_tip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:text="@null" gcz="bkg" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:clipChildren="false" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:id="@id/nty" n1:focusable="false" n1:layout_width="56.0dip" n1:layout_height="56.0dip" n1:importantForAccessibility="no" />
+    <X.030i n1:textColor="?fap" n1:gravity="center" n1:id="@id/tv_privilege" n1:layout_width="70.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:minHeight="34.0dip" n1:text="" style="@style/a_y" />
+</LinearLayout>

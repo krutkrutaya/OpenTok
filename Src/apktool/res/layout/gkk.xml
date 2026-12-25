@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:focusable="true" n1:focusableInTouchMode="true" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0sA2 n1:id="@id/gtm" n1:layout_width="0.0dip" n1:layout_height="40.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginStart="16.0dip" c5k="@id/gtn" c5s="0.5" c62="sac" c66="sac" />
+    <X.0sA2 n1:id="@id/gtn" n1:layout_width="0.0dip" n1:layout_height="40.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginStart="8.0dip" c5k="@id/gtj" c5s="0.5" c61="@id/gtm" c66="sac" />
+    <X.0sA2 n1:id="@id/gtj" n1:layout_width="0.0dip" n1:layout_height="40.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="16.0dip" c5j="sac" c5s="0.5" c61="@id/gtn" c66="sac" />
+    <X.0sA2 n1:id="@id/gtk" n1:layout_width="0.0dip" n1:layout_height="40.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginStart="16.0dip" c5k="@id/gtl" c5s="0.5" c62="sac" c65="@id/gtm" />
+    <X.0sA2 n1:id="@id/gtl" n1:layout_width="0.0dip" n1:layout_height="40.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginStart="8.0dip" c5k="@id/gto" c5s="0.5" c61="@id/gtk" c65="@id/gtn" />
+    <X.0sA2 n1:id="@id/gto" n1:layout_width="0.0dip" n1:layout_height="40.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="16.0dip" bzt="?efp" c07="16.0dip" c5j="sac" c5s="0.5" c61="@id/gtl" c65="@id/gtj" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/gns" n1:layout_width="0.0dip" n1:layout_height="20.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginBottom="4.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5e="@id/tv_title" c5j="sac" c62="sac" c66="sac" c68="s6t">
+        <X.039s n1:id="@id/na0" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginEnd="6.0dip" fry="?a1e" fs0="0.5dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a31" n1:ellipsize="end" n1:layout_gravity="start" n1:id="@id/tv_name" n1:paddingTop="1.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:textDirection="locale" gcz="bkc" />
+    </LinearLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/tv_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginBottom="4.0dip" n1:maxLines="2" n1:textDirection="locale" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5_="true" c5e="@id/tv_summary" c5j="sac" c62="sac" c65="@id/gns" c6r="16.0dip" gcz="bjs" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:layout_gravity="start" n1:id="@id/tv_summary" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginBottom="16.0dip" n1:maxLines="2" n1:textDirection="locale" c5_="true" c5d="sac" c5j="@id/tv_title" c62="@id/tv_title" c65="@id/tv_title" gcz="bkc" />
+    <View n1:id="@id/hxq" n1:background="?a1e" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5_="true" c5d="sac" c5j="sac" c62="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

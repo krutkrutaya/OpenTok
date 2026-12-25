@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/wf8" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/dnb" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/oi0" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/vlt" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <com.bytedance.creativex.recorder.gesture.api.VideoRecordGestureLayout n1:id="@id/od7" n1:background="@color/da" n1:saveEnabled="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ViewStub n1:layout_gravity="bottom" n1:id="@id/video_bottom_mission_container" n1:layout_width="fill_parent" n1:layout_height="70.0dip" n1:layout_marginBottom="30.0dip" n1:layout_marginStart="18.0dip" n1:layout_marginEnd="18.0dip" />
+</FrameLayout>

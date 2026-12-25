@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="wrap_content" n1:layout_height="18.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textColor="?fap" n1:id="@id/tv_countdown_title" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5k="@id/tv_countdown_hour" c5s="0.5" c5t="s6t" c62="sac" c66="sac" style="@style/aa1" />
+    <X.030i n1:textColor="?che" n1:gravity="center" n1:id="@id/tv_countdown_hour" n1:background="@drawable/dra" n1:visibility="visible" n1:layout_width="21.0dip" n1:layout_height="18.0dip" n1:layout_marginStart="4.0dip" c5d="sac" c5k="@id/tv_countdown_colon_1" c61="@id/tv_countdown_title" c66="sac" style="@style/aa3" />
+    <X.030i n1:textColor="?che" n1:gravity="center" n1:id="@id/tv_countdown_colon_1" n1:visibility="visible" n1:layout_width="4.0dip" n1:layout_height="18.0dip" n1:layout_marginStart="2.0dip" c5d="sac" c5k="@id/tv_countdown_minute" c61="@id/tv_countdown_hour" c66="sac" style="@style/aa3" />
+    <X.030i n1:textColor="?che" n1:gravity="center" n1:id="@id/tv_countdown_minute" n1:background="@drawable/dra" n1:visibility="visible" n1:layout_width="21.0dip" n1:layout_height="18.0dip" n1:layout_marginStart="2.0dip" c5d="sac" c5k="@id/tv_countdown_colon_2" c61="@id/tv_countdown_colon_1" c66="sac" style="@style/aa3" />
+    <X.030i n1:textColor="?che" n1:gravity="center" n1:id="@id/tv_countdown_colon_2" n1:visibility="visible" n1:layout_width="4.0dip" n1:layout_height="18.0dip" n1:layout_marginStart="2.0dip" c5d="sac" c5k="@id/tv_countdown_second" c61="@id/tv_countdown_minute" c66="sac" style="@style/aa3" />
+    <X.030i n1:textColor="?che" n1:gravity="center" n1:id="@id/tv_countdown_second" n1:background="@drawable/dra" n1:visibility="visible" n1:layout_width="21.0dip" n1:layout_height="18.0dip" n1:layout_marginStart="2.0dip" c5d="sac" c5j="sac" c61="@id/tv_countdown_colon_2" c66="sac" style="@style/aa3" />
+</androidx.constraintlayout.widget.ConstraintLayout>

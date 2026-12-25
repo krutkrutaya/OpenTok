@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/wg_" n1:background="@drawable/cf8" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:id="@id/xps" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_gravity="center_horizontal" n1:id="@id/xdv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" n1:text="@null" gcz="bjp" />
+        <HorizontalScrollView n1:scrollbars="none" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="20.0dip" n1:layout_marginTop="15.0dip" n1:layout_marginRight="20.0dip" n1:layout_marginBottom="15.0dip">
+            <LinearLayout n1:gravity="center" n1:orientation="horizontal" n1:id="@id/user_list_ll" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+        </HorizontalScrollView>
+    </LinearLayout>
+    <View n1:id="@id/view" n1:background="?q0" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_marginLeft="20.0dip" n1:layout_marginRight="20.0dip" n1:layout_marginBottom="15.0dip" />
+    <LinearLayout n1:orientation="vertical" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <X.032Z n1:layout_gravity="center_horizontal" n1:id="@id/xpm" n1:layout_width="165.0dip" n1:layout_height="165.0dip" n1:layout_marginBottom="15.0dip" fn6="@drawable/cgt" frv="2.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:gravity="fill_horizontal|center" n1:id="@id/xs6" n1:padding="10.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="10.0dip" n1:layout_marginRight="10.0dip" n1:layout_marginBottom="14.0dip" n1:maxLines="3" gcz="bk_" />
+        <X.0311 n1:textColor="?a30" n1:textColorHint="?a33" n1:gravity="start|center" n1:id="@id/iqp" n1:background="@drawable/cf9" n1:paddingLeft="10.0dip" n1:paddingTop="9.5dip" n1:paddingRight="10.0dip" n1:paddingBottom="9.5dip" n1:focusable="true" n1:focusableInTouchMode="true" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="20.0dip" n1:layout_marginRight="20.0dip" n1:layout_marginBottom="8.0dip" n1:hint="@null" n1:maxLines="2" n1:textAlignment="viewStart" n1:paddingStart="10.0dip" n1:paddingEnd="10.0dip" gcz="bjq" />
+    </LinearLayout>
+    <View n1:id="@id/xq8" n1:background="?q0" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/xoq" n1:layout_width="fill_parent" n1:layout_height="49.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:gravity="center" n1:layout_gravity="start" n1:id="@id/xox" n1:background="@null" n1:layout_width="0.0dip" n1:layout_height="49.0dip" n1:text="@string/fs2" n1:layout_weight="1.0" n1:textAllCaps="false" gcz="bjm" />
+        <View n1:layout_gravity="center_horizontal" n1:background="?q0" n1:layout_width="0.5dip" n1:layout_height="49.0dip" n1:layout_marginTop="359.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:layout_gravity="start" n1:id="@id/xpg" n1:background="@null" n1:layout_width="0.0dip" n1:layout_height="49.0dip" n1:text="@null" n1:layout_weight="1.0" n1:textAllCaps="false" gcz="bjm" />
+    </LinearLayout>
+</LinearLayout>

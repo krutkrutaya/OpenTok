@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:layout_gravity="center_vertical" n1:padding="3.0dip" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/q83" n1:padding="2.0dip" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:scaleType="center" />
+    <X.0cfZ n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/tli" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="100.0dip" n1:maxLines="3" n1:layout_marginStart="6.0dip" g08="?a21" g09="4.0dip" gcz="bks" />
+</LinearLayout>

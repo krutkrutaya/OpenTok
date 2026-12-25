@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0jnm n1:orientation="vertical" n1:id="@id/rew" n1:background="@drawable/bbm" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5j="sac" c62="sac" c66="sac" />
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/rst" n1:background="?hc" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c62="sac" c66="sac">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/rsv" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="12.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="4.0dip" gdn="@raw/icon_smile_face" ggv="?a3_" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a3_" n1:gravity="center_vertical" n1:id="@id/rsu" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c62="sac" c65="@id/promotion_banner" gcz="bkh" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

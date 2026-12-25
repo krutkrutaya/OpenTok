@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/rvb" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_magnifying_glass" ggv="?a33"
+      xmlns:n1="http://schemas.android.com/apk/res/android" />
+    <X.0311 n2:textColor="?a30" n2:ellipsize="end" n2:id="@id/rva" n2:paddingTop="@dimen/vp" n2:paddingBottom="@dimen/vp" n2:layout_width="0.0dip" n2:layout_height="wrap_content" n2:maxLines="1" n2:singleLine="true" n2:layout_weight="1.0" n2:layout_marginStart="2.0dip" gcz="bjq"
+      xmlns:n2="http://schemas.android.com/apk/res/android" />
+    <com.bytedance.tux.icon.TuxIconView n3:id="@id/rv_" n3:visibility="gone" n3:layout_width="16.0dip" n3:layout_height="16.0dip" n3:importantForAccessibility="no" gdn="@raw/icon_x_mark_circle_fill" ggv="?a38"
+      xmlns:n3="http://schemas.android.com/apk/res/android" />
+</merge>

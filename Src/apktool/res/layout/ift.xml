@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:clipChildren="false" n1:layout_width="44.0dip" n1:layout_height="36.0dip">
+        <X.00DK n1:orientation="horizontal" n1:id="@id/tiny_card_bottom_guideline" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5l="46.0dip" c65="sac" />
+        <X.0353 n1:id="@id/h9x" n1:visibility="gone" n1:layout_width="80.0dip" n1:layout_height="80.0dip" c5d="@id/tiny_card_bottom_guideline" c60="sac" />
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/toolbar_icon_view" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:layout_marginBottom="6.0dip" n1:scaleType="centerInside" bzt="@drawable/f5d" c5d="sac" c5j="sac" c62="sac" />
+        <X.0353 n1:id="@id/toolbar_animator_view" n1:visibility="gone" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:layout_marginBottom="5.0dip" c5d="sac" c5j="sac" c62="sac" />
+        <View n1:id="@id/toolbar_icon_reddot" n1:background="@drawable/es_" n1:visibility="gone" n1:layout_width="8.0dip" n1:layout_height="8.0dip" n1:layout_marginEnd="2.0dip" c5f="@id/toolbar_icon_view" c5g="45" c5h="16.0dip" c60="sac" c66="sac" />
+        <ImageView n1:id="@id/toolbar_icon_alert" n1:background="@drawable/ega" n1:padding="2.0dip" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:src="@drawable/f0o" c60="sac" c66="sac" />
+        <X.00DK n1:orientation="horizontal" n1:id="@id/text_bottom_line" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5l="37.0dip" />
+        <X.0329 n1:textColor="@color/a_5" n1:ellipsize="end" n1:gravity="center" n1:id="@id/toolbar_text" n1:layout_width="40.0dip" n1:layout_height="12.0dip" n1:layout_marginTop="1.0dip" n1:layout_marginBottom="0.0dip" n1:maxLines="1" n1:includeFontPadding="false" n1:alpha="0.6" n1:textAlignment="center" n1:layout_marginStart="2.0dip" n1:layout_marginEnd="2.0dip" bdf="10.0dip" bdg="9.0dip" bdj="uniform" c5d="@id/text_bottom_line" c5j="sac" c62="sac" style="@style/aa_" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

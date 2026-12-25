@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.1DYx n1:theme="@style/ka" n1:id="@id/v3q" n1:background="@color/zk" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/wfw" n1:background="@drawable/dmj" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="12.0dip" n1:paddingEnd="16.0dip" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip">
+        <X.030b n1:layout_gravity="center_vertical" n1:id="@id/m2j" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="10.0dip" />
+        <LinearLayout n1:layout_gravity="center_vertical" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:layout_marginEnd="12.0dip">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?kk" n1:ellipsize="end" n1:id="@id/message_tv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="3" gcz="?k6" />
+        </LinearLayout>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?jz" n1:ellipsize="end" n1:gravity="center" n1:layout_gravity="center_vertical" n1:id="@id/l3o" n1:background="@drawable/dmi" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:lines="1" n1:singleLine="true" gcz="?k7" />
+    </LinearLayout>
+</X.1DYx>

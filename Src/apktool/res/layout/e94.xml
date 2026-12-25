@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:theme="@style/z3" n1:gravity="center_vertical" n1:id="@id/rau" n1:background="@drawable/ctq" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="18.0dip" n1:paddingStart="2.0dip" n1:paddingEnd="6.0dip" c62="sac" c66="sac">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/tgk" n1:layout_width="10.0dip" n1:layout_height="10.0dip" n1:importantForAccessibility="no" c5d="sac" c62="sac" c66="sac" gdn="@raw/icon_map_thumbtack_fill" ggv="?a21" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a21" n1:ellipsize="end" n1:id="@id/tki" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="1.0dip" c5d="sac" c5k="@id/tes" c5t="yuw" c5u="1.0" c61="@id/tgk" c66="sac" c6_="wrap" gcz="bks" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a21" n1:id="@id/tes" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="·" n1:layout_marginStart="2.0dip" c5d="sac" c5k="@id/tet" c61="@id/tki" c66="sac" gcz="bks" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a21" n1:id="@id/tet" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="2.0dip" c5d="sac" c5j="sac" c61="@id/tes" c66="sac" gcz="bks" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.035C n1:id="@id/rb3" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" c62="sac" c65="@id/rau" c6w="0.0dip" />
+</merge>

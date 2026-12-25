@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <X.032Z n1:id="@id/ou6" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginTop="5.0dip" n1:layout_marginBottom="5.0dip"
+      xmlns:n1="http://schemas.android.com/apk/res/android" />
+    <com.bytedance.tux.input.TuxTextView n2:textColor="?f7" n2:ellipsize="end" n2:id="@id/otw" n2:paddingBottom="1.3999939dip" n2:layout_width="0.0dip" n2:layout_height="wrap_content" n2:layout_marginLeft="5.0dip" n2:maxLines="1" n2:layout_weight="1.0" n2:layout_marginStart="5.0dip" gcz="bke"
+      xmlns:n2="http://schemas.android.com/apk/res/android" />
+    <ImageView n3:layout_gravity="center_vertical" n3:id="@id/nvm" n3:visibility="gone" n3:layout_width="12.0dip" n3:layout_height="12.0dip" n3:src="@drawable/cj7"
+      xmlns:n3="http://schemas.android.com/apk/res/android" />
+    <View n4:id="@id/bzu" n4:background="?a0q" n4:visibility="gone" n4:layout_width="1.0dip" n4:layout_height="12.0dip" n4:layout_marginLeft="5.0dip" n4:layout_marginRight="2.0dip" n4:layout_marginStart="5.0dip" n4:layout_marginEnd="2.0dip"
+      xmlns:n4="http://schemas.android.com/apk/res/android" />
+    <com.bytedance.tux.input.TuxTextView n5:textColor="?f_" n5:ellipsize="end" n5:id="@id/bzr" n5:paddingBottom="1.3999939dip" n5:visibility="gone" n5:layout_width="wrap_content" n5:layout_height="wrap_content" n5:layout_marginLeft="6.0dip" n5:maxLines="1" n5:layout_marginStart="6.0dip" gcz="bks"
+      xmlns:n5="http://schemas.android.com/apk/res/android" />
+    <ImageView n6:id="@id/ou_" n6:visibility="gone" n6:layout_width="20.0dip" n6:layout_height="20.0dip" n6:layout_marginLeft="2.0dip" n6:src="@drawable/cjv" n6:layout_marginStart="2.0dip"
+      xmlns:n6="http://schemas.android.com/apk/res/android" />
+    <View n7:id="@id/su7" n7:background="@color/da" n7:layout_width="1.0dip" n7:layout_height="fill_parent"
+      xmlns:n7="http://schemas.android.com/apk/res/android" />
+</merge>

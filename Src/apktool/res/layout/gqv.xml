@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.02Ko n1:id="@id/xnl" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:id="@id/k5o" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <X.0329 n1:textSize="13.0sp" n1:textColor="?f3k" n1:id="@id/tv_layout_setting" n1:paddingLeft="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:text="@null" n1:textAlignment="viewStart" n1:paddingStart="16.0dip" style="@style/a_n" />
+        <include n1:visibility="gone" layout="@layout/hu6" />
+    </LinearLayout>
+</X.02Ko>

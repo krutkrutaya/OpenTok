@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="83.0dip" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textSize="15.0sp" n1:textColor="?f5l" n1:gravity="top" n1:id="@id/title_game_auto_cover" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="25.0dip" n1:text="@null" c62="sac" c66="sac" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/title_game_auto_cover_help" n1:padding="10.0dip" n1:layout_width="36.0dip" n1:layout_height="36.0dip" c5d="@id/title_game_auto_cover" c61="@id/title_game_auto_cover" c66="@id/title_game_auto_cover" gdn="@raw/icon_question_mark_circle_ltr" ggv="?f8i" />
+    <X.0388 n1:id="@id/ztr" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:checked="true" c5d="@id/title_game_auto_cover" c5j="sac" c66="@id/title_game_auto_cover" />
+    <X.030i n1:textSize="12.0sp" n1:textColor="?f3k" n1:gravity="top" n1:id="@id/tips_game_auto_cover" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:text="@null" c62="sac" c65="@id/title_game_auto_cover" />
+</androidx.constraintlayout.widget.ConstraintLayout>

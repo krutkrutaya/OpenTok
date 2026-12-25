@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/wge" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1Kzb n1:id="@id/jhb" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/gp2" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/m5a" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="@dimen/wb" n1:layout_marginEnd="@dimen/vt" c5j="sac" c66="sac" />
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/top_progress_bar_container" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="@dimen/vx" n1:layout_marginTop="@dimen/vo" n1:layout_marginStart="@dimen/wa" n1:layout_marginEnd="@dimen/wa" c66="sac">
+            <ProgressBar n1:id="@id/top_left_progress_bar" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:progress="0" n1:progressDrawable="@drawable/en9" n1:layout_weight="1.0" n1:layout_marginEnd="@dimen/vx" style="@android:style/Widget.ProgressBar.Horizontal" />
+            <ProgressBar n1:id="@id/top_right_progress_bar" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:progress="0" n1:progressDrawable="@drawable/en9" n1:layout_weight="1.0" n1:layout_marginStart="@dimen/vx" style="@android:style/Widget.ProgressBar.Horizontal" />
+        </LinearLayout>
+        <androidx.viewpager.widget.ViewPager n1:id="@id/vp_container" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="44.0dip" n1:layout_marginBottom="64.0dip" c5w="sac" c60="sac" c66="sac" />
+        <X.030i n1:textSize="17.0dip" n1:textColor="?cb_" n1:gravity="center" n1:id="@id/gi5" n1:background="@drawable/emz" n1:layout_width="fill_parent" n1:layout_height="@dimen/w4" n1:layout_marginBottom="@dimen/vl" n1:layout_marginStart="@dimen/w4" n1:layout_marginEnd="@dimen/w4" bxt="e04" c5d="sac" c5w="sac" c60="sac" style="@style/a_y" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.034a n1:id="@id/oyk" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

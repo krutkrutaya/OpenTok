@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:id="@id/tns_notice" n1:background="?cb" n1:paddingLeft="16.0dip" n1:paddingTop="12.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="12.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="16.0dip" n1:paddingVertical="12.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/tns_notice_text" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:layout_toStartOf="@id/tns_notice_close" gcz="bjq" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/tns_notice_close" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="8.0dip" n1:layout_alignParentEnd="true" gdn="@raw/icon_x_mark" ggv="?a33" />
+</RelativeLayout>

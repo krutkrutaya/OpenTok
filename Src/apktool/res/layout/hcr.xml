@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:paddingStart="32.0dip" n1:paddingEnd="32.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/nh_" n1:padding="@dimen/awb" n1:layout_width="@dimen/awc" n1:layout_height="@dimen/aw_" bzt="?e7d" c0a="?g_b" c5e="@id/tv_empty_rank_list_title" c5j="sac" c62="sac" c66="sac" c67="@dimen/awf" c68="s6t" />
+    <X.030i n1:textColor="@color/cy" n1:id="@id/tv_empty_rank_list_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/awe" n1:text="@null" c5e="@id/tv_empty_rank_list_subtitle" c5j="sac" c62="sac" c65="@id/nh_" style="@style/a_i" />
+    <X.030i n1:textColor="@color/d4" n1:gravity="center" n1:id="@id/tv_empty_rank_list_subtitle" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/awd" n1:text="@null" c5d="sac" c5j="sac" c62="sac" c65="@id/tv_empty_rank_list_title" style="@style/a_v" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:layout_gravity="bottom" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_horizontal" n1:id="@id/nhp" n1:layout_width="24.0dip" n1:layout_height="24.0dip" gdn="@raw/icon_chevron_up_obtuse_fill" gdw="true" ggv="?f6" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:layout_gravity="center_horizontal" n1:id="@id/tv_ep_slide_guide" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:maxWidth="280.0dip" n1:minHeight="19.0dip" n1:text="@null" n1:maxLines="2" n1:shadowColor="?pz" n1:shadowDx="0.0" n1:shadowDy="1.0" n1:shadowRadius="1.0" gcz="bjs" />
+</merge>

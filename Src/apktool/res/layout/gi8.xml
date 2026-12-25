@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="wrap_content" n1:layout_height="24.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center_vertical" n1:id="@id/violation_icon" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:layout_marginStart="7.0dip" bzt="?dtt" c5d="sac" c5k="@id/violation_text" c62="sac" c66="sac" g6b="?c9s" />
+    <X.030i n1:textColor="?c9l" n1:gravity="center_vertical" n1:layout_gravity="center_vertical" n1:id="@id/violation_text" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:includeFontPadding="false" n1:layout_marginStart="4.0dip" c5d="sac" c5j="sac" c61="@id/violation_icon" c66="sac" style="@style/aa3" />
+</androidx.constraintlayout.widget.ConstraintLayout>

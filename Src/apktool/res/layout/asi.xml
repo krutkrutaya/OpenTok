@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.032Z n1:id="@id/mdu" n1:layout_width="fill_parent" n1:layout_height="fill_parent" bc0="ff9" frv="2.0dip" fry="?od" fs0="0.5dip" />
+    <X.032Z n1:id="@id/hte" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" be8="?a38" frv="2.0dip" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:layout_gravity="center" n1:id="@id/qsw" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bke" />
+</FrameLayout>

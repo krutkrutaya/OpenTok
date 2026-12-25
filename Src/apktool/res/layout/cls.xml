@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.cardview.widget.CardView n1:id="@id/f_s" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginBottom="8.0dip" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="4.0dip" bj2="?cb" bj3="2.0dip" bj4="0.0dip" c5d="sac" c5i="W,200:167" c5j="sac" c62="sac" c66="sac">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <com.bytedance.lighten.loader.SmartImageView n1:id="@id/cover" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" />
+            <View n1:id="@id/j42" n1:background="?a0v" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/fyr" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginStart="8.0dip" c62="sac" c66="sac" />
+            <ImageView n1:id="@id/jqo" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:src="@drawable/bvh" c5d="sac" c5r="0.5" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/g0b" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginBottom="4.0dip" n1:layout_marginStart="8.0dip" c5e="@id/r8f" c62="sac" gdn="@raw/icon_favorites_collection" ggv="?f6" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:layout_gravity="start" n1:id="@id/r8f" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginBottom="8.0dip" n1:maxLines="2" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip" c5d="sac" c5k="@id/m4d" c62="sac" gcz="bjs" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/m4d" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginBottom="8.0dip" n1:layout_marginEnd="8.0dip" c5d="sac" c5j="sac" gdn="@raw/icon_lock_small" ggv="@color/aah" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.cardview.widget.CardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

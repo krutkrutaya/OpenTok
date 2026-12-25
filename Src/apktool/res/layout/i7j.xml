@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/p9t" n1:background="@drawable/e_m" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0353 n1:id="@id/p9v" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <X.0353 n1:id="@id/p9z" n1:layout_width="fill_parent" n1:layout_height="200.0dip" c66="sac" />
+    <X.0353 n1:id="@id/p_0" n1:layout_width="72.0dip" n1:layout_height="72.0dip" n1:layout_marginTop="30.0dip" c5j="sac" c62="sac" c66="sac" />
+    <X.0353 n1:id="@id/j79" n1:visibility="gone" n1:layout_width="90.0dip" n1:layout_height="90.0dip" n1:layout_marginTop="21.0dip" n1:importantForAccessibility="no" c5j="sac" c62="sac" c66="sac" />
+    <X.0353 n1:id="@id/p9y" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginEnd="@dimen/vl" c5j="sac" c66="sac" />
+    <X.0353 n1:id="@id/p9x" n1:layout_width="16.0dip" n1:layout_height="16.0dip" c5d="@id/p9y" c5j="@id/p9y" c62="@id/p9y" c66="@id/p9y" />
+    <X.030i n1:textSize="20.0sp" n1:textColor="?f0x" n1:id="@id/p_1" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" n1:layout_marginStart="@dimen/vl" n1:layout_marginEnd="@dimen/vl" c5j="sac" c62="sac" c65="@id/p_0" />
+    <X.030i n1:textColor="?f0x" n1:gravity="center_horizontal" n1:id="@id/p9w" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vl" n1:layout_marginBottom="35.0dip" n1:text="@null" n1:alpha="0.7" n1:paddingStart="@dimen/vl" n1:paddingEnd="@dimen/vl" c5e="@id/p9u" c5j="sac" c62="sac" c65="@id/p_1" style="@style/sa" />
+    <X.0367 n1:gravity="center" n1:id="@id/p9u" n1:layout_width="0.0dip" n1:layout_height="48.0dip" n1:layout_marginBottom="25.0dip" n1:text="@null" n1:layout_marginStart="@dimen/vl" n1:layout_marginEnd="@dimen/vl" c5d="sac" c5j="sac" c62="sac" style="@style/a8y" />
+</androidx.constraintlayout.widget.ConstraintLayout>

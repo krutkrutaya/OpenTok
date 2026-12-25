@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_margin="6.0dip" bj2="?a11" bj3="8.0dip" bj4="0.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:gravity="center" n1:layout_gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/pft" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="12.0dip">
+        <X.10Xz n1:layout_gravity="center_horizontal" n1:id="@id/k3_" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="3.0dip" c5j="sac" c62="sac" c66="sac" c6a="164.0dip" />
+        <include n1:layout_gravity="center_horizontal" n1:id="@id/f07" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="7.0dip" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip" c5j="sac" c62="sac" c65="@id/k3_" c6a="154.0dip" layout="@layout/ca1" />
+        <Space n1:id="@id/yq2" n1:layout_width="fill_parent" n1:layout_height="12.0dip" c62="sac" c65="@id/f07" />
+        <include n1:id="@id/e2q" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c62="sac" c65="@id/yq2" layout="@layout/ca0" />
+        <include n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5e="@id/e2q" c62="sac" c66="sac" layout="@layout/car" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.cardview.widget.CardView>

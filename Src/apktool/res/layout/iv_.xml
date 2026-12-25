@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/zos" n1:visibility="gone" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:id="@id/pll" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:clipToOutline="false" c5e="@id/k4m" c5j="sac" c62="sac" c66="sac">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/k7f" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:clipToOutline="false">
+            <include n1:layout_gravity="center" n1:id="@id/k8q" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5j="sac" c62="sac" c66="sac" layout="@layout/iva" />
+            <LinearLayout n1:gravity="center" n1:layout_gravity="center_horizontal" n1:orientation="horizontal" n1:id="@id/k5x" n1:layout_width="wrap_content" n1:layout_height="48.0dip" n1:layout_marginTop="64.0dip" n1:rotation="-4.0" n1:layout_marginStart="31.0dip" c62="@id/k8q" c66="sac">
+                <com.bytedance.lighten.loader.SmartImageView n1:id="@id/hta" n1:layout_width="0.0dip" n1:layout_height="44.0dip" n1:scaleType="fitXY" n1:adjustViewBounds="true" />
+                <com.bytedance.lighten.loader.SmartImageView n1:id="@id/ht0" n1:layout_width="0.0dip" n1:layout_height="44.0dip" n1:scaleType="fitXY" n1:adjustViewBounds="true" n1:layout_marginStart="-5.0dip" />
+                <com.bytedance.lighten.loader.SmartImageView n1:id="@id/ht1" n1:layout_width="0.0dip" n1:layout_height="44.0dip" n1:scaleType="fitXY" n1:adjustViewBounds="true" n1:layout_marginStart="-5.0dip" />
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:gravity="center" n1:id="@id/tv_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginBottom="26.0dip" n1:rotation="4.0" n1:layout_marginHorizontal="32.0dip" gcz="bk0" />
+        <X.0ceF n1:id="@id/zot" n1:visibility="gone" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="355.0dip" n1:clipToOutline="false" />
+    </LinearLayout>
+    <FrameLayout n1:orientation="vertical" n1:id="@id/k4m" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="24.0dip" n1:layout_marginRight="24.0dip" n1:layout_marginHorizontal="24.0dip" c5d="sac" c5j="sac" c62="sac">
+        <LinearLayout n1:orientation="vertical" n1:id="@id/k7g" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <LinearLayout n1:gravity="center" n1:layout_gravity="center" n1:orientation="horizontal" n1:id="@id/tv_info_container" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="12.0dip">
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:gravity="center" n1:id="@id/tv_info_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" gcz="bjh" />
+                <com.bytedance.tux.icon.TuxIconView n1:id="@id/nmy" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:contentDescription="@null" n1:layout_marginStart="4.0dip" gdn="@raw/icon_info_circle" ggv="?a0r" />
+            </LinearLayout>
+            <LinearLayout n1:gravity="center" n1:orientation="horizontal" n1:id="@id/plk" n1:paddingLeft="4.0dip" n1:paddingRight="4.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="4.0dip">
+                <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:id="@id/plh" n1:paddingLeft="4.0dip" n1:paddingTop="12.0dip" n1:paddingRight="4.0dip" n1:paddingBottom="12.0dip" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:layout_marginEnd="12.0dip" n1:paddingHorizontal="4.0dip" n1:paddingVertical="12.0dip">
+                    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_interact_cnt_1" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" gcz="bk0" gey="24.0dip" />
+                    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/tv_interact_desc_1" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" gcz="bke" gey="10.0dip" />
+                </LinearLayout>
+                <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:id="@id/pli" n1:paddingLeft="4.0dip" n1:paddingTop="12.0dip" n1:paddingRight="4.0dip" n1:paddingBottom="12.0dip" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:layout_marginEnd="12.0dip" n1:paddingHorizontal="4.0dip" n1:paddingVertical="12.0dip">
+                    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_interact_cnt_2" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" gcz="bk0" gey="24.0dip" />
+                    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/tv_interact_desc_2" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" gcz="bke" gey="10.0dip" />
+                </LinearLayout>
+                <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:id="@id/plj" n1:paddingLeft="4.0dip" n1:paddingTop="12.0dip" n1:paddingRight="4.0dip" n1:paddingBottom="12.0dip" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:paddingHorizontal="4.0dip" n1:paddingVertical="12.0dip">
+                    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_interact_cnt_3" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" gcz="bk0" gey="24.0dip" />
+                    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/tv_interact_desc_3" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" gcz="bke" gey="10.0dip" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout n1:gravity="center" n1:layout_gravity="center" n1:orientation="vertical" n1:id="@id/pn8" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <X.031L n1:enabled="true" n1:textColor="?f6" n1:ellipsize="end" n1:gravity="center" n1:id="@id/xds" n1:paddingLeft="14.0dip" n1:paddingTop="8.0dip" n1:paddingRight="14.0dip" n1:paddingBottom="8.0dip" n1:layout_width="180.0dip" n1:layout_height="48.0dip" n1:text="@null" n1:maxLines="1" n1:paddingHorizontal="14.0dip" n1:paddingVertical="8.0dip" gc6="true" gc9="o7y" gca="ufs" gey="12.0dip" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a0r" n1:ellipsize="end" n1:gravity="center" n1:id="@id/tv_half_unlock_reminder" n1:layout_width="254.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:text="@null" gcz="bke" gey="10.0dip" />
+        </LinearLayout>
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

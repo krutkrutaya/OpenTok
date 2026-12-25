@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns="">
+    <item>
+        <shape n1:shape="rectangle"
+          xmlns:n1="http://schemas.android.com/apk/res/android">
+            <size n1:height="48.0dip" n1:width="12.0dip" />
+            <solid n1:color="?od" />
+        </shape>
+    </item>
+    <item n2:gravity="top"
+      xmlns:n2="http://schemas.android.com/apk/res/android">
+        <shape n2:shape="rectangle">
+            <size n2:height="6.0dip" n2:width="12.0dip" />
+            <corners n2:bottomLeftRadius="6.0dip" n2:bottomRightRadius="6.0dip" />
+            <solid n2:color="?a15" />
+        </shape>
+    </item>
+</layer-list>

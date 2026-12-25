@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:layout_gravity="center" n1:id="@id/mqc" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <View n1:layout_gravity="center" n1:id="@id/sp5" n1:background="@drawable/b38" n1:layout_width="6.0dip" n1:layout_height="6.0dip" />
+    </FrameLayout>
+    <View n1:layout_gravity="center" n1:id="@id/sp7" n1:background="@drawable/b39" n1:layout_width="100.0dip" n1:layout_height="100.0dip" />
+</FrameLayout>

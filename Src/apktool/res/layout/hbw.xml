@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:tag="layout/ttlive_item_pcs_onboarding_course_0" n1:background="@drawable/axo" n1:paddingLeft="12.0dip" n1:paddingTop="12.0dip" n1:paddingRight="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="12.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center" n1:id="@id/gma" n1:background="@drawable/axk" n1:layout_width="40.0dip" n1:layout_height="40.0dip" c62="sac" c66="sac">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/o0f" n1:layout_width="25.0dip" n1:layout_height="25.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_video_stack_fill" ggv="?f_m" />
+    </LinearLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?fan" n1:id="@id/tv_tool_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="8.0dip" n1:labelFor="@id/fdf" c5d="@id/gma" c5k="@id/fdf" c61="@id/gma" c66="@id/gma" gcz="bjs" />
+    <X.039z n1:id="@id/fdf" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="@id/gma" c5j="sac" c66="@id/gma" gcc="?f9y" gce="fmn" gcf="qcv" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?fan" n1:id="@id/tv_tool_description" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:text="@null" c5j="sac" c62="sac" c65="@id/gma" gcz="bkc" />
+    <X.0353 n1:id="@id/nma" n1:layout_width="227.44998dip" n1:layout_height="99.0dip" n1:layout_marginTop="6.0dip" n1:layout_marginBottom="11.0dip" n1:importantForAccessibility="no" bc0="k28" c5d="sac" c5i="735:350" c5j="sac" c62="sac" c65="@id/tv_tool_description" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center" n1:id="@id/fza" n1:background="@drawable/b2_" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:layout_alignParentRight="true" n1:layout_alignParentEnd="true">
+        <X.033e n1:id="@id/ndx" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:src="@drawable/cja" n1:scaleType="fitXY" />
+    </LinearLayout>
+    <LinearLayout n1:gravity="center" n1:orientation="horizontal" n1:id="@id/transform_container" n1:background="@drawable/b2_" n1:layout_width="fill_parent" n1:layout_height="28.0dip" n1:layout_marginRight="4.0dip" n1:layout_toLeftOf="@id/fza" n1:paddingStart="12.0dip" n1:paddingEnd="12.0dip" n1:layout_marginEnd="4.0dip" n1:layout_toStartOf="@id/fza">
+        <X.033e n1:id="@id/o0q" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginRight="6.0dip" n1:scaleType="fitXY" n1:layout_marginEnd="6.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/tv_transform" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" gcz="bkb" />
+    </LinearLayout>
+</RelativeLayout>

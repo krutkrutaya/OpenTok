@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/video_image_mixed_bottom_view_root" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ViewStub n1:id="@id/view_stub_mixed_sound_sync_tip" n1:layout="@layout/dop" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    <ViewStub n1:id="@id/view_stub_remove_effect_bar" n1:layout="@layout/dlz" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:paddingLeft="12.0dip" n1:paddingRight="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="12.0dip">
+        <FrameLayout n1:id="@id/qqg" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="6.0dip">
+            <ViewStub n1:layout_gravity="start" n1:id="@id/view_stub_mixed_layout_switch" n1:layout="@layout/acf" n1:layout_width="wrap_content" n1:layout_height="32.0dip" n1:layout_marginTop="8.0dip" />
+            <ViewStub n1:layout_gravity="start" n1:id="@id/view_stub_mixed_grid_btn" n1:layout="@layout/ace" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:layout_marginBottom="2.0dip" />
+        </FrameLayout>
+        <FrameLayout n1:id="@id/qqh" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginStart="6.0dip">
+            <ViewStub n1:layout_gravity="end" n1:id="@id/view_stub_mixed_clear_last_selection" n1:layout="@layout/acd" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:layout_marginBottom="2.0dip" />
+        </FrameLayout>
+    </LinearLayout>
+    <ViewStub n1:id="@id/view_stub_mixed_recyclerview" n1:layout="@layout/acg" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    <ViewStub n1:id="@id/view_stub_one_minute_video_tips" n1:layout="@layout/doq" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <ViewStub n1:id="@id/i1b" n1:layout="@layout/doj" n1:layout_width="fill_parent" n1:layout_height="52.0dip" />
+        <ViewStub n1:id="@id/i1g" n1:layout="@layout/dok" n1:layout_width="fill_parent" n1:layout_height="76.0dip" />
+        <ViewStub n1:id="@id/i1h" n1:layout="@layout/dol" n1:layout_width="fill_parent" n1:layout_height="68.0dip" />
+        <ViewStub n1:id="@id/i1d" n1:layout="@layout/dom" n1:layout_width="fill_parent" n1:layout_height="68.0dip" />
+        <ViewStub n1:id="@id/i1f" n1:layout="@layout/doo" n1:layout_width="fill_parent" n1:layout_height="68.0dip" />
+        <ViewStub n1:id="@id/i1e" n1:layout="@layout/don" n1:layout_width="fill_parent" n1:layout_height="76.0dip" />
+        <ViewStub n1:id="@id/i1c" n1:layout="@layout/dkf" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    </LinearLayout>
+</LinearLayout>

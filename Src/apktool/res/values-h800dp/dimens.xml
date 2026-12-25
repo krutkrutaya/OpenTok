@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="yz">17.0dip</dimen>
+    <dimen name="z0">19.0dip</dimen>
+    <dimen name="z1">20.0dip</dimen>
+    <dimen name="z2">10.0dip</dimen>
+    <dimen name="z3">20.0dip</dimen>
+    <dimen name="z6">20.0dip</dimen>
+    <dimen name="z7">20.0dip</dimen>
+    <dimen name="zc">16.0dip</dimen>
+    <dimen name="zd">53.0dip</dimen>
+    <dimen name="zf">16.0dip</dimen>
+    <dimen name="zg">80.0dip</dimen>
+    <dimen name="zi">320.0dip</dimen>
+    <dimen name="zk">22.0dip</dimen>
+    <dimen name="zl">18.0dip</dimen>
+    <dimen name="zm">327.0dip</dimen>
+    <dimen name="zn">202.0dip</dimen>
+    <dimen name="zo">211.0dip</dimen>
+    <dimen name="zp">123.0dip</dimen>
+    <dimen name="zu">70.0dip</dimen>
+</resources>

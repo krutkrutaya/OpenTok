@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/title_bar" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="4.0dip" />
+    <androidx.compose.ui.platform.ComposeView n1:id="@id/mq9" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    <View n1:id="@id/dv2" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="6.0dip" n1:layout_marginTop="@dimen/w5" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip" />
+    <X.035H n1:id="@id/jyf" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" gh0="@null" />
+    <X.035H n1:id="@id/video_language_cell" n1:layout_width="fill_parent" n1:layout_height="wrap_content" gh0="@null" />
+    <X.035H n1:id="@id/w23" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" gh0="@string/hqh" />
+    <X.035H n1:id="@id/z1y" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" gcb="hux" gh0="@null" />
+    <X.035H n1:id="@id/q6j" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" gcb="hux" gh0="@null" />
+    <X.035H n1:id="@id/ckr" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" gcb="hux" gh0="@null" />
+    <X.035H n1:id="@id/sj7" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" gcb="hux" gh0="@null" />
+    <X.035H n1:id="@id/sj9" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" gcb="hux" gh0="@null" />
+    <X.035H n1:id="@id/ln4" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" gcb="hux" gh0="@null" />
+    <X.035H n1:id="@id/y11" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" gh0="@null" />
+    <View n1:id="@id/dv9" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="6.0dip" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip" />
+</LinearLayout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:paddingLeft="@dimen/vf" n1:paddingRight="@dimen/vf" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:paddingHorizontal="@dimen/vf" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.cardview.widget.CardView n1:layout_width="fill_parent" n1:layout_height="fill_parent" bj3="12.0dip" bj4="4.0dip">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <X.0353 n1:id="@id/mh_" n1:background="?a2q" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:scaleType="centerCrop" n1:contentDescription="image" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+            <FrameLayout n1:id="@id/video_container" n1:background="?a0g" n1:visibility="invisible" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="@id/mh_" c5j="@id/mh_" c62="@id/mh_" c66="@id/mh_" />
+            <X.05ms n1:id="@id/title_dark_layer" n1:layout_width="0.0dip" n1:layout_height="100.0dip" c5d="sac" c5j="sac" c62="sac" gc4="0.0" gcv="0.5" gfs="?a0g" gft="ids" gg7="vertical" />
+            <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/title_container" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="@dimen/vf" n1:layout_marginRight="@dimen/vf" n1:layout_marginBottom="@dimen/vf" n1:layout_marginHorizontal="@dimen/vf" c5d="sac" c5j="sac" c62="sac">
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:gravity="start" n1:id="@id/title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="2" n1:layout_marginEnd="@dimen/wb" c5d="sac" c5k="@id/ic2" c62="sac" c6s="@dimen/vd" gcz="bke" gey="16.0dip" />
+                <com.bytedance.tux.icon.TuxIconView n1:id="@id/ic2" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:contentDescription="duration" n1:layout_marginEnd="4.0dip" c5d="@id/ibk" c5k="@id/ibk" c66="@id/ibk" gdn="@raw/icon_play" ggv="?a0p" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:ellipsize="end" n1:gravity="start" n1:id="@id/ibk" n1:layout_width="40.0dip" n1:layout_height="wrap_content" n1:maxLines="1" c5d="@id/title" c5j="sac" gcz="bkc" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/sbb" n1:visibility="invisible" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:contentDescription="pause" c5d="@id/mh_" c5j="@id/mh_" c62="@id/mh_" c66="@id/mh_" gdn="@raw/icon_pause_fill" ggv="?a0p" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/sw5" n1:visibility="invisible" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:contentDescription="play" c5d="@id/mh_" c5j="@id/mh_" c62="@id/mh_" c66="@id/mh_" gdn="@raw/icon_play_fill" ggv="?a0p" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/w2n" n1:visibility="invisible" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:contentDescription="resume" c5d="@id/mh_" c5j="@id/mh_" c62="@id/mh_" c66="@id/mh_" gdn="@raw/icon_play_fill" ggv="?a0p" />
+            <com.bytedance.tux.status.loading.TuxSpinner n1:id="@id/psn" n1:visibility="invisible" n1:layout_width="40.0dip" n1:layout_height="40.0dip" c5d="@id/mh_" c5j="@id/mh_" c62="@id/mh_" c66="@id/mh_" gdn="@raw/icon_spinner_thin" ggv="?a0p" />
+            <X.05ms n1:id="@id/gp6" n1:visibility="invisible" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" gc4="0.5" gcv="0.5" gfs="?a0g" />
+            <com.bytedance.tux.tag.TuxTag n1:id="@id/jqb" n1:visibility="invisible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="@dimen/vl" n1:layout_marginRight="@dimen/vl" n1:layout_marginBottom="@dimen/vl" n1:text="@null" n1:layout_marginHorizontal="@dimen/vl" c5d="sac" c5j="sac" c62="sac" gbr="?vo" gcz="bjw" gdq="18.0dip" ge1="@raw/icon_camera_meter_2" ge3="18.0dip" ggg="?a1c" ggi="qcv" ggj="?f6" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.cardview.widget.CardView>
+</FrameLayout>

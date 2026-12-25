@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="8.0dip" n1:minHeight="40.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.039z n1:id="@id/fcp" n1:visibility="visible" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c62="sac" c66="sac" gce="fmn" gcf="qcv" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center_vertical" n1:id="@id/tvSaveTitle" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginEnd="8.0dip" c5k="@id/wmn" c62="sac" c66="sac" gcz="bjw" />
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/wmo" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:layout_marginEnd="8.0dip" c5d="@id/wmn" c5k="@id/wmn" c62="sac" c65="@id/wmn">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/n8y" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:contentDescription="@null" gdn="@raw/icon_lock" ggv="?a32" />
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/n8z" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/tvSaveSecureText" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="4.0dip" gcz="bkg" />
+    </LinearLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center_vertical" n1:id="@id/tvSaveDisplayText" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="@dimen/vi" n1:layout_marginEnd="@dimen/wb" c5d="sac" c5k="@id/lyr" c5s="0.0" c5t="s6t" c61="@id/fcp" c66="sac" gcz="bjq" />
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/lyr" n1:focusable="false" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:contentDescription="save tooltip" c5d="sac" c5k="@id/w98" c61="@id/tvSaveDisplayText" c66="sac" gdn="@raw/icon_info_circle" ggv="?a33" />
+    <X.01Y5 n1:id="@id/w98" n1:layout_width="0.0dip" n1:layout_height="wrap_content" bf4="ywk" boi="fco,wmn" />
+    <X.039z n1:id="@id/fco" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c66="sac" gcf="ydc" />
+    <X.03A0 n1:id="@id/wmn" n1:visibility="gone" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c66="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/pix" n1:background="@drawable/dr6" n1:paddingTop="16.0dip" n1:paddingBottom="34.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:id="@id/pkr" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="20.0dip" n1:paddingEnd="20.0dip">
+        <FrameLayout n1:id="@id/k46" n1:layout_width="60.0dip" n1:layout_height="32.0dip" n1:layoutDirection="ltr">
+            <X.0353 n1:layout_gravity="start|center" n1:id="@id/nwq" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:layout_marginStart="28.0dip" fn6="@drawable/erw" frc="true" fry="?f9z" fs0="0.5dip" />
+            <X.0353 n1:layout_gravity="start|center" n1:id="@id/ns3" n1:layout_width="32.0dip" n1:layout_height="32.0dip" fn6="@drawable/erw" frc="true" fry="?f9z" fs0="0.5dip" />
+        </FrameLayout>
+        <X.030i n1:textColor="?fan" n1:ellipsize="end" n1:gravity="start|center" n1:id="@id/tv_connected_duration" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:maxLines="1" n1:textAlignment="viewStart" style="@style/ru" />
+    </LinearLayout>
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/phh" n1:layout_width="fill_parent" n1:layout_height="100.0dip" n1:layout_marginTop="18.0dip" n1:paddingStart="20.0dip" n1:paddingEnd="20.0dip">
+        <LinearLayout n1:gravity="start|center" n1:orientation="vertical" n1:id="@id/f_c" n1:background="@drawable/dr5" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0" n1:paddingStart="16.0dip" n1:paddingEnd="12.0dip" n1:layout_marginEnd="12.0dip">
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_width="24.0dip" n1:layout_height="24.0dip" bzt="?eq7" c0a="?fan" />
+            <X.030i n1:textColor="?fan" n1:ellipsize="end" n1:gravity="start" n1:id="@id/tv_new_buddy" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:text="@null" n1:maxLines="1" n1:textAlignment="viewStart" bdf="14.0dip" bdg="11.0dip" bdi="1.0dip" bdj="uniform" style="@style/sc" />
+        </LinearLayout>
+        <LinearLayout n1:gravity="start|center" n1:orientation="vertical" n1:id="@id/f98" n1:background="@drawable/dr5" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0" n1:paddingStart="16.0dip" n1:paddingEnd="12.0dip" n1:layout_marginEnd="12.0dip">
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_width="24.0dip" n1:layout_height="24.0dip" bzt="?ehk" c0a="?fan" />
+            <X.030i n1:textColor="?fan" n1:ellipsize="end" n1:gravity="start" n1:id="@id/tv_disconnect" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:text="@null" n1:maxLines="1" n1:textAlignment="viewStart" bdf="14.0dip" bdg="11.0dip" bdi="1.0dip" bdj="uniform" style="@style/sc" />
+        </LinearLayout>
+        <LinearLayout n1:gravity="start|center" n1:orientation="vertical" n1:id="@id/f_e" n1:background="@drawable/dr5" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0" n1:paddingStart="16.0dip" n1:paddingEnd="12.0dip">
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_width="24.0dip" n1:layout_height="24.0dip" bzt="?e0p" c0a="?fan" />
+            <X.030i n1:textColor="?fan" n1:ellipsize="end" n1:gravity="start" n1:id="@id/tv_report" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:text="@null" n1:maxLines="1" n1:textAlignment="viewStart" bdf="14.0dip" bdg="11.0dip" bdi="1.0dip" bdj="uniform" style="@style/sc" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

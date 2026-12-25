@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1L29 n1:orientation="vertical" n1:id="@id/wq6" n1:paddingBottom="6.0dip" n1:scrollbars="none" n1:fadingEdgeLength="64.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:requiresFadingEdge="vertical" c5j="sac" c62="sac" c66="sac" ff5="380">
+        <LinearLayout n1:orientation="vertical" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:splitMotionEvents="false">
+            <LinearLayout n1:orientation="vertical" n1:id="@id/k2d" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:splitMotionEvents="false" />
+            <LinearLayout n1:orientation="vertical" n1:id="@id/kd5" n1:paddingTop="12.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:splitMotionEvents="false" />
+        </LinearLayout>
+    </X.1L29>
+    <ImageView n1:id="@id/toolbar_more" n1:padding="8.0dip" n1:visibility="gone" n1:layout_width="40.0dip" n1:layout_height="32.0dip" n1:layout_marginTop="8.0dip" n1:src="@drawable/c1n" n1:scaleType="centerCrop" c5e="@id/toolbar_extension_group" c5j="sac" c62="sac" c65="@id/wq6" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/toolbar_extension_group" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5j="sac" c62="sac" c65="@id/toolbar_more" />
+</androidx.constraintlayout.widget.ConstraintLayout>

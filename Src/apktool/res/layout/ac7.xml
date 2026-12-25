@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:background="?cb" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/video_rewrite_loading" n1:background="?cb" n1:paddingTop="6.0dip" n1:paddingBottom="16.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <com.bytedance.tux.status.loading.TuxSpinner n1:gravity="center_vertical" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:contentDescription="loading icon" n1:layout_marginStart="0.0dip" n1:layout_marginEnd="7.0dip" gdn="@raw/icon_spinner_fill" ggv="?a38" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a38" n1:gravity="center_vertical" n1:id="@id/video_rewrite_generate_tv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bka" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:gravity="center_vertical" n1:id="@id/video_rewrite_cancel_btn" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="8.0dip" gcz="bka" />
+    </LinearLayout>
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/video_rewrite_fail_container" n1:background="?cb" n1:paddingTop="6.0dip" n1:paddingBottom="16.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="0.0dip">
+        <com.bytedance.tux.icon.TuxIconView n1:gravity="center_vertical" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:contentDescription="retry icon" n1:layout_marginStart="0.0dip" n1:layout_marginEnd="7.0dip" gdn="@raw/icon_arrow_clockwise_fill" gdq="14.0dip" ge3="14.0dip" ggv="?a38" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a38" n1:gravity="center_vertical" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bka" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:gravity="center_vertical" n1:id="@id/video_rewrite_retry_btn" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="8.0dip" gcz="bka" />
+    </LinearLayout>
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/video_rewrite_result_btn_container" n1:background="?cb" n1:paddingTop="6.0dip" n1:paddingBottom="14.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="0.0dip">
+        <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/video_rewrite_original_btn" n1:focusable="true" n1:clickable="true" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="0.0dip" n1:layout_marginEnd="12.0dip">
+            <com.bytedance.tux.icon.TuxIconView n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:contentDescription="@null" gdn="@raw/icon_arrow_turn_left_ltr" gdq="14.0dip" ge3="14.0dip" ggv="?a32" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:layout_marginStart="4.0dip" gcz="bkc" />
+        </LinearLayout>
+        <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/video_rewrite_regenerate_btn" n1:focusable="true" n1:clickable="true" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="8.0dip">
+            <com.bytedance.tux.icon.TuxIconView n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:contentDescription="@null" gdn="@raw/icon_arrow_double_direction_circle" gdq="14.0dip" ge3="14.0dip" ggv="?a32" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:layout_marginStart="4.0dip" gcz="bkc" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

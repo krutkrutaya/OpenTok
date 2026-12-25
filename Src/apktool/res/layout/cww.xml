@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.02Ko n1:gravity="center" n1:id="@id/l77" n1:background="?a2o" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:gravity="center_horizontal" n1:id="@id/l6x" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <FrameLayout n1:id="@id/l74" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="24.0dip" n1:layout_marginRight="24.0dip" n1:layout_marginHorizontal="24.0dip" c5j="sac" c62="sac" c66="sac" />
+        <FrameLayout n1:id="@id/l6z" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" c5j="sac" c62="sac" c65="@id/l74" />
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/l6s" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="24.0dip" n1:layout_marginTop="28.0dip" n1:layout_marginRight="24.0dip" n1:layout_marginHorizontal="24.0dip" c5j="sac" c62="sac" c65="@id/l6z">
+            <View n1:id="@id/l6t" n1:background="?a1e" n1:layout_width="fill_parent" n1:layout_height="0.5dip" c5j="sac" c62="sac" c66="sac" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <FrameLayout n1:id="@id/l6w" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="24.0dip" n1:layout_marginTop="28.0dip" n1:layout_marginRight="24.0dip" n1:layout_marginHorizontal="24.0dip" c5e="@id/l76" c5j="sac" c62="sac" c65="@id/l6s" c67="0.0" c6r="24.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center" n1:id="@id/l76" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:layout_marginLeft="24.0dip" n1:layout_marginRight="24.0dip" n1:maxLines="1" n1:layout_marginHorizontal="24.0dip" c5_="true" c5d="sac" c5j="sac" c62="sac" c65="@id/l6w" c67="0.0" gcz="bjw" />
+        <X.07ZM n1:layout_gravity="center" n1:id="@id/l75" n1:visibility="gone" n1:layout_width="36.0dip" n1:layout_height="36.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</X.02Ko>

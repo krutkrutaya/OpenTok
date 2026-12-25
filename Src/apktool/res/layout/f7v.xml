@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="21.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/h5y" n1:layout_width="@dimen/w4" n1:layout_height="58.0dip" n1:layout_marginStart="@dimen/wb" n1:layout_marginEnd="@dimen/w1" c5d="sac" c62="sac">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center|top" n1:id="@id/nfi" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="@dimen/w5" n1:importantForAccessibility="no" gdn="@raw/icon_crop" gdw="true" ggv="?f7" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f7" n1:ellipsize="end" n1:layout_gravity="center|bottom" n1:id="@id/tv_crop" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="10.0dip" n1:text="@null" n1:maxLines="1" n1:shadowColor="?pz" n1:shadowDx="0.0" n1:shadowDy="2.0" n1:shadowRadius="2.0" n1:importantForAccessibility="no" gcz="bkh" />
+    </FrameLayout>
+    <FrameLayout n1:id="@id/i2d" n1:layout_width="@dimen/w4" n1:layout_height="58.0dip" n1:layout_marginStart="@dimen/w1" n1:layout_marginEnd="@dimen/w1" c5d="sac" c61="@id/h5y">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center|top" n1:id="@id/ngh" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="@dimen/w5" n1:importantForAccessibility="no" gdn="@raw/icon_draw" gdw="true" ggv="?f7" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f7" n1:ellipsize="end" n1:layout_gravity="center|bottom" n1:id="@id/tv_doodle" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="10.0dip" n1:text="@null" n1:maxLines="1" n1:shadowColor="?pz" n1:shadowDx="0.0" n1:shadowDy="2.0" n1:shadowRadius="2.0" n1:importantForAccessibility="no" gcz="bkh" />
+    </FrameLayout>
+    <FrameLayout n1:id="@id/text_sticker_layout" n1:layout_width="@dimen/w4" n1:layout_height="58.0dip" n1:layout_marginStart="@dimen/w1" n1:layout_marginEnd="@dimen/w1" c5d="sac" c61="@id/i2d">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center|top" n1:id="@id/nzr" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="@dimen/w5" n1:importantForAccessibility="no" gdn="@raw/icon_text_latin_thin" gdw="true" ggv="?f7" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f7" n1:ellipsize="end" n1:layout_gravity="center|bottom" n1:id="@id/tv_text_sticker" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="10.0dip" n1:text="@null" n1:maxLines="1" n1:shadowColor="?pz" n1:shadowDx="0.0" n1:shadowDy="2.0" n1:shadowRadius="2.0" n1:importantForAccessibility="no" gcz="bkh" />
+    </FrameLayout>
+    <FrameLayout n1:id="@id/ccp" n1:layout_width="@dimen/w4" n1:layout_height="58.0dip" n1:layout_marginStart="@dimen/w1" n1:layout_marginEnd="@dimen/w1" c5d="sac" c61="@id/text_sticker_layout">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center|top" n1:id="@id/n9n" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="@dimen/w5" n1:importantForAccessibility="no" gdn="@raw/icon_bitmap_ai_imagine_dark_fill" gdw="true" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?cr" n1:ellipsize="end" n1:layout_gravity="center|bottom" n1:id="@id/tv_ai" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="10.0dip" n1:text="@null" n1:maxLines="1" n1:shadowColor="?pz" n1:shadowDx="0.0" n1:shadowDy="2.0" n1:shadowRadius="2.0" n1:importantForAccessibility="no" gcz="bkh" />
+    </FrameLayout>
+    <X.031L n1:textColor="?a1g" n1:id="@id/eld" n1:layout_width="101.0dip" n1:layout_height="wrap_content" n1:text="@string/jki" n1:layout_marginStart="@dimen/vi" n1:layout_marginEnd="@dimen/vi" c5d="@id/h5y" c5j="sac" c66="@id/h5y" gc6="true" gc9="o7y" gca="ufs" gcz="bjs" gdq="20.0dip" />
+</androidx.constraintlayout.widget.ConstraintLayout>

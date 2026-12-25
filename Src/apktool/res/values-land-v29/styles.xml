@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="tv" parent="@style/t3">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowAnimationStyle">@style/bg</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowSoftInputMode">adjustResize</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+        <item name="gkc">false</item>
+        <item name="gkm">true</item>
+    </style>
+    <style name="vw" parent="@style/vp">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowAnimationStyle">@style/bl</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+    </style>
+</resources>

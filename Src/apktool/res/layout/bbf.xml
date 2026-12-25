@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:paddingTop="@dimen/ri" n1:paddingBottom="@dimen/ri" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:id="@id/gyl" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="8.0dip" n1:paddingStart="@dimen/ri" n1:paddingEnd="@dimen/ri">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center_vertical" n1:id="@id/title" n1:layout_width="wrap_content" n1:layout_height="18.0dip" n1:layout_marginEnd="8.0dip" gcz="bjs" />
+        <Space n1:layout_width="0.0dip" n1:layout_height="1.0px" n1:layout_weight="1.0" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/hve" n1:layout_width="wrap_content" n1:layout_height="17.0dip" gcz="bkc" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/sfy" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_chevron_right_offset_ltr" ggv="?a33" />
+    </LinearLayout>
+    <X.1NcT n1:id="@id/rv6" n1:background="@drawable/b_e" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginStart="@dimen/ri" n1:layout_marginEnd="@dimen/ri" bq5="y3r" />
+    <HorizontalScrollView n1:id="@id/i2y" n1:visibility="gone" n1:scrollbars="none" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:paddingStart="@dimen/ri" n1:paddingEnd="@dimen/ri">
+        <LinearLayout n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="fill_parent">
+            <X.1NcT n1:id="@id/omt" n1:layout_width="fill_parent" n1:layout_height="fill_parent" bq4="@drawable/b_e" bq5="qvj" fgh="gww" />
+            <X.1NcT n1:id="@id/w_v" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginStart="4.0dip" bq4="@drawable/b_e" bq5="qvj" fgh="gww" />
+        </LinearLayout>
+    </HorizontalScrollView>
+    <HorizontalScrollView n1:id="@id/luu" n1:visibility="gone" n1:scrollbars="none" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:paddingStart="@dimen/ri" n1:paddingEnd="@dimen/ri">
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/pmt" n1:layout_width="wrap_content" n1:layout_height="fill_parent" />
+    </HorizontalScrollView>
+</LinearLayout>

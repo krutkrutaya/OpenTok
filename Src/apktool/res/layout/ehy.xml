@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a3_" n1:id="@id/tpp" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c62="sac" c66="sac" gcz="bje" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/tpa" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="4.0dip" c5d="@id/tpp" c61="@id/tpp" c66="@id/tpp" gdn="@raw/icon_coupon_label" ggv="?a3_" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tpe" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="6.0dip" c5d="@id/tpp" c61="@id/tpa" c66="@id/tpp" gcz="bkg" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a3_" n1:id="@id/tpb" n1:background="@drawable/czt" n1:paddingLeft="4.0dip" n1:paddingTop="2.0dip" n1:paddingRight="4.0dip" n1:paddingBottom="2.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="6.0dip" n1:paddingHorizontal="4.0dip" n1:paddingVertical="2.0dip" c5d="@id/tpp" c61="@id/tpe" c66="@id/tpp" gcz="bks" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/tpd" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:maxLines="3" c65="@id/tpp" gcz="bju" />
+</merge>

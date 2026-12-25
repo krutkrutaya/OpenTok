@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="1.5dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.03GZ n1:id="@id/view_1" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_weight="1.0" c5i="h,3:4" c5k="@id/xee" c62="sac" c66="sac" gfv="q_q" gg4="q_q" />
+    <View n1:id="@id/xee" n1:layout_width="1.5dip" n1:layout_height="0.0dip" c5d="@id/view_1" c5k="@id/view_2" c61="@id/view_1" c66="sac" />
+    <X.03GZ n1:id="@id/view_2" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_weight="1.0" c5i="h,3:4" c5k="@id/xef" c61="@id/xee" c66="sac" gfv="q_q" gg4="q_q" />
+    <View n1:id="@id/xef" n1:layout_width="1.5dip" n1:layout_height="0.0dip" c5d="@id/view_1" c5k="@id/view_3" c61="@id/view_2" c66="sac" />
+    <X.03GZ n1:id="@id/view_3" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_weight="1.0" c5i="h,3:4" c5j="sac" c61="@id/xef" c66="sac" gfv="q_q" gg4="q_q" />
+</androidx.constraintlayout.widget.ConstraintLayout>

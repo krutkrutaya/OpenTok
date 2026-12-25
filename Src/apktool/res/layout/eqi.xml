@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/tvg" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/tvc" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" c66="sac">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:text="@null" n1:maxLines="2" n1:layout_marginStart="14.0dip" n1:layout_marginEnd="12.0dip" c5k="@id/tvb" c62="sac" c66="sac" gcz="bju" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:orientation="horizontal" n1:id="@id/hqe" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxLines="3" n1:layout_marginStart="14.0dip" n1:layout_marginEnd="46.0dip" c5j="sac" c62="sac" c65="@id/title" gcz="bkg" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/tvb" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="8.0dip" n1:contentDescription="poi_search_banner_close_iv" n1:layout_marginEnd="8.0dip" c5j="sac" c66="sac" gdn="@raw/icon_x_mark" ggv="?a32" />
+        <X.031L n1:background="?a1g" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="15.0dip" n1:layout_marginBottom="18.0dip" n1:maxWidth="200.0dip" n1:minWidth="64.0dip" n1:text="@null" n1:layout_marginStart="14.0dip" c5d="sac" c62="sac" c65="@id/hqe" gc5="true" gc6="true" gc9="tiny" gca="ufs" gcz="bke" />
+        <ImageView n1:id="@id/tvd" n1:layout_width="66.0dip" n1:layout_height="66.0dip" n1:layout_marginBottom="7.0dip" n1:contentDescription="poi_search_banner_illustration" n1:layout_marginEnd="11.0dip" c5d="sac" c5j="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="bottom" n1:orientation="vertical" n1:id="@id/pid" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0353 n1:layout_gravity="center" n1:id="@id/nch" n1:visibility="visible" n1:layout_width="80.0dip" n1:layout_height="80.0dip" n1:layout_marginBottom="30.0dip" />
+    <FrameLayout n1:background="@drawable/f8x" n1:layout_width="fill_parent" n1:layout_height="@dimen/ve">
+        <X.030i n1:textSize="15.0dip" n1:textColor="?cb_" n1:gravity="center" n1:layout_gravity="bottom" n1:id="@id/tv_catch_beans_guide" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="6.0dip" n1:text="@null" n1:layout_marginStart="@dimen/vf" n1:layout_marginEnd="@dimen/vf" style="@style/a_k" />
+    </FrameLayout>
+</LinearLayout>

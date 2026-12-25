@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/tcl" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/tcj" n1:layout_width="72.0dip" n1:layout_height="72.0dip" bc0="ff9" c62="sac" c66="sac" fn6="?a1f" frv="@dimen/d6" fry="?a1e" fs0="0.5dip" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a31" n1:ellipsize="end" n1:gravity="start" n1:id="@id/tcm" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="2.5dip" n1:maxLines="1" n1:textDirection="locale" n1:layout_marginStart="8.0dip" c5_="true" c5e="@id/tcn" c5j="sac" c61="@id/tcj" c66="@id/tcj" c68="yuw" gcz="bka" />
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/tcn" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="8.0dip" c5e="@id/tcr" c5j="sac" c61="@id/tcj" c65="@id/tcm">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/tcp" n1:visibility="gone" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_star_fill" gdq="14.0dip" ge3="14.0dip" ggv="?ov" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:id="@id/tco" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="4.0dip" gcz="bkc" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/tcs" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="·" n1:layout_marginStart="4.0dip" gcz="bkc" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:id="@id/tck" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="4.0dip" gcz="bkc" />
+    </LinearLayout>
+    <X.032y n1:id="@id/tcr" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="8.0dip" c5d="@id/tcj" c5j="sac" c5s="0.0" c61="@id/tcj" c65="@id/tcn" />
+</androidx.constraintlayout.widget.ConstraintLayout>

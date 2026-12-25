@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.recyclerview.widget.RecyclerView n1:id="@id/text_header_recycler_view" n1:scrollbars="none" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="8.0dip" n1:overScrollMode="never" />
+    <X.0329 n1:textSize="16.0sp" n1:textColor="?f_m" n1:gravity="center" n1:layout_gravity="center|bottom" n1:id="@id/text_header_list_create_btn" n1:background="@drawable/ef9" n1:layout_width="188.0dip" n1:layout_height="48.0dip" n1:layout_marginBottom="42.0dip" n1:text="@null" style="@style/a_o" />
+</FrameLayout>

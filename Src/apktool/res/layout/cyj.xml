@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ss.android.ugc.aweme.im.sdk.chat.ui.view.SearchableEditText n1:theme="@style/k8" n1:scrollbarThumbVertical="@drawable/ccu" n1:textCursorDrawable="@drawable/cdn" style="@style/k2" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android" />

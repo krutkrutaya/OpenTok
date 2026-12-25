@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/user_info_layout_container" n1:background="@drawable/e56" n1:layout_width="fill_parent" n1:layout_height="fill_parent" bjg="false" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/user_info_layout_up" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5e="@id/user_info_layout_down" c5j="sac" c62="sac" c66="sac" c68="s6t">
+        <X.0353 n1:id="@id/user_avatar_hv_up" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:src="@drawable/c8i" c5j="sac" c62="sac" c66="sac" fry="?c9l" fs0="1.0dip" />
+        <X.0353 n1:id="@id/user_check_icon_up" n1:layout_width="48.0dip" n1:layout_height="48.0dip" c5j="sac" c62="sac" c66="sac" />
+        <X.030i n1:textColor="?f8i" n1:ellipsize="end" n1:gravity="center" n1:id="@id/user_name_tv_up" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="12.0dip" n1:layout_marginTop="10.0dip" n1:layout_marginRight="12.0dip" n1:maxLines="1" n1:layout_marginHorizontal="12.0dip" c5j="sac" c62="sac" c65="@id/user_avatar_hv_up" style="@style/aa0" />
+        <X.030i n1:textColor="?cce" n1:gravity="center" n1:id="@id/user_countdown_up" n1:background="@drawable/e57" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:letterSpacing="-0.05" c5d="@id/user_avatar_hv_up" c5j="@id/user_avatar_hv_up" c62="@id/user_avatar_hv_up" c66="@id/user_avatar_hv_up" style="@style/a_l" />
+        <X.17HP n1:gravity="center" n1:id="@id/ofx" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="20.0dip" c5e="@id/user_name_tv_up" c5j="sac" c62="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/user_info_layout_down" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="28.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/user_info_layout_up">
+        <X.0353 n1:id="@id/user_avatar_hv_down" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:src="@drawable/d5v" c5j="sac" c62="sac" c66="sac" />
+        <X.030i n1:textColor="?f8i" n1:ellipsize="end" n1:gravity="center" n1:id="@id/user_name_tv_down" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="12.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginRight="12.0dip" n1:maxLines="1" n1:layout_marginHorizontal="12.0dip" c5j="sac" c62="sac" c65="@id/user_avatar_hv_down" style="@style/a_l" />
+        <X.030i n1:textColor="?cce" n1:gravity="center" n1:id="@id/user_countdown_down" n1:background="@drawable/e57" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:letterSpacing="-0.05" c5d="@id/user_avatar_hv_down" c5j="@id/user_avatar_hv_down" c62="@id/user_avatar_hv_down" c66="@id/user_avatar_hv_down" style="@style/a_l" />
+        <X.0353 n1:id="@id/user_check_icon_down" n1:layout_width="12.0dip" n1:layout_height="12.0dip" bbz="@drawable/f9b" c5d="@id/user_avatar_hv_down" c5j="@id/user_avatar_hv_down" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

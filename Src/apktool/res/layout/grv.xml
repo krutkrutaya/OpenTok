@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.1bmO n1:orientation="vertical" n1:background="?faf" n1:paddingBottom="14.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" fp5="36.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <LinearLayout n1:orientation="vertical" n1:paddingTop="56.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <X.030i n1:textColor="?fan" n1:gravity="center" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:textAlignment="center" n1:layout_marginStart="22.0dip" n1:layout_marginEnd="22.0dip" style="@style/a_d" />
+            <X.030i n1:textColor="?fap" n1:gravity="center" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="10.0dip" n1:text="@null" n1:textAlignment="center" n1:layout_marginStart="22.0dip" n1:layout_marginEnd="22.0dip" style="@style/a_j" />
+            <X.0367 n1:id="@id/rv4" n1:focusable="true" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:layout_marginTop="10.0dip" n1:text="@null" n1:layout_marginStart="14.0dip" n1:layout_marginEnd="14.0dip" bky="true" style="@style/a8l" />
+            <X.0367 n1:textColor="?fan" n1:id="@id/rv5" n1:focusable="true" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:layout_marginTop="10.0dip" n1:maxLines="1" n1:layout_marginStart="14.0dip" n1:layout_marginEnd="14.0dip" bef="?f_1" bky="true" g04="@android:color/transparent" g07="0.0dip" style="@style/a9e" />
+        </LinearLayout>
+        <X.0356 n1:layout_gravity="end|top" n1:id="@id/rv3" n1:background="?fad" n1:padding="4.0dip" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginEnd="16.0dip" bky="true">
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:importantForAccessibility="no" bzt="@raw/icon_x_mark_small" c0a="?fap" />
+        </X.0356>
+    </FrameLayout>
+</X.1bmO>

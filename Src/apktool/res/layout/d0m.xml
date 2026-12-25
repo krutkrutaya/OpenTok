@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ss.android.ugc.aweme.views.RoundingCornerLayout n1:id="@id/gqa" n1:layout_width="@dimen/a4c" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <X.032Z n1:id="@id/ul8" n1:layout_width="0.0dip" n1:layout_height="260.0dip" c5j="sac" c62="sac" c66="sac" frv="8.0dip" />
+        <LinearLayout n1:background="@drawable/cd5" n1:layout_width="0.0dip" n1:layout_height="52.0dip" c5d="@id/ul8" c5j="sac" c62="sac" />
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/xch" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="12.0dip" n1:layout_marginStart="12.0dip" c5d="@id/ul8" c62="sac">
+            <X.0339 n1:id="@id/xci" n1:layout_width="18.0dip" n1:layout_height="18.0dip" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/xcx" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="4.0dip" gcz="bke" />
+        </LinearLayout>
+        <com.bytedance.tux.input.TuxTextView n1:ellipsize="end" n1:id="@id/ulz" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="12.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginRight="12.0dip" n1:maxLines="2" n1:textAlignment="textStart" n1:layout_marginHorizontal="12.0dip" c5j="sac" c62="sac" c65="@id/ul8" gcz="bjq" />
+        <com.bytedance.tux.input.TuxTextView n1:ellipsize="end" n1:id="@id/ul_" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="12.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginRight="12.0dip" n1:maxLines="1" n1:textAlignment="textStart" n1:layout_marginHorizontal="12.0dip" c5j="sac" c62="sac" c65="@id/ulz" gcz="bjk" />
+        <com.bytedance.tux.input.TuxTextView n1:id="@id/ulj" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="12.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginRight="12.0dip" n1:alpha="0.5" n1:textAlignment="textStart" n1:layout_marginHorizontal="12.0dip" c5j="sac" c62="sac" c65="@id/ul_" gcz="bkc" />
+        <com.bytedance.tux.input.TuxTextView n1:id="@id/su2" n1:layout_width="fill_parent" n1:layout_height="12.0dip" c62="sac" c65="@id/ulj" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.ss.android.ugc.aweme.views.RoundingCornerLayout>

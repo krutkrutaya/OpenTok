@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.1OoG n1:id="@id/wfz" n1:fitsSystemWindows="true" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0353 n1:id="@id/nkq" n1:focusable="false" n1:visibility="gone" n1:clickable="false" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:importantForAccessibility="no" bc0="k2_" c5j="sac" c62="sac" c66="sac" />
+    <androidx.viewpager2.widget.ViewPager2 n1:id="@id/view_pager" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:overScrollMode="never" n1:nestedScrollingEnabled="false" c5d="sac" c65="@id/peo" />
+    <X.033l n1:theme="@style/a07" n1:gravity="center_vertical" n1:id="@id/peo" n1:background="?a0t" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c66="sac">
+        <LinearLayout n1:layout_gravity="start|center" n1:orientation="horizontal" n1:id="@id/om8" n1:layout_width="wrap_content" n1:layout_height="44.0dip">
+            <X.0P0k n1:id="@id/rm6" n1:visibility="gone" n1:layout_width="42.0dip" n1:layout_height="44.0dip" />
+            <X.0P1i n1:id="@id/p1r" n1:visibility="gone" n1:layout_width="42.0dip" n1:layout_height="44.0dip" />
+            <X.0P0p n1:id="@id/watch_later_button" n1:visibility="gone" n1:layout_width="42.0dip" n1:layout_height="44.0dip" />
+        </LinearLayout>
+        <X.032V n1:layout_gravity="center" n1:id="@id/pdz" n1:layout_width="wrap_content" n1:layout_height="44.0dip" g0z="?a0t" g14="ff8" g1_="?a30" g1a="?a30" g1b="?f6" g1c="false" g1d="e21" g1e="2.0dip" g1h="90.0dip" g1i="k2f" g1l="8.0dip" g1m="8.0dip" g1o="@null" g1p="?a30" g1t="@style/ry" g1u="?a33" gge="true" />
+        <X.1OoB n1:layout_gravity="end|center" n1:id="@id/pen" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:contentDescription="@null" n1:layout_marginEnd="12.0dip" bzt="?d2m" />
+    </X.033l>
+    <include n1:id="@id/j99" n1:focusable="true" n1:visibility="gone" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5d="sac" c5j="sac" c62="sac" c66="sac" layout="@layout/dq1" />
+</X.1OoG>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <include n1:id="@id/cjg" n1:layout_width="fill_parent" n1:layout_height="52.0dip" c5j="sac" c62="sac" c66="sac" layout="@layout/eed" />
+    <include n1:id="@id/z0w" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c62="sac" c65="@id/cjg" layout="@layout/elo" />
+    <include n1:id="@id/vzf" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_margin="@dimen/vi" c5e="@id/cjq" c65="@id/cjg" c67="0.0" layout="@layout/elp" />
+    <include n1:id="@id/cjq" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5e="@id/ttls_bottom_album_choose_layout_container" c5j="sac" c62="sac" c65="@id/vzf" layout="@layout/eeg" />
+    <include n1:id="@id/ttls_bottom_album_choose_layout_container" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" layout="@layout/ee7" />
+    <include n1:id="@id/flg" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/cjg" c67="0.0" layout="@layout/ee_" />
+</androidx.constraintlayout.widget.ConstraintLayout>

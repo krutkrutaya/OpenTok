@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.ss.android.ugc.aweme.tako.common.ui.bubble.TakoBubbleBackgroundLayout n1:gravity="center_vertical" n1:id="@id/tako_entity_sug_item_container" n1:paddingLeft="12.0dip" n1:paddingTop="10.0dip" n1:paddingRight="12.0dip" n1:paddingBottom="10.0dip" n1:focusable="true" n1:clickable="true" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="12.0dip" n1:paddingVertical="10.0dip" c5d="sac" c66="sac">
+        <X.03GZ n1:id="@id/tako_entity_sug_item_skeleton" n1:layout_width="fill_parent" n1:layout_height="12.0dip" n1:layout_marginTop="3.0dip" n1:layout_marginBottom="3.0dip" n1:layout_marginVertical="3.0dip" c5d="sac" c66="sac" gfv="q_q" gfy="?a1f" gg1="1.0dip" gg4="q_q" />
+        <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/tako_entity_sug_item_content" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="3" n1:layout_marginEnd="8.0dip" c5d="sac" c5k="@id/tako_entity_sug_item_arrow" c62="sac" c66="sac" gcz="bka" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/tako_entity_sug_item_arrow" n1:focusable="false" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" c5d="sac" c5j="sac" c66="sac" gdn="@raw/icon_arrow_right_ltr" ggv="?a33" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.ss.android.ugc.aweme.tako.common.ui.bubble.TakoBubbleBackgroundLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

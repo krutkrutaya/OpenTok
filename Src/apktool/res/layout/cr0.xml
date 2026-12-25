@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.1N3P n1:id="@id/v3q" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layoutDirection="locale" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:id="@id/wdj" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip">
+        <LinearLayout n1:orientation="vertical" n1:id="@id/phy" n1:background="@drawable/d_u" n1:paddingTop="14.0dip" n1:paddingBottom="14.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <RelativeLayout n1:id="@id/wcp" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/pkp" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/tv_des" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:layout_weight="1.0" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" gcz="bjs" />
+                    <com.bytedance.tux.icon.TuxIconView n1:id="@id/nkn" n1:background="@drawable/da4" n1:visibility="gone" n1:layout_width="@dimen/ana" n1:layout_height="@dimen/ana" n1:contentDescription="@null" n1:layout_marginEnd="12.0dip" gdn="@raw/icon_x_mark_small" gdq="@dimen/anb" ge3="@dimen/anb" ggv="?a32" />
+                </LinearLayout>
+                <ViewStub n1:id="@id/xrf" n1:visibility="gone" n1:layout="@layout/fou" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:layout_below="@id/pkp" />
+            </RelativeLayout>
+        </LinearLayout>
+    </LinearLayout>
+</X.1N3P>

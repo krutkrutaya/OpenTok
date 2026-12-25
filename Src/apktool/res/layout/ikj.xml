@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:layout_width="fill_parent" n1:layout_height="48.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0385 n1:id="@id/nbf" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <X.030i n1:textColor="?ccg" n1:ellipsize="end" n1:id="@id/tvDescription" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:singleLine="true" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="52.0dip" c5d="@id/djm" c5k="@id/n7q" c62="sac" c66="sac" style="@style/aa1" />
+    <X.01Y5 n1:id="@id/djm" n1:layout_width="wrap_content" n1:layout_height="wrap_content" bf4="e21" boi="seq,sac" />
+    <X.034b n1:id="@id/seq" n1:layout_width="260.0dip" n1:layout_height="4.0dip" n1:layout_marginBottom="10.0dip" n1:layout_marginStart="12.0dip" be6="#14ffffff" c5d="sac" c62="sac" ffa="100" />
+    <X.0385 n1:id="@id/n8e" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:scaleType="fitCenter" n1:layout_marginStart="4.0dip" c5d="@id/tvDescription" c5k="@id/n7q" c61="@id/tvDescription" c66="@id/tvDescription" />
+    <X.0385 n1:id="@id/n7q" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:src="@drawable/dys" n1:scaleType="centerInside" n1:layout_marginEnd="12.0dip" c5d="sac" c5j="sac" c66="sac" />
+</merge>

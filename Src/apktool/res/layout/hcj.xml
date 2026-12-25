@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:layout_gravity="start|top" n1:background="@drawable/dqs" n1:layout_width="5.0dip" n1:layout_height="5.0dip" n1:layout_marginTop="8.5dip" n1:layout_alignParentTop="true" n1:layout_marginStart="4.0dip" n1:layout_alignParentStart="true" />
+    <X.0329 n1:textSize="15.0sp" n1:textColor="?a30" n1:layout_gravity="start|top" n1:id="@id/tv_question" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_alignParentTop="true" n1:lineSpacingExtra="3.0sp" n1:layout_marginStart="17.0dip" n1:layout_alignParentStart="true" bxt="e04" />
+    <X.0329 n1:textSize="15.0sp" n1:textColor="?a30" n1:id="@id/tv_answer" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_below="@id/tv_question" n1:lineSpacingExtra="3.0sp" n1:layout_alignStart="@id/tv_question" />
+</RelativeLayout>

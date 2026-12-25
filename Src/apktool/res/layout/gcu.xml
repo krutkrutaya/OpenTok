@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:theme="@style/ka" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end" n1:id="@id/fu7" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="14.0dip" n1:layout_marginEnd="16.0dip" gdn="@raw/icon_x_mark_small" ggv="?jw" />
+    <RelativeLayout n1:layout_width="fill_parent" n1:layout_height="147.0dip">
+        <X.030b n1:id="@id/gzx" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="fitCenter" n1:layout_centerHorizontal="true" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" bc0="k28" />
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/n1e" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="11.0dip" n1:layout_centerHorizontal="true">
+            <X.039t n1:layout_gravity="center" n1:id="@id/n1o" n1:layout_width="96.0dip" n1:layout_height="96.0dip" />
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/lyr" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginStart="14.0dip" gdq="20.0dip" ge3="20.0dip" ggv="@color/zh" />
+            <X.039t n1:layout_gravity="center" n1:id="@id/n1n" n1:layout_width="96.0dip" n1:layout_height="96.0dip" n1:layout_marginStart="14.0dip" />
+        </LinearLayout>
+    </RelativeLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?kk" n1:gravity="center" n1:layout_gravity="center_horizontal" n1:id="@id/title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" gcz="?k2" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?kl" n1:gravity="center_horizontal" n1:id="@id/go7" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" gcz="?k6" />
+    <X.031L n1:id="@id/ezg" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_margin="32.0dip" gc9="?kn" gca="?kv" gcz="?k4" />
+</LinearLayout>

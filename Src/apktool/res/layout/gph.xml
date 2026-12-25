@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/wge" n1:background="@drawable/e48" n1:paddingBottom="30.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textSize="17.0dip" n1:textColor="@color/a6o" n1:gravity="center" n1:layout_gravity="center" n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:text="@null" style="@style/a_h" />
+    <View n1:background="@color/bv" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+    <X.030i n1:textSize="15.0dip" n1:textColor="@color/d4" n1:layout_gravity="center" n1:id="@id/try_mode_hint" n1:background="@color/b1" n1:paddingLeft="16.0dip" n1:paddingTop="12.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="12.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:paddingHorizontal="16.0dip" n1:paddingVertical="12.0dip" style="@style/a_j" />
+    <include n1:id="@id/v9f" n1:visibility="gone" layout="@layout/his" />
+    <include n1:id="@id/topics_list_group" n1:visibility="gone" layout="@layout/his" />
+    <include n1:id="@id/znv" n1:visibility="gone" layout="@layout/his" />
+    <include n1:id="@id/ou5" n1:visibility="gone" layout="@layout/his" />
+    <include n1:id="@id/u0o" n1:visibility="gone" layout="@layout/his" />
+    <include n1:id="@id/h9u" n1:visibility="gone" layout="@layout/his" />
+    <include n1:id="@id/u1h" n1:visibility="gone" layout="@layout/his" />
+    <include n1:id="@id/i_6" n1:visibility="gone" layout="@layout/his" />
+    <include n1:id="@id/cgo" n1:visibility="gone" layout="@layout/his" />
+</LinearLayout>

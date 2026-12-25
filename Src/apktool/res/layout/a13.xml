@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/gl6" n1:fitsSystemWindows="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.02Kn n1:id="@id/gsf" n1:fitsSystemWindows="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <View n1:id="@id/touch_outside" n1:focusable="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:soundEffectsEnabled="false" n1:importantForAccessibility="no" />
+        <com.bytedance.tux.widget.RadiusLayout n1:id="@id/va9" n1:layout_width="wrap_content" n1:layout_height="fill_parent">
+            <X.0fOH n1:id="@id/window_insets_layout" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                <X.13bd n1:id="@id/xuo" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            </X.0fOH>
+        </com.bytedance.tux.widget.RadiusLayout>
+    </X.02Kn>
+</FrameLayout>

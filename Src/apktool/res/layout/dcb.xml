@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.035H n1:id="@id/iwi" n1:layout_width="fill_parent" n1:layout_height="42.0dip" gcb="o6f" gdn="@raw/icon_effect" gh0="@null" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:layout_gravity="center" n1:layout_width="fill_parent" n1:layout_height="30.0dip" n1:layout_marginTop="3.0dip" n1:layout_marginBottom="3.0dip" n1:text="@null" n1:paddingStart="48.0dip" n1:paddingEnd="16.0dip" n1:layout_marginVertical="3.0dip" gcz="bkg" />
+    <FrameLayout n1:id="@id/i6q" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <androidx.recyclerview.widget.RecyclerView n1:id="@id/iwj" n1:layout_width="fill_parent" n1:layout_height="40.0dip" n1:layout_marginTop="5.0dip" n1:layout_marginBottom="5.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginVertical="5.0dip" />
+    </FrameLayout>
+</merge>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0Aev n1:id="@id/kdw" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <RelativeLayout n1:id="@id/dpa" n1:layout_height="wrap_content" c55="50%">
+            <RelativeLayout n1:id="@id/gqa" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="52.0dip" n1:paddingStart="16.0dip" n1:paddingEnd="0.0dip">
+                <FrameLayout n1:id="@id/yy5" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="14.0dip" n1:layout_marginBottom="14.0dip" />
+                <RelativeLayout n1:id="@id/oma" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="14.0dip" n1:layout_marginBottom="14.0dip" n1:layout_toStartOf="@id/w_3" n1:layout_toEndOf="@id/yy5">
+                    <com.bytedance.tux.input.TuxTextView n1:id="@id/title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginEnd="8.0dip" gey="12.0dip" />
+                    <com.bytedance.tux.input.TuxTextView n1:id="@id/qfv" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_below="@id/title" n1:layout_marginEnd="8.0dip" gey="11.0dip" />
+                </RelativeLayout>
+                <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/w_3" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_alignParentRight="true" n1:layout_alignParentEnd="true">
+                    <X.031L n1:gravity="center_vertical" n1:id="@id/rl8" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="124.0dip" n1:minWidth="64.0dip" />
+                    <com.bytedance.tux.icon.TuxIconView n1:gravity="center_vertical" n1:id="@id/j5r" n1:visibility="visible" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:paddingEnd="4.0dip" />
+                </LinearLayout>
+            </RelativeLayout>
+        </RelativeLayout>
+    </X.0Aev>
+</merge>

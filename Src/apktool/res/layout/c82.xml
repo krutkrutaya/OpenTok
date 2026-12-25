@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/ogo" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/we3" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5d="sac" c5j="sac" c62="sac" c66="sac">
+        <X.08Q8 n1:id="@id/u9f" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a1g" n1:id="@id/hd5" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Refactor page" />
+    </FrameLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/wxv" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5j="sac" c62="sac" c66="sac">
+        <FrameLayout n1:id="@id/zyb" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="41.0dip" c66="sac" />
+        <FrameLayout n1:id="@id/zy_" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="41.0dip" c66="sac" />
+        <FrameLayout n1:id="@id/zyl" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="41.0dip" c66="sac" />
+        <FrameLayout n1:id="@id/zws" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="41.0dip" c66="sac" />
+        <androidx.constraintlayout.widget.ConstraintLayout n1:orientation="horizontal" n1:id="@id/qqc" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:transitionGroup="true" c66="sac">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/cey" n1:background="@drawable/bo4" n1:paddingTop="6.0dip" n1:paddingBottom="6.0dip" n1:focusable="true" n1:visibility="gone" n1:clickable="true" n1:layout_width="wrap_content" n1:layout_height="32.0dip" n1:text="@null" n1:maxLines="1" n1:paddingStart="9.0dip" n1:paddingEnd="10.0dip" n1:layout_marginStart="8.0dip" c5d="sac" c62="sac" c66="sac" gcz="bjs" />
+            <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/zx6" n1:layout_width="0.0dip" n1:layout_height="40.0dip" c5d="sac" c5j="sac" c61="@id/cey" c66="sac" c6v="0.0dip">
+                <X.1Tos n1:id="@id/rfp" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="40.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" g1_="?a1c" g1e="2.0dip" g1i="wqy" gge="false" ggf="text" />
+                <X.1Tos n1:id="@id/rfq" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="40.0dip" c5d="sac" c5k="@id/f0n" c5s="0.0" c62="sac" c66="sac" g1_="?a1c" g1e="2.0dip" g1i="wqy" gge="false" ggf="text" />
+                <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/j3v" n1:clickable="false" n1:layout_width="0.0dip" n1:layout_height="fill_parent" c5d="sac" c5j="sac" c66="sac">
+                    <X.032l n1:id="@id/f0n" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="40.0dip" c5d="sac" c5j="sac" c66="sac" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <View n1:id="@id/x1x" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="1.0px" c5j="sac" c62="sac" c65="@id/wxv" />
+</androidx.constraintlayout.widget.ConstraintLayout>

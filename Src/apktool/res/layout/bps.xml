@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:theme="@style/i9" n1:orientation="vertical" n1:id="@id/ggd" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/hl7" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <LinearLayout n1:layout_gravity="bottom" n1:orientation="vertical" n1:id="@id/hnl" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <X.0954 n1:orientation="vertical" n1:id="@id/hml" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <X.08X6 n1:layout_gravity="center_vertical" n1:id="@id/title" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+                <X.08X6 n1:layout_gravity="center_vertical" n1:id="@id/desc" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+            </X.0954>
+            <View n1:id="@id/toggle_margin" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="24.0dip" />
+        </LinearLayout>
+        <LinearLayout n1:gravity="start|bottom" n1:layout_gravity="end|bottom" n1:orientation="horizontal" n1:id="@id/e3k" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layoutDirection="locale">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f7" n1:id="@id/tv_toggle" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bjo" />
+            <LinearLayout n1:orientation="horizontal" n1:id="@id/translate_button_container" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layoutDirection="locale" n1:layout_marginStart="8.0dip">
+                <View n1:theme="@style/yz" n1:layout_gravity="center_vertical" n1:id="@id/hyn" n1:background="@drawable/axw" n1:layout_width="1.0dip" n1:layout_height="14.0dip" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a0s" n1:ellipsize="end" n1:id="@id/translate_button" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="8.0dip" gcz="bke" />
+            </LinearLayout>
+            <LinearLayout n1:orientation="horizontal" n1:id="@id/c0i" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layoutDirection="locale" n1:layout_marginStart="8.0dip">
+                <View n1:theme="@style/yz" n1:layout_gravity="center_vertical" n1:id="@id/c0j" n1:background="@drawable/axw" n1:layout_width="1.0dip" n1:layout_height="14.0dip" />
+                <com.bytedance.tux.input.TuxTextView n1:theme="@style/yz" n1:textColor="?a0s" n1:ellipsize="end" n1:id="@id/c0k" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="8.0dip" gcz="bka" />
+                <com.bytedance.tux.icon.TuxIconView n1:theme="@style/yz" n1:layout_gravity="center_vertical" n1:id="@id/c0k" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:contentDescription="@null" gdn="@raw/icon_chevron_right_fill_ltr" ggv="?a32" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/f7c" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <LinearLayout n1:layout_gravity="start|bottom" n1:orientation="horizontal" n1:id="@id/f7e" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layoutDirection="locale">
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?f9" n1:ellipsize="end" n1:id="@id/f7f" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" gcz="bk_" />
+                <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/f7d" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:layout_marginStart="2.0dip" gdn="@raw/icon_chevron_down" ggv="?f9" />
+            </LinearLayout>
+            <View n1:layout_width="0.0dip" n1:layout_height="1.0dip" n1:layout_weight="1.0" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f7" n1:layout_gravity="end|bottom" n1:id="@id/rdb" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bjo" />
+        </LinearLayout>
+    </FrameLayout>
+    <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f7" n1:ellipsize="end" n1:id="@id/s9o" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:layout_marginBottom="4.0dip" n1:maxLines="1" n1:layout_marginEnd="4.0dip" />
+        <X.08Zy n1:layout_gravity="start|center" n1:id="@id/s9p" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:layout_marginBottom="4.0dip" n1:layout_marginEnd="4.0dip" />
+        <X.08Zy n1:layout_gravity="start|center" n1:id="@id/lmf" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:layout_marginBottom="4.0dip" />
+    </LinearLayout>
+    <com.bytedance.tux.input.TuxTextView n1:ellipsize="end" n1:id="@id/uw7" n1:paddingLeft="4.0dip" n1:paddingTop="2.0dip" n1:paddingRight="4.0dip" n1:paddingBottom="2.0dip" n1:visibility="gone" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxLines="1" n1:paddingStart="4.0dip" n1:paddingEnd="4.0dip" gcz="bkv" />
+    <com.bytedance.tux.tag.TuxTag n1:id="@id/trans_promoted_tag_tv" n1:paddingLeft="4.0dip" n1:paddingTop="1.0dip" n1:paddingRight="4.0dip" n1:paddingBottom="1.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:layout_marginBottom="4.0dip" n1:paddingStart="4.0dip" n1:paddingEnd="4.0dip" ggg="?es" ggh="true" ggi="tiny" ggj="?es" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:id="@id/cfh" n1:background="@drawable/bce" n1:paddingLeft="5.0dip" n1:paddingTop="1.0dip" n1:paddingRight="5.0dip" n1:paddingBottom="1.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:maxLines="1" n1:paddingStart="5.0dip" n1:paddingEnd="5.0dip" gcz="bkv" />
+</LinearLayout>

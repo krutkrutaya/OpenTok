@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <RelativeLayout n1:id="@id/ztf" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/zuw" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_centerVertical="true" n1:layout_alignParentStart="true" gcz="bjq" />
+        <X.039z n1:gravity="end" n1:layout_gravity="end" n1:id="@id/toggle_switch" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:checked="true" n1:layout_centerVertical="true" n1:layout_alignParentEnd="true" gce="fmn" gcf="qcv" />
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:focusable="true" n1:clipChildren="false" n1:layout_width="88.0dip" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.ss.android.ugc.aweme.avatar.AvatarComponentView n1:id="@id/ya0" n1:layout_width="86.0dip" n1:layout_height="86.0dip" c5j="sac" c62="sac" c66="sac" gbo="y5l" />
+    <RelativeLayout n1:layout_width="@dimen/vu" n1:layout_height="@dimen/vu" n1:layout_marginBottom="4.0dip" n1:layout_marginEnd="6.0dip" c5d="@id/ya0" c5j="sac">
+        <X.0bw8 n1:id="@id/ya2" n1:layout_width="@dimen/vu" n1:layout_height="@dimen/vu" n1:layout_centerInParent="true" />
+        <X.0bw8 n1:id="@id/ya1" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_centerInParent="true" />
+    </RelativeLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/ya3" n1:focusable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="72.0dip" n1:maxLines="1" c5d="sac" c5j="@id/ya0" c62="@id/ya0" gcz="bkg" />
+</androidx.constraintlayout.widget.ConstraintLayout>

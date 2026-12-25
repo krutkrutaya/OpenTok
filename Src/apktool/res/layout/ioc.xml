@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0b7O n1:background="?es" n1:layout_width="fill_parent" n1:layout_height="60.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/rww" n1:padding="2.0dip" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:layout_marginLeft="8.0dip" n1:layout_marginRight="8.0dip" n1:layout_marginHorizontal="8.0dip" bzt="?d7w" c00="0.75" c0d="0.75" c5d="sac" c5k="@id/iy7" c62="sac" c66="sac" />
+    <X.10I9 n1:id="@id/iy7" n1:layout_width="0.0dip" n1:layout_height="50.0dip" bp1="@layout/i8k" bv4="@layout/i8l" c5d="sac" c5k="@id/fup" c61="@id/rww" c66="sac" fbs="@layout/i8m" />
+    <View n1:id="@id/yx7" n1:layout_width="44.0dip" n1:layout_height="fill_parent" c5d="sac" c61="@id/rww" c66="sac" />
+    <View n1:id="@id/j5o" n1:layout_width="44.0dip" n1:layout_height="fill_parent" c5d="sac" c5k="@id/fup" c66="sac" />
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center_vertical" n1:id="@id/fup" n1:padding="2.0dip" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:layout_marginLeft="8.0dip" n1:layout_marginRight="8.0dip" n1:layout_marginHorizontal="8.0dip" bzt="?eza" c5d="sac" c5j="sac" c61="@id/iy7" c66="sac" />
+</X.0b7O>

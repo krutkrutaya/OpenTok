@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_gravity="bottom" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.05ms n1:id="@id/video_seek_duration_mask" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="99.0dip" gc4="0.0" gcv="0.18" gfs="?es" gft="ids" gg7="vertical" />
+    <X.06hg n1:layout_gravity="center_horizontal" n1:id="@id/video_seek_thum" n1:visibility="gone" n1:layout_width="88.0dip" n1:layout_height="140.0dip" n1:layout_marginBottom="90.0dip" />
+    <X.0OP1 n1:id="@id/x5h" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="148.0dip" />
+    <RelativeLayout n1:id="@id/video_seek_duration" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="240.0dip" n1:layout_marginBottom="49.0dip">
+        <View n1:id="@id/e62" n1:layout_width="fill_parent" n1:layout_height="0.100000024dip" n1:layout_alignParentBottom="true" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/h8v" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="60.0dip" n1:layout_above="@id/e62" n1:layout_toStartOf="@id/h8u" gcz="bjg" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:id="@id/h8u" n1:layout_width="6.0dip" n1:layout_height="20.0dip" n1:text="/" n1:layout_alignTop="@id/h8v" n1:layout_alignBottom="@id/h8v" n1:layout_centerHorizontal="true" n1:layout_marginStart="20.0dip" n1:layout_marginEnd="20.0dip" gcz="bjo" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f8" n1:id="@id/total_video_time" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_alignTop="@id/h8v" n1:layout_toEndOf="@id/h8u" gcz="bjg" />
+    </RelativeLayout>
+    <X.06XM n1:id="@id/video_seek_bar" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="18.0dip" />
+</FrameLayout>

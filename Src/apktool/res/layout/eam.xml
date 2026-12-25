@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/sl1" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/skz" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c66="sac" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="start" n1:id="@id/sl0" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="32.0dip" n1:singleLine="false" n1:paddingStart="32.0dip" n1:paddingEnd="32.0dip" c62="sac" c65="@id/skz" gcz="bjh" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="start" n1:id="@id/sky" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:singleLine="false" n1:lineSpacingMultiplier="1.25" n1:paddingStart="32.0dip" n1:paddingEnd="32.0dip" c62="sac" c65="@id/sl0" gcz="bk_" />
+    <X.031L n1:id="@id/bpj" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="44.0dip" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="24.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginBottom="24.0dip" n1:text="@null" n1:layout_marginHorizontal="32.0dip" n1:layout_marginVertical="24.0dip" c5d="sac" c5j="sac" c62="sac" gc9="o7y" gca="ufs" />
+    <LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5e="@id/bpj" c65="@id/sky">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/sku" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:singleLine="false" n1:lineSpacingMultiplier="1.3" gcz="bjf" />
+    </LinearLayout>
+    <X.05hh n1:id="@id/tux_status_view" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5d="sac" c5w="sac" c60="sac" c66="sac" gec="k2n" />
+</androidx.constraintlayout.widget.ConstraintLayout>

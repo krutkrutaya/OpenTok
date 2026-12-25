@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:background="?a0j" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/g1v" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <LinearLayout n1:layout_gravity="center" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="@android:color/white" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/tutorial_message" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:focusable="false" n1:clickable="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="16.0dip" n1:text="@null" n1:paddingHorizontal="16.0dip" gcz="bke" />
+            <X.0p1k n1:layout_gravity="center" n1:id="@id/g1t" n1:focusable="false" n1:clickable="false" n1:layout_width="100.0dip" n1:layout_height="100.0dip" />
+        </LinearLayout>
+    </FrameLayout>
+</FrameLayout>

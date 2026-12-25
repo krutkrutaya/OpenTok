@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="8.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/view_retry_message" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5j="sac" c62="sac" c66="sac">
+        <X.0385 n1:id="@id/nuf" n1:paddingTop="6.5dip" n1:paddingBottom="6.5dip" n1:layout_width="108.0dip" n1:layout_height="83.0dip" c5d="sac" c5j="sac" c66="sac" />
+        <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5d="@id/view_retry_message" c5k="@id/lfa" c62="sac" c66="@id/view_retry_message">
+            <X.030i n1:textSize="17.0sp" n1:ellipsize="end" n1:id="@id/tv_random_linkmic_entrance_upgrade_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="2" bdf="20.0sp" bdg="16.0sp" bdj="uniform" c62="sac" c66="sac" style="@style/a_e" />
+            <X.030i n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/tv_random_linkmic_entrance_upgrade_desc" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:text="@null" n1:maxLines="2" bdf="13.0sp" bdg="10.0sp" bdj="uniform" c5j="sac" c62="sac" c65="@id/tv_random_linkmic_entrance_upgrade_title" style="@style/aa4" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <X.00DK n1:orientation="vertical" n1:id="@id/lfa" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5m="100.0dip" />
+        <X.037n n1:id="@id/nue" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:layout_marginTop="21.799988dip" n1:layout_marginStart="18.5dip" c62="@id/nuf" c66="@id/nuf" fn6="@drawable/erw" frc="true" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.0367 n1:gravity="center" n1:id="@id/eby" n1:background="@drawable/ead" n1:layout_width="fill_parent" n1:layout_height="44.0dip" n1:layout_marginTop="8.0dip" n1:text="@null" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5d="sac" c65="@id/view_retry_message" style="@style/a91" />
+    <View n1:id="@id/view_entrance_upgrade_mask" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="@id/eby" c5j="@id/eby" c62="@id/eby" c66="@id/eby" />
+</androidx.constraintlayout.widget.ConstraintLayout>

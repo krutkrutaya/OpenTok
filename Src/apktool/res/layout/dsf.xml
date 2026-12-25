@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/gl6" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.02Kn n1:id="@id/gsf" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <View n1:id="@id/touch_outside" n1:focusable="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:soundEffectsEnabled="false" n1:importantForAccessibility="no" />
+        <androidx.constraintlayout.widget.ConstraintLayout n1:layout_gravity="end" n1:id="@id/hnu" n1:background="@drawable/cng" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:elevation="0.0dip" c53="com.bytedance.android.live.design.view.sheet.LiveBottomSheetBehavior">
+            <View n1:id="@id/ljj" n1:background="@drawable/cng" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="@id/lm3" c66="sac" />
+            <View n1:id="@id/pbw" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5j="sac" c62="sac" c66="sac" />
+            <FrameLayout n1:id="@id/xum" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5e="@id/e55" c5j="sac" c62="sac" c65="@id/lm3" />
+            <X.17jc n1:id="@id/lm3" n1:layout_width="fill_parent" n1:layout_height="@dimen/a_6" c5j="sac" c62="sac" c65="@id/pbw" />
+            <X.0hGi n1:id="@id/e55" n1:background="@drawable/cng" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" />
+            <X.0bzD n1:id="@id/xo1" n1:layout_width="fill_parent" n1:layout_height="@dimen/a9x" c5e="@id/e55" c5j="sac" c62="sac" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <X.17AR n1:id="@id/s5d" n1:focusable="false" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:soundEffectsEnabled="false" n1:importantForAccessibility="no" c51="@id/hnu" c52="ywk" />
+    </X.02Kn>
+</FrameLayout>

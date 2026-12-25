@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/y37" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="center" n1:id="@id/tv_footer" n1:background="?a1f" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="60.0dip" n1:text="@null" n1:layout_alignParentBottom="true" n1:translationZ="1.0dip" c5d="sac" gcz="bjs" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="center" n1:id="@id/tv_bottom" n1:background="?cb" n1:paddingTop="12.0dip" n1:paddingBottom="20.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" c5e="@id/tv_footer" c65="@id/fh_" c67="1.0" gcz="bkg" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/tiktokBanner" n1:focusable="false" n1:visibility="gone" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:layout_marginTop="8.0dip" n1:scaleType="fitXY" n1:importantForAccessibility="no" c5j="sac" c62="sac" c66="sac" gdn="@raw/icon_color_tiktok_logo_dark" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/v5a" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5k="@id/rzk" c5t="s6t" c65="@id/tiktokBanner" c67="0.0">
+        <X.00G0 n1:orientation="vertical" n1:id="@id/v5_" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5j="sac" c62="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/rzk" n1:paddingTop="20.0dip" n1:paddingBottom="20.0dip" n1:visibility="gone" n1:layout_width="20.0dip" n1:layout_height="350.0dip" c5d="@id/v5a" c5j="@id/tiktokBanner" c5t="s6t" c62="@id/tiktokBanner" c66="@id/v5a">
+        <include layout="@layout/afs" />
+    </LinearLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:id="@id/j57" n1:visibility="gone" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5j="sac" c61="@id/rzk" c65="@id/tiktokBanner">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/yc9" n1:focusable="false" n1:layout_width="38.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="5.0dip" n1:layout_marginBottom="0.0dip" n1:scaleType="fitXY" n1:adjustViewBounds="true" n1:importantForAccessibility="no" c5j="sac" c62="sac" c66="sac" gdn="@raw/icon_color_tiktok_logo_dark" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/pwx" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:layout_marginBottom="12.0dip" n1:text="@null" n1:layout_alignParentBottom="true" c65="@id/yc9" gcz="bjh" />
+        <X.00G0 n1:orientation="vertical" n1:id="@id/sk0" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="268.0dip" n1:layout_marginTop="20.0dip" c5j="sac" c62="sac" c65="@id/pwx" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/fh_" n1:clipChildren="true" n1:clipToPadding="true" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginLeft="30.0dip" n1:layout_marginRight="30.0dip" n1:layout_marginStart="30.0dip" n1:layout_marginEnd="30.0dip" n1:translationZ="-1.0dip" c59="true" c5e="@id/tv_bottom" c5t="s6t" c5u="1.0" c61="@id/rzk" c65="@id/j57" c67="0.0">
+        <androidx.recyclerview.widget.RecyclerView n1:id="@id/fhi" n1:paddingTop="5.0dip" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:overScrollMode="never" c59="true" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+        <androidx.recyclerview.widget.RecyclerView n1:id="@id/fhj" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:overScrollMode="never" c59="true" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ss.android.ugc.aweme.feed.ui.seekbar.VideoSeekBarMaskView n1:id="@id/x8x" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0Pmr n1:id="@id/wfw" n1:background="?es" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <include layout="@layout/bmt" />
+        <View n1:id="@id/hq8" n1:background="@drawable/cih" n1:layout_width="fill_parent" n1:layout_height="90.0dip" />
+        <ViewStub n1:id="@id/zci" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <ViewStub n1:id="@id/q4n" n1:layout="@layout/bqm" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        <ViewStub n1:layout_gravity="center" n1:id="@id/q4y" n1:layout="@layout/c22" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/kk8" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <X.039d n1:id="@id/ddr" n1:padding="14.0dip" n1:layout_width="52.0dip" n1:layout_height="52.0dip" n1:src="@drawable/cit" n1:contentDescription="@null" n1:layout_marginStart="6.0dip" c5d="sac" c62="sac" c66="sac" />
+            <ViewStub n1:id="@id/tako_ai_video_title_stub" n1:layout="@layout/c2g" n1:inflatedId="@id/tako_ai_video_title" n1:layout_width="0.0dip" n1:layout_height="52.0dip" c5d="sac" c5j="sac" c61="@id/ddr" c66="sac" />
+            <ViewStub n1:id="@id/vs_episode_title" n1:layout="@layout/c2l" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="@id/ddr" c61="@id/ddr" c66="@id/ddr" />
+            <ViewStub n1:id="@id/qca" n1:layout="@layout/c25" n1:inflatedId="@id/qc_" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c62="sac" c66="sac" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:id="@id/title_bar" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:text="@null" c5d="sac" c5j="sac" c62="sac" c66="sac" gcz="bka" />
+            <ViewStub n1:id="@id/kg8" n1:layout="@layout/c1t" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginStart="54.0dip" n1:layout_marginEnd="54.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/nw3" n1:visibility="invisible" n1:layout_width="50.0dip" n1:layout_height="50.0dip" n1:scaleType="center" n1:contentDescription="@string/vm5" n1:layout_marginEnd="3.5dip" c5d="sac" c5j="sac" c66="sac" gdn="@raw/icon_magnifying_glass_offset" gdq="24.0dip" ge3="24.0dip" ggv="?f6" />
+            <ViewStub n1:id="@id/vsb_series_discover_entry" n1:layout="@layout/c23" n1:inflatedId="@id/nwe" n1:layout_width="wrap_content" n1:layout_height="50.0dip" n1:layout_marginEnd="3.5dip" c5d="sac" c5j="sac" c66="sac" />
+            <ViewStub n1:id="@id/vsb_drama_lpp_entry" n1:layout="@layout/c21" n1:inflatedId="@id/ngo" n1:layout_width="50.0dip" n1:layout_height="50.0dip" n1:layout_marginEnd="3.5dip" c5d="sac" c5j="sac" c66="sac" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/nz7" n1:paddingTop="2.0dip" n1:paddingBottom="2.0dip" n1:visibility="gone" n1:layout_width="40.0dip" n1:layout_height="44.0dip" n1:scaleType="center" n1:contentDescription="tako" n1:layout_marginEnd="16.0dip" c5d="sac" c5j="sac" c66="sac" />
+            <ViewStub n1:id="@id/vsb_search_bar" n1:layout_width="0.0dip" n1:layout_height="36.0dip" n1:layout_marginEnd="16.0dip" c5d="sac" c5j="sac" c61="@id/ddr" c66="sac" />
+            <ViewStub n1:id="@id/vsb_expose_comment" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="56.0dip" n1:layout_marginEnd="55.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+            <ViewStub n1:id="@id/kk9" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c66="sac" />
+            <ViewStub n1:id="@id/kk7" n1:layout="@layout/c1z" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+            <ViewStub n1:id="@id/i0h" n1:layout="@layout/c1o" n1:inflatedId="@id/kk2" n1:layout_width="0.0dip" n1:layout_height="56.0dip" n1:layout_marginStart="40.0dip" n1:layout_marginEnd="@dimen/va" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/fvd" n1:visibility="invisible" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginEnd="16.0dip" c5d="sac" c5j="sac" c66="sac" gdn="@raw/icon_x_mark" ggv="?f6" />
+            <X.01Y5 n1:id="@id/j5h" n1:layout_width="wrap_content" n1:layout_height="wrap_content" bf4="ywk" boi="vwe" />
+            <ViewStub n1:id="@id/vwe" n1:layout="@layout/c2a" n1:inflatedId="@id/vwd" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c66="sac" />
+            <ViewStub n1:id="@id/c10" n1:layout="@layout/c1d" n1:inflatedId="@id/c0z" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5k="@id/xq5" c66="sac" />
+            <ViewStub n1:id="@id/i3b" n1:layout="@layout/c2a" n1:inflatedId="@id/i3a" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5k="@id/xq5" c66="sac" />
+            <ViewStub n1:id="@id/xq5" n1:layout="@layout/c2b" n1:inflatedId="@id/xq4" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5k="@id/j5h" c66="sac" />
+            <ViewStub n1:id="@id/ha1" n1:inflatedId="@id/ha0" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c5s="0.0" c5u="1.0" c61="@id/ddr" c66="sac" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <ViewStub n1:layout_gravity="center" n1:id="@id/kk5" n1:layout="@layout/c20" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+        <FrameLayout n1:layout_gravity="bottom" n1:id="@id/e2t" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <FrameLayout n1:layout_gravity="bottom" n1:id="@id/mcp" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        </FrameLayout>
+        <ViewStub n1:layout_gravity="bottom" n1:id="@id/i0m" n1:layout="@layout/c1p" n1:inflatedId="@id/m7s" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        <FrameLayout n1:layout_gravity="bottom" n1:id="@id/mjs" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="50.0dip" />
+        <FrameLayout n1:layout_gravity="bottom" n1:id="@id/x91" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        <ViewStub n1:id="@id/csm" n1:layout="@layout/bl1" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <LinearLayout n1:layout_gravity="end" n1:orientation="horizontal" n1:id="@id/prg" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="98.0dip" n1:layout_marginEnd="12.0dip">
+            <include n1:id="@id/d6g" layout="@layout/bl5" />
+        </LinearLayout>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a0r" n1:gravity="center" n1:layout_gravity="bottom" n1:id="@id/wha" n1:background="?es" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="50.0dip" n1:text="@null" gcz="bjq" />
+        <include n1:id="@id/x4g" layout="@layout/bp8" />
+        <include n1:id="@id/hpm" layout="@layout/bqi" />
+        <X.0Plp n1:id="@id/m9_" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    </X.0Pmr>
+    <ViewStub n1:id="@id/vs_edge_speedup_guide" n1:visibility="gone" n1:layout="@layout/bm6" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</com.ss.android.ugc.aweme.feed.ui.seekbar.VideoSeekBarMaskView>

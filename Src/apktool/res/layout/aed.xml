@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginLeft="@dimen/ke" n1:layout_marginRight="@dimen/ke" n1:layout_marginHorizontal="@dimen/ke" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:id="@id/mhr" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="80.0dip" n1:src="@drawable/ut" c5w="sac" c60="sac" c66="sac" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center_horizontal" n1:id="@id/fj9" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" c5w="sac" c60="sac" c65="@id/mhr" gcz="bk0" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center_horizontal" n1:id="@id/fj7" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" c5w="sac" c60="sac" c65="@id/fj9" gcz="bjv" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/izd" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="12.0dip" c5d="sac" c5w="sac" c60="sac">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:gravity="center" n1:id="@id/e2a" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="20.0dip" gcz="bkg" />
+        <X.031L n1:enabled="false" n1:gravity="center" n1:id="@id/w03" n1:layout_width="fill_parent" n1:layout_height="@dimen/kj" n1:text="@null" gc5="true" gca="ufs" />
+        <X.031L n1:gravity="center" n1:id="@id/x7h" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="@dimen/kj" n1:layout_marginTop="8.0dip" n1:text="@null" gc5="true" gca="x7g" />
+        <include n1:id="@id/fk0" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" layout="@layout/aeb" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:id="@id/pxz" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <View n1:id="@id/pxx" n1:background="?a2u" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:alpha="0.85" />
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/pxw" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <View n1:id="@id/py0" n1:background="?a2u" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:alpha="0.85" />
+            <View n1:id="@id/py2" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            <View n1:id="@id/py1" n1:background="?a2u" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0" n1:alpha="0.85" />
+        </LinearLayout>
+        <View n1:id="@id/pxy" n1:background="?a2u" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" n1:alpha="0.85" />
+    </LinearLayout>
+    <androidx.cardview.widget.CardView n1:layout_gravity="end" n1:id="@id/py3" n1:visibility="gone" n1:layout_width="340.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="20.0dip" n1:layout_marginRight="20.0dip" n1:layout_marginHorizontal="20.0dip" bj2="?a2s" bj3="30.0dip" bj4="5.0dip" bj8="true">
+        <X.0cex n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="60.0dip" fp5="30.0dip">
+            <ViewStub n1:id="@id/f93" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        </X.0cex>
+    </androidx.cardview.widget.CardView>
+    <FrameLayout n1:layout_gravity="bottom" n1:id="@id/pxr" n1:background="?a0z" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <androidx.recyclerview.widget.RecyclerView n1:layout_gravity="center|bottom" n1:id="@id/pxq" n1:paddingTop="17.0dip" n1:paddingBottom="13.0dip" n1:scrollbars="none" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+    </FrameLayout>
+</FrameLayout>

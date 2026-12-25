@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/gjm" n1:background="#ff000000" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/wrong_back" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="10.0dip" n1:layout_marginStart="16.0dip" c62="sac" c66="sac" gdn="@raw/icon_chevron_left_ltr" ggv="?f6" />
+    <X.0353 n1:id="@id/wrong_icon" n1:layout_width="72.0dip" n1:layout_height="72.0dip" n1:layout_marginBottom="20.0dip" c5e="@id/wrong_title" c5j="sac" c62="sac" />
+    <X.030i n1:textColor="?g9k" n1:gravity="center" n1:id="@id/wrong_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" c5d="sac" c5j="sac" c62="sac" c66="sac" style="@style/ry" />
+    <X.030i n1:textColor="?ccg" n1:gravity="center" n1:id="@id/wrong_tip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:text="@null" c5j="sac" c62="sac" c65="@id/wrong_title" style="@style/a_v" />
+    <LinearLayout n1:gravity="center" n1:orientation="horizontal" n1:id="@id/wrong_btn" n1:background="@color/a8v" n1:layout_width="240.0dip" n1:layout_height="44.0dip" n1:layout_marginTop="20.0dip" c5j="sac" c62="sac" c65="@id/wrong_tip">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center" n1:layout_width="20.0dip" n1:layout_height="20.0dip" bzt="@raw/icon_tab_arrow_counter_clockwise_fill" c0a="?f8i" />
+        <X.030i n1:textColor="?cce" n1:gravity="center" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="2.0dip" style="@style/s1" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

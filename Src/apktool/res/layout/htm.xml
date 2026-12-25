@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/gny" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0329 n1:textSize="24.0sp" n1:textColor="?fan" n1:id="@id/tv_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:text="@null" n1:layout_marginStart="24.0dip" c62="sac" c66="sac" style="@style/a_w" />
+    <X.0329 n1:textColor="?faq" n1:id="@id/tv_feedback" n1:paddingTop="6.0dip" n1:paddingBottom="6.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:paddingStart="8.0dip" n1:paddingEnd="8.0dip" n1:layout_marginEnd="8.0dip" c5d="@id/tv_title" c5j="sac" c66="@id/tv_title" style="@style/a_v" />
+    <View n1:id="@id/top_guideline" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" c65="@id/tv_title" />
+    <View n1:id="@id/lb5" n1:background="@drawable/exz" n1:visibility="gone" n1:layout_width="8.0dip" n1:layout_height="8.0dip" n1:layout_marginEnd="16.0dip" c5j="@id/pkn" c66="@id/pkn" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/pkn" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="10.0dip" n1:layout_marginEnd="10.0dip" c5k="@id/pm6" c62="sac" c66="@id/top_guideline">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/nkg" n1:layout_width="32.0dip" n1:layout_height="32.0dip" bzt="?e36" c5j="sac" c62="sac" c66="sac" g6b="?fan" />
+        <X.1Kgh n1:id="@id/nkh" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginStart="16.0dip" c62="@id/nkg" c66="@id/nkg" />
+        <X.0329 n1:ellipsize="end" n1:gravity="center_horizontal" n1:id="@id/tv_guest_showdown" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:text="@null" n1:maxLines="2" c5j="sac" c62="sac" c65="@id/nkg" style="@style/a_y" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/pm6" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginEnd="10.0dip" c5k="@id/pj4" c61="@id/pkn" c66="@id/top_guideline">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/nou" n1:layout_width="32.0dip" n1:layout_height="32.0dip" bzt="?drd" c5j="sac" c62="sac" c66="sac" g6b="?fan" />
+        <X.1Kgh n1:id="@id/nov" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginStart="16.0dip" c62="@id/nou" c66="@id/nou" />
+        <X.0329 n1:ellipsize="end" n1:gravity="center_horizontal" n1:id="@id/tv_live_show" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:text="@null" n1:maxLines="2" c5j="sac" c62="sac" c65="@id/nou" style="@style/a_y" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <View n1:id="@id/gt_" n1:background="@drawable/exz" n1:visibility="gone" n1:layout_width="8.0dip" n1:layout_height="8.0dip" n1:layout_marginEnd="16.0dip" c5j="@id/pj4" c66="@id/pj4" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/pj4" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginEnd="10.0dip" c5k="@id/pn0" c61="@id/pm6" c66="@id/top_guideline">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/nek" n1:layout_width="32.0dip" n1:layout_height="32.0dip" bzt="@raw/icon_double_timer_fill" c5j="sac" c62="sac" c66="sac" g6b="?fan" />
+        <X.1Kgh n1:id="@id/nel" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginStart="16.0dip" c62="@id/nek" c66="@id/nek" />
+        <X.0329 n1:ellipsize="end" n1:gravity="center_horizontal" n1:id="@id/tv_countdown" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:text="@null" n1:maxLines="2" c5j="sac" c62="sac" c65="@id/nek" style="@style/a_y" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/pn0" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginEnd="10.0dip" c5k="@id/pr5" c61="@id/pj4" c66="@id/top_guideline">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/nrf" n1:layout_width="32.0dip" n1:layout_height="32.0dip" bzt="@raw/icon_billboard_ltr" c5j="sac" c62="sac" c66="sac" g6b="?fan" />
+        <View n1:id="@id/rl5" n1:background="@drawable/exz" n1:visibility="gone" n1:layout_width="8.0dip" n1:layout_height="8.0dip" n1:layout_marginBottom="28.0dip" n1:layout_marginStart="28.0dip" c5j="@id/nrf" c62="@id/nrf" />
+        <X.1Kgh n1:id="@id/nrg" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginStart="16.0dip" c62="@id/nrf" c66="@id/nrf" />
+        <X.0329 n1:ellipsize="end" n1:gravity="center_horizontal" n1:id="@id/tv_notice_board" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:text="@null" n1:maxLines="2" c5j="sac" c62="sac" c65="@id/nrf" style="@style/a_y" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:gravity="center" n1:orientation="vertical" n1:id="@id/pr5" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginEnd="10.0dip" c5j="sac" c61="@id/pn0" c66="@id/top_guideline">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/o1x" n1:layout_width="32.0dip" n1:layout_height="32.0dip" bzt="@raw/icon_image_alt_1_fill" c5j="sac" c62="sac" c66="sac" g6b="?fan" />
+        <X.1Kgh n1:id="@id/o1y" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginStart="16.0dip" c62="@id/o1x" c66="@id/o1x" />
+        <X.0329 n1:ellipsize="end" n1:gravity="center_horizontal" n1:id="@id/tv_wallpaper" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:text="@null" n1:maxLines="2" c5j="sac" c62="sac" c65="@id/o1x" style="@style/a_y" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.01Y5 n1:id="@id/svw" n1:layout_width="wrap_content" n1:layout_height="wrap_content" bf4="e21" boi="pm6,pj4,pn0,pr5" />
+    <View n1:id="@id/view_playbook_bg" n1:background="@drawable/fel" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip" c5d="sac" c66="@id/svw" />
+    <X.0329 n1:textColor="?fan" n1:gravity="center_vertical" n1:id="@id/tv_playbooks" n1:paddingTop="8.0dip" n1:paddingBottom="8.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="14.0dip" n1:text="@null" n1:includeFontPadding="false" n1:layout_marginStart="24.0dip" c62="sac" c66="@id/view_playbook_bg" style="@style/a_d" />
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/nsv" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginStart="8.0dip" bzt="@raw/icon_info_circle" c61="@id/tv_playbooks" c66="@id/tv_playbooks" g6b="?faq" />
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/nff" n1:background="@drawable/far" n1:padding="@dimen/w1" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="16.0dip" bzt="?ej8" c0a="?faq" c5d="@id/tv_playbooks" c5j="sac" c66="@id/tv_playbooks" />
+    <View n1:id="@id/t5d" n1:background="@drawable/exz" n1:visibility="gone" n1:layout_width="8.0dip" n1:layout_height="8.0dip" c5j="@id/nff" c66="@id/nff" />
+</androidx.constraintlayout.widget.ConstraintLayout>

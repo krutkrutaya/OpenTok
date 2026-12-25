@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:paddingLeft="4.0dip" n1:paddingRight="4.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="4.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0Aev n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.tux.input.TuxTextView n1:id="@id/jx9" n1:layout_height="wrap_content" c76="0%" c7n="0%" c7o="min(                 wrap_content,                 parent.width                   -(jxa.visible?(jxa.width+2dp):0dp)                   -(jx8.visible?(jx8.width+2dp):0dp)                   -(jx_.visible?(jx_.width+2dp):0dp)             )" />
+        <com.bytedance.tux.input.TuxTextView n1:id="@id/jxa" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="*" c76="prev.right+(this.visible?2dp:0dp)" c7n="0%" />
+        <FrameLayout n1:gravity="center" n1:id="@id/jx8" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c56="jx9.centerYFirstLine" c76="prev.right+(this.visible?2dp:0dp)" />
+        <com.bytedance.tux.input.TuxTextView n1:gravity="center_vertical" n1:id="@id/jx_" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" c56="jx9.centerYFirstLine" c76="prev.right+(this.visible?2dp:0dp)" />
+    </X.0Aev>
+    <com.bytedance.tux.input.TuxTextView n1:id="@id/jx7" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:textDirection="locale" />
+</LinearLayout>

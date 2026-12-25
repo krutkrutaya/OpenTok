@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:layout_width="fill_parent" n1:layout_height="@dimen/hu" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030b n1:id="@id/cjd" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:layout_marginLeft="16.0dip" n1:layout_centerVertical="true" n1:layout_marginStart="16.0dip" frv="2.0dip" />
+    <TextView n1:textSize="16.0sp" n1:textColor="?bc5" n1:ellipsize="end" n1:id="@id/cjt" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="8.0dip" n1:maxLines="1" n1:layout_toRightOf="@id/cjd" n1:layout_alignTop="@id/cjd" n1:layout_marginStart="8.0dip" n1:layout_toEndOf="@id/cjd" />
+    <TextView n1:textSize="14.0sp" n1:textColor="?bc4" n1:ellipsize="end" n1:id="@id/cjs" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxLines="1" n1:layout_toRightOf="@id/cjd" n1:layout_below="@id/cjt" n1:layout_alignLeft="@id/cjt" n1:layout_toEndOf="@id/cjd" n1:layout_alignStart="@id/cjt" />
+</RelativeLayout>

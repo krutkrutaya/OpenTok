@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:background="@drawable/fn5" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:layout_width="fill_parent" n1:layout_height="336.0dip" n1:paddingHorizontal="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="52.0dip">
+        <X.030i n1:textSize="17.0sp" n1:textColor="?f8i" n1:ellipsize="end" n1:gravity="center" n1:id="@id/title_view" n1:layout_width="0.0dip" n1:layout_height="22.0dip" n1:text="@null" c5d="sac" c5j="sac" c62="sac" c66="sac" style="@style/rx" />
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/fv3" n1:layout_width="24.0dip" n1:layout_height="24.0dip" bzt="?eza" c5d="sac" c5j="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.030i n1:textSize="14.0sp" n1:textColor="?f8n" n1:gravity="center_vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="16.0dip" n1:text="@null" style="@style/sa" />
+    <LinearLayout n1:orientation="vertical" n1:background="@drawable/fn4" n1:layout_width="fill_parent" n1:layout_height="128.0dip">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:gravity="center_vertical" n1:id="@id/k20" n1:paddingLeft="16.0dip" n1:paddingTop="8.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="64.0dip" n1:paddingHorizontal="16.0dip" n1:paddingVertical="8.0dip">
+            <FrameLayout n1:id="@id/k0_" n1:layout_width="48.0dip" n1:layout_height="48.0dip" c5d="sac" c62="sac" c66="sac">
+                <X.0353 n1:id="@id/k1y" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+                <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center" n1:id="@id/k12" n1:layout_width="fill_parent" n1:layout_height="fill_parent" style="@style/alw" />
+            </FrameLayout>
+            <X.0326 n1:id="@id/k1z" n1:layout_width="24.0dip" n1:layout_height="24.0dip" c5d="sac" c5j="sac" c66="sac" />
+            <X.030i n1:textSize="15.0sp" n1:textColor="?f8i" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/k22" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_marginLeft="12.0dip" n1:layout_marginRight="12.0dip" n1:maxLines="1" n1:layout_marginHorizontal="12.0dip" c5d="sac" c5k="@id/k1z" c61="@id/k0_" c66="sac" style="@style/s1" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout n1:gravity="center_vertical" n1:id="@id/x7b" n1:paddingLeft="16.0dip" n1:paddingTop="8.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="64.0dip" n1:paddingHorizontal="16.0dip" n1:paddingVertical="8.0dip">
+            <FrameLayout n1:id="@id/x5t" n1:layout_width="48.0dip" n1:layout_height="48.0dip" c5d="sac" c62="sac" c66="sac">
+                <X.0353 n1:id="@id/x7_" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+                <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center" n1:id="@id/x6j" n1:layout_width="fill_parent" n1:layout_height="fill_parent" style="@style/alw" />
+            </FrameLayout>
+            <X.0326 n1:id="@id/x7a" n1:layout_width="24.0dip" n1:layout_height="24.0dip" c5d="sac" c5j="sac" c66="sac" />
+            <X.030i n1:textSize="15.0sp" n1:textColor="?f8i" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/x7c" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_marginLeft="12.0dip" n1:layout_marginRight="12.0dip" n1:maxLines="1" n1:layout_marginHorizontal="12.0dip" c5d="sac" c5k="@id/x7a" c61="@id/x5t" c66="sac" style="@style/s1" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+    <X.0367 n1:id="@id/eg4" n1:layout_width="fill_parent" n1:layout_height="44.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="12.0dip" n1:text="@null" n1:layout_marginVertical="12.0dip" bd8="true" style="@style/a8l" />
+</LinearLayout>

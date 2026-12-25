@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.10Ok n1:id="@id/su1" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <X.0Jtz n1:id="@id/suf" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="8.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" />
+        <FrameLayout n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0">
+            <X.08Q8 n1:id="@id/sug" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            <FrameLayout n1:id="@id/su9" n1:background="?cb" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                <X.07ZM n1:layout_gravity="center" n1:id="@id/su_" n1:layout_width="32.0dip" n1:layout_height="32.0dip" />
+            </FrameLayout>
+        </FrameLayout>
+    </X.10Ok>
+</FrameLayout>

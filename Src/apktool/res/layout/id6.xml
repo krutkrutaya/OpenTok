@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:background="@drawable/e8t" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:layout_gravity="center" n1:orientation="vertical" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip">
+        <X.034a n1:layout_gravity="center_horizontal" n1:id="@id/pur" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+        <X.030i n1:textSize="14.0dip" n1:textColor="?cce" n1:gravity="center" n1:layout_gravity="center_horizontal" n1:id="@id/tv_tip_text" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" />
+        <LinearLayout n1:layout_gravity="center_horizontal" n1:orientation="horizontal" n1:id="@id/f5s" n1:paddingTop="2.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="36.0dip" n1:paddingStart="2.0dip" n1:paddingEnd="2.0dip">
+            <ImageView n1:layout_gravity="center" n1:layout_width="15.0dip" n1:layout_height="10.0dip" n1:src="@drawable/etv" />
+            <X.030i n1:textSize="14.0dip" n1:textColor="?ccg" n1:layout_gravity="center" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:includeFontPadding="false" n1:layout_marginStart="7.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:background="?a2s" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/pik" n1:background="?a1j" n1:paddingLeft="@dimen/vl" n1:paddingTop="@dimen/wb" n1:paddingRight="@dimen/vl" n1:paddingBottom="@dimen/wb" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="@dimen/vl" n1:paddingVertical="@dimen/wb">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/m0q" n1:layout_width="@dimen/vl" n1:layout_height="@dimen/vl" n1:importantForAccessibility="no" gdn="@raw/icon_label" ggv="?a39" />
+        <LinearLayout n1:orientation="horizontal" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:layout_marginStart="@dimen/wb">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a39" n1:id="@id/tv_checkout_discount_banner_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bkg" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a39" n1:id="@id/tv_checkout_discount_banner_value" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="@dimen/w5" gcz="bkh" />
+        </LinearLayout>
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/m0p" n1:background="?fto" n1:layout_width="@dimen/vl" n1:layout_height="@dimen/vl" n1:importantForAccessibility="no" gdn="@raw/icon_x_mark" ggv="?a39" />
+    </LinearLayout>
+    <X.031L n1:gravity="center" n1:id="@id/ef0" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:layout_marginTop="@dimen/wb" n1:text="@null" n1:layout_marginStart="@dimen/vl" n1:layout_marginEnd="@dimen/vl" c0b="?a21" gc5="false" gc9="o7y" gca="ufs" gcz="bjw" ge1="@raw/icon_3pt_lock" />
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/pil" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/wb" n1:layout_marginBottom="@dimen/wb" n1:layout_marginStart="@dimen/vl" n1:layout_marginEnd="@dimen/vl">
+        <X.039z n1:id="@id/fcw" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gce="fmn" gcf="ydc" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_gravity="start|center" n1:id="@id/tv_checkout_terms_policy" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:textAlignment="center" n1:layout_marginStart="@dimen/wb" n1:labelFor="@id/fcw" gcz="bkr" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.cardview.widget.CardView n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="12.0dip" n1:layout_marginTop="10.0dip" n1:layout_marginRight="12.0dip" n1:layout_marginBottom="10.0dip" bj3="@dimen/d9">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/gzy" n1:layout_width="@dimen/wf" n1:layout_height="48.0dip" n1:scaleType="centerCrop" />
+    </androidx.cardview.widget.CardView>
+    <LinearLayout n1:layout_gravity="center_vertical" n1:orientation="vertical" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:layout_marginBottom="10.0dip" n1:layout_weight="1.0">
+        <com.bytedance.tux.input.TuxTextView n1:ellipsize="end" n1:id="@id/qu3" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="AI Create has generated your result" n1:maxLines="3" gcz="bkc" gey="12.0dip" />
+    </LinearLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a3_" n1:gravity="end|center" n1:id="@id/bpi" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:layout_marginTop="10.0dip" n1:layout_marginBottom="10.0dip" n1:text="View" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" gcz="bjs" />
+</LinearLayout>

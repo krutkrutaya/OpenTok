@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.02Kn n1:layout_gravity="bottom" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/zog" n1:background="?a2m" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:alpha="0.0" />
+    <com.bytedance.tux.widget.RadiusLayout n1:id="@id/zof" n1:layout_width="fill_parent" n1:layout_height="wrap_content" bfn="true" bfq="0.0dip" bpd="@dimen/d0" bpf="@dimen/d0" by_="true" c53="@null">
+        <LinearLayout n1:orientation="vertical" n1:background="?a0t" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/tmf" n1:layout_width="fill_parent" n1:layout_height="52.0dip" />
+            <LinearLayout n1:orientation="vertical" n1:id="@id/zob" n1:paddingBottom="6.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        </LinearLayout>
+    </com.bytedance.tux.widget.RadiusLayout>
+</X.02Kn>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ss.android.ugc.aweme.notice.api.view.MultiSelectConstraintLayout n1:id="@id/xkk" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.039z n1:id="@id/qvq" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="@dimen/vl" c5d="sac" c62="sac" c66="sac" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/hzj" n1:visibility="gone" n1:layout_width="@dimen/vf" n1:layout_height="@dimen/a48" n1:contentDescription="starred icon for starred chat cell" c5d="sac" c5k="@id/xki" c66="sac" gdn="@raw/icon_star_fill" ggv="?ud" />
+    <FrameLayout n1:id="@id/xki" n1:clipChildren="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minWidth="64.0dip" n1:minHeight="64.0dip" n1:layout_marginStart="@dimen/vi" c5d="sac" c62="sac" c66="sac" />
+    <X.0N6V n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/title_layout" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="8.0dip" c5d="@id/lst" c5k="@id/hzi" c61="@id/xki">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/user_name" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minHeight="20.0dip" n1:maxLines="1" n1:labelFor="@id/qvq" gcz="bka" />
+        <LinearLayout n1:gravity="center_vertical" n1:id="@id/xkl" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minHeight="20.0dip">
+            <FrameLayout n1:id="@id/z_q" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?ou" n1:gravity="center" n1:layout_gravity="center_vertical" n1:id="@id/v1o" n1:background="@drawable/ccf" n1:focusable="false" n1:visibility="gone" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="16.0dip" n1:text="@null" n1:paddingStart="6.0dip" n1:paddingEnd="6.0dip" n1:layout_marginStart="@dimen/w5" gcz="bkv" />
+            <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/o_3" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+                <com.bytedance.tux.icon.TuxIconView n1:id="@id/sq6" n1:visibility="gone" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:contentDescription="pin icon for the chat which is pinned" n1:layout_marginStart="4.0dip" gdn="@raw/icon_pin_fill" ggv="?a33" />
+            </LinearLayout>
+        </LinearLayout>
+    </X.0N6V>
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/gqa" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="8.0dip" c5k="@id/hzi" c61="@id/xki" c66="@id/lst">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/nws" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginEnd="4.0dip" />
+        <X.0N6V n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/iz6" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/o8c" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minHeight="20.0dip" n1:bufferType="spannable" n1:maxLines="1" n1:singleLine="true" gcz="bkc" />
+            <LinearLayout n1:gravity="center_vertical" n1:id="@id/uba" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="center_vertical" n1:id="@id/o8i" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minHeight="20.0dip" gcz="bkc" />
+                <com.bytedance.tux.icon.TuxIconView n1:id="@id/r6c" n1:visibility="gone" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:contentDescription="mute icon alongside the content" n1:layout_marginStart="4.0dip" gdn="@raw/icon_bell_slash" ggv="?a33" />
+            </LinearLayout>
+        </X.0N6V>
+    </LinearLayout>
+    <LinearLayout n1:gravity="center_vertical" n1:id="@id/hzi" n1:layout_width="wrap_content" n1:layout_height="72.0dip" n1:minWidth="60.0dip" n1:paddingStart="12.0dip" n1:paddingEnd="8.0dip" c5d="@id/xkk" c5j="@id/xkk" c66="@id/xkk">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/czs" n1:focusable="false" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_at_fill" ggv="?a1g" />
+        <LinearLayout n1:gravity="center" n1:orientation="horizontal" n1:id="@id/hzh" n1:layout_width="42.0dip" n1:layout_height="42.0dip">
+            <FrameLayout n1:id="@id/hzk" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+            <FrameLayout n1:id="@id/hzg" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+    <X.00DK n1:orientation="vertical" n1:id="@id/vertical_guide_line" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5m="56.0dip" />
+    <X.00DK n1:orientation="horizontal" n1:id="@id/lst" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5n="0.5" />
+</com.ss.android.ugc.aweme.notice.api.view.MultiSelectConstraintLayout>

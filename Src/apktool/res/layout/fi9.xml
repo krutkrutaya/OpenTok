@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/ypj" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="3.0dip" c5d="sac" c5j="sac">
+        <X.032r n1:layout_gravity="center" n1:id="@id/yph" n1:padding="5.0dip" n1:visibility="gone" n1:layout_width="30.0dip" n1:layout_height="30.0dip" bg2="rq8" bg3="@raw/icon_speaker_2_ltr" bg4="@null" bg5="?f6" bg6="@raw/icon_speaker_x_mark_ltr" bg7="@null" bg8="?f6" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/gsq" n1:padding="5.0dip" n1:visibility="gone" n1:layout_width="30.0dip" n1:layout_height="30.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_music_note_s_alt_slash" ggv="?f9" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

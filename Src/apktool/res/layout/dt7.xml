@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <FrameLayout n1:id="@id/lpp" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="4.0">
+            <FrameLayout n1:id="@id/lpq" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            <View n1:id="@id/lps" n1:background="?a0j" n1:focusable="false" n1:visibility="gone" n1:clickable="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        </FrameLayout>
+        <FrameLayout n1:id="@id/lns" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="6.0">
+            <FrameLayout n1:id="@id/lnt" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            <View n1:id="@id/lnr" n1:background="?a0j" n1:focusable="false" n1:visibility="gone" n1:clickable="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        </FrameLayout>
+    </LinearLayout>
+</FrameLayout>

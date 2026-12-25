@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:layout_gravity="start|top" n1:id="@id/w21" n1:background="@drawable/ae5" n1:padding="0.5dip" n1:layout_width="48.0dip" n1:layout_height="58.0dip" n1:layout_marginLeft="12.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginRight="12.0dip" n1:layout_marginBottom="12.0dip" n1:scaleType="centerCrop" />
+    <LinearLayout n1:gravity="center_vertical" n1:layout_gravity="top" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="12.0dip" n1:layout_marginEnd="12.0dip">
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/title_layout" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <com.bytedance.tux.input.TuxTextView n1:ellipsize="end" n1:layout_gravity="center_vertical" n1:id="@id/w22" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="123123123testgreg reg egetey htrh gj tyjtyj ds fs s sdssdscc" n1:maxLines="3" n1:layout_weight="1.0" n1:layout_marginEnd="8.0dip" gcz="bjs" gey="11.0dip" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/fv3" n1:visibility="gone" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_x_mark_small" ggv="?a33" />
+        </LinearLayout>
+        <View n1:id="@id/yu5" n1:layout_width="1.0dip" n1:layout_height="12.0dip" />
+        <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <X.031L n1:id="@id/w1x" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="Cancel" n1:layout_weight="1.0" n1:layout_marginEnd="8.0dip" gc9="ydc" gca="kul" gcz="bka" />
+            <X.031L n1:id="@id/wmv" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="Save draft" n1:layout_weight="1.0" n1:layout_marginEnd="8.0dip" gc5="true" gc9="ydc" gca="kul" gcz="bka" />
+            <X.031L n1:id="@id/w1y" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="Confirm" n1:layout_weight="1.0" gc9="ydc" gca="ufs" gcz="bka" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

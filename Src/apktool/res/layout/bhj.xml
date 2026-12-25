@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/us_order_submit_aggregation_order_purchase_reward_layout" n1:paddingLeft="8.0dip" n1:paddingTop="12.0dip" n1:paddingRight="8.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="8.0dip" n1:paddingVertical="12.0dip" c5d="sac" c62="sac" c65="@id/us_order_submit_aggregation_order_logistic_layout" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?gv" n1:id="@id/us_order_submit_aggregation_order_purchase_reward_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="You have saved $20 on Shipping from Perk Pack" c5j="sac" c62="sac" c66="sac" gcz="bkh" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/us_order_submit_aggregation_order_purchase_reward_description" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" n1:layout_marginEnd="8.0dip" c5j="sac" c62="sac" c65="@id/us_order_submit_aggregation_order_purchase_reward_title" gcz="bkg" />
+</androidx.constraintlayout.widget.ConstraintLayout>

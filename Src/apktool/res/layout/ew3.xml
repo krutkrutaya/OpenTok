@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView n1:layout_width="fill_parent" n1:layout_height="wrap_content" bj2="?cl" bj3="0.0dip" bj4="0.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:paddingTop="@dimen/wb" n1:paddingBottom="@dimen/wb" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="@dimen/vl" n1:paddingEnd="@dimen/vi" n1:paddingVertical="@dimen/wb">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/iyb" n1:layout_width="@dimen/vn" n1:layout_height="@dimen/vn" c5d="sac" c5k="@id/iye" c62="sac" c66="sac" gdn="@raw/icon_effect_house" ggv="?a30" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/iye" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:paddingStart="@dimen/wb" n1:paddingEnd="@dimen/w5" c5d="sac" c5k="@id/iyd" c61="@id/iyb" c66="sac" gcz="bka" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/iyd" n1:layout_width="@dimen/vl" n1:layout_height="@dimen/vl" n1:layout_margin="@dimen/w5" c5d="sac" c5j="sac" c61="@id/iye" c66="sac" gdn="@raw/icon_chevron_right_offset_ltr" ggv="?a38" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.cardview.widget.CardView>

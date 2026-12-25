@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:layout_gravity="center_vertical" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="456.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center_horizontal" n1:layout_width="72.0dip" n1:layout_height="72.0dip" n1:layout_marginTop="100.0dip" bzt="?e7s" c0a="?faq" c5j="sac" c62="sac" c66="sac" />
+    <X.030i n1:textColor="?fan" n1:gravity="center" n1:layout_gravity="center_horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" n1:text="@null" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" style="@style/a_g" />
+    <X.030i n1:textColor="?fap" n1:gravity="center" n1:layout_gravity="center_horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:text="@null" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" style="@style/a_v" />
+    <X.0367 n1:gravity="center" n1:layout_gravity="center_horizontal" n1:id="@id/w3i" n1:layout_width="240.0dip" n1:layout_height="48.0dip" n1:layout_marginTop="100.0dip" n1:text="@null" ge1="@raw/icon_arrow_clockwise" style="@style/a9e" />
+</LinearLayout>

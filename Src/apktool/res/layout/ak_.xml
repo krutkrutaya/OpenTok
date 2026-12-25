@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/o1k" n1:visibility="gone" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:foregroundGravity="center" n1:layout_marginStart="2.0dip" gdn="@raw/icon_video" gdq="24.0dip" ge3="24.0dip" ggv="?a30" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/nnz" n1:visibility="gone" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:foregroundGravity="center" n1:contentDescription="@null" n1:layout_marginStart="2.0dip" gdn="@raw/icon_link" gdq="24.0dip" ge3="24.0dip" ggv="?a30" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/n_s" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:foregroundGravity="center" n1:contentDescription="@null" n1:layout_marginStart="2.0dip" gdn="@raw/icon_at" gdq="24.0dip" ge3="24.0dip" ggv="?a30" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/nk9" n1:visibility="gone" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:foregroundGravity="center" n1:contentDescription="@null" n1:layout_marginStart="2.0dip" gdn="@raw/icon_bubble_left_right" gdq="24.0dip" ge3="24.0dip" ggv="?a30" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/nh2" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:foregroundGravity="center" n1:contentDescription="@null" n1:layout_marginStart="2.0dip" gdn="@raw/icon_emoji" gdq="24.0dip" ge3="24.0dip" ggv="?a30" />
+    <FrameLayout n1:id="@id/mf6" n1:focusable="true" n1:clickable="true" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:contentDescription="@null" n1:importantForAccessibility="yes">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/nml" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:foregroundGravity="center" n1:importantForAccessibility="no" n1:layout_marginStart="2.0dip" gdn="@raw/icon_image_alt" gdq="24.0dip" ge3="24.0dip" ggv="?a30" />
+        <X.01de n1:id="@id/mf7" n1:visibility="gone" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:layout_marginStart="2.0dip" />
+    </FrameLayout>
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/o1s" n1:visibility="gone" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:foregroundGravity="center" n1:importantForAccessibility="no" n1:layout_marginStart="2.0dip" gdn="@raw/icon_microphone" gdq="24.0dip" ge3="24.0dip" ggv="?a30" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/njw" n1:visibility="gone" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:foregroundGravity="center" n1:contentDescription="@null" n1:layout_marginStart="2.0dip" gdn="@raw/icon_gift" gdq="24.0dip" ge3="24.0dip" ggv="?a30" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/ntn" n1:visibility="gone" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:foregroundGravity="center" n1:contentDescription="@null" n1:layout_marginStart="2.0dip" gdn="@raw/icon_poll_ltr" gdq="24.0dip" ge3="24.0dip" ggv="?a30" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/nsw" n1:visibility="gone" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:foregroundGravity="center" n1:contentDescription="@null" n1:layout_marginStart="2.0dip" gdn="@raw/icon_at" gdq="24.0dip" ge3="24.0dip" ggv="?a30" />
+    <View n1:id="@id/v_spacer" n1:layout_width="0.0dip" n1:layout_height="0.0dip" />
+    <X.031L n1:enabled="false" n1:textColor="?a22" n1:layout_gravity="top" n1:id="@id/elo" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="28.0dip" n1:layout_marginTop="2.0dip" n1:maxWidth="200.0dip" n1:minWidth="46.0dip" n1:text="" n1:maxLines="1" n1:foregroundGravity="center" n1:contentDescription="@null" n1:paddingStart="6.0dip" n1:paddingEnd="6.0dip" n1:layout_marginStart="2.0dip" gc6="true" gc9="tiny" gca="ufs" gdq="16.0dip" ge1="@raw/icon_arrow_up_bold" ge3="16.0dip" ggv="?a22" />
+</LinearLayout>

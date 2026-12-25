@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:theme="@style/yz" n1:gravity="center_vertical" n1:id="@id/text_template_item_layout" n1:background="@drawable/djz" n1:layout_width="48.0dip" n1:layout_height="48.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030b n1:id="@id/view_image" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_centerInParent="true" fn7="ffb" />
+    <View n1:id="@id/xa5" n1:background="@drawable/dk0" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <com.bytedance.tux.status.loading.TuxSpinner n1:id="@id/np2" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginBottom="4.0dip" n1:layout_alignParentBottom="true" n1:layout_marginEnd="4.0dip" n1:layout_alignParentEnd="true" gdn="@raw/icon_spinner_normal" ggv="?a30" />
+</RelativeLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="98.0dip" n1:layout_height="wrap_content" n1:layout_marginEnd="12.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:id="@id/f91" n1:paddingLeft="8.0dip" n1:paddingTop="12.0dip" n1:paddingRight="8.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:minHeight="92.0dip" n1:paddingHorizontal="8.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/tv_card_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_weight="1.0" gcz="bkc" />
+        <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip">
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/m0x" n1:visibility="gone" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_bitmap_beans" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_card_price" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bjh" />
+        </LinearLayout>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tv_card_subtitle" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" gcz="bkr" />
+    </LinearLayout>
+    <TextView n1:textSize="10.0sp" n1:textColor="?a22" n1:layout_gravity="start|top" n1:id="@id/tv_card_badge" n1:paddingLeft="6.0dip" n1:paddingTop="2.0dip" n1:paddingRight="6.0dip" n1:paddingBottom="2.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:paddingHorizontal="6.0dip" n1:paddingVertical="2.0dip" />
+</FrameLayout>

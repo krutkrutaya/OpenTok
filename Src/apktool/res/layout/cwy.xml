@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:orientation="vertical" n1:id="@id/n17" n1:background="?a0t" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/n16" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/n15" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="44.0dip">
+        <LinearLayout n1:orientation="vertical" n1:id="@id/l6q" n1:padding="@dimen/vl" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="@dimen/a4_" n1:layout_marginTop="6.0dip" n1:layout_marginRight="@dimen/a4_" n1:layout_marginHorizontal="@dimen/a4_">
+            <X.039t n1:id="@id/l61" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/l7w" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vi" n1:maxLines="1" gcz="bjk" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/l78" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" gcz="bkc" />
+        </LinearLayout>
+        <LinearLayout n1:orientation="vertical" n1:id="@id/xpr" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/a4_">
+            <X.035H n1:gravity="center_vertical" n1:id="@id/xdj" n1:layout_width="fill_parent" n1:layout_height="wrap_content" b9u="?a0t" />
+            <X.035H n1:gravity="center_vertical" n1:id="@id/xq_" n1:layout_width="fill_parent" n1:layout_height="wrap_content" b9u="?a0t" />
+            <X.035H n1:gravity="center_vertical" n1:id="@id/gsn" n1:layout_width="fill_parent" n1:layout_height="wrap_content" b9u="?a0t" />
+            <X.035H n1:gravity="center_vertical" n1:id="@id/v5b" n1:layout_width="fill_parent" n1:layout_height="wrap_content" b9u="?a0t" />
+            <View n1:background="?a1e" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_marginLeft="@dimen/vi" n1:layout_marginTop="@dimen/wb" n1:layout_marginRight="@dimen/vi" n1:layout_marginBottom="@dimen/wb" n1:layout_marginHorizontal="@dimen/vi" n1:layout_marginVertical="@dimen/wb" />
+            <X.035H n1:gravity="center_vertical" n1:id="@id/kuh" n1:layout_width="fill_parent" n1:layout_height="wrap_content" b9u="?a0t" />
+        </LinearLayout>
+    </LinearLayout>
+    <X.05hh n1:id="@id/n18" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</FrameLayout>

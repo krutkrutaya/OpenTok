@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns="">
+    <item n1:state_pressed="true" n1:color="?bm_" n1:alpha="@dimen/aep"
+      xmlns:n1="http://schemas.android.com/apk/res/android" />
+    <item n2:state_focused="true" n2:color="?bm_" n2:alpha="@dimen/aen" n2:state_hovered="true"
+      xmlns:n2="http://schemas.android.com/apk/res/android" />
+    <item n3:state_focused="true" n3:color="?bm_" n3:alpha="@dimen/aen"
+      xmlns:n3="http://schemas.android.com/apk/res/android" />
+    <item n4:color="?bm_" n4:alpha="@dimen/aeo" n4:state_hovered="true"
+      xmlns:n4="http://schemas.android.com/apk/res/android" />
+    <item n5:color="?bm_" n5:alpha="@dimen/aem"
+      xmlns:n5="http://schemas.android.com/apk/res/android" />
+</selector>

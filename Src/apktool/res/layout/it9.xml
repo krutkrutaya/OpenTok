@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.08d3 n1:id="@id/msb" n1:layout_width="fill_parent" n1:layout_height="wrap_content" gf6="rjb">
+        <X.0Blv n1:id="@id/gp2" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <FrameLayout n1:id="@id/vyd" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                    <ScrollView n1:id="@id/wqx" n1:background="@null" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:fillViewport="true">
+                        <X.05hh n1:id="@id/z0u" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+                    </ScrollView>
+                    <X.032S n1:id="@id/vyc" n1:visibility="gone" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:accessibilityTraversalBefore="@id/q47" />
+                    <androidx.recyclerview.widget.RecyclerView n1:id="@id/vz4" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+                </FrameLayout>
+            </LinearLayout>
+        </X.0Blv>
+    </X.08d3>
+</FrameLayout>

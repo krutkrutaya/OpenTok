@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:tag="layout/ttlive_item_pcs_identity_option_0" n1:background="@drawable/e80" n1:paddingTop="30.0dip" n1:paddingBottom="30.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0353 n1:id="@id/nmk" n1:layout_width="110.0dip" n1:layout_height="110.0dip" n1:scaleType="center" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?fan" n1:id="@id/tv_identity_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:textAlignment="center" gcz="bjw" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?fau" n1:id="@id/tv_additional_benefit" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="31.0dip" n1:layout_marginTop="6.0dip" n1:layout_marginRight="31.0dip" n1:textAlignment="center" n1:layout_marginHorizontal="31.0dip" gcz="bke" />
+</LinearLayout>

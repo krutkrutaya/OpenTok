@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/gwk" n1:layout_width="fill_parent" n1:layout_height="54.0dip" c5j="sac" c62="sac" c66="sac">
+        <FrameLayout n1:layout_gravity="start|center" n1:id="@id/gwi" n1:background="@drawable/eiq" n1:focusable="true" n1:clickable="true" n1:layout_width="30.0dip" n1:layout_height="30.0dip" n1:layout_marginStart="12.0dip">
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center" n1:layout_width="20.0dip" n1:layout_height="20.0dip" bzt="?d82" c0a="?cce" />
+        </FrameLayout>
+        <X.030i n1:textColor="?cce" n1:layout_gravity="center" n1:id="@id/gwj" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" style="@style/a_h" />
+    </FrameLayout>
+    <X.032S n1:id="@id/gwq" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:overScrollMode="always" c5e="@id/gwg" c5j="sac" c62="sac" c65="@id/gwk" />
+    <View n1:id="@id/gwg" n1:background="?ccc" n1:layout_width="fill_parent" n1:layout_height="0.5dip" c5e="@id/gwh" c5j="sac" c62="sac" />
+    <FrameLayout n1:id="@id/gwh" n1:layout_width="fill_parent" n1:layout_height="76.0dip" c5d="sac" c5j="sac" c62="sac">
+        <X.0367 n1:id="@id/gwf" n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="12.0dip" n1:text="@null" n1:layout_marginHorizontal="16.0dip" n1:layout_marginVertical="12.0dip" bky="true" style="@style/a8t" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

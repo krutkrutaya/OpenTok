@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.tux.skeleton.TuxSkeletonLayout n1:id="@id/wga" n1:paddingBottom="14.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" gfw="true" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip">
+        <X.03GZ n1:layout_width="109.0dip" n1:layout_height="24.0dip" gfv="24.0dip" gg1="2.0dip" gg4="109.0dip" />
+        <X.03GZ n1:layout_width="272.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="16.0dip" gfv="16.0dip" gg1="2.0dip" gg4="272.0dip" />
+        <LinearLayout n1:orientation="horizontal" n1:layout_width="272.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip">
+            <X.03GZ n1:layout_width="126.0dip" n1:layout_height="16.0dip" gfv="16.0dip" gg1="2.0dip" gg4="126.0dip" />
+            <View n1:layout_width="0.0dip" n1:layout_height="16.0dip" n1:layout_weight="1.0" />
+            <X.03GZ n1:layout_width="126.0dip" n1:layout_height="16.0dip" gfv="16.0dip" gg1="2.0dip" gg4="126.0dip" />
+        </LinearLayout>
+        <X.03GZ n1:layout_width="272.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="14.0dip" gfv="16.0dip" gg1="2.0dip" gg4="272.0dip" />
+    </LinearLayout>
+</com.bytedance.tux.skeleton.TuxSkeletonLayout>

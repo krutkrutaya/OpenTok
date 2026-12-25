@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:orientation="horizontal" n1:id="@id/obo" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <X.031h n1:id="@id/giy" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center_vertical" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginStart="2.0dip" bzt="?d7r" c0a="?fav" />
+    </LinearLayout>
+    <FrameLayout n1:id="@id/obm" n1:background="@drawable/dsh" n1:visibility="gone" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:layout_marginStart="56.0dip">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center" n1:id="@id/nea" n1:layout_width="16.0dip" n1:layout_height="16.0dip" bzt="?dsv" c0a="?f_u" />
+    </FrameLayout>
+    <FrameLayout n1:id="@id/obn" n1:background="@drawable/dsh" n1:visibility="gone" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:layout_marginStart="84.0dip">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center" n1:id="@id/neb" n1:layout_width="16.0dip" n1:layout_height="16.0dip" bzt="?dsv" c0a="?f_u" />
+    </FrameLayout>
+</FrameLayout>

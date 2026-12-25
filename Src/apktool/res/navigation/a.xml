@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/rtz" app:fz7="@id/rtl"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <action android:id="@id/bqt" app:brq="@id/rts" app:fno="@id/rtl" app:fnp="true" />
+    <fragment android:name="com.bytedance.android.livesdk.comp.impl.pcs.business.foundation.serviceplus.onboarding.fragment.stateful.PcsOnboardingFrontFragment" android:id="@id/rtl">
+        <argument android:name="params" app:bd_="com.bytedance.android.livesdk.comp.api.pcs.data.model.PcsServicePlusOptinPageParams" app:fho="true" />
+        <action android:id="@id/bqs" app:brq="@id/rto" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/bqq" app:brq="@id/rtm" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/bqr" app:brq="@id/rtn" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/bqo" app:brq="@id/rth" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/bqp" app:brq="@id/rti" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+    </fragment>
+    <fragment android:name="com.bytedance.android.livesdk.comp.impl.pcs.business.foundation.serviceplus.onboarding.fragment.PcsOnboardingIndustryFragment" android:id="@id/rto">
+        <action android:id="@id/br2" app:brq="@id/rtm" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" app:fno="@id/rto" app:fnp="true" />
+        <action android:id="@id/br3" app:brq="@id/rtn" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" app:fno="@id/rto" app:fnp="true" />
+        <action android:id="@id/br1" app:brq="@id/rth" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" app:fno="@id/rto" app:fnp="true" />
+    </fragment>
+    <fragment android:name="com.bytedance.android.livesdk.comp.impl.pcs.business.foundation.serviceplus.onboarding.fragment.step.PcsOnboardingIDSelectionFragment" android:id="@id/rtm" />
+    <fragment android:name="com.bytedance.android.livesdk.comp.impl.pcs.business.foundation.serviceplus.onboarding.fragment.step.PcsOnboardingBioIntroFragment" android:id="@id/rtf" />
+    <fragment android:name="com.bytedance.android.livesdk.comp.impl.pcs.business.foundation.serviceplus.onboarding.fragment.step.PcsOnboardingDMIntroFragment" android:id="@id/rtj" />
+    <fragment android:name="com.bytedance.android.livesdk.comp.impl.pcs.business.foundation.serviceplus.onboarding.fragment.step.PcsOnboardingVerificationIntroFragment" android:id="@id/rtu" />
+    <fragment android:name="com.bytedance.android.livesdk.comp.impl.pcs.business.foundation.serviceplus.onboarding.fragment.step.PcsOnboardingIdentityFragment" android:id="@id/rtn">
+        <action android:id="@id/bqy" app:brq="@id/rth" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/bqz" app:brq="@id/rtl" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+    </fragment>
+    <fragment android:name="com.bytedance.android.livesdk.comp.impl.pcs.business.foundation.serviceplus.onboarding.fragment.showcase.PcsOnboardingConfigFragment" android:id="@id/rth">
+        <action android:id="@id/bq8" app:brq="@id/rtr" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/bq7" app:brq="@id/rtp" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/bq5" app:brq="@id/rtl" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/bq6" app:brq="@id/rtn" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+    </fragment>
+    <fragment android:name="com.bytedance.android.livesdk.comp.impl.pcs.business.foundation.serviceplus.onboarding.fragment.stateful.PcsOnboardingMultiSKUFragment" android:id="@id/rtr">
+        <action android:id="@id/brq" app:brq="@id/rtp" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/brp" app:brq="@id/rth" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+    </fragment>
+    <fragment android:name="com.bytedance.android.livesdk.comp.impl.pcs.business.foundation.serviceplus.onboarding.fragment.step.PcsOnboardingIntroFragment" android:id="@id/rtp">
+        <action android:id="@id/bra" app:brq="@id/rtt" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/br4" app:brq="@id/rtg" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/br7" app:brq="@id/rtk" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/br8" app:brq="@id/rtq" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/br_" app:brq="@id/rts" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/br5" app:brq="@id/rth" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/br9" app:brq="@id/rtr" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/br6" app:brq="@id/rti" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+    </fragment>
+    <fragment android:name="com.bytedance.android.livesdk.comp.impl.pcs.business.foundation.serviceplus.onboarding.fragment.showcase.PcsOnboardingSuggestedQuestionsFragment" android:id="@id/rtt">
+        <action android:id="@id/bse" app:brq="@id/rtv" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/bsa" app:brq="@id/rtk" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/bsd" app:brq="@id/rts" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/bsc" app:brq="@id/rtq" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/bsb" app:brq="@id/rtp" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/bs_" app:brq="@id/rti" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/bs9" app:brq="@id/rtg" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+    </fragment>
+    <fragment android:name="com.bytedance.android.livesdk.comp.impl.pcs.business.foundation.serviceplus.onboarding.fragment.showcase.PcsOnboardingChatBuilderFragment" android:id="@id/rtg">
+        <action android:id="@id/bq3" app:brq="@id/rtt" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/bq4" app:brq="@id/rtv" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/bpz" app:brq="@id/rtk" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/bq1" app:brq="@id/rtq" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/bq2" app:brq="@id/rts" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/bq0" app:brq="@id/rtp" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/bpy" app:brq="@id/rti" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+    </fragment>
+    <fragment android:name="com.bytedance.android.livesdk.comp.impl.pcs.business.foundation.serviceplus.onboarding.fragment.showcase.PcsOnboardingWelcomeMessageFragment" android:id="@id/rtv">
+        <action android:id="@id/bsm" app:brq="@id/rts" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/bsk" app:brq="@id/rtk" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/bsl" app:brq="@id/rtq" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/bsn" app:brq="@id/rtt" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/bsj" app:brq="@id/rti" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+    </fragment>
+    <fragment android:name="com.bytedance.android.livesdk.comp.impl.pcs.business.foundation.serviceplus.onboarding.fragment.showcase.PcsOnboardingFormFragment" android:id="@id/rtk">
+        <action android:id="@id/bql" app:brq="@id/rtq" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/bqm" app:brq="@id/rts" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/bqk" app:brq="@id/rtp" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/bqn" app:brq="@id/rtv" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/bqj" app:brq="@id/rti" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+    </fragment>
+    <fragment android:name="com.bytedance.android.livesdk.comp.impl.pcs.business.foundation.serviceplus.onboarding.fragment.showcase.PcsOnboardingKYBFragment" android:id="@id/rtq">
+        <action android:id="@id/brf" app:brq="@id/rts" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/bre" app:brq="@id/rtp" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/brd" app:brq="@id/rti" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+    </fragment>
+    <fragment android:name="com.bytedance.android.livesdk.comp.impl.pcs.business.foundation.serviceplus.onboarding.fragment.step.PcsOnboardingResultFragment" android:id="@id/rts">
+        <action android:id="@id/brw" app:brq="@id/rtq" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/brx" app:brq="@id/rtv" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/brv" app:brq="@id/rtp" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+    </fragment>
+    <fragment android:name="com.bytedance.android.livesdk.comp.impl.pcs.business.foundation.serviceplus.onboarding.fragment.showcase.PcsOnboardingContinueFragment" android:id="@id/rti">
+        <action android:id="@id/bqd" app:brq="@id/rtl" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/bqe" app:brq="@id/rtp" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/bqg" app:brq="@id/rtt" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/bqh" app:brq="@id/rtv" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/bqc" app:brq="@id/rtk" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/bqf" app:brq="@id/rtq" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+        <action android:id="@id/bqb" app:brq="@id/rtg" app:bum="@anim/li" app:bv8="@anim/lk" app:fnm="@anim/ld" app:fnn="@anim/ll" />
+    </fragment>
+</navigation>

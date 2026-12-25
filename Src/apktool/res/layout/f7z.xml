@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/gl6" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/hj9" n1:background="?ew" n1:paddingLeft="24.0dip" n1:paddingRight="24.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="56.0dip" n1:paddingHorizontal="24.0dip" c5d="sac">
+        <LinearLayout n1:layout_gravity="center" n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+            <X.01de n1:layout_gravity="center" n1:id="@id/trash_bin_icon" n1:layout_width="28.0dip" n1:layout_height="28.0dip" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:layout_gravity="center_vertical" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@string/hmr" gcz="bjs" />
+        </LinearLayout>
+    </FrameLayout>
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/ln8" n1:visibility="gone" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:layout_marginBottom="121.0dip" n1:contentDescription="hide icon" n1:importantForAccessibility="no" c5d="sac" c5j="sac" c62="sac" gdn="@raw/icon_chevron_down_obtuse_fill" gdq="24.0dip" gdw="true" ge3="24.0dip" ggv="?a0s" />
+    <FrameLayout n1:id="@id/wj3" n1:clickable="false" n1:layout_width="fill_parent" n1:layout_height="125.0dip" c5d="sac">
+        <FrameLayout n1:id="@id/lja" n1:visibility="gone" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:layout_marginStart="12.0dip">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:textColorHint="?a0p" n1:gravity="center" n1:layout_gravity="end" n1:id="@id/lj_" n1:background="@drawable/aqd" n1:paddingLeft="12.0dip" n1:paddingTop="12.0dip" n1:paddingRight="12.0dip" n1:paddingBottom="12.0dip" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="9.0dip" n1:text="@null" n1:drawableLeft="@raw/icon_collage_quadruple" n1:drawablePadding="8.0dip" n1:contentDescription="@null" gcz="bkv" />
+        </FrameLayout>
+        <androidx.recyclerview.widget.RecyclerView n1:id="@id/thumbnail_recycler_view" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginStart="58.0dip" />
+    </FrameLayout>
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/y12" n1:visibility="gone" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:layout_marginBottom="114.0dip" n1:contentDescription="show icon" c5d="sac" c5j="sac" c62="sac" gdn="@raw/icon_chevron_up_fill" gdq="16.0dip" gdw="true" ge3="16.0dip" ggv="?f7" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="16.0dip" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:background="@drawable/flh" n1:layout_width="58.0dip" n1:layout_height="58.0dip" n1:backgroundTint="?c9d">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/tv_item_icon" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_disco_ball" gdw="true" ggv="?f8i" />
+        <FrameLayout n1:layout_gravity="end|bottom" n1:id="@id/k7b" n1:background="@drawable/drr" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginBottom="11.0dip" n1:layout_marginEnd="11.0dip">
+            <FrameLayout n1:layout_gravity="center" n1:background="@drawable/efi" n1:layout_width="12.0dip" n1:layout_height="12.0dip">
+                <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center" n1:layout_width="9.5dip" n1:layout_height="9.5dip" bzt="?ex4" c0a="?g9k" />
+            </FrameLayout>
+        </FrameLayout>
+    </FrameLayout>
+    <LinearLayout n1:layout_gravity="center_vertical" n1:orientation="vertical" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="16.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?fan" n1:id="@id/tv_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5e="@id/tv_sub_title" c62="sac" c66="sac" gcz="bjs" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?fap" n1:id="@id/tv_sub_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c62="sac" c66="@id/tv_title" gcz="bk_" />
+    </LinearLayout>
+</LinearLayout>

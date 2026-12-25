@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/vq6" n1:paddingLeft="16.0dip" n1:paddingTop="12.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:paddingHorizontal="16.0dip" n1:paddingVertical="12.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/vqd" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.tux.input.TuxTextView n1:id="@id/vqa" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Recommended" c62="sac" c66="sac" gcz="bks" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/vqc" n1:paddingTop="5.5dip" n1:paddingBottom="5.5dip" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:textAlignment="viewStart" n1:layout_marginEnd="8.0dip" n1:labelFor="@id/vq_" n1:paddingVertical="5.5dip" c5k="@id/vq_" c62="sac" c65="@id/vqa" gcz="bjs" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/vq7" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:textAlignment="viewStart" c5k="@id/vq_" c62="sac" c65="@id/vqc" gcz="bkg" />
+        <X.0326 n1:enabled="true" n1:id="@id/vq_" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:checked="true" c5d="@id/vqc" c5j="sac" c66="@id/vqc" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <View n1:background="?a1e" n1:layout_width="fill_parent" n1:layout_height="1.0dip" n1:layout_marginTop="10.0dip" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/vq9" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a36" n1:id="@id/vq8" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:textAlignment="viewStart" n1:layout_marginStart="32.0dip" c62="sac" c65="@id/vq9" gcz="bkc" />
+</LinearLayout>

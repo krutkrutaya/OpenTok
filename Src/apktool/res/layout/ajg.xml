@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:paddingTop="6.0dip" n1:paddingBottom="2.0dip" n1:visibility="gone" n1:layout_width="112.0dip" n1:layout_height="112.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.widget.RadiusLayout n1:id="@id/g5m" n1:layout_width="fill_parent" n1:layout_height="fill_parent" bpb="@dimen/d9">
+        <X.0321 n1:layout_gravity="center" n1:id="@id/g5k" n1:layout_width="fill_parent" n1:layout_height="fill_parent" bc0="ff9" fn6="?c_" fn7="ffb" frv="@dimen/d9" />
+        <com.bytedance.tux.widget.RadiusLayout n1:id="@id/g5n" n1:background="?ex" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <X.03Iu n1:layout_gravity="center" n1:id="@id/g__" n1:visibility="gone" n1:layout_width="32.0dip" n1:layout_height="32.0dip" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/g_9" n1:visibility="gone" n1:layout_width="22.0dip" n1:layout_height="22.0dip" gdn="@raw/icon_exclamation_mark_circle" ggv="?f6" />
+        <FrameLayout n1:layout_gravity="start|top" n1:id="@id/pm5" n1:visibility="gone" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginStart="4.0dip">
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/noq" n1:visibility="visible" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:contentDescription="@null" gdn="@raw/icon_live_photo" ggv="?a0p" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/nor" n1:visibility="gone" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:contentDescription="@null" gdn="@raw/icon_live_photo_slash" ggv="?a0p" />
+        </FrameLayout>
+    </com.bytedance.tux.widget.RadiusLayout>
+    <include n1:id="@id/g6s" n1:layout_width="wrap_content" n1:layout_height="wrap_content" layout="@layout/akq" />
+</FrameLayout>

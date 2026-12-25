@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="@drawable/azz" n1:paddingLeft="16.0dip" n1:paddingTop="12.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="16.0dip" n1:paddingVertical="12.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/user_row_container" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5j="sac" c62="sac" c66="sac">
+        <X.037n n1:id="@id/lkg" n1:layout_width="48.0dip" n1:layout_height="48.0dip" bc0="ff9" c62="sac" c66="sac" fn6="@drawable/erw" frc="true" gin="false" />
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/w9j" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:layout_marginStart="12.0dip" bzt="?d8e" c5d="@id/lkg" c5j="sac" c66="@id/lkg" g6b="?fav" />
+        <X.030i n1:textColor="?f8i" n1:ellipsize="end" n1:id="@id/user_name" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:singleLine="true" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" c5_="true" c5k="@id/w9j" c5s="0.0" c61="@id/lkg" c66="@id/lkg" style="@style/a_x" />
+        <X.030i n1:textColor="?f8p" n1:ellipsize="end" n1:id="@id/user_tag" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:maxLines="2" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" c5_="true" c5k="@id/w9j" c5s="0.0" c61="@id/lkg" c65="@id/user_name" style="@style/a_v" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <View n1:id="@id/q63" n1:background="?f3l" n1:layout_width="0.0dip" n1:layout_height="0.5dip" n1:layout_marginTop="12.0dip" c5j="sac" c62="sac" c65="@id/user_row_container" />
+    <X.030i n1:textColor="?f8i" n1:id="@id/q62" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:text="@null" n1:layout_marginEnd="12.0dip" c5k="@id/q69" c62="@id/q63" c65="@id/q63" style="@style/a_l" />
+    <X.03A0 n1:id="@id/q69" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" c5j="sac" c65="@id/q63" />
+</androidx.constraintlayout.widget.ConstraintLayout>

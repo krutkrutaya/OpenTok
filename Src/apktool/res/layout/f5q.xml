@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:layout_gravity="bottom" n1:id="@id/e7o" n1:visibility="gone" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <LinearLayout n1:orientation="vertical" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <X.033d n1:textSize="11.0dip" n1:textColor="@color/d6" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/tvVideoSegmentDes" n1:layout_width="fill_parent" n1:layout_height="36.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="8.0dip" n1:text="@null" n1:maxLines="2" n1:shadowColor="?pz" n1:shadowRadius="2.0" n1:lineSpacingExtra="2.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c29="false" />
+            <X.033b n1:id="@id/videoRecyclerView" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" bwj="16.0dip" c2z="16.0dip" c4p="16.0dip" />
+            <FrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip">
+                <X.0nc0 n1:layout_gravity="center_vertical" n1:id="@id/cry" n1:layout_width="10.0dip" n1:layout_height="2.0dip" n1:layout_marginLeft="38.0dip" n1:layout_marginStart="38.0dip" c21="false" fri="10.0dip" gik="true" />
+            </FrameLayout>
+        </LinearLayout>
+    </FrameLayout>
+    <FrameLayout n1:layout_gravity="bottom" n1:id="@id/y3s" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="52.0dip">
+        <X.0nc0 n1:layout_gravity="top" n1:layout_width="fill_parent" n1:layout_height="0.5dip" g0d="true" />
+        <X.033h n1:layout_gravity="start|center" n1:id="@id/n7b" n1:padding="5.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:src="@drawable/c8g" n1:scaleType="centerInside" n1:layout_marginStart="16.0dip" />
+        <X.033d n1:textSize="17.0sp" n1:textStyle="bold" n1:textColor="?f6" n1:layout_gravity="center" n1:id="@id/y43" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" />
+        <X.033h n1:layout_gravity="end|center" n1:id="@id/n8x" n1:padding="5.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginRight="16.0dip" n1:src="@drawable/c8h" n1:scaleType="centerInside" n1:layout_marginEnd="16.0dip" />
+    </FrameLayout>
+</FrameLayout>

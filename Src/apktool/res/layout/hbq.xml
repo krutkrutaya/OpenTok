@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:tag="layout/ttlive_item_pcs_form_field_0" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?fan" n1:id="@id/tv_field_label" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="4.0dip" gcz="bke" />
+    <View n1:id="@id/view_input_field" n1:background="@drawable/at6" n1:layout_width="fill_parent" n1:layout_height="36.0dip" />
+</LinearLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/voice_suggest_avatar_container" n1:layout_width="59.0dip" n1:layout_height="59.0dip" n1:contentDescription="@null" c5j="sac" c62="sac" c66="sac">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c5r="0.78125" c5s="0.6470588" c62="sac" c66="sac" c6c="0.734375">
+            <X.0353 n1:id="@id/voice_suggest_avatar_top" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:importantForAccessibility="no" bw5="@drawable/erw" c5i="1:1" c5j="sac" c5s="0.3478261" c62="sac" c66="sac" c6c="0.5106383" fn6="@drawable/erw" frc="true" />
+            <X.0353 n1:id="@id/voice_suggest_avatar_middle" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:importantForAccessibility="no" bw5="@drawable/erw" c5i="1:1" c5j="sac" c65="@id/voice_suggest_avatar_top" c6c="0.4255319" fn6="@drawable/erw" frc="true" />
+            <X.0353 n1:id="@id/voice_suggest_avatar_bottom" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:importantForAccessibility="no" bw5="@drawable/erw" c5d="sac" c5i="1:1" c62="sac" c6c="0.4255319" fn6="@drawable/erw" frc="true" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.030i n1:textSize="13.0sp" n1:textColor="?cce" n1:ellipsize="end" n1:gravity="center" n1:id="@id/zo0" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" n1:text="@null" n1:maxLines="2" n1:includeFontPadding="false" n1:alpha="0.6" bdf="13.0sp" bdg="10.0sp" bdi="1.0sp" bdj="uniform" c5_="true" c5d="sac" c5j="sac" c62="sac" c65="@id/voice_suggest_avatar_container" style="@style/rv" />
+</androidx.constraintlayout.widget.ConstraintLayout>

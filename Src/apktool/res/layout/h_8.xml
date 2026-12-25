@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="16.0dip" n1:layout_marginBottom="6.0dip" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="12.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/dkh" n1:background="@drawable/dy7" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <LinearLayout n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <X.030i n1:textSize="10.0sp" n1:textColor="@color/a1m" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/xe2" n1:paddingBottom="1.0dip" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:maxWidth="84.0dip" n1:maxLines="1" n1:shadowColor="@color/a6l" n1:shadowDx="0.0" n1:shadowDy="1.0" n1:shadowRadius="2.0" n1:layout_marginStart="4.0dip" style="@style/aa0" />
+        <X.030i n1:textSize="10.0sp" n1:textColor="@color/bd" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/xde" n1:paddingBottom="1.0dip" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:maxLines="1" n1:shadowColor="@color/a6l" n1:shadowDx="0.0" n1:shadowDy="1.0" n1:shadowRadius="2.0" n1:layout_weight="1.0" n1:layout_marginStart="3.0dip" style="@style/aa0" />
+        <X.038L n1:id="@id/kxe" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:layout_marginTop="1.0dip" n1:layout_marginBottom="1.0dip" n1:layout_weight="0.0" n1:layout_marginStart="4.0dip" n1:layout_marginVertical="1.0dip" />
+        <LinearLayout n1:gravity="start|center" n1:orientation="horizontal" n1:id="@id/tray_combo_multiple_view" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:layout_weight="0.0" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="4.0dip">
+            <X.030i n1:textSize="8.0sp" n1:textColor="@color/bd" n1:gravity="center" n1:id="@id/tray_multiple" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:includeFontPadding="false" n1:shadowColor="@color/a0x" n1:shadowDx="0.0" n1:shadowDy="1.0" n1:shadowRadius="1.0" />
+            <X.030i n1:textSize="10.0sp" n1:textColor="@color/bd" n1:id="@id/g2e" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:includeFontPadding="false" n1:shadowColor="@color/a0x" n1:shadowDx="0.0" n1:shadowDy="1.0" n1:shadowRadius="1.0" n1:layout_marginStart="1.0dip" />
+        </LinearLayout>
+        <X.030i n1:textSize="9.0sp" n1:textColor="@color/bd" n1:ellipsize="end" n1:id="@id/k1p" n1:background="@drawable/dwu" n1:paddingBottom="1.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:shadowColor="@color/a0x" n1:shadowDx="0.0" n1:shadowDy="1.0" n1:shadowRadius="1.0" n1:layout_weight="0.0" n1:paddingStart="6.0dip" n1:paddingEnd="4.0dip" />
+    </LinearLayout>
+</FrameLayout>

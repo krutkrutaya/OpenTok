@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns="">
+    <item>
+        <shape>
+            <solid n1:color="?bml"
+              xmlns:n1="http://schemas.android.com/apk/res/android" />
+            <corners n2:topLeftRadius="4.0dip" n2:topRightRadius="4.0dip" n2:bottomLeftRadius="4.0dip" n2:bottomRightRadius="4.0dip"
+              xmlns:n2="http://schemas.android.com/apk/res/android" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <solid n3:color="@color/pq"
+              xmlns:n3="http://schemas.android.com/apk/res/android" />
+            <corners n4:topLeftRadius="4.0dip" n4:topRightRadius="4.0dip" n4:bottomLeftRadius="4.0dip" n4:bottomRightRadius="4.0dip"
+              xmlns:n4="http://schemas.android.com/apk/res/android" />
+            <padding n5:top="8.0dip" n5:bottom="8.0dip"
+              xmlns:n5="http://schemas.android.com/apk/res/android" />
+        </shape>
+    </item>
+</layer-list>

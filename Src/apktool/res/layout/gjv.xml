@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_gravity="start|center" n1:layout_width="wrap_content" n1:layout_height="36.0dip" c5d="sac" c62="sac" c66="sac" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/fpt" n1:background="@drawable/epl" n1:layout_width="fill_parent" n1:layout_height="36.0dip" n1:layout_marginStart="@dimen/wb" n1:layout_marginEnd="@dimen/wb" c5d="sac" c62="sac" c66="sac">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/to_guest_profile_container" n1:layout_width="0.0dip" n1:layout_height="fill_parent" c5_="true" c5d="sac" c5k="@id/m23" c62="sac" c66="sac" c6_="wrap">
+            <X.0354 n1:id="@id/na0" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginStart="8.0dip" c5d="sac" c5k="@id/fqc" c62="sac" c66="sac" g_f="14.0dip" />
+            <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/fqc" n1:clipChildren="true" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_marginStart="6.0dip" c5_="true" c5d="sac" c5j="sac" c61="@id/na0" c66="sac" c6_="wrap" c6v="12.0dip">
+                <X.030j n1:textColor="?c9l" n1:ellipsize="end" n1:gravity="start|center" n1:id="@id/tv_user_name" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:minWidth="0.0dip" n1:maxLines="1" n1:includeFontPadding="false" c5_="true" c5d="sac" c5k="@id/tv_host_tag" c5u="1.0" c62="sac" c66="sac" c6_="wrap" style="@style/sg" />
+                <X.0329 n1:textSize="9.0sp" n1:textColor="?cce" n1:ellipsize="end" n1:gravity="center" n1:id="@id/tv_host_tag" n1:background="@drawable/dyn" n1:paddingTop="1.0dip" n1:paddingBottom="1.0dip" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:minWidth="0.0dip" n1:text="@null" n1:maxLines="1" n1:paddingStart="4.0dip" n1:paddingEnd="4.0dip" n1:layout_marginStart="4.0dip" c5_="true" c5d="sac" c5j="sac" c5u="2.0" c61="@id/tv_user_name" c66="sac" c6_="wrap" style="@style/aa3" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/m23" n1:background="@drawable/f4y" n1:layout_width="48.0dip" n1:layout_height="32.0dip" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="2.0dip" bzt="?cuf" c00="0.5" c0a="?f_m" c0d="0.3334" c5d="sac" c5j="sac" c61="@id/to_guest_profile_container" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

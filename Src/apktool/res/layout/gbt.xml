@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <RelativeLayout n1:layout_width="fill_parent" n1:layout_height="36.0dip">
+        <FrameLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/wdm" n1:background="@drawable/cgk" n1:layout_width="fill_parent" n1:layout_height="36.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip">
+            <X.030O n1:layout_gravity="start|center" n1:id="@id/nw3" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="12.0dip" n1:src="@drawable/c4s" n1:layout_marginStart="12.0dip" />
+            <X.0xoG n1:textColor="@color/vf" n1:textColorHint="#59ffffff" n1:gravity="start|center" n1:layout_gravity="center_vertical" n1:id="@id/tv_search" n1:background="@null" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="36.0dip" n1:layout_marginRight="30.0dip" n1:hint="@null" n1:lines="1" n1:inputType="text" n1:imeOptions="actionSearch" n1:textCursorDrawable="@drawable/dky" n1:textAlignment="viewStart" n1:layout_marginStart="36.0dip" n1:layout_marginEnd="30.0dip" style="@style/ai9" />
+            <ImageButton n1:layout_gravity="end|center" n1:id="@id/ef4" n1:background="@drawable/c4p" n1:visibility="gone" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_margin="6.0dip" />
+        </FrameLayout>
+        <X.10Yi n1:textColor="@color/vf" n1:gravity="center" n1:id="@id/tv_search_action" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:maxWidth="100.0dip" n1:text="@string/fs2" n1:maxLines="1" n1:layout_toRightOf="@id/wdm" n1:layout_centerVertical="true" n1:layout_toEndOf="@id/wdm" style="@style/ai9" />
+        <X.0323 n1:textColor="@color/yh" n1:gravity="start|center" n1:id="@id/tv_cancel_action" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginRight="16.0dip" n1:text="@string/fs2" n1:layout_alignParentRight="true" n1:layout_centerVertical="true" n1:textAlignment="viewStart" n1:layout_marginEnd="16.0dip" n1:layout_alignParentEnd="true" style="@style/ai9" />
+    </RelativeLayout>
+</LinearLayout>

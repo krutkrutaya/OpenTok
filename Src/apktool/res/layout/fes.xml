@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.tux.widget.RadiusLayout n1:id="@id/voice_button_click_area" n1:background="?a11" n1:focusable="true" n1:visibility="gone" n1:clickable="true" n1:layout_width="46.0dip" n1:layout_height="46.0dip" fp6="?a1e" fp9="@dimen/vp" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/voice_icon" n1:layout_width="46.0dip" n1:layout_height="46.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_mic_fill" gdq="20.0dip" ge3="20.0dip" ggv="?a30" />
+</com.bytedance.tux.widget.RadiusLayout>

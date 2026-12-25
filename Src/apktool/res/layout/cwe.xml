@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:background="?a0z" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/q5u" n1:layout_width="fill_parent" n1:layout_height="44.0dip" />
+    <ScrollView n1:paddingLeft="@dimen/wb" n1:paddingTop="@dimen/vx" n1:paddingRight="@dimen/wb" n1:scrollbars="none" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:fillViewport="true" n1:paddingHorizontal="@dimen/wb">
+        <LinearLayout n1:orientation="vertical" n1:id="@id/q5h" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.031L n1:textColor="?a22" n1:gravity="center" n1:layout_gravity="center_vertical" n1:id="@id/zpg" n1:layout_width="fill_parent" n1:layout_height="44.0dip" n1:text="@string/glu" n1:layout_weight="1.0" gc9="qcv" gca="x7g" gcz="bjs" />
+</LinearLayout>

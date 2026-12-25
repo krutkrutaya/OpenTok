@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <HorizontalScrollView n1:layout_gravity="center_horizontal" n1:paddingBottom="12.0dip" n1:visibility="visible" n1:scrollbars="none" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:fillViewport="true" n1:paddingStart="12.0dip" n1:paddingEnd="12.0dip" c62="sac" c66="sac">
+        <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <LinearLayout n1:orientation="horizontal" n1:id="@id/top_row" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="fill_parent" />
+            <LinearLayout n1:orientation="horizontal" n1:id="@id/e7z" n1:paddingTop="10.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="fill_parent" />
+        </LinearLayout>
+    </HorizontalScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

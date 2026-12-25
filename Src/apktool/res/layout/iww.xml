@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/e32" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:id="@id/nwy" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:src="?a2o" n1:importantForAccessibility="no" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tv_recover_message" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="8.0dip" n1:text="" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5d="sac" c5k="@id/uu3" c62="sac" c66="sac" c6s="16.0dip" gcz="bkc" />
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/uu3" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="16.0dip" c5d="@id/tv_recover_message" c5j="sac" c66="@id/tv_recover_message">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/yt1" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_spinner_normal" ggv="?a33" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:layout_gravity="center_vertical" n1:id="@id/utw" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="" n1:layout_marginStart="4.0dip" gcz="bkc" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

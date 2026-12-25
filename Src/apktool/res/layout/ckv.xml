@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:paddingTop="10.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingEnd="10.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/i7k" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:contentDescription="@null" n1:layout_marginStart="20.0dip" n1:layout_marginEnd="20.0dip" c5e="@id/s72" c5k="@id/topic_title" c62="sac" c66="sac" gdn="@raw/icon_3_lines_horizontal_2" ggv="?a38" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/topic_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:textAlignment="viewStart" n1:layout_marginEnd="10.0dip" c5e="@id/s72" c5k="@id/unpin_button" c61="@id/i7k" c66="sac" gcz="bjw" />
+    <X.031L n1:id="@id/unpin_button" n1:layout_width="40.0dip" n1:layout_height="40.0dip" c5e="@id/s72" c5j="sac" c61="@id/topic_title" c66="sac" gca="x7g" ge1="@raw/icon_trash_bin" />
+    <View n1:id="@id/s72" n1:layout_width="0.0dip" n1:layout_height="10.0dip" c5e="@id/xe6" c5j="sac" c62="@id/sac" />
+    <View n1:id="@id/xe6" n1:background="?a1f" n1:layout_width="0.0dip" n1:layout_height="1.0dip" c5d="sac" c5j="sac" c62="@id/topic_title" />
+</androidx.constraintlayout.widget.ConstraintLayout>

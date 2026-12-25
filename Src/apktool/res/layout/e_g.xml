@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/ogh" n1:background="?a0k" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/lpw" n1:background="@drawable/cuf" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginLeft="12.0dip" n1:layout_marginRight="12.0dip" n1:translationX="8.0dip" n1:translationY="-16.0dip" n1:layout_marginHorizontal="12.0dip" c5d="@id/lpy" c5j="sac" c62="sac" c66="@id/lpy" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a31" n1:id="@id/lpy" n1:paddingTop="27.5dip" n1:paddingBottom="27.5dip" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:translationX="8.0dip" n1:translationY="-16.0dip" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="10.0dip" n1:paddingVertical="27.5dip" c5d="@id/lpx" c5k="@id/lpx" c62="@id/lpw" c66="@id/lpx" gcz="bjh" />
+    <ImageView n1:id="@id/lpx" n1:layout_width="50.0dip" n1:layout_height="28.0dip" n1:src="@drawable/cug" n1:contentDescription="notification_setting_page_auth_guide_switch" n1:translationX="8.0dip" n1:translationY="-16.0dip" c5d="@id/jzw" c5j="@id/jzw" c62="@id/jzw" c66="@id/jzw" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:gravity="center|top" n1:id="@id/eoo" n1:layout_width="276.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="9.0dip" n1:text="@null" c5j="sac" c62="sac" c65="@id/jzw" gcz="bjh" />
+    <ImageView n1:layout_width="276.0dip" n1:layout_height="140.0dip" n1:layout_marginTop="12.0dip" n1:src="@drawable/cue" n1:contentDescription="auth_guide_bubble_image" c5j="sac" c62="sac" c65="@id/eoo" />
+    <X.01de n1:id="@id/jzw" n1:layout_width="100.0dip" n1:layout_height="100.0dip" n1:layout_marginTop="100.0dip" c5j="sac" c66="sac" fc2="true" fcc="true" fce="@raw/tux_lottie_common_ug_authorization_guidance" />
+</androidx.constraintlayout.widget.ConstraintLayout>

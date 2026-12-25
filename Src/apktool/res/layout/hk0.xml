@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <include n1:id="@id/f9f" n1:layout_width="fill_parent" n1:layout_height="wrap_content" layout="@layout/hjt" />
+    <X.030i n1:textColor="?faq" n1:ellipsize="end" n1:id="@id/ozi" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" n1:maxLines="2" c62="sac" c65="@id/f9f" style="@style/rx" />
+    <X.1L5g n1:id="@id/upgrade_one_task_view" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vl" c5w="sac" c60="sac" c65="@id/f9f" />
+    <X.1L5g n1:id="@id/upgrade_two_task_view" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vl" c5w="sac" c60="sac" c65="@id/upgrade_one_task_view" />
+    <X.1L5g n1:id="@id/upgrade_three_task_view" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vl" c5w="sac" c60="sac" c65="@id/upgrade_two_task_view" />
+    <X.0isE n1:id="@id/upgrade_one_func_view" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" c5w="sac" c60="sac" c65="@id/f9f" />
+</androidx.constraintlayout.widget.ConstraintLayout>

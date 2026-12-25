@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/q2k" n1:background="@drawable/ccc" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/d3i" />
+    <X.033T n1:id="@id/zxy" n1:layout_width="fill_parent" n1:layout_height="40.0dip" g0z="@null" g14="jxf" g1_="?a1c" g1d="e21" g1e="2.0dip" g1g="0.0dip" g1h="0.0dip" g1i="k2f" g1p="?a30" g1t="@style/rz" g1u="?a33" />
+    <View n1:id="@id/top_line" n1:background="?a1e" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+    <FrameLayout n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0">
+        <androidx.viewpager2.widget.ViewPager2 n1:id="@id/viewpager" n1:saveEnabled="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <X.034B n1:layout_gravity="center" n1:id="@id/kuk" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+    </FrameLayout>
+</LinearLayout>

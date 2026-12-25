@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1IPi n1:id="@id/z96" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <X.039w n1:id="@id/tv_text" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="7.0dip" c5e="@id/d8j" c5j="sac" c62="sac" c66="sac" c68="s6t" />
+    <com.ss.android.ugc.aweme.avatar.AvatarComponentView n1:id="@id/d8j" n1:layout_width="160.0dip" n1:layout_height="160.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/tv_text" />
+</androidx.constraintlayout.widget.ConstraintLayout>

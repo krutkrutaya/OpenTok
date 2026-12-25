@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <X.0Axs n1:layout_gravity="center" n1:id="@id/ugc_video_texture" n1:layout_width="fill_parent" n1:layout_height="fill_parent"
+      xmlns:n1="http://schemas.android.com/apk/res/android" />
+    <com.bytedance.lighten.loader.SmartImageView n2:id="@id/ugc_video_cover" n2:background="?a1d" n2:layout_width="fill_parent" n2:layout_height="fill_parent"
+      xmlns:n2="http://schemas.android.com/apk/res/android" />
+    <com.bytedance.tux.icon.TuxIconView n3:layout_gravity="end|top" n3:id="@id/ugc_video_play" n3:layout_width="16.0dip" n3:layout_height="16.0dip" n3:layout_marginTop="8.0dip" n3:layout_marginEnd="8.0dip"
+      xmlns:n3="http://schemas.android.com/apk/res/android" />
+</merge>

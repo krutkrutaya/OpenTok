@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="drawable" name="bhx">@drawable/bhy</item>
+    <item type="drawable" name="bi6">@drawable/bi7</item>
+    <item type="drawable" name="bia">@drawable/bg8</item>
+    <item type="drawable" name="bib">@drawable/bid</item>
+    <item type="drawable" name="bif">@drawable/big</item>
+</resources>

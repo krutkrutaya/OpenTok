@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.1274 n1:orientation="vertical" n1:id="@id/thm" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.12Ci n1:id="@id/fnp" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5j="sac" c62="sac" c66="sac" gdn="@raw/icon_map_pin" />
+    <com.bytedance.tux.widget.RadiusLayout n1:id="@id/tr1" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="36.0dip" n1:layout_marginEnd="16.0dip" bpb="@dimen/d7" c5j="sac" c62="sac" c65="@id/fnp">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:background="?c6" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="48.0dip" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/tqz" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" c5d="sac" c5k="@id/tqy" c62="sac" c66="sac" gcz="bk_" />
+            <X.120Z n1:id="@id/tqy" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c66="sac" fd2="ydc" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.bytedance.tux.widget.RadiusLayout>
+    <LinearLayout n1:gravity="top" n1:orientation="vertical" n1:id="@id/pns" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="40.0dip" c5j="sac" c62="sac" c65="@id/fnp">
+        <X.032S n1:id="@id/sty" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="28.0dip" n1:overScrollMode="never" n1:paddingStart="16.0dip" n1:paddingEnd="8.0dip" />
+    </LinearLayout>
+    <LinearLayout n1:id="@id/vei" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="-11.0dip" c5j="sac" c62="sac" c65="@id/fnp">
+        <X.032S n1:id="@id/veh" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="28.0dip" />
+    </LinearLayout>
+</X.1274>

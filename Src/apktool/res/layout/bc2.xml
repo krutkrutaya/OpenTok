@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="horizontal" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="0.0dip" n1:layout_height="122.0dip" n1:layout_weight="0.3">
+        <View n1:id="@id/top_skeleton_1" n1:background="?c6" n1:layout_width="fill_parent" n1:layout_height="96.0dip" c5j="sac" c62="sac" c66="sac" />
+        <View n1:id="@id/onn" n1:background="?c6" n1:layout_width="0.0dip" n1:layout_height="18.0dip" n1:layout_marginTop="@dimen/wb" n1:layout_weight="0.5" c5k="@id/wam" c62="sac" c65="@id/top_skeleton_1" />
+        <View n1:id="@id/wam" n1:layout_width="0.0dip" n1:layout_height="18.0dip" n1:layout_marginTop="@dimen/wb" n1:layout_weight="0.5" c5j="sac" c61="@id/onn" c65="@id/top_skeleton_1" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="0.0dip" n1:layout_height="122.0dip" n1:layout_weight="0.3" n1:layout_marginStart="@dimen/wb">
+        <View n1:id="@id/top_skeleton_2" n1:background="?c6" n1:layout_width="fill_parent" n1:layout_height="96.0dip" c5j="sac" c62="sac" c66="sac" />
+        <View n1:id="@id/ono" n1:background="?c6" n1:layout_width="0.0dip" n1:layout_height="18.0dip" n1:layout_marginTop="@dimen/wb" n1:layout_weight="0.5" c5k="@id/wan" c62="sac" c65="@id/top_skeleton_2" />
+        <View n1:id="@id/wan" n1:layout_width="0.0dip" n1:layout_height="18.0dip" n1:layout_marginTop="@dimen/wb" n1:layout_weight="0.5" c5j="sac" c61="@id/ono" c65="@id/top_skeleton_2" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="0.0dip" n1:layout_height="122.0dip" n1:layout_weight="0.3" n1:layout_marginStart="@dimen/wb">
+        <View n1:id="@id/top_skeleton_3" n1:background="?c6" n1:layout_width="fill_parent" n1:layout_height="96.0dip" c5j="sac" c62="sac" c66="sac" />
+        <View n1:id="@id/onp" n1:background="?c6" n1:layout_width="0.0dip" n1:layout_height="18.0dip" n1:layout_marginTop="@dimen/wb" n1:layout_weight="0.5" c5k="@id/wao" c62="sac" c65="@id/top_skeleton_3" />
+        <View n1:id="@id/wao" n1:layout_width="0.0dip" n1:layout_height="18.0dip" n1:layout_marginTop="@dimen/wb" n1:layout_weight="0.5" c5j="sac" c61="@id/onp" c65="@id/top_skeleton_3" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="0.0dip" n1:layout_height="122.0dip" n1:layout_weight="0.1" n1:layout_marginStart="@dimen/wb">
+        <View n1:id="@id/top_skeleton" n1:background="?c6" n1:layout_width="fill_parent" n1:layout_height="96.0dip" c5j="sac" c62="sac" c66="sac" />
+        <View n1:id="@id/onm" n1:background="?c6" n1:layout_width="fill_parent" n1:layout_height="18.0dip" n1:layout_marginTop="@dimen/wb" c5j="sac" c62="sac" c65="@id/top_skeleton" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

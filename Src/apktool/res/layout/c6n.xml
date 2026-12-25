@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_horizontal" n1:layout_gravity="center" n1:orientation="vertical" n1:id="@id/df2" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="17.0dip" n1:maxWidth="260.0dip">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/m2p" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:layout_marginBottom="8.0dip" />
+        <X.08X6 n1:gravity="center" n1:id="@id/message_tv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="220.0dip" />
+    </LinearLayout>
+</FrameLayout>

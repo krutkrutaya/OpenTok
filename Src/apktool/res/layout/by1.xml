@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="16.0dip" n1:layout_marginHorizontal="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.03GZ n1:id="@id/mge" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c62="sac" c66="sac" gfw="true">
+        <View n1:visibility="invisible" n1:layout_width="72.0dip" n1:layout_height="72.0dip" />
+    </X.03GZ>
+    <X.031t n1:id="@id/title_placeholder" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="8.0dip" n1:layout_marginRight="8.0dip" n1:layout_marginHorizontal="8.0dip" c5e="@id/zm4" c5j="sac" c61="@id/mge" c66="@id/mge" c68="s6t" gfw="true" gfx="100%" />
+    <X.031t n1:id="@id/zm4" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" c5d="@id/mge" c5j="@id/title_placeholder" c62="@id/title_placeholder" c65="@id/title_placeholder" gfw="true" gfx="60%" />
+</androidx.constraintlayout.widget.ConstraintLayout>

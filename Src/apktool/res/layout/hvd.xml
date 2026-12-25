@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/itk" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_margin="8.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1Ohf n1:textColor="?fan" n1:textColorHint="?fav" n1:gravity="start" n1:id="@id/itl" n1:background="@null" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:scrollHorizontally="false" n1:inputType="textMultiLine" n1:textAlignment="viewStart" c5e="@id/orn" c5j="sac" c62="sac" c66="sac" style="@style/a_y" />
+    <X.01Y5 n1:id="@id/orn" n1:layout_width="fill_parent" n1:layout_height="wrap_content" bf4="e21" boi="itl" />
+    <X.030i n1:textColor="?cc5" n1:id="@id/iuu" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" c5d="sac" c5k="@id/iuv" c65="@id/orn" c67="1.0" style="@style/aa1" />
+    <X.030i n1:textColor="?cc5" n1:id="@id/iuv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" c5d="sac" c5k="@id/iut" c65="@id/orn" c67="1.0" style="@style/aa1" />
+    <X.030i n1:textColor="?cc5" n1:id="@id/iut" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" c5d="sac" c5j="sac" c65="@id/orn" c67="1.0" style="@style/aa1" />
+</androidx.constraintlayout.widget.ConstraintLayout>

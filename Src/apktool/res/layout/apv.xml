@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/eyg" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0">
+        <X.0cLz n1:id="@id/ets" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="matrix" />
+        <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <FrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/eyi" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+                <LinearLayout n1:layout_gravity="end" n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:layout_marginEnd="@dimen/vl">
+                    <FrameLayout n1:layout_gravity="center_vertical" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:layout_marginEnd="@dimen/vi">
+                        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/est" n1:visibility="gone" n1:layout_width="@dimen/vt" n1:layout_height="@dimen/vt" />
+                        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/esu" n1:visibility="gone" n1:layout_width="@dimen/vt" n1:layout_height="@dimen/vt" />
+                    </FrameLayout>
+                    <FrameLayout n1:layout_gravity="center_vertical" n1:id="@id/eyk" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+                </LinearLayout>
+                <FrameLayout n1:layout_width="@dimen/vt" n1:layout_height="@dimen/vt" />
+            </FrameLayout>
+            <FrameLayout n1:id="@id/eye" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+            <FrameLayout n1:id="@id/eyh" n1:padding="16.0dip" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+            <View n1:background="?od" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+            <FrameLayout n1:id="@id/ett" n1:paddingLeft="16.0dip" n1:paddingTop="12.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="16.0dip" n1:paddingVertical="12.0dip" />
+        </LinearLayout>
+    </FrameLayout>
+    <FrameLayout n1:id="@id/euu" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+</LinearLayout>

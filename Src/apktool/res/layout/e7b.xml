@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ss.android.ugc.aweme.base.widget.FixedRatioFrameLayout n1:layout_width="fill_parent" n1:layout_height="0.0dip" bxz="k2u" gjp="0.75" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:id="@id/ngm" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" />
+    <ImageView n1:layout_gravity="center" n1:id="@id/ngn" n1:background="?a0j" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" n1:contentDescription="@null" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:gravity="center_vertical" n1:id="@id/tv_draft_entrance_count_new" n1:background="@drawable/bkr" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="18.0dip" n1:layout_marginTop="8.0dip" n1:text="@null" n1:paddingStart="7.0dip" n1:paddingEnd="7.0dip" n1:layout_marginStart="8.0dip" gcz="bks" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a0g" n1:id="@id/tv_draft_entrance_count" n1:background="@drawable/bkj" n1:paddingTop="1.0dip" n1:paddingBottom="1.0dip" n1:layout_width="wrap_content" n1:layout_height="18.0dip" n1:layout_marginTop="8.0dip" n1:text="@null" n1:paddingStart="4.0dip" n1:paddingEnd="4.0dip" n1:layout_marginStart="8.0dip" gcz="bkh" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a0s" n1:layout_gravity="bottom" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="12.0dip" n1:text="@null" n1:maxLines="1" n1:layout_marginStart="8.0dip" gcz="bke" />
+</com.ss.android.ugc.aweme.base.widget.FixedRatioFrameLayout>

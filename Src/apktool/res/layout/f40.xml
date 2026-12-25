@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:baselineAligned="false" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/upper_area" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" n1:translationZ="0.0dip">
+        <include n1:id="@id/d97" n1:layout_width="wrap_content" n1:layout_height="wrap_content" layout="@layout/f48" />
+        <include n1:id="@id/qjv" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginStart="12.0dip" layout="@layout/f3v" />
+    </LinearLayout>
+    <X.1M8Y n1:id="@id/video_area_layout" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" n1:translationZ="-1.0dip" />
+    <include n1:id="@id/f00" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" n1:translationZ="0.0dip" layout="@layout/f3s" />
+    <View n1:id="@id/xe6" n1:background="?a1e" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="@dimen/bck" n1:layout_marginTop="18.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" />
+</LinearLayout>

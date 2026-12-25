@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.039t n1:id="@id/cfd" n1:layout_width="120.0dip" n1:layout_height="120.0dip" n1:layout_marginTop="20.0dip" n1:adjustViewBounds="true" n1:transformPivotX="60.0dip" n1:transformPivotY="120.0dip" c5j="sac" c62="sac" c65="@id/ndg" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?es" n1:id="@id/cgm" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/wb" n1:text="@null" c5j="sac" c62="sac" c65="@id/cfd" gcz="bjk" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?es" n1:id="@id/cgj" n1:paddingBottom="12.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/w5" n1:text="@null" c5e="@id/wkh" c5j="sac" c62="sac" c65="@id/cgm" gcz="bjq" />
+    <Space n1:id="@id/e8j" n1:layout_width="fill_parent" n1:layout_height="24.0dip" c65="@id/wkh" />
+    <X.01Y7 n1:id="@id/caf" n1:layout_width="0.0dip" n1:layout_height="0.0dip" boi="cfd,cgm,cgj,e8j" />
+    <X.1Hgy n1:id="@id/wkh" n1:layout_width="fill_parent" n1:layout_height="84.0dip" n1:layout_marginTop="16.0dip" c65="@id/cgj" />
+</androidx.constraintlayout.widget.ConstraintLayout>

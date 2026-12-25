@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/cq_" n1:background="@drawable/bf6" n1:focusable="true" n1:clickable="true" n1:layout_width="wrap_content" n1:layout_height="26.0dip" n1:paddingStart="@dimen/w7" n1:paddingEnd="@dimen/w9" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/mhr" n1:visibility="gone" n1:clickable="false" n1:layout_width="13.0dip" n1:layout_height="13.0dip" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/lyr" n1:visibility="gone" n1:layout_width="13.0dip" n1:layout_height="13.0dip" n1:importantForAccessibility="no" gdq="13.0dip" ge3="13.0dip" />
+    </FrameLayout>
+    <LinearLayout n1:layout_gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/obq" n1:layout_width="wrap_content" n1:layout_height="26.0dip" n1:paddingStart="@dimen/w5">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:layout_gravity="start|center" n1:id="@id/text_prefix" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:singleLine="true" n1:textDirection="locale" n1:textAlignment="viewStart" gcz="bke" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:layout_gravity="start|center" n1:id="@id/text_prefix_divider" n1:visibility="gone" n1:layout_width="10.0dip" n1:layout_height="wrap_content" n1:text="·" n1:maxLines="1" n1:singleLine="true" gcz="bke" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="start|center" n1:layout_gravity="start|center" n1:id="@id/text_title" n1:visibility="gone" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:singleLine="true" n1:textDirection="locale" n1:textAlignment="viewStart" gcz="bke" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="start|center" n1:layout_gravity="start|center" n1:id="@id/text_suffix" n1:visibility="gone" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:singleLine="true" n1:textDirection="locale" n1:textAlignment="viewStart" gcz="bke" />
+    </LinearLayout>
+</LinearLayout>

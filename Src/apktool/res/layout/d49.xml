@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:layout_gravity="end|bottom" n1:id="@id/wqt" n1:background="?a2s" n1:visibility="invisible" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="@dimen/a6e" n1:alpha="0.0" n1:elevation="2.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/wqu" n1:paddingLeft="16.0dip" n1:paddingTop="10.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="10.0dip" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:paddingHorizontal="16.0dip" n1:paddingVertical="10.0dip">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/wqs" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_chevron_down_double" ggv="?a39" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a39" n1:layout_gravity="center_vertical" n1:id="@id/wqr" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="0.5dip" gcz="bjs" />
+    </LinearLayout>
+</LinearLayout>

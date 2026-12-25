@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center_horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="24.0dip" n1:text="@null" n1:textAlignment="center" n1:layout_marginHorizontal="16.0dip" gcz="bjh" />
+    <X.035u n1:id="@id/xoy" n1:layout_width="wrap_content" n1:layout_height="84.0dip" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/e3w" n1:background="?cj" n1:layout_width="327.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="24.0dip" n1:layout_marginTop="20.0dip" n1:layout_marginRight="24.0dip" n1:layout_marginBottom="55.0dip" n1:layout_marginHorizontal="24.0dip">
+        <FrameLayout n1:layout_gravity="center_horizontal" n1:orientation="horizontal" n1:id="@id/d9w" n1:layout_width="205.0dip" n1:layout_height="96.0dip" n1:layout_marginTop="24.0dip" n1:layout_marginBottom="8.0dip">
+            <com.ss.android.ugc.aweme.base.ui.SmartAvatarImageView n1:layout_gravity="start|top" n1:id="@id/r8d" n1:layout_width="72.0dip" n1:layout_height="72.0dip" bw5="@raw/icon_color_default_avatar" fn6="@raw/icon_color_default_avatar" />
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="start|bottom" n1:id="@id/r8e" n1:background="?a1g" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:layout_marginBottom="9.0dip" n1:layout_marginStart="22.0dip" n1:elevation="1.0dip" gdn="@raw/icon_plus_small" gdq="11.599976dip" ge3="11.599976dip" ggv="?cb" />
+            <com.ss.android.ugc.aweme.base.ui.SmartAvatarImageView n1:layout_gravity="end|top" n1:id="@id/s44" n1:layout_width="72.0dip" n1:layout_height="72.0dip" bbz="@raw/icon_color_default_avatar" />
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|bottom" n1:id="@id/s46" n1:background="?a1g" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:layout_marginBottom="9.0dip" n1:layout_marginEnd="22.0dip" n1:elevation="1.0dip" gdn="@raw/icon_plus_small" gdq="11.599976dip" ge3="11.599976dip" ggv="?cb" />
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_horizontal" n1:id="@id/qk3" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:layout_marginTop="23.0dip" n1:alpha="0.0" gdn="@raw/icon_arrow_left_right" gdq="28.0dip" ge3="28.0dip" ggv="?oa" />
+        </FrameLayout>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:layout_gravity="center_horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="20.0dip" n1:layout_marginRight="20.0dip" n1:layout_marginBottom="24.0dip" n1:text="@null" n1:maxLines="3" n1:textAlignment="center" n1:layout_marginHorizontal="20.0dip" gcz="bkc" />
+    </LinearLayout>
+</LinearLayout>

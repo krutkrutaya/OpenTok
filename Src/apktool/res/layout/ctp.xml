@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0vU6 n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:background="@drawable/cbm" n1:paddingTop="24.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="20.0dip" n1:paddingStart="24.0dip" n1:paddingEnd="24.0dip" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" n1:elevation="6.0dip" n1:clipToOutline="true">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/m7x" n1:layout_width="fill_parent" n1:layout_height="wrap_content" gcz="bjl" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:gravity="center" n1:id="@id/m7w" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" gcz="bk_" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/m7v" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:layout_marginTop="12.0dip" gcz="bka" />
+    </LinearLayout>
+</X.0vU6>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat n1:gravity="center" n1:layout_gravity="center" n1:orientation="horizontal" n1:id="@id/piz" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/zx3" n1:layout_width="wrap_content" n1:layout_height="55.0dip" n1:minHeight="53.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:id="@id/zyp" n1:visibility="visible" n1:text="@null" c5d="sac" c5j="sac" c62="sac" c66="sac" gcz="bjo" style="@style/ah9" />
+        <View n1:id="@id/zx8" n1:background="@drawable/bz0" n1:visibility="gone" n1:layout_width="8.0dip" n1:layout_height="8.0dip" n1:layout_marginTop="13.0dip" n1:layout_marginEnd="6.0dip" c5j="sac" c66="sac" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:id="@id/tv_tab_dot_count" n1:background="@drawable/d8s" n1:paddingLeft="5.0dip" n1:paddingRight="5.0dip" n1:visibility="gone" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="16.0dip" n1:layout_marginTop="10.0dip" n1:minWidth="16.0dip" n1:maxLines="1" n1:paddingHorizontal="5.0dip" c5j="sac" c66="sac" gcz="bkg" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.appcompat.widget.LinearLayoutCompat>

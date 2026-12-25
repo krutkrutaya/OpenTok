@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/fqk" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/pkq" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5w="sac" c60="sac" c66="sac">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/nma" n1:visibility="gone" n1:layout_width="72.0dip" n1:layout_height="72.0dip" n1:layout_marginBottom="20.0dip" />
+        <ImageView n1:id="@id/nmk" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="180.0dip" n1:layout_marginBottom="20.0dip" n1:scaleType="fitEnd" n1:adjustViewBounds="true" />
+        <X.030i n1:gravity="center" n1:id="@id/tv_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginBottom="12.0dip" n1:layout_marginHorizontal="32.0dip" />
+        <X.030i n1:gravity="center" n1:id="@id/tv_message" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginHorizontal="32.0dip" />
+    </LinearLayout>
+    <X.0367 n1:layout_gravity="center_horizontal" n1:id="@id/ec6" n1:layout_width="250.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="300.0dip" c5w="sac" c60="sac" c66="sac" style="@style/a9e" />
+    <X.034a n1:id="@id/pur" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

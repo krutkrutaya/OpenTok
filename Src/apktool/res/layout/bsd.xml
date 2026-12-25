@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_gravity="bottom" n1:layout_width="fill_parent" n1:layout_height="1.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0A9K n1:layout_gravity="bottom" n1:id="@id/d2m" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:alpha="0.0" bxx="?a1l" />
+    <com.ss.android.ugc.aweme.feed.widget.LineProgressBar n1:id="@id/osk" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <X.0A9l n1:id="@id/video_player_progress" n1:layout_width="fill_parent" n1:layout_height="fill_parent" fpu="?f7" fpv="1.0dip" />
+</FrameLayout>

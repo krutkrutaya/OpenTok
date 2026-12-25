@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:id="@id/hqh" n1:paddingTop="5.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.17QQ n1:id="@id/vdz" n1:clickable="false" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:checked="false" n1:layout_alignParentStart="true" />
+    <X.030i n1:textColor="@color/ff" n1:id="@id/tv_detection_question_content" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="5.0dip" n1:layout_toEndOf="@id/vdz" style="@style/a_i" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/zge" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_below="@id/vdz" n1:paddingStart="20.0dip" />
+</RelativeLayout>

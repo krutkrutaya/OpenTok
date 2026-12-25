@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:background="@drawable/bv4" n1:padding="8.0dip" n1:layout_width="wrap_content" n1:layout_height="60.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:layout_width="44.0dip" n1:layout_height="44.0dip">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/zak" n1:background="?a2w" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/zal" n1:background="@drawable/bv5" n1:visibility="gone" n1:layout_width="44.0dip" n1:layout_height="44.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_map_thumbtack_fill" gdq="20.0dip" ge3="20.0dip" ggv="?a1e" />
+    </FrameLayout>
+    <LinearLayout n1:orientation="vertical" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:layout_marginStart="8.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/zan" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxLines="1" gcz="bka" />
+        <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/zaj" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_weight="1.0" gcz="bkg" gey="11.0dip" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/zam" n1:visibility="gone" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="2.0dip" gdn="@raw/icon_lock_fill" ggv="?a1d" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/zai" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:importantForAccessibility="no" n1:layout_marginStart="2.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

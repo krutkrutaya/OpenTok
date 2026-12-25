@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0DSJ n1:id="@id/uqj" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <LinearLayout n1:orientation="vertical" n1:id="@id/yzf" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/r9c" n1:layout_width="fill_parent" n1:layout_height="@dimen/bdc" n1:layout_below="@id/yzf" />
+        <X.0BWt n1:orientation="vertical" n1:id="@id/unp" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_below="@id/r9c">
+            <X.08dJ n1:id="@id/vpj" n1:background="?a0t" n1:layout_width="fill_parent" n1:layout_height="fill_parent" gd0="true" gf6="rwp">
+                <X.0DUk n1:orientation="vertical" n1:id="@id/wqi" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                    <include layout="@layout/f1d" />
+                </X.0DUk>
+            </X.08dJ>
+        </X.0BWt>
+    </LinearLayout>
+    <ViewStub n1:id="@id/rii" n1:layout="@layout/f00" n1:layout_width="200.0dip" n1:layout_height="wrap_content" n1:layout_marginBottom="44.0dip" n1:minWidth="178.0dip" n1:layout_alignParentBottom="true" n1:layout_centerHorizontal="true" />
+    <X.0BMs n1:id="@id/view_homepage_bottom_toast" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="44.0dip" n1:layout_alignParentBottom="true" />
+    <ViewStub n1:id="@id/view_homepage_bottom_ProfileNotice_toast" n1:visibility="gone" n1:layout="@layout/f01" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="44.0dip" n1:layout_alignParentBottom="true" />
+    <ViewStub n1:id="@id/view_homepage_bottom_profile_ay_toast" n1:visibility="gone" n1:layout="@layout/euj" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="44.0dip" n1:layout_alignParentBottom="true" />
+    <FrameLayout n1:id="@id/une" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_alignParentBottom="true" n1:layout_centerHorizontal="true" />
+    <ViewStub n1:id="@id/view_homepage_bottom_photo_mode_notice_toast" n1:layout="@layout/f09" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="52.0dip" n1:layout_alignParentBottom="true" n1:layout_centerHorizontal="true" />
+    <X.0BN3 n1:id="@id/view_reward_notice" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="56.0dip" n1:layout_alignParentBottom="true" bid="Start earning free gifts today." bif="@drawable/d3q" big="Join" bii="TikTok Rewards" />
+    <X.0BN3 n1:id="@id/view_ba_growth_notice" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="56.0dip" n1:layout_alignParentBottom="true" bid="You 've been invited to join Business Account" bif="@drawable/d3k" big="Join" bii="Join Business Account!" />
+    <ViewStub n1:id="@id/r86" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="56.0dip" n1:layout_alignParentBottom="true" />
+    <ViewStub n1:id="@id/r85" n1:layout="@layout/eyh" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_alignParentBottom="true" />
+    <ViewStub n1:id="@id/view_stub_create_effect_button" n1:layout="@layout/bwz" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="44.0dip" n1:layout_alignParentBottom="true" />
+</X.0DSJ>

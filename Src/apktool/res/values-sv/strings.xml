@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gi_">Aktivera</string>
+    <string name="gia">%1$s fungerar inte om du inte aktiverar Google Play-tjänster.</string>
+    <string name="gib">Aktivera Google Play-tjänster</string>
+    <string name="gic">Installera</string>
+    <string name="gid">%1$s kan inte köras utan Google Play-tjänsterna, som saknas på enheten.</string>
+    <string name="gie">Hämta Google Play-tjänster</string>
+    <string name="gif">Tillgänglighet för Google Plays tjänster</string>
+    <string name="gig">Fel på Google Play-tjänster</string>
+    <string name="gih">Det har uppstått ett fel mellan %1$s och Google Play-tjänsterna. Försök igen.</string>
+    <string name="gii">%1$s fungerar inte utan Google Play-tjänsterna, som inte stöds på enheten.</string>
+    <string name="gij">Uppdatera</string>
+    <string name="gik">%1$s kan inte köras om du inte uppdaterar Google Play-tjänsterna.</string>
+    <string name="gil">Uppdatera Google Play-tjänster</string>
+    <string name="gim">%1$s kan inte köras utan Google Play-tjänster, och dessa uppdateras för närvarande.</string>
+    <string name="gin">En ny version av Google Play-tjänster krävs. Den uppdateras automatiskt inom kort.</string>
+    <string name="nqs">@android:string/ok</string>
+</resources>

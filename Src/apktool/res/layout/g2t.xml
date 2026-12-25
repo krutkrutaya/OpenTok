@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/tako_assem_title_bar_root" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:animateLayoutChanges="true" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/frw" n1:layout_width="wrap_content" n1:layout_height="fill_parent" c5d="sac" c5e="@id/xe5" c62="sac" c66="sac">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/fry" n1:layout_width="44.0dip" n1:layout_height="44.0dip" n1:layout_marginStart="6.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac">
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/tako_title_left" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:importantForAccessibility="no" c5d="sac" c5j="sac" c62="sac" c66="sac" gdn="@raw/icon_chevron_expand_up_left_and_down_right_small" ggv="?a30" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/frx" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="fill_parent" c5d="sac" c5j="sac" c62="sac" c66="sac">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a31" n1:id="@id/f5n" n1:paddingLeft="8.0dip" n1:paddingRight="8.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@string/fs2" n1:paddingHorizontal="8.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" gcz="bjs" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.01Y5 n1:id="@id/tako_title_right_barrier" n1:layout_width="wrap_content" n1:layout_height="wrap_content" bf4="ywk" boi="m5c,tako_title_new_chat,tako_title_right_container" />
+    <androidx.appcompat.widget.LinearLayoutCompat n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/pqg" n1:layout_width="wrap_content" n1:layout_height="fill_parent" c5e="@id/xe5" c5j="sac" c62="sac" c66="sac">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/tako_title_icon" n1:layout_width="26.0dip" n1:layout_height="26.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/tako_title_content" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="4.0dip" gcz="bjl" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/tako_select_content_inner" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bjl" />
+    </androidx.appcompat.widget.LinearLayoutCompat>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center" n1:id="@id/tako_select_content" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="136.0dip" n1:layout_marginTop="14.0dip" n1:layout_marginRight="136.0dip" n1:text="@null" n1:maxLines="1" n1:layout_marginHorizontal="136.0dip" c5j="sac" c62="sac" c66="sac" gcz="bjl" />
+    <View n1:id="@id/tako_title_actions_background" n1:visibility="gone" n1:layout_width="128.0dip" n1:layout_height="44.0dip" n1:layout_marginEnd="6.0dip" c5e="@id/xe5" c5j="sac" c66="sac" />
+    <X.01de n1:id="@id/m5c" n1:visibility="gone" n1:layout_width="40.0dip" n1:layout_height="44.0dip" n1:src="@drawable/dd3" n1:scaleType="centerInside" c5e="@id/xe5" c5k="@id/tako_title_new_chat" c66="sac" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/e1s" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="fill_parent" c5e="@id/xe5" c5k="@id/tako_title_right_container" c61="@id/frw" c66="sac">
+        <X.039s n1:id="@id/tako_bot_title_icon" n1:layout_width="26.0dip" n1:layout_height="26.0dip" n1:importantForAccessibility="no" bw5="?c_" c5d="sac" c62="sac" c66="sac" fn6="?c_" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/e1u" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="4.0dip" c61="@id/tako_bot_title_icon" c66="@id/tako_bot_title_icon" gcz="bjl" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/e1l" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:layout_marginTop="3.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="4.0dip" c61="@id/tako_bot_title_icon" c65="@id/e1u" gdn="@raw/icon_at" ggv="?a33" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/e1k" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c61="@id/e1l" c65="@id/e1u" gcz="bkc" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/tako_title_right_container" n1:visibility="gone" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="44.0dip" n1:layout_height="44.0dip" n1:layout_marginEnd="6.0dip" c5d="sac" c5j="sac" c66="sac">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/tako_title_right" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:importantForAccessibility="no" c5d="sac" c5j="sac" c62="sac" c66="sac" gdn="@raw/icon_x_mark_small" ggv="?a30" />
+        <X.039x n1:layout_gravity="center" n1:id="@id/tako_title_unread_msg_dot" n1:visibility="gone" n1:layout_width="8.0dip" n1:layout_height="8.0dip" c5e="@id/tako_title_right" c5j="@id/tako_title_right" c61="@id/tako_title_right" c66="@id/tako_title_right" gc3="i2e" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/tako_title_new_chat" n1:visibility="gone" n1:layout_width="40.0dip" n1:layout_height="44.0dip" n1:importantForAccessibility="no" c5e="@id/xe5" c5k="@id/tako_title_right_container" c66="sac" gdn="@raw/icon_pen_on_paper" gdq="24.0dip" ge3="24.0dip" ggv="?a30" />
+    <View n1:id="@id/xe5" n1:background="?od" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="0.5dip" c5d="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/ml9" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.02Kn n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <androidx.recyclerview.widget.RecyclerView n1:id="@id/v1m" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c53="@null" />
+        <X.05hh n1:id="@id/v1l" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c53="@null" gec="k2n" />
+        <X.033v n1:id="@id/v1h" n1:background="@android:color/transparent" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:stateListAnimator="@null" bu3="0.0dip">
+            <X.1WG9 n1:id="@id/v1i" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="@dimen/al0" c7g="wpw|jgf" g6i="false">
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/v1j" n1:padding="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/al0" n1:text="@null" n1:letterSpacing="0.01" gcz="bk0" />
+                <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/v1k" n1:layout_width="fill_parent" n1:layout_height="@dimen/al0" c57="spm" />
+            </X.1WG9>
+        </X.033v>
+    </X.02Kn>
+</FrameLayout>

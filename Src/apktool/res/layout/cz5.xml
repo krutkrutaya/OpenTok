@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ss.android.ugc.aweme.views.RoundingCornerLayoutLL n1:orientation="vertical" n1:id="@id/gqa" n1:layout_width="180.0dip" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:padding="@dimen/vi" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/iwz" n1:layout_width="56.0dip" n1:layout_height="56.0dip" c5j="sac" c62="sac" c66="sac" fn6="@drawable/cff" frv="@dimen/dz" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center" n1:id="@id/title_tv" n1:paddingLeft="@dimen/w5" n1:paddingRight="@dimen/w5" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vi" n1:maxLines="2" n1:lineSpacingMultiplier="1.0" n1:paddingHorizontal="@dimen/w5" c5e="@id/hmm" c5j="sac" c62="sac" c65="@id/iwz" c68="s6t" gcz="bjw" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="start|center" n1:id="@id/hmm" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:textAlignment="viewStart" c5j="sac" c62="sac" c65="@id/title_tv" gcz="bkg" />
+        <X.031L n1:gravity="center" n1:id="@id/use_effect_btn" n1:layout_width="0.0dip" n1:layout_height="32.0dip" n1:layout_marginTop="@dimen/vi" n1:text="@null" c5d="sac" c5j="sac" c62="sac" c65="@id/hmm" gca="x7g" gcz="bjs" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.ss.android.ugc.aweme.views.RoundingCornerLayoutLL>

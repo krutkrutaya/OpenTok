@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:background="@drawable/fou" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/ra2" n1:layout_width="fill_parent" n1:layout_height="52.0dip" />
+    <X.02Ko n1:id="@id/ucp_size_guide_scroll" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:fillViewport="true" n1:layout_weight="1.0">
+        <LinearLayout n1:orientation="vertical" n1:padding="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <LinearLayout n1:orientation="vertical" n1:id="@id/ucp_size_chart_content" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        </LinearLayout>
+    </X.02Ko>
+</LinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:paddingHorizontal="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/toolbar_icon" n1:layout_width="20.0dip" n1:layout_height="20.0dip" bzt="@drawable/esq" c0a="?g_a" c5d="sac" c62="sac" c66="sac" />
+    <X.030i n1:textColor="?f8i" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/toolbar_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="12.0dip" c5_="true" c5d="sac" c5k="@id/bu0" c5s="0.0" c61="@id/toolbar_icon" c66="sac" style="@style/a_l" />
+    <X.030i n1:textColor="?f8m" n1:ellipsize="end" n1:id="@id/bu0" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginBottom="4.0dip" n1:maxLines="1" c5d="sac" c5k="@id/w9j" c66="sac" style="@style/a_j" />
+    <View n1:id="@id/toolbar_red_dot" n1:background="@drawable/exz" n1:visibility="gone" n1:layout_width="8.0dip" n1:layout_height="8.0dip" n1:layout_marginEnd="8.0dip" c5d="sac" c5k="@id/w9j" c66="sac" />
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/w9j" n1:layout_width="8.0dip" n1:layout_height="16.0dip" bzt="?d8k" c0a="?faq" c5d="sac" c5j="sac" c66="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

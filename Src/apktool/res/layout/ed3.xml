@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/r9c" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5j="sac" c62="sac" c66="sac" />
+    <X.032S n1:id="@id/u97" n1:background="?cb" n1:paddingTop="@dimen/vl" n1:paddingBottom="@dimen/vl" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:paddingVertical="@dimen/vl" c5d="@id/e86" c62="sac" c65="@id/r9c" />
+    <View n1:id="@id/e86" n1:background="?a1e" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_marginBottom="15.0dip" c5e="@id/ip7" c62="sac" />
+    <X.05hh n1:id="@id/j4p" n1:background="?cb" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginTop="137.0dip" c5e="@id/e86" c5j="sac" c62="sac" c65="@id/r9c" gec="k2n" />
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/ip7" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="@dimen/vl" n1:layout_marginRight="@dimen/vl" n1:layout_marginBottom="@dimen/vi" n1:layoutDirection="locale" n1:layout_marginHorizontal="@dimen/vl" c5d="sac">
+        <X.031L n1:enabled="false" n1:id="@id/vtp" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_weight="1.0" n1:layout_marginEnd="@dimen/w5" gc9="o7y" gca="x7g" />
+        <X.031L n1:id="@id/c1e" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_weight="1.0" n1:layout_marginStart="@dimen/w5" gc9="o7y" gca="ufs" />
+    </LinearLayout>
+    <X.05hh n1:id="@id/z0u" n1:background="?cb" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/r9c" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/tux_loading_hud" n1:background="?vo" n1:focusable="true" n1:visibility="gone" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c62="sac" c66="sac">
+        <X.034B n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" c66="sac" c67="0.45" geh="@null" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

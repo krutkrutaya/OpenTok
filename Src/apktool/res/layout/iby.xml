@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <LinearLayout n1:gravity="bottom" n1:orientation="vertical" n1:id="@id/heo" n1:layout_width="fill_parent" n1:layout_height="fill_parent"
+      xmlns:n1="http://schemas.android.com/apk/res/android">
+        <LinearLayout n1:gravity="bottom" n1:orientation="vertical" n1:id="@id/hen" n1:layout_width="fill_parent" n1:layout_height="@dimen/auw">
+            <X.1L99 n1:gravity="center" n1:orientation="horizontal" n1:id="@id/hem" n1:padding="@dimen/auy" n1:layout_width="fill_parent" n1:layout_height="@dimen/auu">
+                <X.0367 n1:id="@id/hep" n1:layout_width="@dimen/ave" n1:layout_height="fill_parent" n1:layout_marginEnd="@dimen/avd" bky="true" c07="@dimen/avc" style="@style/a8e" />
+                <X.0367 n1:textAppearance="@style/sf" n1:textColor="?f92" n1:id="@id/heu" n1:background="?f9a" n1:layout_width="0.0dip" n1:layout_height="fill_parent" bef="?f9a" bky="true" style="@style/oy" />
+            </X.1L99>
+        </LinearLayout>
+    </LinearLayout>
+</merge>

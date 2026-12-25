@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:background="@android:color/transparent" n1:layout_width="fill_parent" n1:layout_height="266.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/rv7" n1:layout_width="wrap_content" n1:layout_height="32.0dip" n1:layout_marginTop="54.0dip" n1:layout_marginStart="12.0dip">
+        <LinearLayout n1:gravity="center_vertical" n1:layout_width="wrap_content" n1:layout_height="28.0dip" n1:layout_weight="0.0">
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/nye" n1:layout_width="32.0dip" n1:layout_height="32.0dip" gdn="@raw/icon_text_stroke" ggv="?f6" />
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/n9t" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:layout_marginStart="12.0dip" gdn="@raw/icon_lines_center_aligned" ggv="?f6" />
+            <View n1:background="?a0q" n1:layout_width="1.0px" n1:layout_height="24.0dip" n1:layout_marginStart="18.0dip" />
+        </LinearLayout>
+        <LinearLayout n1:orientation="vertical" n1:id="@id/khw" n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:layout_weight="1.0" />
+    </LinearLayout>
+    <X.1SHs n1:gravity="center_vertical" n1:id="@id/g1i" n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:layout_marginTop="32.0dip" n1:layout_marginBottom="27.0dip" n1:layout_below="@id/rv7" />
+    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/dj_" n1:layout_width="fill_parent" n1:layout_height="44.0dip" n1:layout_below="@id/g1i" n1:layout_alignParentBottom="true" n1:layout_centerInParent="true" b5o="@integer/u" b5p="@integer/t" b5w="?f6" b5x="?f6" />
+</RelativeLayout>

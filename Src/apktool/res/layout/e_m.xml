@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/m28" n1:layout_width="@dimen/ahc" n1:layout_height="@dimen/ahb" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:id="@id/lyr" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="@dimen/ah_" n1:layout_marginBottom="@dimen/ah_" n1:scaleType="centerInside" n1:layout_marginStart="@dimen/ah_" n1:layout_marginEnd="@dimen/ah_" />
+    <ImageView n1:layout_gravity="end|bottom" n1:id="@id/w_q" n1:visibility="gone" n1:layout_width="@dimen/ahf" n1:layout_height="@dimen/ahf" n1:layout_marginBottom="8.0dip" n1:scaleType="centerInside" n1:layout_marginEnd="8.0dip" />
+</FrameLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.01de n1:id="@id/q1w" n1:visibility="gone" n1:layout_width="100.0dip" n1:layout_height="100.0dip" n1:layout_marginBottom="7.0dip" n1:layout_marginStart="82.0dip" c5d="sac" c62="sac" c66="sac" fc2="true" fcc="false" />
+    <X.01de n1:id="@id/q1y" n1:visibility="gone" n1:layout_width="100.0dip" n1:layout_height="100.0dip" n1:layout_marginBottom="7.0dip" n1:layout_marginStart="221.0dip" c5d="sac" c62="sac" c66="sac" fc2="true" fcc="false" />
+    <X.01de n1:id="@id/q1x" n1:visibility="gone" n1:layout_width="166.0dip" n1:layout_height="166.0dip" n1:layout_marginStart="112.0dip" c5d="sac" c62="sac" c66="sac" fc2="true" fcc="false" />
+</androidx.constraintlayout.widget.ConstraintLayout>

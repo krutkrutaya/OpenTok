@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/or0" n1:visibility="gone" n1:layout_width="39.0dip" n1:layout_height="wrap_content" n1:contentDescription="@null" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/nny" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:layout_marginTop="0.5dip" n1:importantForAccessibility="no" c5j="sac" c62="sac" c66="sac" gdn="@raw/icon_heart_fill" ggv="?a1g" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/ngf" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:layout_marginTop="0.5dip" n1:importantForAccessibility="no" c5j="sac" c62="sac" c66="sac" gdn="@raw/icon_heart" ggv="?a33" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/tv_like_count_new" n1:paddingTop="2.0dip" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="18.0dip" n1:maxLines="1" c5d="sac" c5j="sac" c62="sac" c66="sac" c6_="wrap" gcz="bke" gey="8.0dip" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/lot" n1:paddingBottom="20.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/loj" n1:background="@drawable/axj" n1:padding="5.0dip" n1:layout_width="30.0dip" n1:layout_height="30.0dip" n1:layout_marginTop="12.0dip" n1:contentDescription="back" n1:layout_marginStart="12.0dip" c5d="@id/lou" c62="sac" c66="sac" gdn="@raw/icon_chevron_left_ltr" gdq="20.0dip" ge3="20.0dip" ggv="?a30" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/lou" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="17.0dip" n1:text="@null" n1:textAlignment="center" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" c5j="sac" c62="sac" c66="sac" gcz="bjl" />
+    <androidx.cardview.widget.CardView n1:id="@id/loi" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" bj2="@android:color/transparent" bj3="8.0dip" bj4="0.0dip" bj7="false" bj8="false" bot="0.0dip" c5j="sac" c62="sac" c65="@id/lou">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/loq" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+            <View n1:id="@id/lop" n1:background="?a0k" n1:layout_width="199.0dip" n1:layout_height="320.0dip" c62="sac" c66="sac" />
+            <X.1OWO n1:id="@id/lor" n1:layout_width="199.0dip" n1:layout_height="320.0dip" c62="sac" c66="sac" />
+            <View n1:id="@id/loh" n1:background="@drawable/ato" n1:layout_width="0.0dip" n1:layout_height="86.0dip" c5d="@id/lor" c5j="@id/lor" c62="@id/lor" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/loo" n1:visibility="gone" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:contentDescription="play" c5d="@id/lor" c5j="@id/lor" c62="@id/lor" c66="@id/lor" gdn="@raw/icon_play_fill" gdq="40.0dip" ge3="40.0dip" ggv="?a0s" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:id="@id/lon" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginBottom="11.0dip" n1:maxLines="1" n1:layout_marginStart="11.0dip" n1:layout_marginEnd="8.0dip" c5d="@id/lor" c5k="@id/lom" c5s="0.0" c62="@id/lor" gcz="bjs" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/lom" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:contentDescription="icon play small" n1:layout_marginEnd="4.0dip" c5d="@id/lol" c5k="@id/lol" c66="@id/lol" gdn="@raw/icon_play_small" gdq="16.0dip" ge3="16.0dip" ggv="?f6" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/lol" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="11.0dip" n1:maxLines="1" n1:layout_marginEnd="11.0dip" c5d="@id/lor" c5j="@id/lor" gcz="bkc" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.cardview.widget.CardView>
+    <X.031L n1:gravity="center" n1:id="@id/los" n1:layout_width="0.0dip" n1:layout_height="48.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="24.0dip" n1:layout_marginRight="16.0dip" n1:text="@null" n1:layout_marginHorizontal="16.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/loi" gc5="false" gc9="o7y" gca="ufs" ge1="@raw/icon_post" ggv="?a22" />
+    <X.031L n1:gravity="center" n1:id="@id/lok" n1:layout_width="0.0dip" n1:layout_height="48.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="24.0dip" n1:layout_marginRight="16.0dip" n1:text="@null" n1:layout_marginHorizontal="16.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/loi" gc5="false" gc9="o7y" gca="x7g" ge1="@raw/icon_trash_bin" ggv="?a30" />
+</androidx.constraintlayout.widget.ConstraintLayout>

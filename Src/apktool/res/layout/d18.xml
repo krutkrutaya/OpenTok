@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:background="?a0i" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:layout_gravity="center" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/nsa" n1:focusable="false" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_photoswap" gdw="true" ggv="?a0p" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center_horizontal" n1:layout_gravity="center_horizontal" n1:id="@id/tv_photo_swap_hint" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxWidth="108.0dip" gcz="bju" />
+    </LinearLayout>
+</FrameLayout>

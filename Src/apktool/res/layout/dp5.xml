@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/glc" n1:paddingLeft="12.0dip" n1:paddingTop="12.0dip" n1:paddingRight="12.0dip" n1:paddingBottom="12.0dip" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="12.0dip" n1:paddingVertical="12.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.ss.android.ugc.aweme.avatar.AvatarComponentView n1:id="@id/d9v" n1:layout_width="36.0dip" n1:layout_height="36.0dip" c62="sac" c66="sac" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="8.0dip" c5_="true" c5j="sac" c5s="0.0" c61="@id/d9v" c66="sac" gcz="bke" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="start" n1:id="@id/go7" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" c5_="true" c5j="sac" c5s="0.0" c62="@id/title" c65="@id/title" gcz="bjq" style="@style/ab7" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/g9m" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" c5_="true" c5j="sac" c5s="0.0" c62="@id/go7" c65="@id/go7">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/g9j" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minWidth="17.0dip" c5d="sac" c62="sac" c66="sac" gcz="bkg" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/g89" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="12.0dip" c5d="sac" c61="@id/g9j" c66="sac" gcz="bke" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/tv_like_count" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" c5d="sac" c5j="sac" c66="sac" gcz="bkg" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/ghp" n1:layout_width="fill_parent" n1:layout_height="32.0dip">
+        <X.030i n1:textColor="?fan" n1:ellipsize="end" n1:id="@id/ghw" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_weight="1.0" gcz="bka" />
+        <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/ghs" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:paddingStart="8.0dip">
+            <X.030i n1:textColor="?faq" n1:id="@id/ghu" n1:layout_width="wrap_content" n1:layout_height="wrap_content" style="@style/sd" />
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/ght" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:layout_marginStart="4.0dip" bzt="?d8e" c0a="?faq" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/ghv" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip">
+        <X.0353 n1:id="@id/ghq" n1:layout_width="48.0dip" n1:layout_height="48.0dip" bc0="ff9" frv="8.0dip" />
+        <X.030i n1:textColor="?fap" n1:ellipsize="end" n1:id="@id/ghr" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="2" n1:layout_weight="1.0" n1:layout_marginStart="12.0dip" style="@style/sa" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:paddingLeft="16.0dip" n1:paddingTop="12.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.widget.RadiusLayout n1:layout_gravity="start|center" n1:layout_width="wrap_content" n1:layout_height="wrap_content" bpb="@dimen/d6">
+        <X.031L n1:gravity="start" n1:id="@id/ual" n1:layout_width="160.0dip" n1:layout_height="44.0dip" n1:text="@null" gc9="o7y" gca="gk3" gcz="bjs" />
+    </com.bytedance.tux.widget.RadiusLayout>
+    <com.bytedance.tux.widget.RadiusLayout n1:layout_gravity="end|center" n1:layout_width="wrap_content" n1:layout_height="wrap_content" bpb="@dimen/d6">
+        <X.031L n1:gravity="end" n1:id="@id/zpf" n1:layout_width="160.0dip" n1:layout_height="44.0dip" n1:text="@null" n1:layout_weight="0.0" gc9="o7y" gca="ufs" gcz="bjs" />
+    </com.bytedance.tux.widget.RadiusLayout>
+</FrameLayout>

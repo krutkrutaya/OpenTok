@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/nb0" n1:clickable="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="32.0dip" c5j="sac" c62="sac" c66="sac">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/nb4" n1:layout_width="wrap_content" n1:layout_height="fill_parent" c5d="sac" c62="sac" c66="sac" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:id="@id/tv_banner_sub_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="$7 off $10 (Limited)" n1:maxLines="1" c5_="true" c5d="sac" c5k="@id/m03" c5s="1.0" c61="@id/nb4" c66="sac" gcz="bkh" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/m03" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="12.0dip" c5d="sac" c5j="sac" c66="sac" gdn="@raw/icon_chevron_right_offset_ltr" ggv="?f6" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

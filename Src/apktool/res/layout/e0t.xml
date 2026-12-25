@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/pvl" n1:background="@drawable/cp9" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="52.0dip" n1:paddingStart="16.0dip" n1:paddingEnd="12.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/pvo" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxLines="2" gcz="bka" gey="12.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:id="@id/pvn" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:maxLines="3" gcz="bkg" gey="11.0dip" />
+    </LinearLayout>
+    <X.031L n1:id="@id/pvm" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="124.0dip" n1:minWidth="64.0dip" n1:layout_marginStart="8.0dip" gc9="tiny" gca="ufs" />
+</LinearLayout>

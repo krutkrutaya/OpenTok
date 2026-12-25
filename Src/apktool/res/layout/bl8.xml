@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ss.android.ugc.feed.platform.cell.interact.view.InteractCheckDrawRelativeLayout n1:id="@id/du5" n1:layout_width="wrap_content" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/usx" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_above="@id/so8" n1:layout_alignWithParentIfMissing="true" />
+    <FrameLayout n1:id="@id/so8" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="-40.0dip" n1:layout_alignParentBottom="true" n1:layout_centerHorizontal="true" />
+    <FrameLayout n1:id="@id/yd3" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_alignParentBottom="true" />
+    <X.05uE n1:id="@id/yd4" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_above="@id/usx" n1:layout_alignWithParentIfMissing="true" />
+    <FrameLayout n1:id="@id/bwl" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_alignParentTop="true" n1:layout_marginEnd="16.0dip" n1:layout_alignParentEnd="true" />
+    <Space n1:id="@id/su4" n1:layout_width="1.0dip" n1:layout_height="0.0dip" n1:layout_alignParentBottom="true" />
+    <FrameLayout n1:id="@id/yd0" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_alignParentBottom="true" n1:layout_centerHorizontal="true" />
+    <FrameLayout n1:id="@id/top_caution_container" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_alignParentTop="true" n1:layout_centerHorizontal="true" />
+</com.ss.android.ugc.feed.platform.cell.interact.view.InteractCheckDrawRelativeLayout>

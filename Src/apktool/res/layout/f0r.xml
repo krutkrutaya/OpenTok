@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <RelativeLayout n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:paddingEnd="16.0dip">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/uqe" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_centerVertical="true" n1:contentDescription="@null" n1:layout_alignParentEnd="true" gdn="@raw/icon_x_mark_small" ggv="?a30" />
+    </RelativeLayout>
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:paddingLeft="24.0dip" n1:paddingRight="24.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="24.0dip">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/uqh" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:layout_marginEnd="6.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/uqg" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bk_" />
+    </LinearLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/uqf" n1:paddingLeft="24.0dip" n1:paddingRight="24.0dip" n1:layout_width="wrap_content" n1:layout_height="0.0dip" n1:layout_marginTop="12.0dip" n1:layout_weight="1.0" n1:paddingHorizontal="24.0dip" gcz="bjh" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:id="@id/uqd" n1:paddingLeft="24.0dip" n1:paddingRight="24.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:maxLines="1" n1:paddingHorizontal="24.0dip" gcz="bkc" />
+    <ViewStub n1:id="@id/uqc" n1:layout="@layout/eyq" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/uqi" n1:paddingLeft="24.0dip" n1:paddingRight="24.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="28.0dip" n1:layout_marginBottom="31.0dip" n1:paddingHorizontal="24.0dip" gcz="bkr" />
+</LinearLayout>

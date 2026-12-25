@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0Str n1:id="@id/vertical_gift_bar_panel" n1:background="@drawable/fmg" n1:clipChildren="true" n1:clipToPadding="true" n1:layout_width="@dimen/ayz" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.00DK n1:orientation="horizontal" n1:id="@id/top_guideline" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c66="sac" />
+    <X.0353 n1:id="@id/viewer_wishes_banner" n1:visibility="gone" n1:layout_width="@dimen/ayz" n1:layout_height="@dimen/ayh" c5j="sac" c62="sac" c66="sac" />
+    <X.0RrA n1:id="@id/top_space" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/ayw" c5j="sac" c62="sac" c65="@id/viewer_wishes_banner" />
+    <X.030i n1:textColor="?cce" n1:id="@id/gvp" n1:paddingBottom="4.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5j="sac" c62="sac" c65="@id/top_space" style="@style/sh" />
+    <X.038L n1:id="@id/fu1" n1:visibility="gone" n1:layout_width="12.0dip" n1:layout_height="14.0dip" c5d="@id/gvp" c5j="sac" c62="sac" c66="@id/gvp" />
+    <include n1:id="@id/srm" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5j="sac" c62="sac" c65="@id/gvp" layout="@layout/ii_" />
+    <View n1:theme="@style/a07" n1:id="@id/hxq" n1:background="?f9z" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="@dimen/ayj" n1:layout_marginLeft="@dimen/ayl" n1:layout_marginTop="@dimen/ayk" n1:layout_marginRight="@dimen/ayl" n1:layout_marginHorizontal="@dimen/ayl" c5j="sac" c62="sac" c65="@id/srm" />
+    <X.01Y5 n1:id="@id/top_barrier" n1:layout_width="0.0dip" n1:layout_height="0.0dip" bf4="e21" boi="viewer_wishes_banner,gvp,fu1,top_guideline,top_space,hxq,srm" />
+    <X.0Sts n1:id="@id/vertical_gift_picked_list" n1:paddingBottom="@dimen/ayw" n1:clipChildren="true" n1:clipToPadding="true" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5e="@id/e38" c5j="sac" c5o="wrap" c62="sac" c65="@id/top_barrier" />
+    <X.01Y5 n1:id="@id/e38" n1:visibility="visible" n1:layout_width="0.0dip" n1:layout_height="0.0dip" bf4="APKTOOL_DUPLICATE_id_0x7f0a89b2" boi="e3r,e5_" />
+    <FrameLayout n1:id="@id/e3r" n1:background="@drawable/fmi" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="14.0dip" c5d="sac" c5j="sac" c62="sac">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center" n1:id="@id/e3s" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:scaleType="center" bzt="?d8w" c0a="?cgv" />
+    </FrameLayout>
+    <X.00DK n1:orientation="horizontal" n1:id="@id/e5_" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" />
+</X.0Str>

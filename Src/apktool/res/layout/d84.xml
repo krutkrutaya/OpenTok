@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0bWL n1:id="@id/qcs" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ViewStub n1:layout_gravity="start|bottom" n1:id="@id/view_stub_selected_view" n1:layout="@layout/adi" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    <View n1:layout_gravity="end|bottom" n1:id="@id/ic1" n1:background="@drawable/c2i" n1:visibility="gone" n1:layout_width="62.0dip" n1:layout_height="33.0dip" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f7" n1:gravity="start|center" n1:layout_gravity="end|bottom" n1:id="@id/ic_" n1:background="@null" n1:paddingLeft="7.0dip" n1:paddingRight="7.0dip" n1:paddingBottom="5.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:shadowColor="?eu" n1:shadowDx="0.0" n1:shadowDy="3.0" n1:shadowRadius="6.0" n1:paddingStart="7.0dip" n1:paddingEnd="7.0dip" gcz="bkg" />
+    <View n1:id="@id/xo0" n1:background="@color/t2" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|bottom" n1:id="@id/p8c" n1:visibility="invisible" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginBottom="6.0dip" n1:scaleType="centerInside" n1:contentDescription="live photo icon" n1:layout_marginEnd="6.0dip" gdn="@raw/icon_live_photo" gdq="20.0dip" ge3="20.0dip" ggv="?a0p" />
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="start|top" n1:id="@id/c9n" n1:visibility="gone" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginTop="6.0dip" n1:scaleType="centerInside" n1:contentDescription="age restriction warning" n1:layout_marginStart="6.0dip" gdn="@raw/icon_exclamation_mark_circle" gdq="20.0dip" ge3="20.0dip" ggv="?a0s" />
+    <ViewStub n1:layout_gravity="end|bottom" n1:id="@id/view_stub_live_photo_indicator" n1:layout="@layout/iy1" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="start|top" n1:id="@id/qxh" n1:visibility="gone" n1:layout_width="15.0dip" n1:layout_height="15.0dip" n1:layout_marginTop="5.0dip" n1:layout_marginStart="5.0dip" gdn="@raw/icon_tick_fill" ggv="?f6" />
+    <FrameLayout n1:layout_gravity="end" n1:id="@id/k7_" n1:layout_width="44.0dip" n1:layout_height="44.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:layout_gravity="end" n1:id="@id/mgm" n1:background="@drawable/afh" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="6.0dip" n1:layout_marginRight="6.0dip" n1:layout_marginEnd="6.0dip" gcz="bke" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end" n1:id="@id/mgn" n1:background="@drawable/ac8" n1:visibility="gone" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="6.0dip" n1:layout_marginEnd="6.0dip" gdn="@raw/icon_3pt_plus_circle" gdq="24.0dip" ge3="24.0dip" ggv="?f6" />
+        <FrameLayout n1:layout_gravity="end" n1:id="@id/mgo" n1:background="@drawable/afi" n1:visibility="gone" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="6.0dip" n1:layout_marginEnd="6.0dip">
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:layout_width="20.0dip" n1:layout_height="20.0dip" gdn="@raw/icon_tick_fill_small" gdq="20.0dip" ge3="20.0dip" ggv="?f6" />
+        </FrameLayout>
+        <include n1:visibility="gone" layout="@layout/iy8" />
+    </FrameLayout>
+    <ViewStub n1:layout_gravity="left|bottom" n1:id="@id/zoom_in_expand_icon_stub" n1:layout="@layout/c44" n1:inflatedId="@id/zoom_in_expand_icon" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginBottom="6.0dip" n1:layout_marginStart="6.0dip" />
+    <include n1:layout_gravity="start|bottom" n1:layout_width="wrap_content" n1:layout_height="25.0dip" n1:layout_marginBottom="1.0dip" layout="@layout/bwv" />
+    <View n1:id="@id/dul" n1:background="?a0j" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</FrameLayout>

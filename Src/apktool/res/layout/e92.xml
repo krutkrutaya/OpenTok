@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.02Kn n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.033v n1:id="@id/rbf" n1:background="@android:color/transparent" n1:layout_width="fill_parent" n1:layout_height="wrap_content" bu3="0.0dip">
+        <FrameLayout n1:id="@id/rbg" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c7g="wpw|yeu">
+            <include layout="@layout/e9q" />
+        </FrameLayout>
+    </X.033v>
+    <X.11w4 n1:id="@id/rba" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c53="com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior" gf6="rwp">
+        <X.032S n1:id="@id/u97" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    </X.11w4>
+</X.02Kn>

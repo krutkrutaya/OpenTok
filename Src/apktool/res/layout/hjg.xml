@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0385 n1:id="@id/fse" n1:layout_width="51.0dip" n1:layout_height="51.0dip" n1:alpha="1.0" n1:layout_marginStart="5.0dip" c5d="sac" c62="sac" c66="sac" />
+    <X.030i n1:textSize="12.0sp" n1:textColor="?ccf" n1:gravity="center" n1:id="@id/task_icon_num" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="4.0dip" n1:maxLines="1" n1:layout_marginStart="51.0dip" bxt="qcv" c5d="@id/fse" c62="sac" />
+    <X.0367 n1:id="@id/fs_" n1:background="?f5k" n1:layout_width="64.0dip" n1:layout_height="24.0dip" n1:text="@null" n1:layout_marginEnd="12.0dip" c5d="sac" c5j="sac" c66="sac" style="@style/a8f" />
+    <X.030i n1:textColor="?ccf" n1:ellipsize="end" n1:id="@id/fsc" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="3" n1:layout_marginStart="10.0dip" n1:layout_marginEnd="17.0dip" c5k="@id/fs_" c61="@id/task_icon_num" c66="@id/fse" style="@style/aa0" />
+</androidx.constraintlayout.widget.ConstraintLayout>

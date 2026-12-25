@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/q2n" n1:background="@drawable/e48" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textColor="?g_a" n1:gravity="center" n1:id="@id/title" n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:text="@null" style="@style/a_h" />
+    <View n1:layout_gravity="center_horizontal" n1:id="@id/osn" n1:background="#ff161823" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:alpha="0.2" />
+    <RelativeLayout n1:id="@id/srr" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="17.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="16.0dip">
+        <X.17QQ n1:id="@id/srs" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="14.0dip" n1:importantForAccessibility="no" n1:layout_alignParentEnd="true" />
+        <X.030i n1:textColor="?g_a" n1:id="@id/srt" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="17.0dip" n1:text="@null" style="@style/a_j" />
+        <X.030i n1:textColor="#80161832" n1:id="@id/sro" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="5.0dip" n1:text="@null" n1:layout_below="@id/srt" n1:layout_marginEnd="34.0dip" style="@style/aa1" />
+    </RelativeLayout>
+    <RelativeLayout n1:id="@id/d29" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="17.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="16.0dip">
+        <X.17QQ n1:id="@id/d2i" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="14.0dip" n1:importantForAccessibility="no" n1:layout_alignParentEnd="true" />
+        <X.030i n1:textColor="?g_a" n1:id="@id/d2j" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="17.0dip" n1:text="@null" style="@style/a_j" />
+        <X.030i n1:textColor="#80161832" n1:id="@id/d1z" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="5.0dip" n1:text="@null" n1:layout_below="@id/d2j" n1:layout_marginEnd="34.0dip" style="@style/aa1" />
+    </RelativeLayout>
+    <RelativeLayout n1:id="@id/rji" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="17.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="16.0dip">
+        <X.17QQ n1:id="@id/rjk" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="14.0dip" n1:importantForAccessibility="no" n1:layout_alignParentEnd="true" />
+        <X.030i n1:textColor="?g_a" n1:id="@id/rjl" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="17.0dip" n1:text="@null" style="@style/a_j" />
+        <X.030i n1:textColor="#80161832" n1:id="@id/rje" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="5.0dip" n1:text="@null" n1:layout_below="@id/rjl" n1:layout_marginEnd="34.0dip" style="@style/aa1" />
+    </RelativeLayout>
+</LinearLayout>

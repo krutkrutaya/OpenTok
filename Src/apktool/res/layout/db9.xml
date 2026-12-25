@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:gravity="center_horizontal" n1:orientation="horizontal" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="13.0dip" n1:layout_marginBottom="19.0dip" n1:paddingHorizontal="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tv_local_music_hint" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_alignParentStart="true" gcz="bke" />
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/q6a" n1:layout_width="wrap_content" n1:layout_height="28.0dip" n1:layout_alignParentEnd="true">
+        <LinearLayout n1:id="@id/q6_" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+            <com.bytedance.tux.icon.TuxIconView n1:layout_width="16.0dip" n1:layout_height="16.0dip" gdn="@raw/icon_gear" ggv="?a30" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_width="0.0dip" n1:layout_height="17.0dip" n1:layout_marginLeft="4.6999817dip" n1:text="@null" n1:layout_weight="600.0" gcz="bka" />
+        </LinearLayout>
+        <X.031L n1:gravity="end" n1:id="@id/puz" n1:layout_width="76.0dip" n1:layout_height="28.0dip" n1:text="@null" gc9="ydc" gca="ufs" />
+    </LinearLayout>
+</RelativeLayout>

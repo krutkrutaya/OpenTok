@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.02Kn n1:background="?fab" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.033v n1:id="@id/cv5" n1:background="?fab" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:elevation="0.0dip" bu3="0.0dip" c89="false">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" c7g="wpw">
+            <X.030i n1:textSize="15.0dip" n1:textColor="?fan" n1:id="@id/tv_recent" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/w5" n1:layout_marginStart="@dimen/vk" c62="sac" c66="sac" style="@style/a_l" />
+            <androidx.recyclerview.widget.RecyclerView n1:id="@id/wk_" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vk" n1:layout_marginStart="@dimen/wb" n1:layout_marginEnd="@dimen/wb" c5j="sac" c62="sac" c65="@id/tv_recent" />
+            <X.030i n1:textSize="15.0dip" n1:textColor="?fan" n1:id="@id/tv_popular" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/w9" n1:layout_marginStart="@dimen/vk" c5d="sac" c62="sac" c65="@id/wk_" style="@style/a_l" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </X.033v>
+    <androidx.recyclerview.widget.RecyclerView n1:id="@id/wjx" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="@dimen/vk" n1:layout_marginStart="@dimen/wb" n1:layout_marginEnd="@dimen/wb" c53="@null" />
+</X.02Kn>

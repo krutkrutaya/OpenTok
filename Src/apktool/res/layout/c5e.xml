@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="64.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/o1u" n1:clickable="false" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:scaleType="centerCrop" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:paddingTop="8.0dip" n1:paddingBottom="8.0dip" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:paddingStart="12.0dip" n1:paddingEnd="12.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/o1v" n1:clickable="false" n1:layout_width="48.0dip" n1:layout_height="48.0dip" c5d="sac" c62="sac" c66="sac" />
+        <androidx.appcompat.widget.LinearLayoutCompat n1:orientation="vertical" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="10.0dip" n1:layout_marginEnd="9.0dip" c5d="sac" c5k="@id/voucher_action_btn" c61="@id/o1v" c66="sac">
+            <com.bytedance.tux.input.TuxTextView n1:ellipsize="end" n1:id="@id/tv_voucher_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Mystery coupon" n1:maxLines="1" gcz="bjp" />
+            <com.bytedance.tux.input.TuxTextView n1:ellipsize="end" n1:id="@id/tv_voucher_content" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:text="For new customers" n1:maxLines="2" gcz="bkc" />
+        </androidx.appcompat.widget.LinearLayoutCompat>
+        <X.031L n1:id="@id/voucher_action_btn" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Claim" c5d="sac" c5h="4.0dip" c5j="sac" c66="sac" gc5="true" gc9="tiny" gca="ufs" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

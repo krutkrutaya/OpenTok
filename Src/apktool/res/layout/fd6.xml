@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.02Kn n1:id="@id/hnv" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <FrameLayout n1:id="@id/e5q" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:soundEffectsEnabled="false" n1:importantForAccessibility="no">
+            <FrameLayout n1:id="@id/e3w" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            <FrameLayout n1:id="@id/pst" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            <View n1:id="@id/kiz" n1:background="?es" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:alpha="0.0" />
+        </FrameLayout>
+        <FrameLayout n1:layout_gravity="center|top" n1:id="@id/e8c" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c53="com.ss.android.ugc.aweme.ecommerce.search.vision.behavior.PhotoSearchBottomSheetBehavior">
+            <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                <FrameLayout n1:id="@id/e8e" n1:background="@drawable/d8d" n1:layout_width="fill_parent" n1:layout_height="54.0dip">
+                    <ImageView n1:layout_gravity="start|center" n1:id="@id/e8f" n1:layout_width="25.0dip" n1:layout_height="25.0dip" n1:src="@drawable/d8c" n1:layout_marginStart="16.0dip" />
+                </FrameLayout>
+                <FrameLayout n1:id="@id/e73" n1:background="?cf" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            </LinearLayout>
+        </FrameLayout>
+    </X.02Kn>
+    <FrameLayout n1:layout_gravity="end|bottom" n1:id="@id/sn6" n1:layout_width="42.0dip" n1:layout_height="42.0dip" n1:layout_marginBottom="48.0dip" n1:layout_marginEnd="16.0dip" />
+</FrameLayout>

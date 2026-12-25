@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:layout_width="wrap_content" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:layout_gravity="end|top" n1:orientation="vertical" n1:id="@id/k2p" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+    <View n1:layout_gravity="end" n1:id="@id/osb" n1:background="@drawable/dkp" n1:visibility="gone" n1:layout_width="20.0dip" n1:layout_height="1.0dip" n1:layout_marginTop="6.0dip" n1:layout_marginBottom="6.0dip" n1:layout_marginEnd="18.0dip" />
+    <com.ss.android.ugc.aweme.toolbar.widget.ToolbarScrollView n1:layout_gravity="end|top" n1:id="@id/ybf" n1:scrollbars="none" n1:fadingEdgeLength="10.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:splitMotionEvents="false" n1:requiresFadingEdge="vertical">
+        <LinearLayout n1:orientation="vertical" n1:id="@id/ybe" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+    </com.ss.android.ugc.aweme.toolbar.widget.ToolbarScrollView>
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end" n1:id="@id/toolbar_more_icon" n1:visibility="gone" n1:layout_width="28.0dip" n1:layout_height="22.0dip" n1:layout_marginTop="10.0dip" n1:layout_marginBottom="5.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="14.0dip" gdn="@raw/icon_chevron_down_small_fill" gdq="24.0dip" ge3="24.0dip" />
+</merge>

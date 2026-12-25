@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/ot8" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/ppo" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5k="@id/tv_live_info_title2_extra_container" c62="sac" c66="sac" c6_="wrap">
+        <X.032Z n1:layout_gravity="center" n1:id="@id/mfk" n1:visibility="gone" n1:layout_width="15.0dip" n1:layout_height="15.0dip" n1:scaleType="centerInside" n1:layout_marginEnd="4.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:gravity="start|center" n1:id="@id/tv_live_info_title2" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Product Info" n1:singleLine="true" n1:textDirection="locale" n1:textAlignment="viewStart" gcz="bjq" />
+    </LinearLayout>
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/tv_live_info_title2_extra_container" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5j="sac" c61="@id/ppo" c66="sac">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:id="@id/tv_live_info_title2_extra_divider" n1:layout_width="12.0dip" n1:layout_height="wrap_content" n1:text="·" n1:singleLine="true" c5_="true" gcz="bjq" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:gravity="start|center" n1:id="@id/tv_live_info_title2_extra_prefix" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:singleLine="true" n1:textDirection="locale" n1:layout_marginEnd="2.0dip" c5_="true" gcz="bjq" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:gravity="start|center" n1:id="@id/tv_live_info_title2_extra_price" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:singleLine="true" n1:textDirection="locale" n1:textAlignment="viewStart" c5_="true" gcz="bjq" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

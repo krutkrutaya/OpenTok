@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ss.android.ugc.aweme.base.widget.FixedRatioFrameLayout n1:id="@id/gl6" n1:layout_width="fill_parent" n1:layout_height="wrap_content" bxz="k2u" gjp="0.75" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/i49" n1:layout_width="fill_parent" n1:layout_height="fill_parent" fn7="ff9" />
+    <View n1:layout_gravity="center" n1:background="?f5" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <androidx.appcompat.widget.LinearLayoutCompat n1:gravity="center_horizontal" n1:layout_gravity="center" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_horizontal" n1:id="@id/i4_" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:contentDescription="@null" gdn="@raw/icon_draft" gdw="true" ggv="?f6" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:layout_gravity="center_horizontal" n1:id="@id/i4a" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="3" gcz="bka" />
+    </androidx.appcompat.widget.LinearLayoutCompat>
+</com.ss.android.ugc.aweme.base.widget.FixedRatioFrameLayout>

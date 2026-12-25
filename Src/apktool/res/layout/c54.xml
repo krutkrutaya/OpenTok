@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/idc" n1:layout_width="wrap_content" n1:layout_height="15.0dip" c5_="true" c5d="sac" c62="sac" c66="sac">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/idb" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:layout_marginStart="5.0dip" c5d="sac" c62="sac" c66="sac" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a1g" n1:gravity="center" n1:id="@id/idd" n1:paddingTop="1.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:paddingEnd="5.0dip" n1:layout_marginStart="2.0dip" c5_="true" c5d="sac" c61="@id/idb" c66="sac" c6v="0.0dip" gcz="bkv" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a1g" n1:ellipsize="end" n1:gravity="center" n1:id="@id/ide" n1:paddingTop="1.0dip" n1:layout_width="wrap_content" n1:layout_height="15.0dip" n1:maxLines="1" n1:paddingStart="5.0dip" n1:paddingEnd="5.0dip" c5_="true" c5d="sac" c5j="sac" c5s="0.0" c61="@id/idc" c66="sac" gcz="bkv" />
+</merge>

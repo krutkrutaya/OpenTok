@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/ljs" n1:background="?a0t" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_gravity="start|center" n1:id="@id/tv_choose_cover_back" n1:paddingTop="14.0dip" n1:paddingBottom="14.0dip" n1:layout_width="wrap_content" n1:layout_height="52.0dip" n1:text="@string/fs2" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" gcz="bjv" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_gravity="end|center" n1:id="@id/tv_choose_cover_complete" n1:paddingTop="14.0dip" n1:paddingBottom="14.0dip" n1:layout_width="wrap_content" n1:layout_height="52.0dip" n1:text="@string/vc9" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" gcz="bjw" />
+</FrameLayout>

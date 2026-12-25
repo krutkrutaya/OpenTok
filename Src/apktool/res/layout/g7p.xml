@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.tux.widget.RadiusLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" bpb="@dimen/d3" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/nnp" n1:layout_width="119.0dip" n1:layout_height="115.0dip" n1:scaleType="centerCrop" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="start" n1:id="@id/tv_description" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="2" n1:layout_weight="1.0" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="8.0dip" gcz="bjm" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/n_e" n1:padding="8.0dip" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="20.0dip" gdn="@raw/icon_arrow_right_ltr" ggv="?a30" />
+    </LinearLayout>
+</com.bytedance.tux.widget.RadiusLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:background="@drawable/cnp" n1:layout_width="@dimen/wf" n1:layout_height="@dimen/wf" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.038L n1:id="@id/na0" n1:layout_width="@dimen/wf" n1:layout_height="@dimen/wf" n1:layout_centerInParent="true" fn6="@drawable/cnp" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center" n1:id="@id/tv_more_user_count" n1:background="@drawable/co2" n1:layout_width="@dimen/wf" n1:layout_height="@dimen/wf" n1:maxLines="1" n1:layout_centerInParent="true" n1:textDirection="locale" n1:layoutDirection="inherit" gcz="bka" />
+</RelativeLayout>

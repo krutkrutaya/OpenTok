@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/wfw" n1:background="@drawable/dvd" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/visual_toast" n1:background="@drawable/eg3" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="8.0dip" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip" c5e="@id/toolbar_container" c5j="sac" c62="sac">
+            <X.0329 n1:textColor="?cce" n1:id="@id/toast_description" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="12.0dip" n1:text="@null" n1:maxLines="2" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="4.0dip" bdg="12.0dip" c5d="sac" c5k="@id/toast_switch" c62="sac" c66="sac" style="@style/a_l" />
+            <X.0329 n1:textColor="?fb7" n1:id="@id/toast_switch" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="8.0dip" n1:text="@null" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" bdg="12.0dip" c5d="sac" c5j="sac" c66="sac" style="@style/a_l" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/toast_mask" n1:layout_width="fill_parent" n1:layout_height="48.0dip" c5d="@id/visual_toast" c5j="@id/visual_toast" c62="@id/visual_toast" c66="@id/visual_toast" />
+        <X.0348 n1:layout_gravity="center" n1:id="@id/toolbar_container" n1:background="@drawable/dtd" n1:paddingLeft="8.0dip" n1:paddingTop="16.0dip" n1:paddingRight="8.0dip" n1:paddingBottom="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="8.0dip" n1:paddingVertical="16.0dip" bwt="olu" c5d="sac" c5j="sac" c62="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

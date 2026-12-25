@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:paddingLeft="4.0dip" n1:paddingRight="4.0dip" n1:layout_width="wrap_content" n1:layout_height="75.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.039s n1:id="@id/vop_item_img_view" n1:layout_width="52.0dip" n1:layout_height="52.0dip" n1:layout_centerHorizontal="true" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="4.0dip" />
+    <X.0cAL n1:id="@id/vop_item_selected_view" n1:visibility="gone" n1:layout_width="52.0dip" n1:layout_height="52.0dip" n1:layout_centerHorizontal="true" />
+    <X.035i n1:id="@id/vop_item_loading_v2" n1:visibility="gone" n1:layout_width="52.0dip" n1:layout_height="52.0dip" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/vop_item_plus_view" n1:visibility="gone" n1:layout_width="52.0dip" n1:layout_height="52.0dip" n1:layout_alignBottom="@id/vop_item_img_view" n1:importantForAccessibility="no" n1:layout_alignParentEnd="true" gdn="@raw/icon_color_right_bottom_plus" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/vop_item_text_view" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" n1:layout_below="@id/vop_item_img_view" n1:layout_centerHorizontal="true" gcz="bkg" />
+</RelativeLayout>

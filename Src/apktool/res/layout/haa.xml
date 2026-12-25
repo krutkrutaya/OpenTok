@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="start|center" n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1KM0 n1:id="@id/dgw" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+    <LinearLayout n1:gravity="start|center" n1:orientation="horizontal" n1:id="@id/oey" n1:background="@drawable/e5o" n1:paddingLeft="5.0dip" n1:paddingTop="2.0dip" n1:paddingRight="5.0dip" n1:paddingBottom="2.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:backgroundTint="?c9i" n1:paddingHorizontal="5.0dip" n1:paddingVertical="2.0dip">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center_vertical" n1:id="@id/n_t" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:layout_marginEnd="2.0dip" bzt="?egk" c0a="?f8r" />
+        <X.030i n1:textColor="?f8r" n1:ellipsize="end" n1:id="@id/tv_audience_num" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" style="@style/aa_" />
+    </LinearLayout>
+    <X.030i n1:textColor="?f8r" n1:ellipsize="end" n1:id="@id/dgu" n1:background="@drawable/e5o" n1:paddingLeft="5.0dip" n1:paddingTop="2.0dip" n1:paddingRight="5.0dip" n1:paddingBottom="2.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="110.0dip" n1:maxLines="1" n1:backgroundTint="?c9i" n1:paddingHorizontal="5.0dip" n1:paddingVertical="2.0dip" style="@style/aa_" />
+</LinearLayout>

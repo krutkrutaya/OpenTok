@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="43.0dip" n1:layout_marginTop="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0329 n1:textColor="?fav" n1:layout_gravity="start|center" n1:id="@id/tv_cur_guest_nums" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="12.0dip" style="@style/aa0" />
+    <LinearLayout n1:layout_gravity="end|center" n1:orientation="horizontal" n1:id="@id/o_y" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="16.0dip">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/eit" n1:visibility="gone" n1:layout_width="24.0dip" n1:layout_height="24.0dip" bzt="?ecp" c0a="?fan" />
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/efb" n1:visibility="gone" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginStart="16.0dip" bzt="?exv" c0a="?fan" />
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/ei0" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginStart="16.0dip" bzt="?e_0" c0a="?fan" />
+    </LinearLayout>
+</FrameLayout>

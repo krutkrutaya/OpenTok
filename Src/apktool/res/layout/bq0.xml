@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ss.android.ugc.feed.platform.cell.interact.view.InteractFrameLayout n1:id="@id/xte" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.ss.android.ugc.feed.platform.cell.interact.view.InteractLinearLayout n1:theme="@style/i9" n1:gravity="center" n1:layout_gravity="end" n1:orientation="vertical" n1:id="@id/htd" n1:clipChildren="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:importantForAccessibility="yes">
+        <com.ss.android.ugc.feed.platform.cell.interact.view.InteractConstraintLayout n1:layout_gravity="end" n1:id="@id/xph" n1:layout_width="50.0dip" n1:layout_height="wrap_content" n1:importantForAccessibility="noHideDescendants">
+            <X.032Z n1:id="@id/xq4" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:src="@drawable/cj3" c5j="sac" c62="sac" c66="sac" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/t7q" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:translationX="2.0dip" n1:translationY="3.0dip" c5d="@id/xq4" c5j="@id/xq4" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/i0v" n1:paddingTop="2.0dip" n1:visibility="gone" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:translationY="5.0dip" n1:paddingStart="0.5dip" n1:layout_marginEnd="2.0dip" c5d="@id/xq4" c5j="sac" gdn="@raw/icon_paperplane_fill" gdq="12.0dip" ge3="12.0dip" ggv="?a1g" />
+        </com.ss.android.ugc.feed.platform.cell.interact.view.InteractConstraintLayout>
+        <com.ss.android.ugc.feed.platform.cell.interact.view.InteractRelativeLayout n1:id="@id/xpl" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layoutDirection="ltr">
+            <X.09bl n1:ellipsize="end" n1:gravity="center" n1:id="@id/xpk" n1:paddingBottom="16.0dip" n1:layout_marginTop="-1.3999939dip" n1:maxWidth="70.0dip" n1:maxLines="1" n1:layout_centerHorizontal="true" n1:importantForAccessibility="no" n1:layoutDirection="locale" gcz="bke" style="@style/acu" />
+        </com.ss.android.ugc.feed.platform.cell.interact.view.InteractRelativeLayout>
+    </com.ss.android.ugc.feed.platform.cell.interact.view.InteractLinearLayout>
+</com.ss.android.ugc.feed.platform.cell.interact.view.InteractFrameLayout>

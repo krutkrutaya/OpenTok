@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:layout_width="fill_parent" n1:layout_height="51.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textSize="15.0dip" n1:textColor="?fax" n1:gravity="center" n1:id="@id/tv_rank_num" n1:layout_width="wrap_content" n1:layout_height="19.0dip" n1:layout_centerVertical="true" n1:layout_alignParentStart="true" style="@style/a_l" />
+    <X.030i n1:textSize="13.0dip" n1:textColor="?faq" n1:gravity="end" n1:id="@id/tv_post_num" n1:layout_width="wrap_content" n1:layout_height="19.0dip" n1:layout_centerVertical="true" n1:layout_alignParentEnd="true" style="@style/a_y" />
+    <X.030i n1:textSize="15.0dip" n1:textColor="?fan" n1:ellipsize="end" n1:gravity="start" n1:id="@id/tv_hashtag" n1:layout_width="fill_parent" n1:layout_height="19.0dip" n1:maxLines="1" n1:layout_centerVertical="true" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="12.0dip" n1:layout_toStartOf="@id/tv_post_num" n1:layout_toEndOf="@id/tv_rank_num" style="@style/a_l" />
+</RelativeLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/us_order_submit_aggregation_order_addon_layout" n1:paddingLeft="12.0dip" n1:paddingTop="12.0dip" n1:paddingRight="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="12.0dip" n1:paddingVertical="12.0dip" c5d="sac" c62="sac" c65="@id/us_order_submit_aggregation_order_logistic_layout" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?gv" n1:id="@id/us_order_submit_aggregation_order_addon_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="zzzzxxxxx" c5k="@id/us_order_submit_aggregation_order_addon_icon" c62="sac" c66="sac" gcz="bkg" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/us_order_submit_aggregation_order_addon_icon" n1:layout_width="6.0dip" n1:layout_height="12.0dip" n1:contentDescription="@null" c5d="@id/us_order_submit_aggregation_order_addon_title" c5j="sac" c66="@id/us_order_submit_aggregation_order_addon_title" gdn="@raw/icon_chevron_right_slim_ltr" ggv="?a32" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/us_order_submit_aggregation_order_addon_description" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" n1:layout_marginEnd="10.0dip" c5j="sac" c62="sac" c65="@id/us_order_submit_aggregation_order_addon_title" gcz="bkg" />
+</androidx.constraintlayout.widget.ConstraintLayout>

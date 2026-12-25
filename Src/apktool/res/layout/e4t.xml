@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:layout_width="fill_parent" n1:layout_height="165.0dip" n1:splitMotionEvents="false" n1:windowEnableSplitTouch="false" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.032Z n1:id="@id/f6a" n1:background="@color/ar" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <RelativeLayout n1:id="@id/f6_" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:layout_alignParentEnd="true">
+        <X.01V9 n1:id="@id/f69" n1:background="@drawable/crj" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="6.0dip" n1:button="@null" n1:layout_marginEnd="6.0dip" n1:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <FrameLayout n1:id="@id/f6b" n1:background="?eu" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <include n1:id="@id/zga" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_alignParentBottom="true" layout="@layout/fxf" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/f6g" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginBottom="6.0dip" n1:layout_alignParentBottom="true" n1:layout_marginStart="6.0dip" />
+</RelativeLayout>

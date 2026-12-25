@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/ntz" n1:layout_width="54.0dip" n1:layout_height="54.0dip" n1:layout_alignParentTop="true" n1:layout_marginEnd="8.0dip" n1:layout_alignParentStart="true" frv="@dimen/d9"
+      xmlns:n1="http://schemas.android.com/apk/res/android" />
+    <com.bytedance.tux.input.TuxTextView n2:textColor="?f6" n2:ellipsize="end" n2:id="@id/tv_product_title" n2:layout_width="wrap_content" n2:layout_height="wrap_content" n2:layout_marginTop="7.0dip" n2:maxLines="1" n2:layout_alignParentTop="true" n2:layout_toStartOf="@id/n_e" n2:layout_toEndOf="@id/ntz" gcz="bkh"
+      xmlns:n2="http://schemas.android.com/apk/res/android" />
+    <X.1DDH n3:id="@id/zv_" n3:layout_width="wrap_content" n3:layout_height="22.0dip" n3:layout_marginTop="2.0dip" n3:layout_below="@id/tv_product_title" n3:layout_toStartOf="@id/n_e" n3:layout_toEndOf="@id/ntz"
+      xmlns:n3="http://schemas.android.com/apk/res/android" />
+    <com.bytedance.tux.icon.TuxIconView n4:id="@id/n_e" n4:layout_width="12.0dip" n4:layout_height="12.0dip" n4:layout_centerVertical="true" n4:layout_marginStart="2.0dip" n4:layout_alignParentEnd="true" gdn="@raw/icon_chevron_right_offset_fill_ltr" ggv="?f6"
+      xmlns:n4="http://schemas.android.com/apk/res/android" />
+</merge>

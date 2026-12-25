@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:id="@id/widget_rl" n1:background="@drawable/aam" n1:layout_width="132.0dip" n1:layout_height="132.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:id="@id/f3g" n1:layout_width="68.0dip" n1:layout_height="68.0dip" n1:layout_marginTop="23.0dip" n1:src="@drawable/aaa" n1:layout_centerHorizontal="true" />
+    <ImageView n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:layout_margin="8.0dip" n1:src="@drawable/aa9" n1:layout_alignParentTop="true" n1:layout_alignParentEnd="true" />
+    <TextView n1:textSize="14.0sp" n1:textStyle="bold" n1:textColor="@color/bd" n1:id="@id/title_tv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="95.0dip" n1:text="@string/widget_story_create_btn" n1:layout_centerHorizontal="true" />
+    <FrameLayout n1:id="@id/h01" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</RelativeLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/go7" n1:background="@drawable/cwg" n1:paddingLeft="2.0dip" n1:paddingTop="2.0dip" n1:paddingRight="2.0dip" n1:paddingBottom="2.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:paddingHorizontal="2.0dip" n1:paddingVertical="2.0dip" c5d="sac" c66="sac">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/cvq" n1:visibility="gone" n1:layout_width="@dimen/ahs" n1:layout_height="@dimen/ahs" n1:importantForAccessibility="no" n1:layout_marginEnd="@dimen/ahr" c5d="sac" c62="sac" c66="sac" gdn="@raw/icon_tick_fill" gdq="@dimen/aht" ge3="@dimen/aht" ggv="?a3_" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a3_" n1:ellipsize="end" n1:id="@id/desc" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" c5d="sac" c61="@id/cvq" c66="sac" gcz="bks" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/cy4" n1:visibility="gone" n1:layout_width="@dimen/ahs" n1:layout_height="@dimen/ahs" n1:importantForAccessibility="no" n1:layout_marginStart="@dimen/ahr" c5d="sac" c61="@id/desc" c66="sac" gdn="@raw/icon_chevron_right_fill_ltr" gdq="@dimen/aht" ge3="@dimen/aht" ggv="?a3_" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <Space n1:id="@id/yq2" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c61="@id/go7" c66="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

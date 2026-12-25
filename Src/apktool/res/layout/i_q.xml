@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="56.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textColor="?f8i" n1:gravity="start" n1:id="@id/topic_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:text="@null" n1:layout_marginStart="@dimen/vl" n1:layout_marginEnd="@dimen/vl" c62="sac" c66="sac" style="@style/a_j" />
+    <X.030i n1:textColor="?f8r" n1:id="@id/text_count" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="16.0dip" c5d="@id/topic_title" c5j="sac" c66="@id/topic_title" style="@style/a_j" />
+    <FrameLayout n1:id="@id/ipp" n1:background="@drawable/fkc" n1:paddingTop="15.0dip" n1:paddingBottom="15.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:minHeight="48.0dip" n1:paddingStart="10.0dip" n1:paddingEnd="10.0dip" n1:layout_marginStart="@dimen/vl" n1:layout_marginEnd="@dimen/vl" c5j="sac" c62="sac" c65="@id/topic_title">
+        <com.bytedance.android.live.design.widget.LiveEditText n1:textColor="?g_a" n1:textColorHint="?g_b" n1:gravity="start|center" n1:layout_gravity="start|center" n1:id="@id/u2m" n1:background="@null" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:hint="@null" n1:maxLines="3" n1:singleLine="true" n1:imeOptions="actionSend|flagNoExtractUi" n1:textCursorDrawable="@drawable/eky" n1:textAlignment="viewStart" style="@style/a_j" />
+    </FrameLayout>
+    <X.030i n1:textColorHint="?f8i" n1:gravity="start" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" n1:text="@null" n1:layout_marginStart="@dimen/vl" c62="sac" c65="@id/ipp" style="@style/a_j" />
+</androidx.constraintlayout.widget.ConstraintLayout>

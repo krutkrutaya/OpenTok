@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0353 n1:id="@id/o19" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:src="@drawable/d5v" c5d="sac" c62="sac" c66="sac" />
+    <X.0353 n1:id="@id/o1i" n1:background="@drawable/e57" n1:padding="9.0dip" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="@id/o19" c5j="@id/o19" c62="@id/o19" c66="@id/o19" />
+    <X.0353 n1:id="@id/o17" n1:layout_width="18.0dip" n1:layout_height="18.0dip" bbz="@drawable/f9b" c5d="@id/o19" c5j="@id/o19" />
+    <X.030i n1:textColor="?f8i" n1:ellipsize="end" n1:id="@id/tv_user_name" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="12.0dip" n1:layout_marginRight="12.0dip" n1:maxLines="1" n1:textAlignment="viewStart" n1:layout_marginHorizontal="12.0dip" c5d="sac" c5k="@id/tv_user_countdown" c5s="0.0" c61="@id/o19" c66="sac" style="@style/a_l" />
+    <X.030i n1:textColor="?f8i" n1:gravity="center" n1:id="@id/tv_user_countdown" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c66="sac" style="@style/a_l" />
+</androidx.constraintlayout.widget.ConstraintLayout>

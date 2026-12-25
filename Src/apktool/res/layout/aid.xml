@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/g7j" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center" n1:layout_gravity="center_horizontal" n1:id="@id/y4y" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/y4x" n1:paddingTop="12.5dip" n1:paddingBottom="12.5dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bjs" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/mjd" n1:paddingTop="11.0dip" n1:paddingBottom="10.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:importantForAccessibility="no" n1:layout_marginStart="2.0dip" gdn="@raw/icon_3_lines_center_aligned" gdq="14.0dip" ge3="14.0dip" ggv="?a30" />
+    </LinearLayout>
+    <X.0NwD n1:id="@id/zxy" n1:visibility="gone" n1:fadingEdge="horizontal" n1:fadingEdgeLength="12.0dip" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:requiresFadingEdge="horizontal" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="99.0dip" g0z="@null" g1_="?a1c" g1e="2.0dip" g1g="0.0dip" g1h="0.0dip" g1i="wqy" g1l="8.0dip" g1m="8.0dip" g1p="?a30" g1u="?a33" gcz="bka" />
+    <ViewStub n1:id="@id/de4" n1:layout="@layout/aia" n1:layout_width="fill_parent" n1:layout_height="44.0dip" n1:layout_marginEnd="12.0dip" />
+    <View n1:layout_gravity="bottom" n1:id="@id/vw_divider" n1:background="?ob" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+</FrameLayout>

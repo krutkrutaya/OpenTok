@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.03GZ n1:id="@id/gzx" n1:background="@drawable/cyi" n1:layout_width="102.0dip" n1:layout_height="102.0dip" c5k="@id/tkg" c62="sac" c66="sac" gfv="q_q" gfw="true" gfy="?a13" gg1="8.0dip" gg4="q_q" />
+    <X.03GZ n1:id="@id/tkg" n1:layout_width="0.0dip" n1:layout_height="18.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginStart="10.0dip" n1:layout_marginEnd="52.0dip" c5j="sac" c61="@id/gzx" c66="sac" gfv="q_q" gfw="true" gfy="?a13" gg4="q_q" />
+    <X.03GZ n1:id="@id/w68" n1:layout_width="0.0dip" n1:layout_height="18.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginStart="10.0dip" n1:layout_marginEnd="69.0dip" c5j="sac" c61="@id/gzx" c65="@id/tkg" gfv="q_q" gfw="true" gfy="?a13" gg4="q_q" />
+    <X.03GZ n1:id="@id/tags" n1:layout_width="0.0dip" n1:layout_height="18.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginStart="10.0dip" n1:layout_marginEnd="24.0dip" c5j="sac" c61="@id/gzx" c65="@id/w68" gfv="q_q" gfw="true" gfy="?a13" gg4="q_q" />
+    <X.03GZ n1:id="@id/hx8" n1:layout_width="0.0dip" n1:layout_height="18.0dip" n1:layout_marginBottom="12.0dip" n1:layout_marginStart="10.0dip" n1:layout_marginEnd="85.0dip" c5e="@id/xe_" c5j="sac" c61="@id/gzx" c65="@id/f9x" gfv="q_q" gfw="true" gfy="?a13" gg4="q_q" />
+    <View n1:id="@id/xe_" n1:background="?a1e" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_marginTop="8.0dip" c5j="sac" c62="sac" c65="@id/gzx" />
+    <X.03GZ n1:layout_gravity="center" n1:id="@id/jql" n1:layout_width="0.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="6.5dip" n1:layout_marginBottom="9.0dip" c5d="sac" c5k="@id/xe9" c62="sac" c65="@id/xe_" gfv="q_q" gfw="true" gfy="?a13" gg1="@dimen/d8" gg4="q_q" />
+    <View n1:id="@id/xe9" n1:background="?a1e" n1:layout_width="0.5dip" n1:layout_height="0.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="11.0dip" n1:layout_marginStart="8.0dip" c5d="sac" c5k="@id/wh0" c61="@id/jql" c65="@id/xe_" />
+    <X.03GZ n1:layout_gravity="center" n1:id="@id/wh0" n1:layout_width="0.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="6.5dip" n1:layout_marginBottom="9.0dip" n1:layout_marginStart="8.0dip" c5d="sac" c5j="sac" c61="@id/xe9" c65="@id/xe_" gfv="q_q" gfw="true" gfy="?a13" gg1="@dimen/d8" gg4="q_q" />
+</androidx.constraintlayout.widget.ConstraintLayout>

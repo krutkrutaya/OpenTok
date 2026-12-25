@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns="">
+    <item n1:gravity="center"
+      xmlns:n1="http://schemas.android.com/apk/res/android">
+        <shape n1:shape="ring" n1:useLevel="false" n1:innerRadius="5.0dip" n1:thickness="3.0dip">
+            <solid n1:color="?a38" />
+            <size n1:height="16.0dip" n1:width="16.0dip" />
+        </shape>
+    </item>
+    <item n2:gravity="center"
+      xmlns:n2="http://schemas.android.com/apk/res/android">
+        <shape n2:shape="oval" n2:useLevel="false">
+            <solid n2:color="#ffffffff" />
+            <size n2:height="10.0dip" n2:width="10.0dip" />
+        </shape>
+    </item>
+</layer-list>

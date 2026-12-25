@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:foreground="@drawable/b_1" bj2="@color/zm" bj4="0.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:orientation="horizontal" n1:id="@id/cxy" n1:paddingLeft="@dimen/vi" n1:paddingTop="@dimen/wb" n1:paddingRight="@dimen/vi" n1:paddingBottom="@dimen/wb" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="@dimen/vi" n1:paddingVertical="@dimen/wb">
+        <LinearLayout n1:gravity="top" n1:orientation="vertical" n1:id="@id/olz" n1:layout_width="wrap_content" n1:layout_height="0.0dip" n1:layout_marginEnd="@dimen/wb" c5d="sac" c5w="sac" c5z="@id/qju" c66="sac" />
+        <LinearLayout n1:gravity="start" n1:orientation="vertical" n1:id="@id/qju" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginEnd="@dimen/wb" c5d="sac" c5x="@id/olz" c5z="@id/w9g" c66="sac" c6s="0.0dip" c6v="0.0dip" />
+        <LinearLayout n1:gravity="top" n1:orientation="vertical" n1:id="@id/w9g" n1:layout_width="wrap_content" n1:layout_height="0.0dip" c5d="sac" c5x="@id/qju" c60="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.cardview.widget.CardView>

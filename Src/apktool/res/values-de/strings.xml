@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gi_">Aktivieren</string>
+    <string name="gia">%1$s funktioniert erst nach der Aktivierung der Google Play-Dienste.</string>
+    <string name="gib">Google Play-Dienste aktivieren</string>
+    <string name="gic">Installieren</string>
+    <string name="gid">Zur Nutzung von %1$s sind die Google Play-Dienste erforderlich, die auf deinem Gerät nicht installiert sind.</string>
+    <string name="gie">Google Play-Dienste installieren</string>
+    <string name="gif">Verfügbarkeit von Google Play-Diensten</string>
+    <string name="gig">Fehler bei Zugriff auf Google Play-Dienste</string>
+    <string name="gih">%1$s hat Probleme mit Google Play-Diensten. Bitte versuche es noch einmal.</string>
+    <string name="gii">Zur Nutzung von %1$s sind Google Play-Dienste erforderlich, die auf deinem Gerät nicht unterstützt werden.</string>
+    <string name="gij">Aktualisieren</string>
+    <string name="gik">%1$s wird nur ausgeführt, wenn du die Google Play-Dienste aktualisierst.</string>
+    <string name="gil">Google Play-Dienste aktualisieren</string>
+    <string name="gim">Zur Nutzung von %1$s sind Google Play-Dienste erforderlich, die gerade aktualisiert werden.</string>
+    <string name="gin">Eine neue Version der Google Play-Dienste wird benötigt. Diese wird in Kürze automatisch aktualisiert.</string>
+    <string name="ncb">Kamera</string>
+    <string name="nqs">@android:string/ok</string>
+</resources>

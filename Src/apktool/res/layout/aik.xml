@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:layout_gravity="center_vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f9" n1:gravity="start|center" n1:id="@id/g3v" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="52.0dip" n1:maxLines="2" n1:layout_marginStart="16.0dip" gcz="bjq" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/g4w" n1:background="@color/da" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="52.0dip">
+        <View n1:id="@id/oc9" n1:background="@drawable/ajb" n1:paddingTop="11.0dip" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="8.0dip" n1:minHeight="38.0dip" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" c5d="@id/g4w" c5j="@id/g4w" c62="@id/g4w" c66="@id/g4w" />
+        <X.03A5 n1:textColor="?f7" n1:textColorHint="?f8" n1:gravity="start|center" n1:id="@id/g4y" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:hint="@null" n1:maxLines="2" n1:lineSpacingExtra="3.0dip" n1:textAlignment="viewStart" n1:layout_marginEnd="4.0dip" c5d="@id/oc9" c5k="@id/g7f" c62="@id/oc9" c66="@id/oc9" gcz="bjq" />
+        <FrameLayout n1:id="@id/g7f" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="@id/oc9" c5j="@id/oc9" c66="@id/oc9">
+            <include n1:id="@id/g8x" layout="@layout/ain" />
+        </FrameLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</merge>

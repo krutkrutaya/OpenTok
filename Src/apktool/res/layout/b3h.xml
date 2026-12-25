@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:id="@id/xvo" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/u_f" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" c5d="@id/tvRichText" c62="sac" c66="@id/tvRichText" />
+    <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_weight="1.0">
+        <X.0jut n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/tvRichText" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_weight="1.0" gcz="bk_" />
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/zmt" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" />
+    </LinearLayout>
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/bol" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" />
+</merge>

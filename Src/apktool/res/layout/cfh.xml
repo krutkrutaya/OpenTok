@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a0r" n1:gravity="center" n1:id="@id/tv_start_time" n1:paddingTop="@dimen/vj" n1:paddingBottom="@dimen/vf" n1:layout_width="33.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="@dimen/vi" c62="sac" c66="sac" gcz="bkr" />
+    <X.039z n1:id="@id/x9u" n1:paddingBottom="@dimen/vf" n1:visibility="invisible" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vj" n1:contentDescription="select" n1:layout_marginStart="@dimen/vl" c62="sac" c66="sac" gce="fmn" gcf="ydc" />
+    <X.1P0F n1:textColor="?a0r" n1:gravity="top" n1:id="@id/f7b" n1:paddingTop="@dimen/vf" n1:paddingBottom="@dimen/vf" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:lineSpacingExtra="3.0dip" n1:imeOptions="actionNone" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="@dimen/wd" c5j="sac" c66="sac" gcz="bjv" />
+    <View n1:id="@id/ftr" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_marginEnd="20.0dip" c5d="@id/f7b" c5j="sac" c61="@id/f7b" c66="@id/f7b" />
+    <View n1:id="@id/x_f" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c66="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

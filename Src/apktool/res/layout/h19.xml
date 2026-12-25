@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0353 n1:id="@id/ttlive_icon_intro" n1:layout_width="280.0dip" n1:layout_height="130.0dip" n1:layout_marginTop="36.0dip" c5j="sac" c62="sac" c66="sac" />
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/ttlive_dual_device_intro_close" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="14.0dip" n1:layout_marginEnd="16.0dip" bzt="?eza" c0a="?fan" c5j="sac" c66="sac" />
+    <X.030i n1:textSize="24.0dip" n1:textColor="?a30" n1:gravity="center" n1:id="@id/ttlive_title_intro" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginRight="32.0dip" n1:text="@null" n1:layout_marginHorizontal="32.0dip" c5j="sac" c62="sac" c65="@id/ttlive_icon_intro" style="@style/a_a" />
+    <X.030i n1:textSize="15.0dip" n1:textColor="?a30" n1:gravity="center" n1:id="@id/ttlive_title_content" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginRight="32.0dip" n1:text="@null" n1:layout_marginHorizontal="32.0dip" c5j="sac" c62="sac" c65="@id/ttlive_title_intro" style="@style/a_j" />
+    <X.0367 n1:textColor="@color/a_5" n1:id="@id/ttlive_game_content_confirm" n1:layout_width="0.0dip" n1:layout_height="48.0dip" n1:layout_marginLeft="32.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginBottom="12.0dip" n1:text="@null" n1:layout_marginHorizontal="32.0dip" c5d="sac" c5j="sac" c62="sac" style="@style/a8t" />
+</androidx.constraintlayout.widget.ConstraintLayout>

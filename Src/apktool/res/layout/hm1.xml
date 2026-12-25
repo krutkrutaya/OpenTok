@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:tag="layout/ttlive_layout_pcs_onboarding_profile_0" n1:layout_width="fill_parent" n1:layout_height="310.0dip" n1:layout_marginTop="71.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <include n1:id="@id/lj6" layout="@layout/hm0" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:background="@drawable/axd" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="26.0dip" c5d="sac" c66="sac">
+        <X.0353 n1:id="@id/um8" n1:layout_width="72.0dip" n1:layout_height="72.0dip" n1:layout_marginTop="24.0dip" c5j="sac" c62="sac" c66="sac" frc="true" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?fan" n1:id="@id/title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="24.0dip" n1:layout_marginTop="10.0dip" n1:layout_marginRight="24.0dip" n1:textAlignment="center" n1:layout_marginHorizontal="24.0dip" c5j="sac" c62="sac" c65="@id/um8" gcz="bju" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?fan" n1:id="@id/zld" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="24.0dip" n1:layout_marginTop="10.0dip" n1:layout_marginRight="24.0dip" n1:textAlignment="center" n1:layout_marginHorizontal="24.0dip" c5j="sac" c62="sac" c65="@id/title" gcz="bkc" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

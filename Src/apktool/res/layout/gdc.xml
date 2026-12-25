@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.18nz n1:id="@id/wpx" n1:background="@color/zm" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:splitMotionEvents="false" c5d="sac">
+        <X.18oI n1:id="@id/timeRulerScroller" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:splitMotionEvents="false" c5j="sac" c62="sac" c66="sac">
+            <X.18mf n1:id="@id/timeRuler" n1:layout_width="fill_parent" n1:layout_height="20.0dip" />
+        </X.18oI>
+        <ViewStub n1:id="@id/time_container_stub" n1:layout="@layout/chx" n1:inflatedId="@id/qkj" n1:layout_width="fill_parent" n1:layout_height="20.0dip" c5j="sac" c62="sac" c66="@id/timeRulerScroller" />
+        <X.18oW n1:id="@id/jg0" n1:visibility="invisible" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:splitMotionEvents="false" c5d="sac" c62="sac" c65="@id/timeRulerScroller">
+            <TextView n1:textSize="10.0sp" n1:textColor="@color/aah" n1:id="@id/jfz" n1:layout_width="wrap_content" n1:layout_height="17.0dip" n1:layout_marginTop="2.0dip" n1:text="@null" n1:alpha="0.5" n1:layout_marginStart="4.0dip" />
+            <X.0odr n1:id="@id/jfy" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        </X.18oW>
+        <TextView n1:textSize="14.0sp" n1:textColor="@color/tr" n1:id="@id/i7f" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" c5d="sac" c5j="sac" c62="sac" c65="@id/kkq" />
+        <ViewStub n1:id="@id/zc2" n1:layout="@layout/f_2" n1:inflatedId="@id/i_v" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5e="@id/kkq" />
+        <X.18nv n1:id="@id/zdx" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="0.0dip" c5d="sac" c65="@id/kkq" />
+        <X.18oW n1:id="@id/kkq" n1:layout_width="fill_parent" n1:layout_height="54.0dip" n1:layout_marginTop="20.0dip" n1:splitMotionEvents="false" c65="@id/timeRulerScroller">
+            <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/q4w" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:splitMotionEvents="false">
+                <com.bytedance.tux.icon.TuxIconView n1:textSize="10.0dip" n1:textColor="#80ffffff" n1:id="@id/tvMute" n1:paddingTop="3.0dip" n1:layout_width="40.0dip" n1:layout_height="48.0dip" n1:text="@null" n1:contentDescription="@null" n1:layout_marginStart="50.0dip" c5d="sac" c62="sac" c66="sac" />
+                <X.18dd n1:layout_gravity="center_vertical" n1:id="@id/qvk" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:splitMotionEvents="false" c5d="sac" c62="sac" c66="sac" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </X.18oW>
+        <View n1:id="@id/i7l" n1:background="@color/zm" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="@id/kkq" c65="@id/timeRulerScroller" />
+        <View n1:id="@id/m7c" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5e="@id/zdx" c66="sac" />
+        <X.036P n1:id="@id/textTinyScroller" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="4.0dip" n1:splitMotionEvents="false" c5e="@id/kkq" c5j="sac" c62="sac">
+            <X.18mw n1:id="@id/textTinySnapView" n1:layout_width="fill_parent" n1:layout_height="1.0dip" />
+        </X.036P>
+        <X.036P n1:id="@id/z35" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="4.0dip" n1:splitMotionEvents="false" c5e="@id/kkq" c5j="sac" c62="sac">
+            <X.18mw n1:id="@id/z36" n1:layout_width="fill_parent" n1:layout_height="1.0dip" />
+        </X.036P>
+        <X.036P n1:id="@id/r0e" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:splitMotionEvents="false" c5j="sac" c62="sac" c65="@id/kkq">
+            <X.18mw n1:id="@id/r0f" n1:layout_width="fill_parent" n1:layout_height="4.0dip" />
+        </X.036P>
+        <X.036P n1:id="@id/ivr" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="4.0dip" n1:splitMotionEvents="false" c5e="@id/kkq" c5j="sac" c62="sac">
+            <X.18mw n1:id="@id/ivs" n1:layout_width="fill_parent" n1:layout_height="1.0dip" />
+        </X.036P>
+        <X.18ml n1:id="@id/o03" n1:layout_width="@dimen/aq8" n1:layout_height="fill_parent" n1:layout_marginTop="12.0dip" n1:elevation="6.0dip" c5j="sac" c62="sac" c65="@id/timeRulerScroller" />
+        <ImageView n1:id="@id/n71" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:contentDescription="@null" n1:layout_marginEnd="11.0dip" c5d="@id/kkq" c5j="@id/kkq" c66="@id/kkq" />
+    </X.18nz>
+</androidx.constraintlayout.widget.ConstraintLayout>

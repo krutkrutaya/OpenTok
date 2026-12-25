@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="ym" parent="@style/yl">
+        <item name="android:navigationBarColor">@color/b7</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="gkj">false</item>
+    </style>
+    <style name="yp" parent="@style/yk">
+        <item name="android:windowBackground">@drawable/cio</item>
+        <item name="android:listSelector">?ftn</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:navigationBarColor">@color/b7</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="bla">?ftn</item>
+        <item name="bm5">@color/cs</item>
+        <item name="gkj">false</item>
+    </style>
+    <style name="am_" parent="@style/t3">
+        <item name="android:windowBackground">@color/da</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowAnimationStyle">@style/ama</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:windowSoftInputMode">stateAlwaysVisible|adjustNothing</item>
+        <item name="android:windowTranslucentStatus">true</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+        <item name="bm1">#ffff4081</item>
+        <item name="bmd">@color/au</item>
+        <item name="bme">@color/au</item>
+    </style>
+</resources>

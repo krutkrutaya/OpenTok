@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ss.android.ugc.aweme.feed.VideoViewCellRootView n1:id="@id/view_rootview" n1:background="?es" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.05jq n1:id="@id/long_press_layout" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:contentDescription="@null" />
+    <X.05sy n1:id="@id/player_view_pager" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <include n1:id="@id/video_container_area" layout="@layout/bs8" />
+    <FrameLayout n1:id="@id/su6" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ImageView n1:layout_gravity="center" n1:id="@id/swm" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:src="@drawable/cj6" n1:contentDescription="play_icon" n1:alpha="0.0" />
+    <View n1:layout_gravity="top" n1:id="@id/i0g" n1:background="@drawable/bdu" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="126.0dip" />
+    <LinearLayout n1:gravity="center_vertical" n1:layout_gravity="center|bottom" n1:orientation="horizontal" n1:id="@id/swg" n1:background="@drawable/ber" n1:paddingTop="@dimen/wb" n1:paddingBottom="@dimen/wb" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="@dimen/w4" n1:layout_marginBottom="@dimen/vv" n1:foreground="?fto" n1:contentDescription="@null" n1:paddingStart="@dimen/vf" n1:paddingEnd="@dimen/vf">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/swh" n1:layout_width="@dimen/vt" n1:layout_height="@dimen/vt" n1:layout_marginStart="@dimen/wb" bc0="ff9" frv="@dimen/d7" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/swi" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="@dimen/w9" n1:layout_marginEnd="@dimen/wb" gcz="bjs" />
+    </LinearLayout>
+</com.ss.android.ugc.aweme.feed.VideoViewCellRootView>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/x07" n1:paddingBottom="10.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:ellipsize="end" n1:id="@id/x0_" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:textDirection="locale" n1:layout_marginStart="10.0dip" n1:layout_marginEnd="10.0dip" gcz="bkh" />
+    <FrameLayout n1:id="@id/x08" n1:visibility="gone" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/x09" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a0s" n1:ellipsize="end" n1:id="@id/z2i" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxLines="1" n1:textDirection="locale" n1:textAlignment="textStart" n1:layout_marginStart="10.0dip" n1:layout_marginEnd="10.0dip" c5e="@id/z2j" c5j="sac" c62="sac" gcz="bkh" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a0s" n1:ellipsize="end" n1:id="@id/z2j" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxLines="1" n1:textDirection="locale" n1:textAlignment="textStart" n1:layout_marginStart="10.0dip" n1:layout_marginEnd="10.0dip" c5d="sac" c5j="sac" c62="sac" gcz="bkh" />
+            <ImageView n1:id="@id/o5f" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:scaleType="centerCrop" n1:layout_marginStart="10.0dip" c5d="sac" c5i="1:1" c5k="@id/o5g" c5t="yuw" c5u="1.0" c62="sac" />
+            <ImageView n1:id="@id/o5g" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:scaleType="centerCrop" n1:layout_marginStart="6.0dip" n1:layout_marginEnd="3.0dip" c5d="sac" c5i="1:1" c5k="@id/o5h" c5u="1.0" c61="@id/o5f" />
+            <ImageView n1:id="@id/o5h" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:scaleType="centerCrop" n1:layout_marginStart="3.0dip" n1:layout_marginEnd="6.0dip" c5d="sac" c5i="1:1" c5k="@id/o5i" c5u="1.0" c61="@id/o5g" />
+            <ImageView n1:id="@id/o5i" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:scaleType="centerCrop" n1:layout_marginEnd="10.0dip" c5d="sac" c5i="1:1" c5j="sac" c5u="1.0" c61="@id/o5h" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </FrameLayout>
+</LinearLayout>

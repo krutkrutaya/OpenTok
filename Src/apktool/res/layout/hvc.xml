@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:paddingLeft="16.0dip" n1:paddingTop="8.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="80.0dip" n1:paddingHorizontal="16.0dip" n1:paddingVertical="8.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/t37" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5d="sac" c5k="@id/nfs" c62="sac" c66="sac">
+        <X.0353 n1:id="@id/nfu" n1:layout_width="48.0dip" n1:layout_height="48.0dip" c5d="sac" c62="sac" c66="sac" />
+        <X.0354 n1:id="@id/nbd" n1:layout_width="48.0dip" n1:layout_height="48.0dip" c5d="sac" c62="sac" c66="sac" g_f="12.0dip" />
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/nma" n1:layout_width="26.0dip" n1:layout_height="26.0dip" n1:tint="?f_n" n1:layout_marginStart="11.0dip" c5d="sac" c62="sac" c66="sac" />
+        <LinearLayout n1:orientation="vertical" n1:id="@id/gp2" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="60.0dip" n1:layout_marginEnd="8.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac">
+            <X.0329 n1:textColor="?fan" n1:gravity="start" n1:layout_gravity="start" n1:id="@id/tv_title_task" n1:layout_width="wrap_content" n1:layout_height="wrap_content" style="@style/a_k" />
+            <X.0329 n1:textColor="?faq" n1:gravity="start" n1:layout_gravity="start" n1:id="@id/tv_content_task" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" style="@style/a_y" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <FrameLayout n1:id="@id/t36" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5d="sac" c5k="@id/nfs" c62="sac" c66="sac" />
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/nfs" n1:paddingTop="4.0dip" n1:paddingBottom="4.0dip" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:paddingStart="8.0dip" n1:paddingEnd="0.0dip" bzt="@raw/icon_unblock" c5d="sac" c5j="sac" c66="sac" g6b="?cc5" />
+</androidx.constraintlayout.widget.ConstraintLayout>

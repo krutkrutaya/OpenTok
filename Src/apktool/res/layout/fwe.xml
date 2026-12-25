@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/foh" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/view_entrance_avatar_view" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:paddingEnd="6.0dip" c5d="sac" c62="sac" c66="sac" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:id="@id/tv_viewer_count" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" c5d="sac" c61="@id/view_entrance_avatar_view" c66="sac" gcz="bka" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/lym" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginStart="1.0dip" c5d="sac" c61="@id/tv_viewer_count" c66="sac" gdn="@raw/icon_chevron_down_small_fill" ggv="?f6" />
+</androidx.constraintlayout.widget.ConstraintLayout>

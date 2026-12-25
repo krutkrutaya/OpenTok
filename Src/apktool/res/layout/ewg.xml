@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:theme="@style/yz" n1:id="@id/j8q" n1:background="@color/da" n1:focusable="true" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:transitionGroup="false" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/fvk" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="60.0dip" n1:layout_marginStart="20.0dip" gdn="@raw/icon_x_mark" gdq="24.0dip" ge3="24.0dip" ggv="?a30" />
+    <com.ss.android.ugc.aweme.avatar.AvatarComponentView n1:id="@id/j8p" n1:layout_width="128.0dip" n1:layout_height="128.0dip" n1:transitionName="profile_avatar" gbo="y5o" />
+    <LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/kkw" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/kl4" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxLines="1" gcz="@integer/r" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/kkv" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxLines="3" gcz="@integer/a4" />
+    </LinearLayout>
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/f07" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:weightSum="2.0" n1:layout_centerHorizontal="true">
+        <X.031L n1:id="@id/fgj" n1:layout_width="wrap_content" n1:layout_height="44.0dip" n1:minWidth="160.0dip" n1:text="@null" n1:layout_weight="1.0" n1:layout_marginEnd="4.0dip" gc5="true" gc9="o7y" gca="x7g" />
+        <X.031L n1:id="@id/rzc" n1:layout_width="wrap_content" n1:layout_height="44.0dip" n1:minWidth="160.0dip" n1:text="@null" n1:layout_weight="1.0" n1:layout_marginStart="4.0dip" gc5="true" gc9="o7y" gca="x7g" />
+    </LinearLayout>
+    <include n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_alignParentBottom="true" layout="@layout/ewi" />
+</RelativeLayout>

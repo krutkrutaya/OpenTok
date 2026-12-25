@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/ppd" n1:paddingTop="16.0dip" n1:paddingBottom="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="20.0dip" n1:paddingEnd="16.0dip">
+        <FrameLayout n1:layout_width="32.0dip" n1:layout_height="32.0dip">
+            <ImageView n1:id="@id/nxa" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="fitCenter" n1:importantForAccessibility="no" />
+            <ImageView n1:id="@id/nx_" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" n1:importantForAccessibility="no" />
+        </FrameLayout>
+        <X.030i n1:textColor="?fan" n1:ellipsize="end" n1:id="@id/tv_sku_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_weight="1.0" n1:textAlignment="viewStart" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" c8d="20.799988dip" style="@style/a_o" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_chevron_right_offset_ltr" ggv="?faq" />
+    </LinearLayout>
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/ppf" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" />
+    <HorizontalScrollView n1:id="@id/luv" n1:visibility="gone" n1:scrollbars="none" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:overScrollMode="never">
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/ppe" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" />
+    </HorizontalScrollView>
+    <LinearLayout n1:orientation="vertical" n1:id="@id/ppc" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip">
+        <View n1:background="?f_0" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+        <X.030i n1:textColor="?faq" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:text="@null" n1:maxLines="1" n1:textAlignment="viewStart" style="@style/a_y" />
+        <LinearLayout n1:orientation="vertical" n1:id="@id/ppb" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" />
+    </LinearLayout>
+</LinearLayout>

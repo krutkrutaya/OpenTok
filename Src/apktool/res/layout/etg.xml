@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.10lL n1:textSize="16.0sp" n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/u73" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="8.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="..." n1:textDirection="locale" n1:paddingHorizontal="16.0dip" c5d="@id/u72" c62="@id/u72" />
+    <X.10ks n1:theme="@style/ml" n1:textSize="16.0sp" n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/u72" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:textDirection="locale" n1:paddingHorizontal="16.0dip" c5j="sac" c62="sac" c66="sac" />
+    <com.bytedance.tux.input.TuxTextView n1:id="@id/view_all_description" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="16.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:alpha="0.48" n1:textDirection="locale" n1:paddingHorizontal="16.0dip" c62="sac" c65="@id/u72" gcz="bke" />
+</androidx.constraintlayout.widget.ConstraintLayout>

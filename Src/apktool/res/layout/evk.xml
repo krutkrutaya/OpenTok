@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:id="@id/f5c" n1:layout_width="fill_parent" n1:layout_height="246.0dip" n1:scaleType="fitXY" />
+    <ImageView n1:layout_gravity="center_horizontal" n1:id="@id/f5d" n1:layout_width="276.0dip" n1:layout_height="140.0dip" n1:layout_marginTop="40.0dip" n1:scaleType="centerCrop" />
+    <com.ss.android.ugc.aweme.avatar.AvatarComponentView n1:layout_gravity="center_horizontal" n1:id="@id/f5a" n1:layout_width="96.0dip" n1:layout_height="96.0dip" n1:layout_marginTop="70.0dip" />
+    <ImageView n1:layout_gravity="center_horizontal" n1:id="@id/f5h" n1:layout_width="276.0dip" n1:layout_height="140.0dip" n1:layout_marginTop="40.0dip" n1:scaleType="centerCrop" />
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="192.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/f5g" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginStart="28.0dip" n1:layout_marginEnd="28.0dip" />
+        <LinearLayout n1:gravity="center" n1:id="@id/f5e" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" n1:layout_marginStart="28.0dip" n1:layout_marginEnd="28.0dip">
+            <X.031h n1:id="@id/f5b" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="4.0dip" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/f5f" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

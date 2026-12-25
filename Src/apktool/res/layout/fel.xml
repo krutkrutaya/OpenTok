@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0RF8 n1:id="@id/p04" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="280.0dip" bc0="ke9" bui="?a2n" c5w="sac" c62="sac" c66="sac" c88="180.0dip" />
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/p02" n1:layout_width="fill_parent" n1:layout_height="280.0dip" bc0="ke9" c5w="sac" c62="sac" c66="sac" c88="180.0dip" />
+    <FrameLayout n1:id="@id/o6o" n1:background="@drawable/d7e" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="8.0dip" n1:layout_marginTop="9.0dip" n1:layout_marginStart="8.0dip" c5w="sac" c62="sac" c66="sac">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:gravity="center" n1:id="@id/pe1" n1:paddingTop="1.0dip" n1:paddingBottom="1.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:paddingStart="5.0dip" n1:paddingEnd="5.0dip" gcz="bkh" />
+    </FrameLayout>
+    <LinearLayout n1:orientation="vertical" n1:id="@id/grw" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" c5w="sac" c62="sac" c65="@id/p02">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/pe8" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="4.0dip" n1:maxLines="2" n1:textAlignment="viewStart" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="4.0dip" gcz="bjs" />
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/r8w" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="16.0dip" n1:layout_marginStart="4.0dip">
+            <X.039s n1:id="@id/p3e" n1:layout_width="24.0dip" n1:layout_height="24.0dip" bw5="?c_" fn6="?c_" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:layout_gravity="center_vertical" n1:id="@id/p7g" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="4.0dip" n1:layout_marginRight="8.0dip" n1:maxWidth="132.0dip" n1:maxLines="1" n1:textAlignment="viewStart" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="8.0dip" gcz="bke" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

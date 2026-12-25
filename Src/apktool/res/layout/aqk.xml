@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.09Tm n1:id="@id/k95" n1:layout_width="56.0dip" n1:layout_height="56.0dip">
+        <X.035I n1:layout_gravity="center" n1:id="@id/rml" n1:layout_width="56.0dip" n1:layout_height="56.0dip" fn6="@color/gm" fn7="ff9" frc="true" />
+    </X.09Tm>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_gravity="center" n1:id="@id/rmj" n1:visibility="gone" n1:layout_width="56.0dip" n1:layout_height="56.0dip">
+        <com.ss.android.ugc.aweme.base.ui.SmartAvatarImageView n1:id="@id/rmn" n1:layout_width="36.0dip" n1:layout_height="36.0dip" c5j="sac" c60="sac" c66="sac" />
+        <com.ss.android.ugc.aweme.base.ui.SmartAvatarImageView n1:id="@id/rmm" n1:background="@drawable/alv" n1:padding="2.0dip" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:layout_marginTop="10.0dip" n1:layout_marginEnd="10.0dip" be8="?ca" c5j="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</merge>

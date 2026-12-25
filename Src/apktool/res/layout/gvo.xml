@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/s4y" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" n1:importantForAccessibility="no" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:id="@id/go7" n1:background="@drawable/duo" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <X.030i n1:textColor="@color/be" n1:layout_gravity="end" n1:id="@id/title_done" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginBottom="16.0dip" n1:text="@null" n1:layout_marginEnd="16.0dip" n1:layout_marginVertical="16.0dip" c5j="sac" c66="sac" style="@style/a_h" />
+        <X.030i n1:textColor="@color/be" n1:layout_gravity="start" n1:id="@id/title_volume" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:text="@null" n1:layout_marginStart="20.0dip" c5d="@id/r5o" c62="sac" c66="@id/r5o" style="@style/a_h" />
+        <X.032J n1:id="@id/r5o" n1:padding="0.0dip" n1:focusable="true" n1:layout_width="fill_parent" n1:layout_height="45.0dip" n1:layout_marginTop="84.0dip" n1:layout_marginBottom="20.0dip" n1:layout_marginStart="86.0dip" c5j="sac" c62="sac" c66="@id/title_done" g_k="3.0dip" g_m="25.0dip" gb7="@color/be" gb8="11.0sp" gbc="9.0dip" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

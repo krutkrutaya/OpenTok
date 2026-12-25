@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.1AWA n1:theme="@style/yz" n1:focusable="true" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:importantForAccessibility="no" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.recyclerview.widget.RecyclerView n1:id="@id/syx" n1:paddingTop="@dimen/aj0" n1:paddingBottom="@dimen/aj1" n1:scrollbars="none" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="@dimen/aj2" n1:paddingStart="@dimen/ajd" n1:paddingEnd="@dimen/ajd" />
+    <X.02Ko n1:id="@id/szo" n1:paddingTop="@dimen/aj0" n1:visibility="gone" n1:scrollbars="none" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="@dimen/aj2">
+        <LinearLayout n1:orientation="vertical" n1:paddingBottom="24.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="@dimen/akd">
+            <com.bytedance.tux.input.TuxTextView n1:theme="@style/yz" n1:textColor="?a30" n1:id="@id/sz1" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bka" />
+            <androidx.recyclerview.widget.RecyclerView n1:id="@id/sz0" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="@dimen/ajn" n1:layout_marginTop="@dimen/akf" n1:paddingEnd="@dimen/akd" />
+            <com.bytedance.tux.input.TuxTextView n1:theme="@style/yz" n1:textColor="?a30" n1:id="@id/sy7" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/ake" n1:text="@null" gcz="bka" />
+            <androidx.recyclerview.widget.RecyclerView n1:id="@id/sy6" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="@dimen/ajn" n1:layout_marginTop="@dimen/akf" n1:paddingEnd="@dimen/akd" />
+        </LinearLayout>
+    </X.02Ko>
+    <androidx.recyclerview.widget.RecyclerView n1:id="@id/szm" n1:paddingTop="@dimen/aj0" n1:paddingBottom="@dimen/aj1" n1:visibility="gone" n1:scrollbars="none" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="@dimen/aj2" n1:paddingStart="@dimen/ak_" n1:paddingEnd="@dimen/ak_" />
+    <X.02Ko n1:id="@id/syd" n1:paddingTop="81.0dip" n1:paddingBottom="24.0dip" n1:visibility="gone" n1:scrollbars="none" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="@dimen/aj2" n1:fillViewport="true" n1:paddingStart="36.0dip" n1:paddingEnd="36.0dip">
+        <LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <ImageView n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:src="@drawable/wu" n1:contentDescription="@null" n1:importantForAccessibility="no" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" n1:text="@null" gcz="bjo" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:gravity="center" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:text="@null" gcz="bk_" />
+            <X.031L n1:id="@id/sye" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="32.0dip" n1:text="@null" gc9="o7y" gca="ufs" />
+        </LinearLayout>
+    </X.02Ko>
+    <FrameLayout n1:id="@id/sya" n1:focusable="true" n1:visibility="gone" n1:clickable="true" n1:clipChildren="true" n1:clipToPadding="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="@dimen/aij">
+        <androidx.recyclerview.widget.RecyclerView n1:id="@id/sy9" n1:background="@drawable/cwk" n1:scrollbars="none" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:overScrollMode="never" n1:nestedScrollingEnabled="false" />
+    </FrameLayout>
+    <X.031L n1:layout_gravity="bottom" n1:id="@id/sy8" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="@dimen/aih" n1:layout_marginStart="@dimen/aih" n1:layout_marginEnd="@dimen/aih" gc6="true" gc9="o7y" gca="ufs" />
+    <FrameLayout n1:id="@id/syi" n1:focusable="true" n1:visibility="gone" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="@dimen/aiw" n1:layout_marginTop="@dimen/aj3" n1:importantForAccessibility="no">
+        <LinearLayout n1:gravity="center" n1:layout_gravity="center|top" n1:orientation="horizontal" n1:id="@id/syf" n1:background="@drawable/cwm" n1:layout_width="wrap_content" n1:layout_height="@dimen/ait" n1:layout_marginTop="@dimen/aiu" n1:paddingStart="@dimen/ais" n1:paddingEnd="@dimen/ais">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:id="@id/syh" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="@dimen/aiv" n1:text="@null" n1:maxLines="1" gcz="bjo" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/syg" n1:layout_width="@dimen/aiq" n1:layout_height="@dimen/aiq" n1:importantForAccessibility="no" n1:layout_marginStart="@dimen/air" gdn="@raw/icon_chevron_down_fill" gdq="@dimen/aiq" ge3="@dimen/aiq" ggv="?f6" />
+        </LinearLayout>
+    </FrameLayout>
+    <View n1:layout_gravity="top" n1:id="@id/syl" n1:layout_width="fill_parent" n1:layout_height="@dimen/aj3" />
+    <View n1:layout_gravity="center_horizontal" n1:id="@id/syn" n1:background="@drawable/cwo" n1:layout_width="@dimen/aj7" n1:layout_height="@dimen/aj4" n1:layout_marginTop="@dimen/aj5" />
+</X.1AWA>

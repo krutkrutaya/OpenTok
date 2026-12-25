@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0365 n1:background="@drawable/edp" n1:layout_width="fill_parent" n1:layout_height="wrap_content" fp5="2.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0385 n1:id="@id/ucc" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5i="w,10:9" c5j="sac" c5q="54.0dip" c66="sac" />
+    <ImageView n1:id="@id/unable_complete_stage_warning" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:src="@drawable/bub" n1:layout_marginStart="7.0dip" c5d="@id/ucd" c5k="@id/ucd" c62="sac" c66="@id/ucd" />
+    <X.030i n1:textColor="@color/bd" n1:ellipsize="end" n1:id="@id/ucd" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="" n1:maxLines="2" n1:textAlignment="viewStart" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="56.0dip" n1:lineHeight="18.0dip" bdf="15.0dip" bdg="12.0dip" c5d="sac" c5j="sac" c61="@id/unable_complete_stage_warning" c66="sac" style="@style/a_l" />
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/dht" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_margin="2.0dip" bzt="?eza" c5j="sac" c66="sac" g6b="@color/a_7" />
+</X.0365>

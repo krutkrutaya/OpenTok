@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:orientation="vertical" n1:background="@drawable/fpv" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" n1:text="@null" n1:layout_centerHorizontal="true" n1:layout_marginStart="20.0dip" n1:layout_marginEnd="20.0dip" gcz="bjl" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:gravity="center" n1:id="@id/desc" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="16.0dip" n1:text="@null" n1:layout_below="@id/title" n1:layout_centerHorizontal="true" n1:layout_marginStart="20.0dip" n1:layout_marginEnd="20.0dip" gcz="bk9" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/ejf" n1:background="@drawable/fpr" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:text="@null" n1:layout_alignParentBottom="true" gcz="bjp" />
+    <View n1:id="@id/hy7" n1:background="?od" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_above="@id/ejf" />
+    <androidx.recyclerview.widget.RecyclerView n1:id="@id/vo3" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_above="@id/hy7" n1:layout_below="@id/desc" n1:layout_marginStart="20.0dip" n1:layout_marginEnd="20.0dip" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/efa" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginRight="8.0dip" n1:layout_alignParentRight="true" n1:alpha="0.4" n1:layout_marginEnd="8.0dip" n1:layout_alignParentEnd="true" gdn="@raw/icon_x_mark_circle_fill" gdq="24.0dip" ge3="24.0dip" />
+</RelativeLayout>

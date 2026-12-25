@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:id="@id/y1u" n1:background="@drawable/ans" n1:paddingTop="16.0dip" n1:paddingBottom="16.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:paddingStart="16.0dip" n1:paddingEnd="42.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/lqd" n1:layout_width="fill_parent" n1:layout_height="17.0dip" n1:layout_marginBottom="6.0dip" gcz="bkc" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/uyw" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:maxLines="3" gcz="bjv" />
+    </LinearLayout>
+    <EditText n1:textColor="?a30" n1:textColorHint="?a38" n1:gravity="start|top" n1:id="@id/isg" n1:background="@drawable/ans" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="29.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scrollHorizontally="false" n1:inputType="textMultiLine" n1:overScrollMode="never" n1:paddingHorizontal="16.0dip" />
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|bottom" n1:id="@id/trailing_icon" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginBottom="16.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="16.0dip" gdn="@raw/icon_pen_on_paper" gdq="20.0dip" ge3="20.0dip" ggv="?a33" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a38" n1:layout_gravity="end|bottom" n1:id="@id/trailing_text" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="12.0dip" n1:layout_marginEnd="12.0dip" gcz="bkc" />
+</FrameLayout>

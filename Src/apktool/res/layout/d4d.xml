@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:background="?cl" n1:layout_width="fill_parent" n1:layout_height="300.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center_horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="24.0dip" n1:text="@null" n1:textAlignment="center" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" n1:layout_marginHorizontal="16.0dip" gcz="bjh" />
+        <RelativeLayout n1:layout_width="210.0dip" n1:layout_height="158.0dip">
+            <View n1:background="@drawable/cc6" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:alpha="0.2" />
+            <FrameLayout n1:id="@id/video_background" n1:layout_width="50.0dip" n1:layout_height="67.0dip" n1:layout_marginTop="22.0dip" n1:layout_marginEnd="50.0dip" n1:layout_alignParentEnd="true">
+                <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:layout_width="22.0dip" n1:layout_height="22.0dip" n1:layout_marginStart="16.0dip" gdn="@raw/icon_color_play" />
+            </FrameLayout>
+            <X.039t n1:id="@id/d8j" n1:layout_width="30.0dip" n1:layout_height="30.0dip" n1:layout_alignBottom="@id/video_background" n1:layout_marginEnd="15.0dip" n1:layout_alignParentEnd="true" />
+            <ImageView n1:id="@id/d8l" n1:layout_width="30.0dip" n1:layout_height="30.0dip" n1:layout_marginTop="14.0dip" n1:src="@drawable/ceb" n1:scaleType="fitXY" n1:layout_below="@id/video_background" n1:layout_marginStart="15.0dip" />
+            <RelativeLayout n1:layout_width="73.0dip" n1:layout_height="30.0dip" n1:layout_alignBottom="@id/d8l" n1:layout_marginStart="2.0dip" n1:layout_toEndOf="@id/d8l">
+                <androidx.appcompat.widget.AppCompatImageView n1:id="@id/tail" n1:layout_width="2.0dip" n1:layout_height="4.0dip" n1:layout_alignParentBottom="true" fx5="@drawable/ce8" />
+                <RelativeLayout n1:id="@id/text_background" n1:layout_width="71.0dip" n1:layout_height="30.0dip" n1:layout_alignParentEnd="true">
+                    <View n1:id="@id/k0y" n1:layout_width="44.0dip" n1:layout_height="4.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginStart="11.0dip" />
+                    <View n1:id="@id/x6e" n1:layout_width="17.0dip" n1:layout_height="4.0dip" n1:layout_marginTop="4.0dip" n1:layout_below="@id/k0y" n1:layout_alignStart="@id/k0y" />
+                </RelativeLayout>
+            </RelativeLayout>
+        </RelativeLayout>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="center_horizontal" n1:layout_gravity="center_horizontal" n1:layout_width="210.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="14.0dip" n1:text="@null" n1:layout_marginStart="84.0dip" n1:layout_marginEnd="84.0dip" gcz="bkc" />
+    </LinearLayout>
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:text="@null" n1:layout_marginStart="24.0dip" gcz="bke" />
+        <X.035u n1:id="@id/xoy" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030X n1:textColor="?a33" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/uce" n1:background="@drawable/cd_" n1:layout_marginLeft="50.0dip" n1:layout_marginRight="50.0dip" n1:layout_marginHorizontal="50.0dip" gcz="bkg" style="@style/aeo" />
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/udm" n1:paddingTop="10.0dip" n1:paddingBottom="17.5dip" n1:visibility="gone" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="28.0dip" n1:paddingStart="48.0dip" n1:paddingEnd="48.0dip">
+        <View n1:background="?a1e" n1:layout_width="0.0dip" n1:layout_height="0.5dip" n1:layout_weight="1.0" />
+        <View n1:background="@drawable/cew" n1:layout_width="2.0dip" n1:layout_height="2.0dip" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" />
+        <View n1:background="?a1e" n1:layout_width="0.0dip" n1:layout_height="0.5dip" n1:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

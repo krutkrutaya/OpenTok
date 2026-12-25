@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/us_order_submit_customize_bundle_sku_img" n1:layout_width="88.0dip" n1:layout_height="88.0dip" bc0="ff9" c62="sac" c66="sac" fn6="@drawable/b9m" fn7="ff9" frv="@dimen/d6" />
+    <LinearLayout n1:layout_gravity="center_vertical" n1:orientation="vertical" n1:id="@id/us_order_submit_customize_sku_layout" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:layout_marginStart="8.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/us_order_submit_customize_sku_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxLines="2" gcz="bka" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:id="@id/us_order_submit_customize_sku_props" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:maxLines="1" gcz="bkc" />
+    </LinearLayout>
+</LinearLayout>

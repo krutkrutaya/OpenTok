@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="drawable" name="a6b">@android:color/transparent</item>
+    <item type="drawable" name="bhx">@drawable/bhz</item>
+    <item type="drawable" name="bi6">@drawable/bi8</item>
+    <item type="drawable" name="bia">@drawable/bg7</item>
+    <item type="drawable" name="bib">@drawable/bie</item>
+    <item type="drawable" name="c99">@null</item>
+    <item type="drawable" name="cq2">@drawable/cq4</item>
+    <item type="drawable" name="cq3">@drawable/cq1</item>
+    <item type="drawable" name="d0t" />
+    <item type="drawable" name="dlk">@drawable/af6</item>
+    <item type="drawable" name="dll">@drawable/af8</item>
+</resources>

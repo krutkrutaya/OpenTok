@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <HorizontalScrollView n1:layout_gravity="center_horizontal" n1:id="@id/i2x" n1:paddingTop="12.0dip" n1:paddingBottom="8.0dip" n1:visibility="visible" n1:scrollbars="none" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:fillViewport="true" n1:paddingStart="12.0dip" n1:paddingEnd="40.0dip" c62="sac" c66="sac">
+        <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <LinearLayout n1:orientation="horizontal" n1:id="@id/top_row" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="fill_parent" />
+            <LinearLayout n1:orientation="horizontal" n1:id="@id/e7z" n1:paddingTop="10.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="fill_parent" />
+        </LinearLayout>
+    </HorizontalScrollView>
+    <View n1:id="@id/tto" n1:background="@drawable/d07" n1:focusable="false" n1:clickable="false" n1:layout_width="48.0dip" n1:layout_height="48.0dip" c5k="@id/ttp" c66="sac" />
+    <FrameLayout n1:id="@id/ttp" n1:background="?cb" n1:paddingTop="17.0dip" n1:layout_width="40.0dip" n1:layout_height="48.0dip" n1:paddingEnd="20.0dip" c5j="sac" c66="sac">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_horizontal" n1:id="@id/ttq" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:rotation="90.0" n1:importantForAccessibility="no" gdn="@raw/icon_arrow_left_arrow_right" ggv="?a30" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

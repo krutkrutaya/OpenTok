@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.033K n1:id="@id/thumb_map_root" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="@dimen/vl" n1:layout_marginRight="16.0dip" n1:layout_marginHorizontal="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/thumb_map_sub_root" n1:padding="1.0dip" n1:layout_width="fill_parent" n1:layout_height="210.0dip">
+        <FrameLayout n1:id="@id/thumb_map_container" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <View n1:id="@id/gj_" n1:background="?a1d" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/sq5" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:contentDescription="map_pin_icon" n1:elevation="10.0dip" gdn="@raw/icon_map_pin_fill" ggv="?gt" />
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/gje" n1:background="?a0v" n1:paddingLeft="16.0dip" n1:paddingTop="12.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="16.0dip" n1:paddingVertical="12.0dip">
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/tip_icon" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:contentDescription="icon_info" n1:layout_marginEnd="8.0dip" gdn="@raw/icon_info_circle" ggv="?a30" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/gjd" n1:layout_width="fill_parent" n1:layout_height="wrap_content" gcz="bk_" />
+        </LinearLayout>
+        <View n1:id="@id/s5i" n1:background="?vo" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    </FrameLayout>
+</X.033K>

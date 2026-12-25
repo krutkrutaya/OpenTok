@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/wf8" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_gravity="center_horizontal" n1:id="@id/grp" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="8.0dip" c5e="@id/jm_" c5j="sac" c62="sac" c66="sac">
+        <FrameLayout n1:id="@id/gqa" n1:background="@drawable/ctv" n1:padding="12.0dip" n1:clipChildren="true" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minWidth="36.0dip" n1:minHeight="36.0dip" n1:elevation="3.0dip" c62="sac" c66="sac">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a24" n1:layout_gravity="center" n1:id="@id/qfv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="234.0dip" n1:minWidth="12.0dip" n1:text="@null" gcz="bka" />
+        </FrameLayout>
+        <FrameLayout n1:id="@id/e21" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minHeight="4.0dip" n1:elevation="3.0dip" c5j="@id/gqa" c62="@id/gqa" c65="@id/gqa">
+            <ImageView n1:id="@id/cy3" n1:layout_width="32.0dip" n1:layout_height="10.669983dip" n1:src="@drawable/a6v" n1:importantForAccessibility="no" />
+            <ImageView n1:id="@id/cy2" n1:layout_width="32.0dip" n1:layout_height="8.0dip" n1:src="@drawable/a6u" n1:importantForAccessibility="no" />
+        </FrameLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.bytedance.tux.input.TuxTextView n1:id="@id/tv_placeholder" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5e="@id/jm_" c62="sac" gcz="bjw" />
+    <X.1SkQ n1:id="@id/jm_" n1:background="?a0z" n1:paddingLeft="24.0dip" n1:paddingTop="8.0dip" n1:paddingRight="24.0dip" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="56.0dip" n1:paddingHorizontal="24.0dip" n1:paddingVertical="8.0dip" c65="@id/grp" />
+</androidx.constraintlayout.widget.ConstraintLayout>

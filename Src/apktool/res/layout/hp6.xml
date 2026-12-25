@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:theme="@style/a07" n1:layout_gravity="center_vertical" n1:id="@id/top_notice_root" n1:background="@drawable/euf" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="72.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/okz" android:paddingTop="12.0dip" android:paddingBottom="16.0dip" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" android:paddingStart="16.0dip" android:paddingEnd="12.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac"
+      xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+        <X.030b android:id="@id/top_notice_title_icon" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:importantForAccessibility="no" android:layout_marginEnd="4.0dip" c5d="@id/okx" c62="sac" c66="@id/okx" />
+        <X.030i android:textColor="?faq" android:ellipsize="end" android:id="@id/okx" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" c5k="@id/okl" c61="@id/top_notice_title_icon" c66="sac" c6v="0.0dip" style="@style/aa3" />
+        <X.030i android:textColor="?fan" android:ellipsize="end" android:id="@id/oky" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="3" c5k="@id/okl" c62="sac" c66="sac" style="@style/a_k" />
+        <com.bytedance.android.live.design.view.icon.LiveIconView android:id="@id/okl" android:focusable="true" android:clickable="true" android:layout_width="12.0dip" android:layout_height="12.0dip" bzt="?d7m" c0a="?faq" c5j="sac" c66="sac" />
+        <X.01Y5 android:id="@id/okn" android:layout_width="wrap_content" android:layout_height="wrap_content" bf3="false" bf4="e21" boi="okx,oky,okl" />
+        <View android:id="@id/oko" android:background="?f9z" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginTop="10.0dip" c5j="sac" c62="sac" c65="@id/okn" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/okm" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginEnd="8.0dip" c5k="@id/top_notice_cta_btn" c62="sac" c65="@id/oko" c6s="0.0dip" c6w="6.0dip">
+            <FrameLayout android:layout_gravity="top" android:id="@id/okt" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <X.030b android:layout_gravity="center" android:id="@id/top_notice_big_icon" android:visibility="gone" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_marginEnd="4.0dip" />
+                <FrameLayout android:id="@id/ydn" android:visibility="gone" android:layout_width="22.0dip" android:layout_height="22.0dip" android:layout_marginEnd="4.0dip">
+                    <com.bytedance.tux.icon.TuxIconView android:layout_gravity="center" android:id="@id/top_notice_small_icon_static" android:layout_width="18.0dip" android:layout_height="18.0dip" android:importantForAccessibility="no" />
+                    <X.030b android:layout_gravity="center" android:id="@id/top_notice_small_icon_image" android:visibility="gone" android:layout_width="18.0dip" android:layout_height="18.0dip" />
+                </FrameLayout>
+            </FrameLayout>
+            <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/okw" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <X.030i android:textColor="?fan" android:ellipsize="end" android:id="@id/ol0" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="2" style="@style/a_k" />
+                <X.030i android:textColor="?faq" android:ellipsize="end" android:id="@id/okv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:maxLines="2" style="@style/a_l" />
+            </LinearLayout>
+        </LinearLayout>
+        <X.0367 android:textAppearance="@style/sf" android:textColor="?f_m" android:id="@id/top_notice_cta_btn" android:background="?f9y" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="28.0dip" android:minWidth="66.0dip" android:paddingStart="11.5dip" android:paddingEnd="11.5dip" bky="true" c5d="@id/okm" c5j="sac" c66="@id/okm" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/htd" n1:layout_width="48.0dip" n1:layout_height="48.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/xph" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <X.032Z n1:id="@id/xq4" n1:padding="12.0dip" n1:layout_width="48.0dip" n1:layout_height="48.0dip" c5j="sac" c62="sac" c66="sac" gdn="@raw/icon_ellipsis_vertical" ggv="?f6" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/i0v" n1:paddingTop="2.0dip" n1:visibility="gone" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:alpha="0.0" n1:translationY="5.0dip" n1:paddingStart="0.5dip" n1:layout_marginEnd="2.0dip" c5d="@id/xq4" c5j="sac" gdn="@raw/icon_paperplane_fill" gdq="12.0dip" ge3="12.0dip" ggv="?a1g" />
+        <com.bytedance.tux.input.TuxTextView n1:id="@id/xpk" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

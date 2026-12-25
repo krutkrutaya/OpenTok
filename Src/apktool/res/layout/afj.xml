@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/gl6" n1:background="@drawable/ahw" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="@dimen/ju" n1:paddingStart="12.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:id="@id/lyr" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="10.0dip" n1:layout_marginBottom="10.0dip" n1:foregroundGravity="center_vertical" c5d="sac" c5w="sac" c62="sac" c66="sac" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="start" n1:id="@id/fhk" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:layout_marginBottom="10.0dip" n1:maxLines="1" n1:layout_marginEnd="12.0dip" c5d="sac" c5j="sac" c5w="sac" c60="sac" c62="sac" c66="sac" c6_="wrap" gcz="bjs" />
+    <com.bytedance.tux.input.TuxTextView n1:ellipsize="end" n1:id="@id/u_t" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" />
+</androidx.constraintlayout.widget.ConstraintLayout>

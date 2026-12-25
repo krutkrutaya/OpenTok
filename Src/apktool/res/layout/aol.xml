@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0Aev n1:layout_width="fill_parent" n1:layout_height="72.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.ss.android.ugc.aweme.base.ui.SmartAvatarImageView n1:id="@id/ew2" n1:layout_width="56.0dip" n1:layout_height="56.0dip" c56="50%" c76="16dp" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/ew5" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c56="50%" c76="ew2.right+12dp" c7f="100%-16dp">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/ew4" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="2" n1:textDirection="locale" c5_="true" c5d="sac" c5k="@id/ew3" c5s="0.0" c5t="s6t" c62="sac" c66="sac" gcz="bjs" />
+        <FrameLayout n1:id="@id/ew3" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="14.0dip" n1:layout_marginStart="4.0dip" c5d="@id/ew4" c5j="sac" c61="@id/ew4" c66="@id/ew4" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</X.0Aev>

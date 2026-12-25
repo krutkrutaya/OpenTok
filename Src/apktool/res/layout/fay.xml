@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/pm0" n1:background="@drawable/d6s" n1:paddingLeft="4.0dip" n1:paddingRight="4.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minHeight="17.0dip" n1:paddingHorizontal="4.0dip">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/nok" n1:visibility="gone" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:layout_marginEnd="2.0dip" gdn="@raw/icon_bag_fill" ggv="?f6" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/nol" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bkh" />
+    </LinearLayout>
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/pr6" n1:background="@drawable/d6v" n1:paddingLeft="4.0dip" n1:paddingRight="4.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minHeight="17.0dip" n1:paddingHorizontal="4.0dip">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/non" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:layout_marginEnd="2.0dip" gdn="@raw/icon_person_fill" ggv="?f6" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/noo" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:textDirection="locale" gcz="bkh" />
+    </LinearLayout>
+</LinearLayout>

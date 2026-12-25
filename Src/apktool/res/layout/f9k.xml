@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:paddingLeft="24.0dip" n1:paddingRight="24.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:paddingHorizontal="24.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="center" n1:id="@id/tv_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="12.0dip" n1:text="@null" />
+        <FrameLayout n1:id="@id/jer" n1:layout_width="fill_parent" n1:layout_height="0.0dip">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="left|center" n1:id="@id/jdw" n1:paddingLeft="32.0dip" n1:paddingRight="32.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="38.0dip" n1:paddingHorizontal="32.0dip" gcz="bjm" />
+            <LinearLayout n1:orientation="vertical" n1:id="@id/k67" n1:paddingTop="32.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/k6i" n1:paddingLeft="32.0dip" n1:paddingRight="32.0dip" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" n1:paddingHorizontal="32.0dip">
+                    <X.0311 n1:textColor="?a30" n1:textColorHint="?a0i" n1:gravity="start|top" n1:id="@id/jep" n1:background="?ek" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" c66="sac" gcz="bjm" />
+                    <com.bytedance.tux.input.TuxTextView n1:textColor="?a0i" n1:gravity="left|top" n1:id="@id/jeu" n1:background="?ek" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" c5j="sac" c62="sac" c65="@id/jep" gcz="bke" />
+                    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/jet" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vl" c65="@id/jep">
+                        <com.bytedance.tux.input.TuxTextView n1:id="@id/jes" n1:layout_width="@dimen/vd" n1:layout_height="wrap_content" n1:alpha="0.25" c5k="@id/jeq" c5t="yuv" c5u="1.0" c62="sac" gcz="@integer/a8" />
+                        <com.bytedance.tux.input.TuxTextView n1:id="@id/jeq" n1:paddingLeft="@dimen/wb" n1:paddingRight="@dimen/wb" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:paddingHorizontal="@dimen/wb" c5j="sac" c5t="yuv" c61="@id/jes" gcz="@integer/a8" />
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+                </androidx.constraintlayout.widget.ConstraintLayout>
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a38" n1:id="@id/tv_counter" n1:visibility="invisible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="28.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginBottom="16.0dip" n1:layout_marginHorizontal="32.0dip" />
+                <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/tv_original" n1:paddingLeft="6.0dip" n1:paddingTop="1.0dip" n1:paddingRight="6.0dip" n1:paddingBottom="1.0dip" n1:visibility="invisible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="28.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginBottom="16.0dip" n1:layout_marginHorizontal="32.0dip" n1:paddingHorizontal="6.0dip" n1:paddingVertical="1.0dip">
+                    <com.bytedance.tux.icon.TuxIconView n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:contentDescription="@null" gdn="@raw/icon_arrow_turn_left" ggv="?a33" />
+                    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="4.0dip" gcz="bke" />
+                </LinearLayout>
+            </LinearLayout>
+        </FrameLayout>
+        <ViewStub n1:id="@id/vs_text_to_image" n1:layout="@layout/f9l" n1:inflatedId="@id/jdx" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        <View n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+    </LinearLayout>
+    <FrameLayout n1:layout_gravity="end|bottom" n1:visibility="invisible" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <X.031L n1:gravity="center" n1:id="@id/ega" n1:layout_width="118.0dip" n1:layout_height="40.0dip" n1:text="@null" gc5="false" gc6="true" gc9="ydc" gca="ufs" />
+    </FrameLayout>
+    <FrameLayout n1:layout_gravity="bottom" n1:id="@id/egc" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:layout_marginBottom="12.0dip">
+        <X.031L n1:gravity="center" n1:id="@id/egb" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:text="@null" gc5="false" gc6="true" gc9="o7y" gca="ufs" />
+    </FrameLayout>
+</FrameLayout>

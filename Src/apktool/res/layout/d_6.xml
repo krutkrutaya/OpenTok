@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:paddingLeft="16.0dip" n1:paddingTop="10.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="10.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="16.0dip" n1:paddingVertical="10.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.035Q n1:id="@id/vch" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c62="sac" c66="sac" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tv_nick_name" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:textDirection="locale" c65="@id/vch" gcz="bke" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_review" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:textDirection="locale" c65="@id/tv_nick_name" gcz="bjs" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/jk8" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" c65="@id/tv_review">
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/oqy" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="4.0dip" c5j="sac" c66="sac">
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/nnx" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_heart" ggv="?a33" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:layout_gravity="bottom" n1:id="@id/tv_like_count" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:textDirection="locale" n1:layout_marginStart="2.0dip" gcz="bkg" />
+        </LinearLayout>
+        <LinearLayout n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c62="sac" c66="sac">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a38" n1:id="@id/tv_create_time" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:textDirection="locale" gcz="bkg" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a38" n1:id="@id/tv_country" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:textDirection="locale" n1:layout_marginStart="6.0dip" gcz="bkg" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a39" n1:id="@id/tv_retry" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:text="@null" n1:textDirection="locale" c62="sac" c65="@id/tv_review" gcz="bkc" />
+    <X.0abZ n1:id="@id/w6f" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" c62="sac" c65="@id/jk8" />
+</androidx.constraintlayout.widget.ConstraintLayout>

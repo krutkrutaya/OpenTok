@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/ksg" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/kse" n1:layout_width="fill_parent" n1:layout_height="54.0dip" n1:layout_below="@id/ksg" />
+    <FrameLayout n1:id="@id/ksf" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_below="@id/kse" />
+    <FrameLayout n1:id="@id/ksd" n1:focusable="true" n1:visibility="gone" n1:clickable="true" n1:longClickable="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_below="@id/kse" />
+    <LinearLayout n1:gravity="center" n1:id="@id/ksc" n1:background="@drawable/b01" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="54.0dip" n1:layout_marginLeft="20.0dip" n1:layout_marginRight="20.0dip" n1:layout_marginBottom="44.0dip" n1:layout_alignParentBottom="true" n1:layout_centerHorizontal="true" n1:layout_marginStart="20.0dip" n1:layout_marginEnd="20.0dip" n1:elevation="10.0dip">
+        <ImageView n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:src="@drawable/c6p" n1:importantForAccessibility="no" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="8.0dip" n1:text="@null" n1:layout_marginStart="8.0dip" gcz="bjp" />
+    </LinearLayout>
+</RelativeLayout>

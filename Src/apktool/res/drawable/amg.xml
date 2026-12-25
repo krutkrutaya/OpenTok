@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns="">
+    <item n1:state_pressed="true"
+      xmlns:n1="http://schemas.android.com/apk/res/android">
+        <shape>
+            <solid n1:color="?a13" />
+            <corners n1:radius="@dimen/cz" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <solid n2:color="?a11"
+              xmlns:n2="http://schemas.android.com/apk/res/android" />
+            <corners n3:radius="@dimen/cz"
+              xmlns:n3="http://schemas.android.com/apk/res/android" />
+        </shape>
+    </item>
+</selector>

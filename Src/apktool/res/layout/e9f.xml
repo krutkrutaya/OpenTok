@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center" n1:orientation="horizontal" n1:id="@id/tool_pill" n1:background="@drawable/ctr" n1:paddingLeft="8.0dip" n1:paddingTop="4.0dip" n1:paddingRight="8.0dip" n1:paddingBottom="4.0dip" n1:layout_width="wrap_content" n1:layout_height="32.0dip" n1:paddingHorizontal="8.0dip" n1:paddingVertical="4.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/tool_icon" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="4.0dip" ggv="?a30" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/tool_name" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" gcz="bke" gey="10.0dip" />
+</LinearLayout>

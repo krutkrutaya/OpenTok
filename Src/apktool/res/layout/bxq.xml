@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/h3s" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:layout_gravity="center" n1:id="@id/h45" n1:background="@drawable/bio" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:clipToOutline="true">
+        <LinearLayout n1:orientation="vertical" n1:background="@drawable/bhx" n1:padding="12.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="26.0dip">
+                <ImageView n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:src="@drawable/bia" n1:contentDescription="@null" />
+                <TextView n1:textSize="16.0sp" n1:textColor="@color/i5" n1:ellipsize="end" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@string/amc" n1:maxLines="1" n1:layout_weight="1.0" n1:layout_marginStart="6.0dip" n1:textFontWeight="600" />
+            </LinearLayout>
+            <TextView n1:textSize="15.0sp" n1:textStyle="bold" n1:textColor="@color/i5" n1:ellipsize="end" n1:gravity="center_vertical" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginTop="5.0dip" n1:text="@string/whi" n1:maxLines="3" n1:layout_weight="1.0" />
+            <TextView n1:textSize="15.0sp" n1:textStyle="bold" n1:textColor="@color/i4" n1:gravity="center" n1:id="@id/h46" n1:background="@drawable/bif" n1:layout_width="74.0dip" n1:layout_height="38.0dip" n1:text="@string/whg" />
+        </LinearLayout>
+    </FrameLayout>
+</FrameLayout>

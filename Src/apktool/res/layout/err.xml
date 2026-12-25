@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.tux.skeleton.TuxSkeletonLayout n1:id="@id/ty6" n1:background="?a0t" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="320.0dip" gfw="true" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <include layout="@layout/erk" />
+        <include layout="@layout/erk" />
+        <include layout="@layout/erk" />
+        <include layout="@layout/erk" />
+    </LinearLayout>
+</com.bytedance.tux.skeleton.TuxSkeletonLayout>

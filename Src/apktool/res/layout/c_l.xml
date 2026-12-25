@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/ntz" n1:layout_width="80.0dip" n1:layout_height="80.0dip" n1:layout_alignParentTop="true" n1:layout_marginEnd="10.0dip" n1:layout_alignParentStart="true"
+      xmlns:n1="http://schemas.android.com/apk/res/android" />
+    <LinearLayout n2:gravity="center_vertical" n2:id="@id/ojn" n2:visibility="gone" n2:layout_width="fill_parent" n2:layout_height="wrap_content" n2:layout_marginBottom="5.0dip" n2:layout_alignParentTop="true" n2:layout_toEndOf="@id/ntz"
+      xmlns:n2="http://schemas.android.com/apk/res/android" />
+    <com.bytedance.tux.input.TuxTextView n3:textColor="?a30" n3:ellipsize="end" n3:id="@id/tv_product_title" n3:layout_width="wrap_content" n3:layout_height="wrap_content" n3:layout_marginBottom="4.0dip" n3:maxLines="1" n3:layout_below="@id/ojn" n3:layout_toEndOf="@id/ntz" gcz="bka"
+      xmlns:n3="http://schemas.android.com/apk/res/android" />
+    <X.0348 n4:gravity="left|bottom" n4:id="@id/obl" n4:visibility="gone" n4:layout_width="fill_parent" n4:layout_height="16.0dip" n4:layout_marginBottom="2.0dip" n4:layout_below="@id/tv_product_title" n4:layout_toEndOf="@id/ntz" bwt="olu" bwv="1"
+      xmlns:n4="http://schemas.android.com/apk/res/android" />
+    <X.0348 n5:gravity="left|bottom" n5:id="@id/po4" n5:layout_width="fill_parent" n5:layout_height="19.0dip" n5:layout_below="@id/obl" n5:layout_toEndOf="@id/ntz" bwt="olu" bwv="1"
+      xmlns:n5="http://schemas.android.com/apk/res/android">
+        <com.bytedance.tux.input.TuxTextView n5:textColor="?et" n5:gravity="bottom" n5:layout_gravity="start|bottom" n5:id="@id/tv_product_currency" n5:layout_width="wrap_content" n5:layout_height="fill_parent" n5:maxLines="1" gcz="bkh" />
+        <com.bytedance.tux.input.TuxTextView n5:textColor="?et" n5:gravity="bottom" n5:layout_gravity="start|bottom" n5:id="@id/tv_product_sales_price" n5:layout_width="wrap_content" n5:layout_height="fill_parent" n5:maxLines="1" gcz="bjp" />
+        <com.bytedance.tux.input.TuxTextView n5:textColor="?a33" n5:gravity="bottom" n5:layout_gravity="start|bottom" n5:id="@id/tv_product_price_extra_info" n5:layout_width="wrap_content" n5:layout_height="fill_parent" n5:maxLines="1" n5:layout_marginStart="4.0dip" gcz="bku" />
+    </X.0348>
+</merge>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:background="?a0z" n1:paddingBottom="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <RelativeLayout n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:paddingHorizontal="16.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_centerInParent="true" gcz="bjl" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/m43" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_centerVertical="true" n1:importantForAccessibility="no" n1:layout_alignParentEnd="true" gdn="@raw/icon_x_mark_small" gdq="24.0dip" ge3="24.0dip" ggv="?a30" />
+    </RelativeLayout>
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/rzb" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:paddingHorizontal="16.0dip">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_color_tiktok_logo_dark" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_weight="1.0" n1:layout_marginStart="12.0dip" n1:labelFor="@id/va7" gcz="bk_" />
+        <X.0326 n1:id="@id/va7" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:checked="false" />
+    </LinearLayout>
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/rz0" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:paddingHorizontal="16.0dip">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_color_google" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_weight="1.0" n1:layout_marginStart="12.0dip" n1:labelFor="@id/va2" gcz="bk_" />
+        <X.0326 n1:id="@id/va2" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:checked="true" />
+    </LinearLayout>
+</LinearLayout>

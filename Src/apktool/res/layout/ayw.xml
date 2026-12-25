@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/gl6" n1:focusable="true" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="53.0dip" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tvName" n1:focusable="false" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vl" n1:singleLine="true" n1:importantForAccessibility="no" n1:layout_marginEnd="16.0dip" c5k="@id/trCheck" c62="sac" c66="sac" gcz="bjq" />
+    <X.0326 n1:id="@id/trCheck" n1:focusable="false" n1:clickable="false" n1:layout_width="24.0dip" n1:layout_height="24.0dip" c5d="@id/tvName" c5j="sac" c66="@id/tvName" />
+    <X.033K n1:id="@id/msz" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:importantForAccessibility="no" n1:screenReaderFocusable="false" c65="@id/tvName">
+        <X.0kLQ n1:id="@id/mt_" n1:paddingTop="15.0dip" n1:paddingBottom="15.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" bnt="fsp" />
+    </X.033K>
+</androidx.constraintlayout.widget.ConstraintLayout>

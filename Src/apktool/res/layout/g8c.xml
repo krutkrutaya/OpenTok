@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:gravity="start" n1:id="@id/tako_ugc_comment_text" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxLines="3" n1:textDirection="locale" n1:breakStrategy="high_quality" n1:hyphenationFrequency="normal" gcz="bjq" />
+    <X.039s n1:layout_gravity="start|top" n1:id="@id/tako_ugc_comment_avatar" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" />
+</FrameLayout>

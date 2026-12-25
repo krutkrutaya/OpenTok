@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.035B n1:orientation="horizontal" n1:id="@id/oht" n1:layout_width="fill_parent" n1:layout_height="@dimen/j3" g8_="@color/yw" g8p="@dimen/j0" g8z="true" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/mik" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:layout_toEndOf="@id/zyj">
+        <com.ss.android.ugc.tools.view.style.StyleImageView n1:layout_gravity="center_vertical" n1:id="@id/mil" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:src="@drawable/c_6" n1:contentDescription="@null" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" g8w="@color/z4" />
+    </FrameLayout>
+    <com.ss.android.ugc.tools.view.style.StyleTabLayout n1:id="@id/zyk" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:overScrollHeader="@color/q5" n1:overScrollFooter="@color/q5" n1:layout_toEndOf="@id/mik" g14="jxf" g1_="@color/sg" g1e="2.0dip" g1h="24.0dip" g1i="wqy" g1l="0.0dip" g1m="0.0dip" g5r="@style/a3q" />
+    <X.0xp3 n1:id="@id/zyj" n1:layout_width="0.5dip" n1:layout_height="16.0dip" n1:layout_centerVertical="true" n1:layout_toEndOf="@id/mi6" g8_="@color/z2" />
+</X.035B>

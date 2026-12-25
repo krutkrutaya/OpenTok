@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/x4j" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/x4i" n1:layout_width="44.0dip" n1:layout_height="44.0dip" n1:contentDescription="@null" gdq="28.0dip" ge3="28.0dip" />
+</FrameLayout>

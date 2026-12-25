@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ss.android.ugc.feed.platform.cell.interact.view.InteractFrameLayout n1:id="@id/jrt" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.ss.android.ugc.feed.platform.cell.interact.view.InteractLinearLayout android:theme="@style/i9" android:layout_gravity="end" android:orientation="vertical" android:id="@id/jru" android:focusable="false" android:focusableInTouchMode="false" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content"
+      xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+        <com.ss.android.ugc.feed.platform.cell.interact.view.InteractFrameLayout android:layout_gravity="end" android:id="@id/jqp" android:focusable="false" android:focusableInTouchMode="false" android:layout_width="50.0dip" android:layout_height="50.0dip" style="@style/acr">
+            <X.09kC android:layout_gravity="center" android:id="@id/jqi" android:focusable="false" android:focusableInTouchMode="false" android:layout_width="50.0dip" android:layout_height="50.0dip" android:scaleType="centerInside" />
+        </com.ss.android.ugc.feed.platform.cell.interact.view.InteractFrameLayout>
+        <com.ss.android.ugc.feed.platform.cell.interact.view.InteractRelativeLayout android:layout_gravity="center_horizontal" android:id="@id/jqs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layoutDirection="ltr">
+            <X.09bl android:ellipsize="end" android:id="@id/jqr" android:paddingBottom="16.0dip" android:focusable="false" android:focusableInTouchMode="false" android:layout_marginTop="-3.399994dip" android:maxLines="1" android:layout_centerHorizontal="true" android:importantForAccessibility="no" android:layoutDirection="locale" gcz="bke" style="@style/acu" />
+        </com.ss.android.ugc.feed.platform.cell.interact.view.InteractRelativeLayout>
+    </com.ss.android.ugc.feed.platform.cell.interact.view.InteractLinearLayout>
+</com.ss.android.ugc.feed.platform.cell.interact.view.InteractFrameLayout>

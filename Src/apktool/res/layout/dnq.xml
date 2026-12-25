@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/text_box_view" n1:visibility="gone" n1:layout_width="100.0dip" n1:layout_height="60.0dip" />
+    <ImageView n1:layout_gravity="center" n1:id="@id/text_edit_play_status_img" n1:layout_width="45.0dip" n1:layout_height="45.0dip" n1:layout_marginBottom="@dimen/bdj" />
+    <RelativeLayout n1:layout_gravity="bottom" n1:id="@id/e4g" n1:padding="16.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <EditText n1:id="@id/e4f" n1:focusable="true" n1:focusableInTouchMode="true" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:cursorVisible="true" n1:maxLines="3" n1:layout_toLeftOf="@id/k01" n1:layout_centerVertical="true" n1:imeOptions="actionUnspecified|normal" n1:textCursorDrawable="@drawable/br4" n1:layout_toStartOf="@id/k01" />
+        <ImageView n1:id="@id/k01" n1:layout_width="38.0dip" n1:layout_height="38.0dip" n1:layout_marginLeft="16.0dip" n1:layout_alignParentRight="true" n1:layout_centerVertical="true" n1:layout_marginStart="16.0dip" n1:layout_alignParentEnd="true" />
+    </RelativeLayout>
+</FrameLayout>

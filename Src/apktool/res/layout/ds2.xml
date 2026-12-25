@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/ljs" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="@dimen/wb" n1:layout_marginRight="@dimen/wb" n1:translationZ="@dimen/vf" n1:layout_marginHorizontal="@dimen/wb" c66="sac">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/edt" n1:padding="@dimen/vf" n1:layout_width="44.0dip" n1:layout_height="44.0dip" bzt="?d86" c0a="?f8i" c5d="sac" c62="sac" c66="sac" />
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/el1" n1:padding="@dimen/vf" n1:visibility="gone" n1:layout_width="44.0dip" n1:layout_height="44.0dip" bzt="?e0o" c0a="?f8i" c5d="sac" c5j="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <FrameLayout n1:id="@id/gyn" n1:background="?a2o" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/ljs">
+        <FrameLayout n1:id="@id/gyq" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <FrameLayout n1:id="@id/gyo" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <FrameLayout n1:id="@id/gys" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <FrameLayout n1:id="@id/gyp" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

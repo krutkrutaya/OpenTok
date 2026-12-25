@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/s57" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/vg_content" n1:background="@drawable/e48" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c66="sac">
+        <FrameLayout n1:id="@id/kbp" n1:layout_width="fill_parent" n1:layout_height="52.0dip">
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="start|center" n1:id="@id/nas" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginStart="16.0dip" bzt="?d86" c0a="?f8i" />
+            <X.030i n1:textSize="17.0sp" n1:textColor="?f8i" n1:ellipsize="end" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/tv_title" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:text="@null" n1:maxLines="1" n1:lineSpacingExtra="3.0sp" n1:layout_marginStart="52.0dip" n1:layout_marginEnd="52.0dip" bdf="17.0sp" bdg="13.0sp" bdi="4.0sp" bdj="uniform" bxt="e04" />
+        </FrameLayout>
+        <View n1:id="@id/view_shadow" n1:background="?f3m" n1:layout_width="fill_parent" n1:layout_height="0.5dip" c65="@id/kbp" />
+        <androidx.recyclerview.widget.RecyclerView n1:id="@id/wk4" n1:paddingTop="8.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="23.0dip" />
+    </LinearLayout>
+</LinearLayout>

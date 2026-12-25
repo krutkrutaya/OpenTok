@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/jz3" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/jyw" n1:focusable="true" n1:visibility="gone" n1:clickable="true" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5e="@id/jyp" c5j="sac" c62="sac" c66="sac" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/jyp" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac">
+        <LinearLayout n1:gravity="center" n1:id="@id/jyq" n1:visibility="gone" n1:clickable="true" n1:layout_width="wrap_content" n1:layout_height="32.0dip" c5d="sac" c5j="sac" c62="sac">
+            <LinearLayout n1:gravity="center" n1:id="@id/jyx" n1:background="@drawable/acu" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:paddingStart="10.0dip" n1:paddingEnd="8.0dip">
+                <com.bytedance.tux.icon.TuxIconView n1:id="@id/jyy" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_camera_filter" gdq="16.0dip" ge3="16.0dip" ggv="?a0p" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:ellipsize="end" n1:gravity="center" n1:id="@id/jyz" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="126.0dip" n1:minWidth="46.0dip" n1:text="@null" n1:maxLines="1" n1:paddingStart="4.0dip" n1:paddingEnd="6.0dip" gcz="bkc" />
+            </LinearLayout>
+            <LinearLayout n1:gravity="center" n1:id="@id/jz5" n1:background="@drawable/acu" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:paddingEnd="8.0dip">
+                <com.bytedance.tux.icon.TuxIconView n1:id="@id/jz6" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="10.0dip" gdn="@raw/icon_camera_filter" gdq="16.0dip" ge3="16.0dip" ggv="?a0p" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:ellipsize="end" n1:gravity="center" n1:id="@id/jys" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:maxWidth="125.0dip" n1:minWidth="45.0dip" n1:maxLines="1" n1:paddingStart="14.0dip" n1:paddingEnd="6.0dip" gcz="bkc" />
+                <View n1:id="@id/jyt" n1:background="?a0q" n1:layout_width="1.0dip" n1:layout_height="16.0dip" n1:layout_marginEnd="4.0dip" />
+                <com.bytedance.tux.icon.TuxIconView n1:id="@id/jyr" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:contentDescription="cancel apply filter" gdn="@raw/icon_trash_bin" ggv="?a0p" />
+            </LinearLayout>
+        </LinearLayout>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a0g" n1:gravity="center" n1:id="@id/jz1" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="20.0dip" n1:layout_marginBottom="4.0dip" n1:minWidth="28.0dip" n1:importantForAccessibility="no" n1:paddingStart="6.0dip" n1:paddingEnd="6.0dip" c5e="@id/jyo" c62="sac" gcz="bke" />
+        <LinearLayout n1:gravity="center_vertical" n1:id="@id/jyo" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5d="sac" c5k="@id/jyu" c62="sac">
+            <com.ss.android.ugc.aweme.filter.view.internal.views.NegativeProgressSeekBarFilterVersion n1:id="@id/jz0" n1:layout_width="fill_parent" n1:layout_height="28.0dip" n1:layout_marginStart="18.0dip" n1:layout_marginEnd="8.0dip" fgz="100" fh0="0" />
+        </LinearLayout>
+        <X.03J1 n1:orientation="horizontal" n1:id="@id/jz2" n1:visibility="gone" n1:clipToPadding="false" n1:layout_width="0.0dip" n1:layout_height="58.0dip" c5d="sac" c5j="sac" c62="sac" />
+        <FrameLayout n1:id="@id/jz4" n1:background="@drawable/ag_" n1:focusable="false" n1:visibility="gone" n1:clickable="false" n1:layout_width="58.0dip" n1:layout_height="58.0dip" c5d="@id/jz2" c5j="@id/jz2" c62="@id/jz2" c66="@id/jz2" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/jyu" n1:visibility="gone" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:contentDescription="compare filter" n1:layout_marginEnd="12.0dip" n1:elevation="2.0dip" c5d="sac" c5j="sac" gdn="@raw/icon_color_adjust_compare" gdq="24.0dip" gdw="true" ge3="24.0dip" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

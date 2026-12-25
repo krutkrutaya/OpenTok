@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="dt" parent="@style/fs" />
+    <style name="e0" parent="@style/ft" />
+    <style name="fb" parent="@style/vq">
+        <item name="android:backgroundDimAmount">0.32</item>
+        <item name="android:checkedTextViewStyle">@style/a5r</item>
+        <item name="android:dialogCornerRadius">@null</item>
+        <item name="bcb">@style/kp</item>
+        <item name="bho">@style/a5j</item>
+        <item name="bhp">@style/a5j</item>
+        <item name="bhq">@style/a5k</item>
+        <item name="bhr">@style/a5j</item>
+        <item name="fe6">@style/kq</item>
+    </style>
+    <style name="mc" parent="@style/t3">
+        <item name="android:windowBackground">@color/zm</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+    <style name="fs" parent="@style/fp">
+        <item name="brs">?android:dialogCornerRadius</item>
+    </style>
+    <style name="ft" parent="@style/fq">
+        <item name="brs">?android:dialogCornerRadius</item>
+    </style>
+</resources>

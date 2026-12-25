@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:background="?a0t" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="48.0dip" n1:layout_marginBottom="24.0dip" n1:minHeight="132.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/gp2" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/nh0" n1:layout_width="84.0dip" n1:layout_height="84.0dip" n1:layout_marginTop="6.0dip" n1:scaleType="center" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="22.0dip" n1:text="Choose your team with effect ⚽️" n1:textAlignment="center" n1:layout_marginStart="48.0dip" n1:layout_marginEnd="48.0dip" gcz="bjw" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tv_post_count" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:text="863.3M posts" n1:textAlignment="center" gcz="bkc" />
+        <X.031L n1:id="@id/en6" n1:layout_width="120.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginBottom="16.0dip" n1:text="Try now" gc5="true" gc6="true" gc9="ydc" gca="ufs" gcz="bka" gey="12.0dip" />
+    </LinearLayout>
+    <X.05hh n1:layout_gravity="center_vertical" n1:id="@id/puh" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_centerInParent="true" />
+</LinearLayout>

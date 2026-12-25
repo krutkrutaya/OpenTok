@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textColor="?fan" n1:id="@id/tv_reminder_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5k="@id/zu8" c62="sac" c66="sac" gcz="bka" />
+    <X.030i n1:textColor="?faq" n1:id="@id/tv_reminder_subtitle" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" c5d="sac" c5k="@id/zu8" c62="sac" c65="@id/tv_reminder_title" gcz="bkg" />
+    <X.03A0 n1:id="@id/zu8" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c66="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

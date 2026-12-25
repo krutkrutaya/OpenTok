@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textColor="?fan" n1:gravity="center" n1:id="@id/ttlive_title_qr_code" n1:layout_width="0.0dip" n1:layout_height="54.0dip" n1:layout_marginLeft="28.0dip" n1:layout_marginRight="28.0dip" n1:text="@null" n1:layout_marginHorizontal="28.0dip" c5j="sac" c62="sac" c66="sac" style="@style/a_h" />
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/ttlive_dual_device_qr_code_close" n1:background="@drawable/dva" n1:padding="5.0dip" n1:layout_width="30.0dip" n1:layout_height="30.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginEnd="12.0dip" bzt="?ez5" c0a="?fan" c5j="sac" c66="sac" />
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/ttlive_dual_device_qr_code_back" n1:background="@drawable/dva" n1:padding="5.0dip" n1:layout_width="30.0dip" n1:layout_height="30.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginStart="12.0dip" bzt="?d82" c0a="?fan" c62="sac" c66="sac" />
+    <X.030i n1:textColor="?fan" n1:id="@id/v64" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="24.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginHorizontal="32.0dip" c5j="sac" c62="sac" c65="@id/ttlive_title_qr_code" style="@style/rz" />
+    <FrameLayout n1:background="@drawable/dxn" n1:layout_width="200.0dip" n1:layout_height="200.0dip" c5d="@id/ttlive_qr_code" c5j="@id/ttlive_qr_code" c62="@id/ttlive_qr_code" c66="@id/ttlive_qr_code" />
+    <ImageView n1:id="@id/ttlive_qr_code" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="42.0dip" n1:layout_marginBottom="26.0dip" n1:importantForAccessibility="no" c5j="sac" c5p="195.0dip" c5q="120.0dip" c62="sac" c65="@id/v64" c6a="195.0dip" c6b="120.0dip" />
+    <ScrollView n1:id="@id/ttlive_title_content_qr_code_scroll_view" n1:scrollbars="none" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="24.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginBottom="10.0dip" n1:layout_marginHorizontal="32.0dip" c59="true" c5d="sac" c5j="sac" c62="sac" c65="@id/ttlive_qr_code">
+        <FrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <X.030i n1:textSize="13.0dip" n1:textColor="?fan" n1:gravity="start" n1:layout_gravity="top" n1:id="@id/ttlive_title_content_qr_code" n1:layout_width="fill_parent" n1:layout_height="wrap_content" style="@style/a_y" />
+        </FrameLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

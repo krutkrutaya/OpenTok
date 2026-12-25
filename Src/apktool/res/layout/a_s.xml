@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:theme="@style/a07" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <FrameLayout n1:id="@id/video_container" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/cover" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="matrix" />
+        <View n1:background="@drawable/djp" n1:layout_width="fill_parent" n1:layout_height="120.0dip" c5d="sac" />
+        <FrameLayout n1:id="@id/cs2" n1:background="?a0t" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <com.bytedance.lighten.loader.SmartImageView n1:id="@id/crz" n1:visibility="gone" n1:layout_width="183.0dip" n1:layout_height="244.0dip" n1:scaleType="matrix" />
+            <ImageView n1:id="@id/cs0" n1:visibility="gone" n1:layout_width="183.0dip" n1:layout_height="244.0dip" n1:scaleType="matrix" />
+        </FrameLayout>
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/svn" n1:visibility="gone" n1:layout_width="60.0dip" n1:layout_height="60.0dip" c5d="sac" c5w="sac" c60="sac" c66="sac" gdn="@raw/icon_play_fill" ggv="?a33" />
+        <LinearLayout n1:id="@id/template_name_layout" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="4.0dip" n1:layout_marginHorizontal="16.0dip" c5e="@id/template_detail" c5j="sac" c62="sac">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:id="@id/template_name" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="2" gcz="bjk" />
+        </LinearLayout>
+        <X.033e n1:layout_gravity="center_vertical" n1:id="@id/template_favorite" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:layout_marginBottom="40.0dip" n1:layout_marginEnd="12.0dip" n1:clipToOutline="true" c5d="sac" c5j="sac" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/template_detail" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="8.0dip" n1:layout_marginHorizontal="16.0dip" c5e="@id/d3z" c62="sac" gcz="bjq" />
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/d3z" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="16.0dip" n1:layout_marginHorizontal="16.0dip" c5d="sac" c5j="sac" c62="sac">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f8" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginEnd="6.0dip" gcz="bjq" />
+            <com.bytedance.lighten.loader.SmartImageView n1:id="@id/d3t" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:scaleType="matrix" n1:layout_marginEnd="6.0dip" fn6="@raw/icon_color_default_avatar" fn7="ff9" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f8" n1:ellipsize="end" n1:id="@id/d41" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:maxLines="1" gcz="bjq" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

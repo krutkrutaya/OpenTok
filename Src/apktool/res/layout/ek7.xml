@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:paddingBottom="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.11Po n1:id="@id/title_view" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c62="sac" c66="sac" />
+    <HorizontalScrollView n1:id="@id/sfl" n1:scrollbars="none" n1:clipToPadding="false" n1:layout_width="0.0dip" n1:layout_height="40.0dip" n1:layout_marginTop="8.0dip" n1:overScrollMode="never" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" c5j="sac" c62="sac" c65="@id/title_view">
+        <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/sfm" n1:layout_width="wrap_content" n1:layout_height="fill_parent" />
+    </HorizontalScrollView>
+    <com.bytedance.tux.widget.RadiusLayout n1:id="@id/k8b" n1:layout_width="fill_parent" n1:layout_height="148.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" bpb="@dimen/cy" c5j="sac" c62="sac" c65="@id/sfl" fp6="?a1e" fp9="1.0dip">
+        <FrameLayout n1:id="@id/k8c" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <X.031L n1:textColor="?a30" n1:layout_gravity="center_horizontal" n1:id="@id/psn" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:elevation="5.0dip" gc5="false" gc6="true" gc9="qcv" gca="x7g" />
+        <com.bytedance.tux.icon.TuxIconView n1:gravity="center" n1:layout_gravity="end|top" n1:id="@id/hvo" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="8.0dip" n1:elevation="5.0dip" gdw="true" />
+    </com.bytedance.tux.widget.RadiusLayout>
+    <FrameLayout n1:id="@id/tl0" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vr" c5j="sac" c62="sac" c65="@id/k8b" />
+</androidx.constraintlayout.widget.ConstraintLayout>

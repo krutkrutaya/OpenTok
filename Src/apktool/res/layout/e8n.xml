@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="?ftn" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.039t n1:id="@id/user_avatar" n1:layout_width="56.0dip" n1:layout_height="56.0dip" n1:layout_marginTop="@dimen/wb" n1:layout_marginBottom="@dimen/wb" n1:layout_marginStart="@dimen/vl" c5d="sac" c62="sac" c66="sac" gbo="y5k" />
+    <LinearLayout n1:gravity="start|center" n1:orientation="vertical" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_marginStart="@dimen/vi" c5d="sac" c5k="@id/user_relation_button" c61="@id/user_avatar" c66="sac">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/user_name" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@string/lgo" n1:maxLines="1" gcz="bjs" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/user_desc" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@string/lgo" n1:maxLines="1" gcz="bkc" />
+    </LinearLayout>
+    <com.ss.android.ugc.aweme.relation.follow.ui.RelationButton n1:id="@id/user_relation_button" n1:layout_width="88.0dip" n1:layout_height="28.0dip" n1:layout_marginTop="22.0dip" n1:layout_marginBottom="22.0dip" n1:layout_marginEnd="16.0dip" c5d="sac" c5j="sac" c66="sac" gc9="ydc" gca="x7g" gcz="bka" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.02Ko n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <ImageView n1:id="@id/nau" n1:layout_width="fill_parent" n1:layout_height="155.0dip" n1:layout_marginLeft="32.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginBottom="24.0dip" n1:layout_marginHorizontal="32.0dip" />
+        <X.030i n1:textSize="28.0dip" n1:gravity="center" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginBottom="24.0dip" n1:text="@null" n1:layout_marginHorizontal="32.0dip" style="@style/a_a" />
+        <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginBottom="10.0dip" n1:layout_marginHorizontal="32.0dip">
+            <X.030i n1:textSize="15.0dip" n1:textColor="?fap" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" />
+            <X.030i n1:textSize="15.0dip" n1:textColor="?fap" n1:id="@id/roi" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="12.0dip" />
+        </LinearLayout>
+        <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginBottom="20.0dip" n1:layout_marginHorizontal="32.0dip">
+            <X.030i n1:textSize="15.0dip" n1:textColor="?fap" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" />
+            <X.030i n1:textSize="15.0dip" n1:textColor="?fap" n1:id="@id/roj" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="12.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+</X.02Ko>

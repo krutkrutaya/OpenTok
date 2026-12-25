@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ss.android.ugc.aweme.base.widget.FixedRatioFrameLayout n1:id="@id/gl6" n1:layout_width="fill_parent" n1:layout_height="wrap_content" bxz="k2u" gjp="0.75" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0bvl n1:id="@id/i5q" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" />
+    <FrameLayout n1:id="@id/i5p" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|top" n1:id="@id/szx" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_margin="6.0dip" n1:importantForAccessibility="no" n1:elevation="2.0dip" gdn="@raw/icon_joystick_fill" gdq="16.0dip" ge3="16.0dip" ggv="?f6" />
+    <include n1:layout_gravity="center|bottom" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="8.0dip" layout="@layout/dc4" />
+    <include layout="@layout/dc5" />
+    <FrameLayout n1:layout_gravity="end|top" n1:id="@id/i5o" n1:background="@drawable/bmi" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginEnd="8.0dip">
+        <X.039z n1:id="@id/i5n" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:contentDescription="@null" gcf="qcv" gcg="?f6" />
+    </FrameLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/i50" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="60.0dip" gcz="bje" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:layout_gravity="center" n1:id="@id/i4z" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="60.0dip" gcz="bjo" />
+</com.ss.android.ugc.aweme.base.widget.FixedRatioFrameLayout>

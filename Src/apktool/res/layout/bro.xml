@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ss.android.ugc.aweme.ug.guide.SwipeUpGuideStrengthenLayout n1:id="@id/zs8" n1:background="@color/cn" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:alpha="0.5" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:id="@id/zs3" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <RelativeLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <LinearLayout n1:layout_gravity="center" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_centerInParent="true">
+                <X.08iF n1:layout_gravity="center" n1:id="@id/nki" n1:layout_width="fill_parent" n1:layout_height="210.0dip" />
+                <X.0Ckz n1:layout_gravity="center_horizontal" n1:id="@id/nkm" n1:visibility="gone" n1:layout_width="260.0dip" n1:layout_height="210.0dip" />
+                <FrameLayout n1:paddingTop="20.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginRight="32.0dip">
+                    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:id="@id/tv_strengthen_swipe_up_guide" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" gcz="bje" />
+                </FrameLayout>
+                <FrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginRight="32.0dip">
+                    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:id="@id/tv_strengthen_swipe_up_guide_second_line" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" gcz="bjh" />
+                </FrameLayout>
+            </LinearLayout>
+        </RelativeLayout>
+    </LinearLayout>
+</com.ss.android.ugc.aweme.ug.guide.SwipeUpGuideStrengthenLayout>

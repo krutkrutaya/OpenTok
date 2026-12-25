@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:id="@id/wdu" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="@color/on" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/tv_tab_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_centerInParent="true" gcz="bjs" />
+    <View n1:id="@id/v_tab_point" n1:background="@drawable/aym" n1:visibility="gone" n1:layout_width="6.0dip" n1:layout_height="6.0dip" n1:layout_toRightOf="@id/tv_tab_title" n1:layout_alignTop="@id/tv_tab_title" n1:layout_toEndOf="@id/tv_tab_title" />
+</RelativeLayout>

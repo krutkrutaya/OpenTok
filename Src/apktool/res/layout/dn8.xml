@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:id="@id/pyz" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_gravity="top" n1:id="@id/gp2" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="100.0dip">
+        <FrameLayout n1:id="@id/ldg" n1:visibility="invisible" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5e="@id/z5x" c5i="3:4" c5j="sac" c62="sac" c66="sac" c68="s6t" c6a="180.0dip">
+            <X.01de n1:id="@id/z4o" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="fitCenter" />
+            <ImageView n1:layout_gravity="end|top" n1:id="@id/z4p" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:layout_marginRight="4.0dip" n1:src="@drawable/cpn" n1:layout_marginEnd="4.0dip" />
+        </FrameLayout>
+        <X.0323 n1:textColor="@color/aah" n1:gravity="center" n1:id="@id/z5x" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginStart="56.0dip" n1:layout_marginEnd="56.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/ldg" style="@style/aib" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

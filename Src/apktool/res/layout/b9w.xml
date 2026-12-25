@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:background="@drawable/b6_" n1:layout_width="90.0dip" n1:layout_height="19.0dip" n1:layout_marginTop="24.0dip" n1:layout_marginStart="@dimen/ri" />
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/y90" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginStart="@dimen/ri">
+        <View n1:background="@drawable/b6_" n1:layout_width="76.0dip" n1:layout_height="93.0dip" n1:layout_marginEnd="8.0dip" />
+        <View n1:background="@drawable/b6_" n1:layout_width="76.0dip" n1:layout_height="93.0dip" n1:layout_marginEnd="8.0dip" />
+        <View n1:background="@drawable/b6_" n1:layout_width="76.0dip" n1:layout_height="93.0dip" n1:layout_marginEnd="8.0dip" />
+        <View n1:background="@drawable/b6_" n1:layout_width="76.0dip" n1:layout_height="93.0dip" n1:layout_marginEnd="8.0dip" />
+        <View n1:background="@drawable/b6_" n1:layout_width="76.0dip" n1:layout_height="93.0dip" n1:layout_marginEnd="8.0dip" />
+    </LinearLayout>
+    <View n1:background="@drawable/b6_" n1:layout_width="90.0dip" n1:layout_height="19.0dip" n1:layout_marginTop="24.0dip" n1:layout_marginStart="@dimen/ri" />
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/y_l" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="32.0dip" n1:layout_marginBottom="24.0dip" n1:layout_marginStart="@dimen/ri">
+        <View n1:background="@drawable/b6_" n1:layout_width="78.0dip" n1:layout_height="36.0dip" n1:layout_marginEnd="10.0dip" />
+        <View n1:background="@drawable/b6_" n1:layout_width="78.0dip" n1:layout_height="36.0dip" n1:layout_marginEnd="10.0dip" />
+        <View n1:background="@drawable/b6_" n1:layout_width="78.0dip" n1:layout_height="36.0dip" n1:layout_marginEnd="10.0dip" />
+        <View n1:background="@drawable/b6_" n1:layout_width="78.0dip" n1:layout_height="36.0dip" n1:layout_marginEnd="10.0dip" />
+        <View n1:background="@drawable/b6_" n1:layout_width="78.0dip" n1:layout_height="36.0dip" n1:layout_marginEnd="10.0dip" />
+    </LinearLayout>
+</LinearLayout>

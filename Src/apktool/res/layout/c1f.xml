@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/cnf" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <Space n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:layout_gravity="center_horizontal" n1:id="@id/cnh" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="22.0dip" gcz="bjg" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:layout_gravity="center_horizontal" n1:id="@id/cni" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="14.0dip" gcz="bjg" />
+    <FrameLayout n1:id="@id/cng" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="-24.0dip" />
+    <X.06XM n1:id="@id/video_seek_bar" n1:layout_width="fill_parent" n1:layout_height="28.0dip" />
+</LinearLayout>

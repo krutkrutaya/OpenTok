@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:paddingLeft="5.0dip" n1:paddingRight="5.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:paddingHorizontal="5.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:id="@id/plv" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_marginEnd="2.5dip" c5d="sac" c5k="@id/poj" c62="sac" c66="sac">
+        <X.03GZ n1:id="@id/y6i" n1:layout_width="fill_parent" n1:layout_height="260.0dip" gfv="260.0dip" gfw="true" gg1="8.0dip" gg4="q_q" />
+        <X.03GZ n1:id="@id/y6k" n1:layout_width="fill_parent" n1:layout_height="320.0dip" n1:layout_marginTop="7.0dip" gfv="320.0dip" gfw="true" gg1="8.0dip" gg4="q_q" />
+        <X.03GZ n1:id="@id/y6m" n1:layout_width="fill_parent" n1:layout_height="260.0dip" n1:layout_marginTop="7.0dip" gfv="260.0dip" gfw="true" gg1="8.0dip" gg4="q_q" />
+    </LinearLayout>
+    <LinearLayout n1:orientation="vertical" n1:id="@id/poj" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_marginStart="2.5dip" c5d="sac" c5j="sac" c61="@id/plv" c66="sac">
+        <X.03GZ n1:id="@id/y6j" n1:layout_width="fill_parent" n1:layout_height="320.0dip" gfv="320.0dip" gfw="true" gg1="8.0dip" gg4="q_q" />
+        <X.03GZ n1:id="@id/y6l" n1:layout_width="fill_parent" n1:layout_height="290.0dip" n1:layout_marginTop="7.0dip" gfv="290.0dip" gfw="true" gg1="8.0dip" gg4="q_q" />
+        <X.03GZ n1:id="@id/y6n" n1:layout_width="fill_parent" n1:layout_height="260.0dip" n1:layout_marginTop="7.0dip" gfv="260.0dip" gfw="true" gg1="8.0dip" gg4="q_q" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

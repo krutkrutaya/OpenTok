@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="280.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5e="@id/yx3" c5j="sac" c62="sac" c66="sac">
+        <View n1:id="@id/dqi" n1:layout_width="120.0dip" n1:layout_height="80.0dip" />
+        <X.030i n1:textColor="?g_a" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:text="@null" style="@style/a_i" />
+    </LinearLayout>
+    <X.0367 n1:layout_gravity="center_horizontal" n1:id="@id/yx3" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="16.0dip" n1:text="@null" n1:layout_marginHorizontal="16.0dip" c5d="sac" style="@style/a8l" />
+</androidx.constraintlayout.widget.ConstraintLayout>

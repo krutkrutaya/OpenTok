@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:theme="@style/yl" n1:orientation="horizontal" n1:id="@id/ou7" n1:background="@drawable/au_" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/tv_layout_link_sticker_icon" n1:focusableInTouchMode="false" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="10.279999dip" n1:layout_marginBottom="10.279999dip" n1:importantForAccessibility="no" n1:layout_marginStart="10.279999dip" n1:layout_marginEnd="1.4699707dip" c5d="sac" c62="sac" c66="sac" gdn="@raw/icon_color_sticker_link" gdq="26.429993dip" ge3="26.429993dip" ggv="?fd" />
+    <X.0btw n1:textColorHint="?o9" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/jfc" n1:focusableInTouchMode="false" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="10.279999dip" n1:layout_marginBottom="10.279999dip" n1:hint="@null" n1:maxLines="1" n1:inputType="textWebEmailAddress" n1:textAlignment="viewStart" n1:layout_marginEnd="13.219971dip" c5_="true" c5d="sac" c5j="sac" c61="@id/tv_layout_link_sticker_icon" c66="sac" gcz="bje" />
+</androidx.constraintlayout.widget.ConstraintLayout>

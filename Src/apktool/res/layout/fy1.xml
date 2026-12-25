@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="?fje" n1:focusable="true" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <RelativeLayout n1:id="@id/ret" n1:background="?fje" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:elevation="4.0dip" c5d="sac" c5j="sac" c62="sac">
+        <View n1:background="?fl1" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+        <X.031L n1:id="@id/tv_item_sub_only_space_post_topic" n1:layout_width="fill_parent" n1:layout_height="44.0dip" n1:layout_marginTop="13.0dip" n1:layout_marginBottom="12.0dip" n1:text="@null" n1:layout_alignParentTop="true" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" gc6="true" gc9="qcv" gca="ufs" ge1="?fkn" />
+    </RelativeLayout>
+    <include n1:id="@id/zg5" n1:layout_width="fill_parent" n1:layout_height="@dimen/a_q" c5j="sac" c62="sac" c66="sac" layout="@layout/fzx" />
+    <FrameLayout n1:id="@id/jue" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5e="@id/ret" c5j="sac" c62="sac" c65="@id/zg5" />
+</androidx.constraintlayout.widget.ConstraintLayout>

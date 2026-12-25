@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/t4i" n1:background="@drawable/e93" n1:padding="11.0dip" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="12.0dip" n1:layout_marginStart="16.0dip" bzt="?c9y" c0a="?f_n" c5d="sac" c62="sac" c66="sac" />
+    <X.0353 n1:id="@id/t4g" n1:visibility="gone" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginStart="16.0dip" c5d="sac" c62="sac" c66="sac" frv="12.0dip" />
+    <X.030i n1:textColor="?fan" n1:id="@id/t4j" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="5.0dip" c5e="@id/t4h" c5k="@id/t4f" c61="@id/t4i" c66="@id/t4i" style="@style/a_o" />
+    <X.030i n1:textColor="?faq" n1:id="@id/t4h" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="5.0dip" c5d="@id/t4i" c5k="@id/t4f" c61="@id/t4i" c65="@id/t4j" style="@style/a_y" />
+    <X.0367 n1:id="@id/t4f" n1:background="?fan" n1:layout_width="80.0dip" n1:layout_height="28.0dip" n1:layout_marginEnd="16.0dip" bd8="true" c5d="@id/t4i" c5j="sac" c66="@id/t4i" style="@style/a9c" />
+</androidx.constraintlayout.widget.ConstraintLayout>

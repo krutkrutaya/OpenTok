@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/ilz" n1:layout_width="@dimen/xz" n1:layout_height="@dimen/xz" n1:layout_marginTop="@dimen/xj" n1:layout_marginEnd="@dimen/xj" c5j="sac" c66="sac" gdn="@raw/icon_x_mark_small" ggv="?f9" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/imy" n1:layout_width="@dimen/yp" n1:layout_height="@dimen/yp" n1:layout_marginTop="@dimen/xj" n1:layout_marginStart="@dimen/xj" c62="sac" c66="sac">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/in0" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:cropToPadding="true" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.1NxN n1:textColor="?f6" n1:ellipsize="end" n1:layout_gravity="start" n1:id="@id/imn" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:textAlignment="viewStart" n1:layout_marginStart="@dimen/xj" c5k="@id/ilz" c61="@id/imy" c66="@id/imy" c6v="8.0dip" gcz="bji" />
+    <X.0OEw n1:id="@id/inc" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="@dimen/xy" n1:layout_marginTop="2.0dip" n1:layout_marginEnd="@dimen/xj" bs5="@drawable/bnx" bsk="@dimen/y8" bsl="@dimen/yd" c5_="true" c5j="sac" c5s="0.0" c62="@id/imn" c65="@id/imn" />
+    <X.0OEw n1:id="@id/ilt" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="@dimen/xt" n1:layout_marginTop="@dimen/y8" n1:layout_marginEnd="@dimen/xj" bzr="@dimen/y8" c5_="true" c5j="sac" c5s="0.0" c62="@id/imn" c65="@id/imn" />
+    <X.0OEw n1:id="@id/ind" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="@dimen/xt" n1:layout_marginTop="@dimen/y8" n1:layout_marginEnd="@dimen/xj" bzr="@dimen/y8" c5_="true" c5j="sac" c5s="0.0" c62="@id/ilt" c65="@id/ilt" />
+    <X.0OEw n1:id="@id/inh" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="@dimen/xy" n1:layout_marginTop="@dimen/y8" n1:layout_marginEnd="@dimen/xj" bs5="@drawable/bnv" bsk="@dimen/yi" bsl="@dimen/yi" c5_="true" c5j="sac" c5s="0.0" c62="@id/ind" c65="@id/ind" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?e0" n1:id="@id/in3" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="@id/imy" c62="@id/imn" gcz="bke" />
+    <X.0OEv n1:id="@id/in1" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="@id/imy" c62="@id/imn" fo_="?a1g" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f_" n1:ellipsize="end" n1:id="@id/imj" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:textAlignment="viewStart" n1:layout_marginEnd="@dimen/xj" c5_="true" c5d="@id/in1" c5j="sac" c5s="0.0" c61="@id/in1" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f_" n1:ellipsize="end" n1:gravity="start|center" n1:id="@id/ilg" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:textAlignment="viewStart" n1:layout_marginStart="@dimen/y8" n1:layout_marginEnd="@dimen/yn" c5_="true" c5d="@id/in1" c5s="0.0" c61="@id/imj" c6s="@dimen/yn" gcz="bkr" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/imz" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:singleLine="true" n1:layout_marginStart="@dimen/y8" n1:layout_marginEnd="@dimen/yn" c5_="true" c5d="@id/in1" c5j="sac" c5s="0.0" c61="@id/ilg" gcz="bkg" />
+</merge>

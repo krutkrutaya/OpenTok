@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center" n1:orientation="vertical" n1:background="@drawable/bh_" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <Space n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="2.0" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Timer" gcz="bje" />
+    <Space n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/zmi" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Slide to set a duration" gcz="bk_" />
+    <Space n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+    <X.1SkR n1:layout_gravity="center_vertical" n1:id="@id/x8w" n1:layout_width="fill_parent" n1:layout_height="56.0dip" n1:paddingStart="@dimen/ap5" n1:paddingEnd="@dimen/ap5" c65="@id/tv_desc" />
+    <Space n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+    <X.031L n1:textColor="?a0k" n1:id="@id/ywy" n1:background="?a1c" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="121.0dip" n1:minWidth="121.0dip" n1:text="Start" gc6="true" gc9="o7y" gca="x7g" />
+    <Space n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="2.0" />
+</LinearLayout>

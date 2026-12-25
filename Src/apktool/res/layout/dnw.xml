@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/coi" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/qt4" n1:background="?o8" n1:layout_width="fill_parent" n1:layout_height="8.0dip" />
+    <View n1:layout_width="fill_parent" n1:layout_height="8.0dip" />
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="41.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/title_video_privacy" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginBottom="8.0dip" n1:text="@null" n1:layout_marginStart="16.0dip" gcz="bka" />
+    </LinearLayout>
+</LinearLayout>

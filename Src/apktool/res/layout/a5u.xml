@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.tux.widget.RadiusLayout n1:id="@id/wbw" n1:paddingLeft="12.0dip" n1:paddingTop="8.0dip" n1:paddingRight="12.0dip" n1:paddingBottom="8.0dip" n1:layout_width="wrap_content" n1:layout_height="38.0dip" n1:layout_marginTop="9.0dip" n1:layout_marginBottom="9.0dip" n1:layout_centerVertical="true" n1:layout_marginVertical="9.0dip" n1:paddingHorizontal="12.0dip" n1:paddingVertical="8.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/nlt" n1:layout_width="20.0dip" n1:layout_height="20.0dip" c5d="sac" c62="sac" c66="sac" gdn="@raw/icon_ai_insight" ggv="?a1c" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center_vertical" n1:id="@id/tv_ai_component_bottom_entrance" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="4.0dip" c5d="sac" c5j="sac" c61="@id/nlt" c66="sac" gcz="bjw" />
+        <X.0cgJ n1:id="@id/nlu" n1:layout_width="20.0dip" n1:layout_height="20.0dip" c5d="@id/nlt" c5j="@id/nlt" c62="@id/nlt" c66="@id/nlt" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.bytedance.tux.widget.RadiusLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/fpz" n1:layout_width="fill_parent" n1:layout_height="166.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:id="@id/pw6" n1:layout_width="0.0dip" n1:layout_height="166.0dip" n1:layout_marginTop="0.0dip" n1:src="@drawable/cpf" n1:contentDescription="location open settings header gradient bg" c5j="sac" c62="sac" c66="sac" />
+    <ImageView n1:theme="@style/yl" n1:layout_gravity="bottom" n1:id="@id/npb" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="36.0dip" n1:layout_marginBottom="4.0dip" n1:src="@drawable/cpi" n1:scaleType="fitXY" n1:adjustViewBounds="true" n1:contentDescription="location open settings header skeleton" n1:layout_marginStart="39.0dip" n1:layout_marginEnd="37.0dip" c5j="sac" c5s="0.0" c62="sac" c66="sac" />
+    <ImageView n1:id="@id/np_" n1:layout_width="0.0dip" n1:layout_height="40.0dip" n1:layout_marginBottom="0.0dip" n1:src="@drawable/cph" n1:contentDescription="location open settings header mask" c5d="sac" c5j="@id/npb" c62="@id/npb" />
+    <ImageView n1:id="@id/npa" n1:visibility="visible" n1:layout_width="0.0dip" n1:layout_height="138.0dip" n1:layout_marginBottom="0.0dip" n1:src="@drawable/cpl" n1:contentDescription="location open settings header mask" c5d="@id/npb" c5j="@id/npb" c62="@id/npb" />
+    <LinearLayout n1:id="@id/pm8" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="36.0dip" n1:layout_marginStart="20.0dip" n1:layout_marginEnd="5.0dip" c5k="@id/fq0" c62="@id/npb" c66="@id/npb">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/np9" n1:layout_width="22.0dip" n1:layout_height="22.0dip" n1:scaleType="center" n1:contentDescription="location icon" gdn="@raw/icon_map_pin_fill" ggv="?a30" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:layout_gravity="center" n1:id="@id/tv_location_text" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:layout_marginStart="8.0dip" gcz="bjk" gey="10.0dip" />
+    </LinearLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/fq0" n1:background="@drawable/c9h" n1:layout_width="131.0dip" n1:layout_height="39.0dip" n1:layout_marginTop="32.0dip" n1:paddingEnd="2.0dip" n1:layout_marginEnd="1.0dip" c5j="@id/npb" c66="@id/npb">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/tv_location_open_settings_header_right_circle_text" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="5.0dip" n1:layout_marginBottom="8.0dip" n1:text="@null" n1:maxLines="1" n1:layout_marginStart="21.0dip" n1:layout_marginEnd="18.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" gcz="bk_" gey="8.0dip" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

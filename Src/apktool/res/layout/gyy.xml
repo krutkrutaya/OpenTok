@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:id="@id/fpw" n1:background="@drawable/e05" n1:layout_width="fill_parent" n1:layout_height="200.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" c66="sac">
+        <X.030i n1:id="@id/tv_link_mic_match_error_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" c5j="sac" c62="sac" c66="sac" style="@style/rx" />
+        <X.030i n1:id="@id/tv_link_mic_match_error_sub_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:text="@null" c5j="sac" c62="sac" c65="@id/tv_link_mic_match_error_title" style="@style/sa" />
+        <X.0367 n1:textColor="?fan" n1:id="@id/jbs" n1:layout_width="240.0dip" n1:layout_height="48.0dip" n1:layout_marginTop="24.0dip" n1:text="@null" bd8="true" bzt="?e7i" c07="20.0dip" c5j="sac" c62="sac" c65="@id/tv_link_mic_match_error_sub_title" style="@style/a9l" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="64.0dip" n1:layout_marginLeft="6.0dip" n1:layout_marginRight="6.0dip" n1:layout_marginHorizontal="6.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/tv_edit" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:text="@null" n1:maxLines="1" gcz="bjm" />
+    <View n1:id="@id/n4h" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_margin="2.0dip" />
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/m1k" n1:visibility="gone" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:importantForAccessibility="no" />
+    <View n1:id="@id/e14" n1:background="?vo" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</FrameLayout>

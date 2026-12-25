@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <com.bytedance.tux.input.TuxTextView n1:layout_gravity="center" n1:id="@android:id/text1" n1:visibility="visible" n1:text="@string/yi5" gcz="bjo" style="@style/aem" />
+        <ViewStub n1:id="@id/khl" n1:layout="@layout/cs0" n1:inflatedId="@id/khk" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        <ViewStub n1:id="@id/tv_tab_dot_stub" n1:layout="@layout/cs3" n1:inflatedId="@id/tv_tab_dot" n1:layout_width="8.0dip" n1:layout_height="8.0dip" n1:layout_marginTop="17.0dip" n1:layout_marginStart="-8.0dip" />
+        <ViewStub n1:id="@id/tv_tab_dot_living_stub" n1:paddingLeft="4.0dip" n1:paddingRight="4.0dip" n1:layout="@layout/cs2" n1:inflatedId="@id/pfd" n1:layout_width="wrap_content" n1:layout_height="14.0dip" n1:layout_marginTop="13.0dip" n1:layout_marginStart="-18.0dip" />
+    </LinearLayout>
+    <ViewStub n1:layout_gravity="end" n1:id="@id/tv_tab_dot_count_stub" n1:paddingLeft="5.0dip" n1:paddingRight="5.0dip" n1:layout="@layout/cs1" n1:inflatedId="@id/tv_tab_dot_count" n1:layout_width="wrap_content" n1:layout_height="15.0dip" n1:layout_marginTop="13.0dip" n1:minWidth="16.0dip" n1:layout_marginStart="-8.0dip" n1:paddingHorizontal="5.0dip" />
+</FrameLayout>

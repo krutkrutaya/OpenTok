@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="?c9l" n1:focusable="true" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <RelativeLayout n1:id="@id/ret" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="68.0dip" c5d="sac" c5j="sac" c62="sac">
+        <View n1:background="?f3l" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+        <X.0367 n1:id="@id/tv_item_sub_only_space_post_topic" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="13.0dip" n1:layout_marginBottom="12.0dip" n1:text="@null" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" bzt="?ej0" style="@style/a8s" />
+    </RelativeLayout>
+    <include n1:id="@id/zg5" n1:layout_width="fill_parent" n1:layout_height="@dimen/a_q" c5j="sac" c62="sac" c66="sac" layout="@layout/ia3" />
+    <FrameLayout n1:id="@id/jue" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5e="@id/ret" c5j="sac" c62="sac" c65="@id/zg5" />
+</androidx.constraintlayout.widget.ConstraintLayout>

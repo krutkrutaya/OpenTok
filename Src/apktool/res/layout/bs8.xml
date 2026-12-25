@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:layout_gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/video_container_area" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/ff7" n1:background="?es" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="0.0dip" />
+    <X.05tA n1:layout_gravity="center" n1:id="@id/video_visible_area_container" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0">
+        <X.05sy n1:id="@id/t6a" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <X.05tK n1:layout_gravity="center" n1:id="@id/player_view" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <FrameLayout n1:layout_gravity="center_horizontal" n1:id="@id/qcu" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <FrameLayout n1:layout_gravity="center" n1:id="@id/video_adapted_wrapper_container" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <X.05tR n1:id="@id/cover" n1:background="@drawable/cjb" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            <X.0605 n1:id="@id/video_effective_area" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        </FrameLayout>
+        <X.0605 n1:id="@id/video_obstructed_area" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    </X.05tA>
+    <View n1:id="@id/fer" n1:background="?es" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="0.0dip" />
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.1WkP n1:id="@id/kuc" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030b n1:id="@id/i_e" n1:layout_width="fill_parent" n1:layout_height="fill_parent" bc0="k28" />
+    <ImageView n1:layout_gravity="center" n1:id="@id/mig" n1:visibility="gone" n1:layout_width="120.0dip" n1:layout_height="120.0dip" n1:src="@drawable/bnu" n1:scaleType="fitCenter" n1:importantForAccessibility="no" />
+</X.1WkP>

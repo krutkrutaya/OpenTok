@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:tag="5152:130396" n1:background="?a11" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:id="@id/pgg" n1:paddingTop="16.0dip" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tvMoreFromShopTitle" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bjl" />
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView n1:id="@id/whx" n1:paddingTop="8.0dip" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="4.0dip" n1:paddingEnd="4.0dip" n1:nestedScrollingEnabled="false" />
+    <X.05hh n1:id="@id/yzb" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="260.0dip" n1:layout_marginTop="16.0dip" />
+    <ViewStub n1:layout_gravity="center" n1:id="@id/vsMoreFromShopError" n1:layout="@layout/ir0" n1:inflatedId="@id/o9a" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" />
+</LinearLayout>

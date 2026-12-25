@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <Space n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+    <Space n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+    <FrameLayout n1:layout_gravity="bottom" n1:id="@id/s9f" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <View n1:id="@id/f02" n1:background="@drawable/blf" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="336.0dip" />
+        <X.031L n1:layout_gravity="bottom" n1:id="@id/v3v" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="12.0dip" n1:layout_marginTop="6.0dip" n1:layout_marginRight="12.0dip" n1:layout_marginBottom="6.0dip" n1:text="@null" gc5="true" gc9="qcv" gca="ufs" />
+    </FrameLayout>
+</LinearLayout>

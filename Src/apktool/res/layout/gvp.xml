@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:background="@drawable/ebb" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textSize="12.0dip" n1:textColor="@color/d4" n1:gravity="start" n1:id="@id/tv_agreement_for_global" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginRight="32.0dip" n1:text="@null" n1:lineSpacingExtra="3.0sp" n1:translationY="-1.5sp" n1:layout_marginEnd="32.0dip" />
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/phl" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <X.030i n1:textSize="12.0dip" n1:textColor="@color/cy" n1:gravity="center" n1:id="@id/tv_first_agreement_for_region" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginRight="5.0dip" n1:layout_marginEnd="5.0dip" bxt="e04" />
+        <X.030i n1:id="@id/v_dividing_line" n1:background="@color/bt" n1:layout_width="1.0dip" n1:layout_height="8.0dip" />
+        <X.030i n1:textSize="12.0dip" n1:textColor="@color/cy" n1:gravity="center" n1:id="@id/tv_second_agreement_for_region" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="5.0dip" n1:layout_marginStart="5.0dip" bxt="e04" />
+    </LinearLayout>
+</LinearLayout>

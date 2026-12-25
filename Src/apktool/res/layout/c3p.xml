@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:id="@id/k_r" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1O3Y n1:id="@id/eat" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_below="@id/yzf">
+        <X.0cLQ n1:id="@id/ovp" n1:paddingBottom="@dimen/wk" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    </X.1O3Y>
+    <View n1:id="@id/yzf" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="0.0dip" />
+    <X.05hh n1:id="@id/z0u" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginBottom="@dimen/a8j" n1:layout_below="@id/yzf" gec="k2n" />
+</RelativeLayout>

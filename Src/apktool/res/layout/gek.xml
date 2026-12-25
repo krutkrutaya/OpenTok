@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textColor="?fan" n1:ellipsize="end" n1:gravity="center" n1:id="@id/title" n1:paddingLeft="40.0dip" n1:paddingRight="40.0dip" n1:layout_width="@dimen/vd" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" n1:text="@null" n1:maxLines="1" n1:includeFontPadding="false" n1:paddingHorizontal="40.0dip" bdf="24.0dip" bdg="20.0dip" c5j="sac" c62="sac" c66="sac" style="@style/a_a" />
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/fup" n1:padding="10.0dip" n1:layout_width="44.0dip" n1:layout_height="44.0dip" n1:layout_marginEnd="6.0dip" bzt="?eza" c0a="?fan" c5j="sac" c66="sac" />
+    <X.10I9 n1:id="@id/irz" n1:layout_width="fill_parent" n1:layout_height="0.0dip" bp1="@layout/gem" bu8="@layout/gen" bux="@id/dze" bv4="@layout/hga" c1y="n0h" c5d="sac" c65="@id/title" fbs="@layout/gew" fi1="@id/dze" />
+</androidx.constraintlayout.widget.ConstraintLayout>

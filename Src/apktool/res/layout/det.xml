@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0nhW n1:gravity="bottom" n1:id="@id/uue" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginBottom="22.5dip" n1:layout_marginStart="56.0dip" n1:layout_marginEnd="56.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.06XM n1:id="@id/video_seek_bar" n1:layout_width="fill_parent" n1:layout_height="18.0dip" n1:layout_marginBottom="48.0dip" n1:layout_alignParentBottom="true" />
+    <LinearLayout n1:gravity="center_vertical" n1:id="@id/sx4" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="0.0dip" n1:layout_alignParentBottom="true" n1:layout_marginStart="-12.0dip">
+        <com.bytedance.tux.icon.TuxIconView n1:gravity="center" n1:id="@id/sbu" n1:padding="12.0dip" n1:layout_width="48.0dip" n1:layout_height="48.0dip" gdn="@raw/icon_pause_fill1" ggv="?f6" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:id="@id/uuh" n1:layout_width="40.0dip" n1:layout_height="wrap_content" n1:minWidth="@dimen/a8h" n1:text="--:--" n1:layout_marginStart="-2.0dip" gcz="bke" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f8" n1:gravity="center" n1:id="@id/uv3" n1:layout_width="6.0dip" n1:layout_height="20.0dip" n1:text="/" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="10.0dip" gcz="bkc" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f8" n1:gravity="center" n1:id="@id/uvc" n1:layout_width="40.0dip" n1:layout_height="wrap_content" n1:text="--:--" gcz="bkc" />
+        <FrameLayout n1:id="@id/hbo" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:layout_marginStart="@dimen/we" n1:layout_marginEnd="96.0dip" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/tiv_caption_switch" n1:padding="12.0dip" n1:visibility="gone" n1:layout_width="44.0dip" n1:layout_height="44.0dip" gdn="@raw/icon_closed_captions_fill" ggv="?f6" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:id="@id/yst" n1:visibility="gone" n1:layout_width="44.0dip" n1:layout_height="44.0dip" gcz="bjs" />
+    </LinearLayout>
+    <LinearLayout n1:gravity="center" n1:id="@id/sxc" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="16.0dip" n1:layout_above="@id/video_seek_bar">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/h8v" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bjk" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f8" n1:gravity="center" n1:id="@id/h8u" n1:layout_width="6.0dip" n1:layout_height="20.0dip" n1:text="/" n1:layout_marginStart="10.0dip" n1:layout_marginEnd="10.0dip" gcz="bjo" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f8" n1:id="@id/total_video_time" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bjk" />
+    </LinearLayout>
+    <RelativeLayout n1:gravity="center" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_above="@id/sxc">
+        <X.06hg n1:layout_gravity="center_horizontal" n1:id="@id/video_seek_thum" n1:visibility="invisible" n1:layout_width="88.0dip" n1:layout_height="140.0dip" n1:layout_marginBottom="10.0dip" />
+    </RelativeLayout>
+</X.0nhW>

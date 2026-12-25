@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <FrameLayout n1:orientation="vertical" n1:id="@id/video_container" n1:background="?vo" n1:layout_width="fill_parent" n1:layout_height="fill_parent"
+      xmlns:n1="http://schemas.android.com/apk/res/android">
+        <com.bytedance.tux.widget.RadiusLayout n1:id="@id/qce" n1:background="?a13" n1:layout_width="fill_parent" n1:layout_height="fill_parent" bpb="12.0dip" fp6="?a21" fp9="1.0dip">
+            <View n1:layout_gravity="top" n1:background="@drawable/bad" n1:layout_width="fill_parent" n1:layout_height="32.0dip" />
+            <View n1:layout_gravity="bottom" n1:background="@drawable/bac" n1:layout_width="fill_parent" n1:layout_height="32.0dip" />
+        </com.bytedance.tux.widget.RadiusLayout>
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|bottom" n1:id="@id/window_play_mute_icon" n1:padding="8.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:importantForAccessibility="no" gdn="@raw/icon_speaker_x_mark_fill_ltr" gdq="14.0dip" ge3="14.0dip" ggv="?a0p" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|top" n1:id="@id/fv3" n1:padding="8.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:importantForAccessibility="no" gdn="@raw/icon_x_mark" gdq="14.0dip" ge3="14.0dip" ggv="?ajb" />
+        <FrameLayout n1:gravity="center" n1:layout_gravity="center|bottom" n1:id="@id/video_bottom_layout" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/window_center_icon" n1:visibility="gone" n1:layout_width="24.0dip" n1:layout_height="24.0dip" ggv="?a1f" />
+    </FrameLayout>
+</merge>

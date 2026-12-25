@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="80.0dip" n1:layout_marginStart="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.032Z n1:id="@id/wr8" n1:layout_width="64.0dip" n1:layout_height="64.0dip" bw5="@drawable/cgf" bw6="ff9" fn6="@drawable/bvc" fn7="ff9" fry="?oa" fs0="0.5dip" />
+    <LinearLayout n1:orientation="vertical" n1:paddingTop="8.0dip" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/tv_sticker_name" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxLines="1" gcz="bjp" />
+        <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:gravity="center" n1:layout_gravity="center_vertical" n1:id="@id/tv_designer_tag" n1:background="@drawable/aqf" n1:paddingLeft="5.0dip" n1:paddingRight="5.0dip" n1:layout_width="wrap_content" n1:layout_height="15.0dip" n1:maxLines="1" n1:layout_marginEnd="4.5dip" gcz="bkt" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/tv_designer" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_weight="1.0" gcz="bkc" />
+        </LinearLayout>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/tv_user_count" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxLines="1" gcz="bkc" />
+    </LinearLayout>
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/nv1" n1:background="@drawable/bv9" n1:layout_width="60.0dip" n1:layout_height="32.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="16.0dip" gdn="@raw/icon_video_fill" gdq="16.0dip" ge3="16.0dip" ggv="?a30" />
+</LinearLayout>

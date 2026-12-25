@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:gravity="start" n1:id="@id/moc" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="8.0dip" n1:textAlignment="viewStart" n1:layout_marginVertical="8.0dip" />
+    <androidx.appcompat.widget.LinearLayoutCompat n1:gravity="center" n1:layout_gravity="center" n1:id="@id/qsm" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="52.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:id="@id/qtm" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/qsr" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="2.0dip" gdq="12.0dip" ge3="12.0dip" />
+    </androidx.appcompat.widget.LinearLayoutCompat>
+    <X.07ZM n1:layout_gravity="center" n1:id="@id/psl" n1:visibility="gone" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="8.0dip" n1:layout_marginVertical="8.0dip" />
+</androidx.appcompat.widget.LinearLayoutCompat>

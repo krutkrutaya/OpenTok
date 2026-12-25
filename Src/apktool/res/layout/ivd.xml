@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:id="@id/q4v" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <RelativeLayout n1:id="@id/oj4" n1:background="@drawable/cuv" n1:layout_width="326.0dip" n1:layout_height="480.0dip" n1:layout_centerHorizontal="true" n1:layout_centerVertical="true">
+        <ProgressBar n1:id="@id/sep" n1:layout_width="25.0dip" n1:layout_height="25.0dip" n1:layout_centerHorizontal="true" n1:layout_centerVertical="true" />
+        <TextureView n1:id="@id/video_view" n1:layout_width="326.0dip" n1:layout_height="321.0dip" n1:layout_marginTop="8.0dip" n1:scaleType="center" />
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/hha" n1:layout_width="fill_parent" n1:layout_height="321.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:layout_gravity="center_horizontal" n1:id="@id/rte" n1:layout_width="240.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_below="@id/video_view" n1:layout_marginStart="50.0dip" n1:layout_marginEnd="50.0dip" gcz="bjo" />
+        <X.031L n1:gravity="center" n1:layout_gravity="center_horizontal" n1:id="@id/rwu" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:layout_marginLeft="24.0dip" n1:layout_marginTop="20.0dip" n1:layout_marginRight="24.0dip" n1:text="@null" n1:layout_below="@id/rte" n1:layout_alignParentStart="true" gca="ufs" />
+    </RelativeLayout>
+</RelativeLayout>

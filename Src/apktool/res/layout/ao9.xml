@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0Xjx n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ViewStub n1:layout_gravity="end" n1:id="@id/ewh" n1:layout_width="260.0dip" n1:layout_height="wrap_content" n1:layout_marginEnd="4.0dip" />
+    <LinearLayout n1:gravity="end" n1:orientation="horizontal" n1:id="@id/esa" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <ViewStub n1:layout_gravity="center_vertical" n1:id="@id/exu" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="8.0dip" />
+        <FrameLayout n1:id="@id/erv" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+            <X.0OEz n1:layout_gravity="end" n1:orientation="vertical" n1:id="@id/ert" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+                <ViewStub n1:id="@id/eru" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+                <ViewStub n1:id="@id/erq" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+            </X.0OEz>
+            <ViewStub n1:id="@id/etu" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        </FrameLayout>
+    </LinearLayout>
+    <X.0348 n1:id="@id/esr" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginStart="8.0dip" />
+    <ViewStub n1:layout_gravity="end" n1:id="@id/etw" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="12.0dip" />
+</X.0Xjx>

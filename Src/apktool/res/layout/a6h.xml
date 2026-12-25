@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="48.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/white_bg_container" n1:layout_width="0.0dip" n1:layout_height="40.0dip" c5d="sac" c5j="sac" c62="sac" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="middle" n1:gravity="start|center" n1:layout_gravity="center_horizontal" n1:id="@id/cbq" n1:paddingTop="0.0dip" n1:paddingBottom="0.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:maxWidth="200.0dip" n1:text="@null" n1:maxLines="1" n1:layout_marginStart="16.0dip" n1:paddingVertical="0.0dip" c5d="sac" c62="sac" c66="sac" gcz="bk9" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="50.0dip" n1:layout_height="45.0dip" n1:layout_marginBottom="3.0dip" c5d="sac" c5k="@id/w9l" c61="@id/cbq">
+        <FrameLayout n1:background="@drawable/fr7" n1:padding="2.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="5.0dip" n1:layout_marginRight="12.0dip" n1:rotation="-22.0" c5d="sac" c5j="sac" c62="sac" c66="sac">
+            <androidx.cardview.widget.CardView n1:layout_width="wrap_content" n1:layout_height="wrap_content" bj3="@dimen/d9" bj4="0.0dip">
+                <ImageView n1:id="@id/rcy" n1:layout_width="20.0dip" n1:layout_height="26.0dip" n1:src="@drawable/a9n" n1:importantForAccessibility="no" />
+            </androidx.cardview.widget.CardView>
+        </FrameLayout>
+        <FrameLayout n1:background="@drawable/fr7" n1:padding="2.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" c66="sac">
+            <androidx.cardview.widget.CardView n1:layout_width="wrap_content" n1:layout_height="wrap_content" bj3="@dimen/d9" bj4="0.0dip">
+                <ImageView n1:id="@id/rcz" n1:layout_width="22.0dip" n1:layout_height="28.0dip" n1:src="@drawable/a9o" n1:importantForAccessibility="no" />
+            </androidx.cardview.widget.CardView>
+        </FrameLayout>
+        <FrameLayout n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:rotation="16.0" c5d="sac" c5j="sac" c62="sac" c66="sac">
+            <X.030b n1:id="@id/rcx" n1:background="@drawable/fr7" n1:padding="2.0dip" n1:layout_width="28.0dip" n1:layout_height="36.0dip" frc="false" frd="true" frg="true" frj="true" frm="true" frv="@dimen/d9" />
+        </FrameLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.030O n1:id="@id/w9l" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginTop="8.0dip" n1:src="@drawable/a9p" n1:scaleType="centerCrop" n1:importantForAccessibility="no" n1:layout_marginEnd="8.0dip" c5d="sac" c5j="sac" c66="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

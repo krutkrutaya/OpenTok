@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:theme="@style/yy" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/wb" n1:layout_marginBottom="@dimen/wb" n1:layout_marginStart="@dimen/vl" n1:layout_marginEnd="@dimen/vt" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:theme="@style/yz" n1:id="@id/cover" n1:background="?a1f" n1:layout_width="108.0dip" n1:layout_height="60.0dip" be8="?a1f" bw3="300" bw5="?a1f" c5h="@dimen/w5" c62="sac" c66="sac" fn6="?a1f" fn7="ff9" frv="@dimen/d9" fry="?a1f" fs0="0.5dip" />
+    <X.01de n1:id="@id/sx_" n1:visibility="gone" n1:layout_width="@dimen/vr" n1:layout_height="@dimen/vr" c5d="@id/cover" c5j="@id/cover" c62="@id/cover" c66="@id/cover" fc_="creation_audio_wave_anim_tux_lottie.json" fcc="true" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="2" n1:layout_marginStart="@dimen/vi" c5_="true" c5e="@id/ibk" c5j="sac" c5s="0.0" c61="@id/cover" c66="@id/cover" c68="s6t" gcz="bka" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a38" n1:id="@id/ibk" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" n1:layout_marginStart="@dimen/vi" c5_="true" c5d="@id/cover" c5s="0.0" c61="@id/cover" c65="@id/title" gcz="bkg" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a38" n1:id="@id/qpt" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="·" n1:layout_marginStart="4.0dip" c5d="@id/ibk" c61="@id/ibk" c66="@id/ibk" gcz="bkg" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a38" n1:id="@id/view_count" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="@dimen/w5" c5_="true" c5d="@id/qpt" c5s="0.0" c61="@id/qpt" c66="@id/qpt" gcz="bkg" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/vxl" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:contentDescription="@null" gdn="@raw/icon_video_stack_square_fill" ggv="?a33"
+      xmlns:n1="http://schemas.android.com/apk/res/android" />
+    <com.bytedance.tux.input.TuxTextView n2:textColor="?a30" n2:ellipsize="end" n2:id="@id/vxm" n2:layout_width="wrap_content" n2:layout_height="wrap_content" n2:maxWidth="252.0dip" n2:text="@null" n2:maxLines="1" n2:layout_marginStart="4.0dip" gcz="bjs" gey="10.0dip"
+      xmlns:n2="http://schemas.android.com/apk/res/android" />
+    <com.bytedance.tux.icon.TuxIconView n3:layout_width="13.0dip" n3:layout_height="13.0dip" n3:contentDescription="@null" gdn="@raw/icon_chevron_right_offset_fill_ltr" ggv="?a30"
+      xmlns:n3="http://schemas.android.com/apk/res/android" />
+</merge>

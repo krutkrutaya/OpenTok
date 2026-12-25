@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0c3Z n1:id="@id/qx8" n1:focusable="true" n1:layout_width="wrap_content" n1:layout_height="44.0dip" n1:contentDescription="@null" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:layout_gravity="end|center" n1:id="@id/ck1" n1:layout_width="fill_parent" n1:layout_height="32.0dip" n1:paddingStart="8.0dip" n1:paddingEnd="12.0dip">
+        <View n1:layout_gravity="start|center" n1:id="@id/ck7" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="start|center" n1:id="@id/qx_" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_tick_tiny_fill" gdq="16.0dip" ge3="16.0dip" ggv="?a21" />
+        <FrameLayout n1:id="@id/ck6" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginStart="20.0dip">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_gravity="start|center" n1:id="@id/qxf" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:importantForAccessibility="no" n1:letterSpacing="0.0" gcz="bka" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_gravity="start|center" n1:id="@id/ck4" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:alpha="0.0" n1:importantForAccessibility="no" n1:letterSpacing="0.0" gcz="bka" />
+        </FrameLayout>
+    </FrameLayout>
+</X.0c3Z>

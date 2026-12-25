@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/wge" n1:background="@drawable/e48" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <FrameLayout n1:id="@id/ddo" n1:layout_width="50.0dip" n1:layout_height="60.0dip">
+            <ImageView n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="18.0dip" n1:layout_marginStart="16.0dip" fx5="@drawable/f8h" />
+        </FrameLayout>
+        <X.030i n1:textSize="17.0sp" n1:textColor="?f8i" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/title" n1:layout_width="wrap_content" n1:layout_height="60.0dip" n1:text="@null" bxt="qcv" />
+    </FrameLayout>
+    <View n1:background="?f3n" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+    <FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <LinearLayout n1:orientation="vertical" n1:id="@id/n5f" n1:paddingTop="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <X.030i n1:textSize="13.0sp" n1:textColor="?f8p" n1:gravity="start" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="@dimen/wb" n1:layout_marginRight="16.0dip" n1:text="@null" n1:lineSpacingExtra="3.0sp" n1:translationY="-1.3799744sp" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" />
+            </LinearLayout>
+            <RadioGroup n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+                <LinearLayout n1:gravity="center_vertical" n1:orientation="vertical" n1:id="@id/ppi" n1:padding="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                        <X.030i n1:textAppearance="@style/aix" n1:ellipsize="end" n1:gravity="top" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:layout_weight="1.0" n1:lineSpacingExtra="3.0sp" />
+                        <X.036b n1:gravity="center" n1:id="@id/ok9" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" style="@style/a_1" />
+                    </LinearLayout>
+                    <X.030i n1:textSize="13.0sp" n1:textColor="?f8p" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/wb" n1:text="@null" n1:lineSpacingExtra="3.0sp" />
+                </LinearLayout>
+                <View n1:background="?f3n" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginHorizontal="16.0dip" />
+                <LinearLayout n1:gravity="center_vertical" n1:orientation="vertical" n1:id="@id/pny" n1:padding="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                        <X.030i n1:textAppearance="@style/aix" n1:ellipsize="end" n1:gravity="top" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:layout_weight="1.0" n1:lineSpacingExtra="3.0sp" />
+                        <X.036b n1:gravity="center" n1:id="@id/ok8" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" style="@style/a_1" />
+                    </LinearLayout>
+                    <X.030i n1:textSize="13.0sp" n1:textColor="?f8p" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/wb" n1:text="@null" n1:lineSpacingExtra="3.0sp" />
+                </LinearLayout>
+                <View n1:background="?f3n" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginHorizontal="16.0dip" />
+                <LinearLayout n1:gravity="center_vertical" n1:orientation="vertical" n1:id="@id/piw" n1:padding="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                        <X.030i n1:textAppearance="@style/aix" n1:ellipsize="end" n1:gravity="top" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:layout_weight="1.0" n1:lineSpacingExtra="3.0sp" />
+                        <X.036b n1:gravity="center" n1:id="@id/ok7" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" style="@style/a_1" />
+                    </LinearLayout>
+                    <X.030i n1:textSize="13.0sp" n1:textColor="?f8p" n1:id="@id/tv_sub_only_chat_hint" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/wb" n1:text="@null" n1:lineSpacingExtra="3.0sp" />
+                </LinearLayout>
+            </RadioGroup>
+            <LinearLayout n1:orientation="vertical" n1:id="@id/poh" n1:paddingTop="16.0dip" n1:paddingBottom="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingVertical="16.0dip">
+                <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                    <X.030i n1:textAppearance="@style/aix" n1:gravity="start" n1:id="@id/tv_community_flag" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="20.5dip" c5_="true" c5d="sac" c5k="@id/q02" c5s="0.0" c62="sac" c66="sac" />
+                    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/m2k" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:layout_marginLeft="4.5dip" bzt="?e5f" c5d="@id/q02" c61="@id/tv_community_flag" c66="@id/q02" g6b="?f8r" />
+                    <X.0388 n1:id="@id/q02" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginRight="16.0dip" n1:layout_marginEnd="16.0dip" c5j="sac" c66="sac" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </LinearLayout>
+        </LinearLayout>
+        <X.034a n1:id="@id/pur" n1:background="?c9o" n1:focusable="true" n1:visibility="gone" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    </FrameLayout>
+</LinearLayout>

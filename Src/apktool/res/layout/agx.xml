@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <include n1:id="@id/msx" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="24.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" c5j="sac" c5w="sac" c60="sac" c62="sac" c66="sac" layout="@layout/ahj" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/hu8" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" c5j="sac" c62="sac" c65="@id/msx" gcz="bkg" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a1g" n1:id="@id/fh6" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/k_" c62="sac" c65="@id/hu8" gcz="bjq" style="@style/aaw" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/fh7" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" n1:layout_marginStart="32.0dip" c62="sac" c65="@id/hu8" gcz="bjs" />
+    <androidx.recyclerview.widget.RecyclerView n1:id="@id/msw" n1:background="?cb" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

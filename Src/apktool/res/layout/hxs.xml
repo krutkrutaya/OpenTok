@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/k8f" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/fq4" n1:background="@android:color/transparent" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <X.0PXk n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/pq0" n1:background="?cc4" n1:layout_width="wrap_content" n1:layout_height="14.0dip" n1:maxWidth="87.0dip" n1:paddingStart="4.0dip" n1:paddingEnd="4.0dip" n1:layout_marginStart="4.0dip" c62="sac" c66="sac" g_f="8.0dip">
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/tv_item_icon" n1:layout_width="10.0dip" n1:layout_height="10.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_billboard_ltr" gdw="true" ggv="?cce" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?cce" n1:ellipsize="end" n1:id="@id/tv_tag" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="2.0dip" gcz="bks" />
+        </X.0PXk>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

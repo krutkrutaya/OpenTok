@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/cf9" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/f8h" n1:background="?a0v" n1:paddingLeft="12.0dip" n1:paddingTop="6.0dip" n1:paddingRight="4.0dip" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a38" n1:ellipsize="end" n1:id="@id/text_desc" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="2" c5d="sac" c5k="@id/m0u" c62="sac" c66="sac" gcz="bkc" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/m0u" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="1.0dip" n1:contentDescription="close icon" c5d="sac" c5j="sac" c66="sac" gdn="@raw/icon_x_mark" gdq="16.0dip" ge3="16.0dip" ggv="?a38" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

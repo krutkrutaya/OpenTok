@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/unj" n1:background="?a0t" n1:layout_width="0.0dip" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/lje" n1:layout_width="40.0dip" n1:layout_height="44.0dip" c5d="sac" c62="sac" c66="sac">
+        <X.039t n1:id="@id/ljf" n1:layout_width="32.0dip" n1:layout_height="32.0dip" c5d="sac" c62="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <FrameLayout n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginEnd="8.0dip" c5d="sac" c5k="@id/vrt" c5s="0.0" c61="@id/lje" c66="sac">
+        <LinearLayout n1:orientation="vertical" n1:id="@id/u7d" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="start" n1:id="@id/ll0" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:textDirection="locale" gcz="bjs" />
+            <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/u7a" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+                <com.bytedance.tux.icon.TuxIconView n1:id="@id/u7b" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:layout_marginEnd="2.0dip" gdn="@raw/icon_music_note_s_alt" ggv="?a33" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/u7c" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" gcz="bkg" />
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+    <com.ss.android.ugc.aweme.relation.follow.ui.RelationButton n1:id="@id/vrt" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minWidth="88.0dip" c5d="sac" c5j="sac" c66="sac" gc9="ydc" gca="ufs" />
+</androidx.constraintlayout.widget.ConstraintLayout>

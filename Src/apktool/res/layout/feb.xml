@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:gravity="center_vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030e n1:id="@id/cover" n1:layout_width="64.0dip" n1:layout_height="64.0dip" n1:layout_marginTop="5.0dip" n1:layout_marginBottom="5.0dip" n1:layout_marginStart="16.0dip" c5d="sac" c62="sac" c66="sac" c67="0.0" fn6="?c_" fn7="ff9" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/hm7" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="12.0dip" n1:layout_marginRight="12.0dip" n1:layout_centerVertical="true" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" n1:layout_toStartOf="@id/f34" n1:layout_toEndOf="@id/cover">
+        <com.bytedance.tux.input.TuxTextView n1:textSize="15.0dip" n1:textStyle="bold" n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:lineSpacingExtra="3.0dip" n1:textDirection="locale" />
+        <com.bytedance.tux.input.TuxTextView n1:textSize="13.0dip" n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/desc" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="1.0dip" n1:maxLines="1" n1:textDirection="locale" />
+        <com.bytedance.tux.input.TuxTextView n1:textSize="13.0dip" n1:textColor="?a33" n1:id="@id/usage" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:textDirection="locale" />
+    </LinearLayout>
+    <FrameLayout n1:id="@id/f34" n1:background="@drawable/d7_" n1:layout_width="60.0dip" n1:layout_height="28.0dip" n1:layout_centerVertical="true" n1:layout_marginEnd="16.0dip" n1:layout_alignParentEnd="true">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_video_fill" gdq="16.5dip" ge3="19.0dip" ggv="?f6" />
+    </FrameLayout>
+</RelativeLayout>

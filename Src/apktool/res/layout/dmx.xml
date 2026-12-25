@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <LinearLayout n1:id="@id/yah" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <View n1:id="@id/yai" n1:focusable="false" n1:visibility="gone" n1:clickable="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <View n1:id="@id/yal" n1:focusable="false" n1:visibility="gone" n1:clickable="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <View n1:id="@id/yan" n1:focusable="false" n1:visibility="gone" n1:clickable="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:importantForAccessibility="no" />
+    </FrameLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/yau" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <X.00DK n1:orientation="horizontal" n1:id="@id/yas" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5l="44.0dip" />
+        <X.08dJ n1:id="@id/yaj" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" c5d="sac" c5j="sac" c62="sac" c65="@id/yas" gd0="true" gf6="rwp">
+            <X.1TqO n1:id="@id/yam" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        </X.08dJ>
+        <FrameLayout n1:id="@id/yax" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5j="sac" c62="sac" c65="@id/yas" />
+        <X.0ahF n1:id="@id/yag" n1:background="?a11" n1:focusable="false" n1:visibility="gone" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5j="sac" c62="sac" c66="sac" />
+        <LinearLayout n1:orientation="vertical" n1:id="@id/yar" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5j="sac" c62="sac" c66="sac" />
+        <LinearLayout n1:id="@id/yaq" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" />
+        <FrameLayout n1:id="@id/yaw" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="@id/yaj" c5j="sac" c62="sac" c66="@id/yaj" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <FrameLayout n1:id="@id/yap" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</FrameLayout>

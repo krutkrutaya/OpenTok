@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/wfw" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:id="@id/unfavourite_view" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginStart="21.0dip">
+        <ImageView n1:layout_gravity="center_horizontal" n1:id="@id/unfavourite_iv" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:src="@drawable/b1q" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?vg" n1:layout_gravity="center_horizontal" n1:id="@id/unfavourite_tv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="7.0dip" n1:text="@null" gcz="bku" />
+    </LinearLayout>
+    <View n1:background="?oc" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_marginTop="14.0dip" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?vg" n1:gravity="center" n1:id="@id/unfavourite_cancel" n1:layout_width="fill_parent" n1:layout_height="49.0dip" n1:text="@string/fs2" gcz="bjq" />
+</LinearLayout>

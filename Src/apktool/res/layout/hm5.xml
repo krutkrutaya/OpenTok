@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/qxo" n1:background="?a2o" n1:layout_width="fill_parent" n1:layout_height="@dimen/b48" c5d="sac" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/hxq" n1:background="?a1e" n1:layout_width="fill_parent" n1:layout_height="1.0dip" c66="sac" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/zhj" n1:background="@drawable/fhj" n1:focusable="true" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="@dimen/b47" n1:layout_marginHorizontal="16.0dip" c5d="sac">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/zhn" n1:layout_width="20.0dip" n1:layout_height="20.0dip" c5d="sac" c5k="@id/zht" c5t="s6t" c62="sac" c66="sac" />
+        <X.030i n1:textColor="?a21" n1:id="@id/zht" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="4.0dip" c5d="sac" c5j="sac" c61="@id/zhn" c66="sac" style="@style/a_o" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/gzr" n1:layout_width="fill_parent" n1:layout_height="390.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0">
+            <FrameLayout n1:id="@id/var" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <X.01de n1:layout_gravity="center" n1:id="@id/vat" n1:layout_width="310.0dip" n1:layout_height="180.0dip" n1:elevation="2.0dip" />
+                <FrameLayout n1:layout_gravity="center" n1:id="@id/val" n1:visibility="gone" n1:layout_width="160.0dip" n1:layout_height="86.0dip" n1:translationX="1.0dip">
+                    <ImageView n1:layout_gravity="end|center" n1:id="@id/vak" n1:layout_width="86.0dip" n1:layout_height="86.0dip" n1:scaleType="centerCrop" n1:importantForAccessibility="no" />
+                    <View n1:layout_gravity="end|center" n1:background="@drawable/fg8" n1:layout_width="86.0dip" n1:layout_height="86.0dip" n1:importantForAccessibility="no" />
+                    <ImageView n1:layout_gravity="start|center" n1:id="@id/vam" n1:layout_width="82.0dip" n1:layout_height="82.0dip" n1:scaleType="fitCenter" n1:scaleX="1.1163" n1:scaleY="1.1163" n1:importantForAccessibility="no" />
+                </FrameLayout>
+            </FrameLayout>
+            <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/vav" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip">
+                <X.030i n1:textSize="24.0sp" n1:textColor="?fan" n1:ellipsize="end" n1:gravity="center" n1:id="@id/vaw" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxLines="2" n1:includeFontPadding="false" n1:paddingStart="32.0dip" n1:paddingEnd="32.0dip" c5j="sac" c62="sac" c66="sac" style="@style/a_h" />
+                <X.030i n1:textSize="16.0sp" n1:textColor="?faq" n1:ellipsize="end" n1:gravity="center" n1:id="@id/vai" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxLines="1" n1:includeFontPadding="false" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" c5j="sac" c62="sac" c65="@id/vaw" style="@style/a_m" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <LinearLayout n1:orientation="horizontal" n1:id="@id/vb5" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="164.0dip" n1:layout_marginLeft="20.0dip" n1:layout_marginTop="20.0dip" n1:layout_marginRight="20.0dip" n1:baselineAligned="false" n1:layout_marginHorizontal="20.0dip">
+                <LinearLayout n1:orientation="vertical" n1:id="@id/vb1" n1:background="@drawable/fgd" n1:paddingTop="20.0dip" n1:paddingBottom="24.0dip" n1:focusable="true" n1:clickable="true" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0" n1:paddingStart="20.0dip" n1:paddingEnd="20.0dip" n1:layout_marginEnd="6.0dip">
+                    <ImageView n1:id="@id/vb2" n1:duplicateParentState="true" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:scaleType="fitCenter" n1:scaleX="1.3154" n1:scaleY="1.3154" n1:importantForAccessibility="no" />
+                    <X.030i n1:textSize="17.0sp" n1:textColor="?fan" n1:id="@id/vb4" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" n1:text="@null" n1:includeFontPadding="false" style="@style/a_h" />
+                    <X.030i n1:textSize="14.0sp" n1:textColor="?fap" n1:id="@id/vb3" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:text="@null" n1:includeFontPadding="false" />
+                </LinearLayout>
+                <LinearLayout n1:orientation="vertical" n1:id="@id/vax" n1:background="@drawable/fgc" n1:paddingTop="20.0dip" n1:paddingBottom="24.0dip" n1:focusable="true" n1:clickable="true" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0" n1:paddingStart="20.0dip" n1:paddingEnd="20.0dip" n1:layout_marginStart="6.0dip">
+                    <ImageView n1:id="@id/vay" n1:duplicateParentState="true" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:scaleType="fitCenter" n1:translationX="-0.18000007dip" n1:translationY="0.01999998dip" n1:scaleX="1.319" n1:scaleY="1.297" n1:importantForAccessibility="no" />
+                    <X.030i n1:textSize="17.0sp" n1:textColor="?fan" n1:id="@id/vb0" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" n1:text="@null" n1:includeFontPadding="false" style="@style/a_h" />
+                    <X.030i n1:textSize="14.0sp" n1:textColor="?fap" n1:id="@id/vaz" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:text="@null" n1:includeFontPadding="false" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+        <X.030i n1:textSize="15.0sp" n1:textColor="?faq" n1:gravity="center" n1:id="@id/vaj" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="20.0dip" n1:layout_marginRight="20.0dip" n1:layout_marginBottom="16.0dip" n1:layout_marginHorizontal="20.0dip" />
+        <X.031L n1:textSize="16.0sp" n1:gravity="center" n1:id="@id/vaf" n1:paddingTop="8.0dip" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:layout_marginLeft="20.0dip" n1:layout_marginRight="20.0dip" n1:layout_marginBottom="24.0dip" n1:text="@null" n1:paddingStart="20.0dip" n1:paddingEnd="20.0dip" n1:layout_marginHorizontal="20.0dip" gc6="true" gc9="o7y" gca="ufs" />
+        <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/vao" n1:background="@drawable/fga" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="64.0dip" n1:layout_marginLeft="20.0dip" n1:layout_marginRight="20.0dip" n1:layout_marginBottom="24.0dip" n1:paddingStart="12.0dip" n1:paddingEnd="16.0dip" n1:layout_marginHorizontal="20.0dip">
+            <FrameLayout n1:background="@drawable/fg_" n1:layout_width="40.0dip" n1:layout_height="40.0dip">
+                <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center" n1:layout_width="24.0dip" n1:layout_height="24.0dip" bzt="?exf" c0a="?f_2" />
+            </FrameLayout>
+            <LinearLayout n1:orientation="vertical" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:layout_marginStart="8.0dip">
+                <X.030i n1:textSize="14.0sp" n1:textColor="?fan" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/vaq" n1:layout_width="wrap_content" n1:layout_height="18.0dip" n1:text="@null" n1:maxLines="1" n1:includeFontPadding="false" c8d="18.199982dip" style="@style/a_x" />
+                <X.030i n1:textSize="12.0sp" n1:textColor="?fap" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/vap" n1:layout_width="wrap_content" n1:layout_height="16.0dip" n1:layout_marginTop="2.0dip" n1:text="@null" n1:maxLines="1" n1:includeFontPadding="false" c8d="15.599976dip" style="@style/aa1" />
+            </LinearLayout>
+            <X.030i n1:textSize="14.0sp" n1:textColor="?fan" n1:gravity="center" n1:id="@id/van" n1:background="@drawable/fg9" n1:layout_width="wrap_content" n1:layout_height="32.0dip" n1:maxWidth="124.0dip" n1:minWidth="64.0dip" n1:text="@null" n1:includeFontPadding="true" n1:paddingStart="8.0dip" n1:paddingEnd="8.0dip" n1:layout_marginStart="12.0dip" style="@style/a_x" />
+        </LinearLayout>
+    </LinearLayout>
+    <FrameLayout n1:layout_width="fill_parent" n1:layout_height="64.0dip">
+        <FrameLayout n1:layout_gravity="start|top" n1:id="@id/vau" n1:background="@drawable/fgb" n1:padding="4.0dip" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginStart="16.0dip">
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center" n1:layout_width="16.0dip" n1:layout_height="16.0dip" bzt="?d82" c0a="?fap" />
+        </FrameLayout>
+        <FrameLayout n1:layout_gravity="end|top" n1:id="@id/vag" n1:background="@drawable/fgb" n1:padding="4.0dip" n1:visibility="gone" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginEnd="16.0dip">
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center" n1:layout_width="16.0dip" n1:layout_height="16.0dip" bzt="?ez5" c0a="?fap" />
+        </FrameLayout>
+        <X.030i n1:textColor="?fan" n1:gravity="center" n1:layout_gravity="end|top" n1:id="@id/vas" n1:background="@drawable/fgb" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="32.0dip" n1:layout_marginTop="16.0dip" n1:text="@null" n1:includeFontPadding="false" n1:paddingStart="8.0dip" n1:paddingEnd="8.0dip" n1:layout_marginEnd="16.0dip" style="@style/a_o" />
+    </FrameLayout>
+</FrameLayout>

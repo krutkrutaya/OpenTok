@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:focusable="true" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0385 n1:id="@id/kz5" n1:layout_width="328.0dip" n1:layout_height="97.0dip" c5d="@id/u1g" c5j="sac" c62="sac" frv="8.0dip" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/u1g" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="36.0dip" c5d="sac" c62="sac" c66="sac">
+        <X.0353 n1:layout_gravity="center_horizontal" n1:id="@id/u1p" n1:layout_width="70.0dip" n1:layout_height="70.0dip" />
+        <X.030i n1:textColor="#ffe54f73" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/u1o" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="4.0dip" style="@style/a_h" />
+        <LinearLayout n1:gravity="center" n1:layout_gravity="center" n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="4.0dip">
+            <X.0353 n1:id="@id/kz6" n1:layout_width="17.0dip" n1:layout_height="17.0dip" />
+            <X.030i n1:textSize="14.0sp" n1:gravity="center" n1:id="@id/on8" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="4.0dip" style="@style/a_x" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout n1:orientation="vertical" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="36.0dip" c5d="sac" c5j="sac" c66="sac">
+        <X.0353 n1:layout_gravity="center_horizontal" n1:id="@id/u2b" n1:layout_width="70.0dip" n1:layout_height="70.0dip" />
+        <X.030i n1:textSize="17.0sp" n1:textColor="#ff3f85ef" n1:layout_gravity="center" n1:id="@id/u2a" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="4.0dip" style="@style/a_h" />
+        <LinearLayout n1:gravity="center" n1:layout_gravity="center" n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="4.0dip">
+            <X.0353 n1:id="@id/kz7" n1:layout_width="17.0dip" n1:layout_height="17.0dip" />
+            <X.030i n1:textSize="14.0sp" n1:gravity="center" n1:id="@id/waa" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="4.0dip" style="@style/a_x" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

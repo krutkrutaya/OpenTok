@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="?cc1" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.viewpager.widget.ViewPager n1:id="@id/mzm" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="60.0dip" n1:layout_marginBottom="34.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5d="sac" c5j="sac" c5s="0.0" c62="sac" c66="sac" c67="1.0" />
+    <X.030i n1:textSize="17.0dip" n1:textColor="?cce" n1:id="@id/tv_game_mix_index" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" c5j="sac" c62="sac" c66="sac" />
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/lw4" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:layout_marginTop="10.0dip" n1:layout_marginStart="16.0dip" c0a="?c9l" c62="sac" c66="sac" gdn="@raw/icon_x_mark_small" />
+</androidx.constraintlayout.widget.ConstraintLayout>

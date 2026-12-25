@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:focusable="true" n1:layout_width="88.0dip" n1:layout_height="122.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.ss.android.ugc.aweme.avatar.AvatarComponentView n1:id="@id/d_s" n1:focusable="false" n1:clipChildren="false" n1:layout_width="64.0dip" n1:layout_height="64.0dip" c5j="sac" c62="sac" c66="sac" fry="?od" fs0="1.0dip" gbo="y5l" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/r94" n1:focusable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="72.0dip" n1:maxLines="1" c5d="sac" c5j="@id/d_s" c62="@id/d_s" gcz="bkg" />
+</androidx.constraintlayout.widget.ConstraintLayout>

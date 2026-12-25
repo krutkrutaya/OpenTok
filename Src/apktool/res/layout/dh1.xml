@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/gdf" n1:background="@drawable/aqr" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="8.0dip" n1:layout_marginTop="35.5dip" n1:layout_marginStart="8.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030b n1:id="@id/gdg" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_margin="5.0dip" fre="true" frf="true" frk="true" frl="true" frv="2.0dip" />
+    <X.0323 n1:textSize="14.0dip" n1:textColor="@color/aah" n1:id="@id/gdi" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:includeFontPadding="false" />
+    <X.030O n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginRight="8.0dip" n1:src="@drawable/bbg" n1:layout_marginEnd="8.0dip" />
+</LinearLayout>

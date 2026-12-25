@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="@drawable/e72" n1:layout_width="100.0dip" n1:layout_height="139.0dip" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="0.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.037n n1:id="@id/w07" n1:background="@drawable/drj" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:layout_marginTop="12.0dip" c5j="sac" c62="sac" c66="sac" fn6="@drawable/erw" />
+    <X.030i n1:textSize="13.0sp" n1:textColor="?g_a" n1:ellipsize="end" n1:id="@id/w09" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:maxLines="1" n1:paddingStart="8.0dip" n1:paddingEnd="8.0dip" c5j="sac" c62="sac" c65="@id/w07" style="@style/aa0" />
+    <X.030i n1:textSize="10.0sp" n1:textColor="?a38" n1:id="@id/w06" n1:background="@drawable/e73" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxWidth="42.0dip" n1:minWidth="28.0dip" n1:text="@null" n1:maxLines="1" n1:paddingStart="4.0dip" n1:paddingEnd="4.0dip" n1:layout_marginEnd="4.0dip" n1:autoSizeTextType="uniform" n1:autoSizeMinTextSize="1.0sp" n1:autoSizeMaxTextSize="10.0sp" c5j="sac" c66="sac" style="@style/a_w" />
+    <X.030i n1:textSize="12.0sp" n1:textColor="?vl" n1:id="@id/w08" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:maxLines="1" n1:paddingStart="8.0dip" n1:paddingEnd="8.0dip" n1:autoSizeTextType="uniform" n1:autoSizeMinTextSize="1.0sp" n1:autoSizeMaxTextSize="12.0sp" c5j="sac" c62="sac" c65="@id/w09" />
+    <X.0367 n1:id="@id/w05" n1:layout_width="100.0dip" n1:layout_height="32.0dip" n1:layout_marginBottom="4.0dip" bd8="true" bky="true" c5d="sac" c5j="sac" c62="sac" style="@style/a95" />
+    <X.0367 n1:id="@id/bms" n1:layout_width="100.0dip" n1:layout_height="32.0dip" n1:layout_marginBottom="4.0dip" bd8="true" bky="true" c5d="sac" c5j="sac" c62="sac" style="@style/a95" />
+</androidx.constraintlayout.widget.ConstraintLayout>

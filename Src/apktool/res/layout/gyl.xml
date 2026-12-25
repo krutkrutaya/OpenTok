@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.1bmO n1:orientation="vertical" n1:id="@id/iyu" n1:background="?fah" n1:layout_width="fill_parent" n1:layout_height="wrap_content" g7f="26.0dip" g7m="26.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <include n1:layout_width="fill_parent" n1:layout_height="wrap_content" layout="@layout/i5z" />
+    <include n1:layout_width="fill_parent" n1:layout_height="380.0dip" n1:layout_weight="1.0" layout="@layout/gyk" />
+    <X.030x n1:orientation="vertical" n1:id="@id/iyt" n1:background="?fah" n1:paddingTop="8.0dip" n1:paddingBottom="34.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="152.0dip" n1:paddingStart="20.0dip" n1:paddingEnd="20.0dip">
+        <include n1:id="@id/hu6" n1:layout_width="fill_parent" n1:layout_height="wrap_content" layout="@layout/gym" />
+        <X.030x n1:orientation="vertical" n1:id="@id/eko" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip">
+            <X.0367 n1:enabled="false" n1:id="@id/ekn" n1:background="?g9z" n1:layout_width="fill_parent" n1:layout_height="52.0dip" fp5="26.0dip" style="@style/a8t" />
+        </X.030x>
+    </X.030x>
+</X.1bmO>

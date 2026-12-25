@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_gravity="center" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:layout_gravity="center_horizontal" n1:layout_width="wrap_content" n1:layout_height="fill_parent">
+        <com.bytedance.lighten.loader.SmartImageView n1:layout_gravity="center|bottom" n1:id="@id/xu1" n1:layout_width="124.0dip" n1:layout_height="165.0dip" bw5="?od" fn6="?od" frv="4.0dip" />
+        <com.ss.android.ugc.aweme.base.ui.SmartAvatarImageView n1:layout_gravity="start|bottom" n1:id="@id/xu_" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:layout_marginBottom="12.0dip" n1:layout_marginStart="11.5dip" bw5="@raw/icon_color_default_avatar" fry="@android:color/white" fs0="@dimen/vx" />
+    </FrameLayout>
+</FrameLayout>

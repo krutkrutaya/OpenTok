@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/csk" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <X.032Z n1:id="@id/dou" n1:background="?eu" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/user_info_container" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="220.0dip" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" c5j="sac" c62="sac" c66="sac">
+            <X.0338 n1:id="@id/user_avatar" n1:layout_width="96.0dip" n1:layout_height="96.0dip" n1:layout_marginTop="8.0dip" c5w="sac" c60="sac" c66="sac" />
+            <X.08pU n1:id="@id/nof" n1:padding="5.0dip" n1:layout_width="111.0dip" n1:layout_height="111.0dip" c5d="@id/user_avatar" c5w="@id/user_avatar" c60="@id/user_avatar" c66="@id/user_avatar" fbk="3.0dip" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:id="@id/m5o" n1:background="@drawable/clr" n1:paddingLeft="5.0dip" n1:paddingTop="2.0dip" n1:paddingRight="5.0dip" n1:paddingBottom="1.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="88.0dip" n1:text="@null" n1:maxLines="1" n1:layout_centerInParent="true" c5w="@id/user_avatar" c60="@id/user_avatar" c66="@id/user_avatar" gcz="bkh" />
+            <X.030i n1:textColor="?f6" n1:id="@id/r94" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" c5w="sac" c60="sac" c65="@id/m5o" style="@style/a_j" />
+            <X.030i n1:textColor="?f6" n1:ellipsize="end" n1:gravity="center" n1:id="@id/wave_tv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:maxLines="3" c5w="sac" c60="sac" c65="@id/r94" style="@style/a_i" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <FrameLayout n1:id="@id/deb" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="28.0dip" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" c5d="sac" c5j="sac" c62="sac">
+            <X.030i n1:textColor="?f6" n1:id="@id/zbd" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" style="@style/a_v" />
+        </FrameLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/e3c" n1:paddingTop="12.0dip" n1:layout_width="fill_parent" n1:layout_height="160.0dip" c5d="sac" c5j="sac" c62="sac">
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/j90" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" c5j="sac" c62="sac" c66="sac">
+            <View n1:background="?a0q" n1:layout_width="0.0dip" n1:layout_height="1.0dip" n1:layout_marginTop="11.0dip" n1:layout_weight="1.0" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="24.0dip" />
+            <LinearLayout n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+                <X.01de n1:id="@id/o8q" n1:layout_width="16.0dip" n1:layout_height="fill_parent" n1:layout_marginEnd="8.0dip" fc2="false" fc_="feed_live_volume_icon_lottie.json" fcc="true" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/j98" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bjl" />
+            </LinearLayout>
+            <View n1:background="?a0q" n1:layout_width="0.0dip" n1:layout_height="1.0dip" n1:layout_marginTop="11.0dip" n1:layout_weight="1.0" n1:layout_marginStart="24.0dip" n1:layout_marginEnd="12.0dip" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

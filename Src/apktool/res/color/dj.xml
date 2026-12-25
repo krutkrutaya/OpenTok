@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns="">
+    <item n1:state_enabled="true" n1:state_pressed="true" n1:color="@color/lh" n1:alpha="@dimen/a2p"
+      xmlns:n1="http://schemas.android.com/apk/res/android" />
+    <item n2:color="@color/lh" n2:alpha="@dimen/a2n"
+      xmlns:n2="http://schemas.android.com/apk/res/android" />
+</selector>

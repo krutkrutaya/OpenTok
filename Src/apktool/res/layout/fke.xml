@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/top_divider" n1:background="?a0z" n1:layout_width="fill_parent" n1:layout_height="8.0dip" />
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/ljs" n1:paddingTop="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip">
+        <com.bytedance.tux.widget.RadiusLayout n1:id="@id/ll4" n1:layout_width="64.0dip" n1:layout_height="64.0dip" n1:layout_marginEnd="12.0dip" bpb="@dimen/cz">
+            <com.bytedance.lighten.loader.SmartImageView n1:id="@id/ll3" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        </com.bytedance.tux.widget.RadiusLayout>
+        <LinearLayout n1:orientation="vertical" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a31" n1:ellipsize="end" n1:id="@id/lly" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="2.0dip" n1:maxLines="1" n1:textDirection="locale" gcz="bjh" gey="15.0sp" />
+            <LinearLayout n1:orientation="vertical" n1:id="@id/mhq" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:id="@id/lli" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:maxLines="1" n1:textDirection="locale" gcz="bkc" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:id="@id/llo" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:maxLines="1" n1:textDirection="locale" gcz="bkc" />
+            </LinearLayout>
+            <LinearLayout n1:orientation="vertical" n1:id="@id/hh_" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:id="@id/lln" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:maxLines="1" n1:textDirection="locale" gcz="bkc" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:id="@id/llh" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:maxLines="1" n1:textDirection="locale" gcz="bkc" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <FrameLayout n1:id="@id/bmn" n1:paddingBottom="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:ellipsize="end" n1:id="@id/bmo" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:maxLines="3" />
+    </FrameLayout>
+    <View n1:id="@id/e4d" n1:background="?a0z" n1:layout_width="fill_parent" n1:layout_height="8.0dip" />
+</LinearLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end" n1:id="@id/lz3" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="14.0dip" n1:layout_marginRight="14.0dip" n1:layout_marginBottom="14.0dip" n1:layout_marginEnd="14.0dip" gdn="@raw/icon_x_mark" ggv="?a30" />
+    <RelativeLayout n1:gravity="center" n1:id="@id/pst" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="230.0dip">
+        <X.07ZM n1:layout_gravity="center_horizontal" n1:id="@id/ps9" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:layout_margin="6.0dip" />
+    </RelativeLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" gcz="bje" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:gravity="center" n1:id="@id/zld" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="14.0dip" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" gcz="bjq" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:gravity="center" n1:id="@id/qfv" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="14.0dip" n1:layout_marginStart="34.0dip" n1:layout_marginEnd="34.0dip" gcz="bjq" />
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/eo2" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="44.0dip" n1:layout_marginBottom="20.0dip" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip">
+        <X.031L n1:id="@id/elk" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="8.0dip" n1:layout_weight="1.0" gc9="o7y" gca="x7g" />
+        <X.031L n1:id="@id/ekc" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_weight="1.0" gc9="o7y" gca="ufs" />
+    </LinearLayout>
+</LinearLayout>

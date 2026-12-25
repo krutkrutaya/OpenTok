@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0btr n1:orientation="vertical" n1:id="@id/jiy" n1:background="@android:color/transparent" n1:focusable="true" n1:clickable="true" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="26.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center" n1:id="@id/jj2" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="2" gcz="bje" />
+    <X.0ekb n1:id="@id/jj1" n1:scrollbars="none" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" n1:overScrollMode="never" n1:paddingStart="24.0dip" n1:paddingEnd="24.0dip">
+        <LinearLayout n1:orientation="vertical" n1:clipChildren="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+            <LinearLayout n1:gravity="center_vertical" n1:id="@id/jiz" n1:clipChildren="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+            <LinearLayout n1:gravity="center_vertical" n1:id="@id/jj0" n1:clipChildren="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+        </LinearLayout>
+    </X.0ekb>
+    <X.031L n1:layout_gravity="center_horizontal" n1:id="@id/jj3" n1:layout_width="343.0dip" n1:layout_height="50.0dip" n1:layout_marginTop="24.0dip" n1:text="@null" n1:layout_marginStart="10.0dip" n1:layout_marginEnd="10.0dip" gc6="true" gc9="o7y" gca="ufs" />
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_horizontal" n1:id="@id/jix" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginTop="10.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_chevron_up_obtuse_fill" gdq="20.0dip" ge3="20.0dip" ggv="?a33" />
+</X.0btr>

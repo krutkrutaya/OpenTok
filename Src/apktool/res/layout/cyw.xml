@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/n52" n1:background="@drawable/aul" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:descendantFocusability="afterDescendants" n1:layout_width="fill_parent" n1:layout_height="56.0dip" n1:paddingHorizontal="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.039t n1:id="@id/d_s" n1:background="@drawable/cek" n1:layout_width="40.0dip" n1:layout_height="40.0dip" />
+    <Space n1:layout_width="12.0dip" n1:layout_height="fill_parent" />
+    <FrameLayout n1:background="@drawable/cel" n1:layout_width="150.0dip" n1:layout_height="18.0dip" />
+    <Space n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0" />
+    <FrameLayout n1:background="@drawable/cel" n1:layout_width="64.0dip" n1:layout_height="24.0dip" />
+</LinearLayout>

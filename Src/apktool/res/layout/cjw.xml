@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:gravity="center" n1:layout_width="72.0dip" n1:layout_height="72.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <RelativeLayout n1:id="@id/dqi" n1:background="@drawable/bu2" n1:layout_width="72.0dip" n1:layout_height="72.0dip" />
+    <RelativeLayout n1:id="@id/sak" n1:layout_width="72.0dip" n1:layout_height="72.0dip">
+        <RelativeLayout n1:gravity="center" n1:id="@id/hjb" n1:layout_width="72.0dip" n1:layout_height="72.0dip" n1:layout_centerInParent="true">
+            <ImageView n1:id="@id/top_img" n1:layout_width="25.0dip" n1:layout_height="8.0dip" n1:src="@drawable/c0p" />
+            <ImageView n1:id="@id/e5j" n1:layout_width="25.0dip" n1:layout_height="20.0dip" n1:src="@drawable/c0q" n1:layout_below="@id/top_img" />
+        </RelativeLayout>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/hjr" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="6.0dip" n1:text="@string/hmr" n1:layout_alignParentBottom="true" n1:layout_centerHorizontal="true" gcz="bkh" />
+    </RelativeLayout>
+</RelativeLayout>

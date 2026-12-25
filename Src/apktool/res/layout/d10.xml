@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ss.android.ugc.aweme.views.RoundingCornerLayoutCL n1:id="@id/gqa" n1:focusable="true" n1:clickable="true" n1:layout_width="162.0dip" n1:layout_height="216.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:background="?a0z" n1:padding="12.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/video_stack_unavailable_icon" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:importantForAccessibility="no" ggv="?a38" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:gravity="center" n1:id="@id/video_stack_unavailable_text" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" gcz="bkc" />
+    </LinearLayout>
+    <ViewStub n1:id="@id/video_stack_transition_position_stub" n1:layout="@layout/d7r" n1:layout_width="wrap_content" n1:layout_height="@dimen/a7_" n1:layout_marginTop="@dimen/a7b" n1:layout_marginEnd="@dimen/a7b" c5j="sac" c66="sac" />
+</com.ss.android.ugc.aweme.views.RoundingCornerLayoutCL>

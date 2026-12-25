@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center" n1:layout_gravity="center_horizontal" n1:orientation="horizontal" n1:id="@id/s37" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <TextView n1:textSize="32.0sp" n1:textColor="@color/c4" n1:id="@id/s36" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:lineSpacingExtra="2.0dip" />
+    <ImageView n1:layout_gravity="center_vertical" n1:id="@id/s38" n1:layout_width="6.0dip" n1:layout_height="16.0dip" n1:src="@drawable/d6a" n1:layout_marginStart="18.0dip" n1:layout_marginEnd="18.0dip" />
+    <TextView n1:textSize="32.0sp" n1:textColor="@color/c6" n1:id="@id/s39" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:lineSpacingExtra="2.0dip" />
+</LinearLayout>

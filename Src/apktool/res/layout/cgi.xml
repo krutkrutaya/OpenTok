@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/ity" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:layout_gravity="bottom" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="30.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a0g" n1:gravity="center" n1:id="@id/ybs" n1:visibility="invisible" n1:layout_width="55.0dip" n1:layout_height="33.0dip" n1:layout_marginBottom="12.0dip" n1:alpha="0.0" gcz="bjw" />
+        <X.0QQL n1:id="@id/ja5" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="28.0dip" n1:layout_marginStart="18.0dip" n1:layout_marginEnd="18.0dip" fgz="100" fh0="0" />
+    </LinearLayout>
+    <X.18gZ n1:layout_gravity="center" n1:id="@id/ja3" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|top" n1:id="@id/ja1" n1:visibility="gone" n1:layout_width="52.0dip" n1:layout_height="52.0dip" n1:contentDescription="@string/glu" c5j="sac" c66="sac" gdn="@raw/icon_tick" gdq="20.0dip" ge3="20.0dip" ggv="?a30" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_gravity="end|top" n1:id="@id/j_y" n1:visibility="gone" n1:layout_width="48.0dip" n1:layout_height="48.0dip">
+        <View n1:id="@id/j_z" n1:background="@drawable/bs_" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:layout_marginTop="10.0dip" n1:layout_marginStart="10.0dip" c62="sac" c66="sac" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/ja0" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginTop="14.0dip" n1:contentDescription="@string/l_s" n1:layout_marginStart="14.0dip" c62="sac" c66="sac" gdn="@raw/icon_x_mark_small" ggv="?f8" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|top" n1:id="@id/j_x" n1:padding="4.0dip" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:layout_marginTop="12.0dip" n1:contentDescription="@string/l_s" n1:layout_marginEnd="12.0dip" gdn="@raw/icon_x_mark" ggv="?f6" />
+</FrameLayout>

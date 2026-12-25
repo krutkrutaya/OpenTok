@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/v_separator" n1:background="?a1e" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_marginLeft="@dimen/vt" n1:layout_marginTop="@dimen/w5" n1:layout_marginRight="@dimen/vt" n1:layout_marginHorizontal="@dimen/vt" c5j="sac" c62="sac" c66="sac" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tv_group_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vj" c5_="true" c5j="@id/v_separator" c5s="0.0" c62="@id/v_separator" c65="@id/v_separator" gcz="bke" />
+    <X.035H n1:id="@id/tc_menu_cell" n1:layout_width="fill_parent" n1:layout_height="@dimen/w4" n1:layout_marginLeft="@dimen/vk" n1:layout_marginTop="@dimen/w5" n1:layout_marginRight="@dimen/vk" n1:layout_marginHorizontal="@dimen/vk" b_i="?a30" b_k="@integer/u" c5j="sac" c62="sac" c65="@id/tv_group_title" c6w="@dimen/vd" gcb="hux" gdn="@raw/icon_wallet" ge9="Label" gh0="Balance" gh1="1" />
+</androidx.constraintlayout.widget.ConstraintLayout>

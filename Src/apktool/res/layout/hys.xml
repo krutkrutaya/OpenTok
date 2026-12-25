@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="@color/aah" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/title_shadow" n1:background="#fff8f8f8" n1:layout_width="fill_parent" n1:layout_height="8.0dip" c5j="sac" c62="sac" c66="sac" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/title_content" n1:background="@color/a_5" n1:paddingTop="16.0dip" n1:paddingBottom="13.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5j="sac" c62="sac" c65="@id/title_shadow">
+        <X.030i n1:textColor="?a33" n1:id="@id/tv_invite_list_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="16.0dip" c5w="sac" c62="sac" c66="sac" style="@style/aa0" />
+        <ImageView n1:id="@id/w0a" n1:paddingTop="1.0dip" n1:paddingBottom="3.0dip" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:src="@drawable/f4t" n1:paddingStart="4.0dip" n1:paddingEnd="0.0dip" c5d="sac" c61="@id/tv_invite_list_title" />
+        <X.030i n1:textColor="?a33" n1:id="@id/x77" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="36.0dip" c5j="sac" c66="sac" style="@style/aa0" />
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:textColor="?a33" n1:id="@id/x75" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="1.0dip" n1:layout_marginBottom="4.0dip" n1:layout_marginEnd="16.0dip" bzt="?cuf" c0a="?a33" c5j="sac" c66="sac" style="@style/aa0" />
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/x76" n1:visibility="gone" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:layout_marginStart="4.0dip" bzt="?cuo" c0a="?fao" c5d="@id/tv_invite_list_title" c61="@id/tv_invite_list_title" c66="@id/tv_invite_list_title" />
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/d5y" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginEnd="16.0dip" bzt="?d8e" c0a="?faq" c5d="@id/tv_invite_list_title" c5j="sac" c66="@id/tv_invite_list_title" />
+        <X.030i n1:textColor="?faq" n1:ellipsize="end" n1:id="@id/d5x" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginEnd="2.0dip" c5d="@id/tv_invite_list_title" c5k="@id/d5y" c66="@id/tv_invite_list_title" style="@style/aa0" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:background="@drawable/e48" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:paddingStart="10.0dip" n1:paddingEnd="10.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <RelativeLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <X.030i n1:textColor="@color/ff" n1:layout_gravity="center_horizontal" n1:id="@id/tv_detection_dialog_title" n1:paddingTop="5.0dip" n1:paddingBottom="5.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_centerInParent="true" style="@style/a_h" />
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="end" n1:id="@id/hs_" n1:padding="14.0dip" n1:layout_width="52.0dip" n1:layout_height="52.0dip" n1:layout_alignParentEnd="true" bzt="?ez5" c0a="?es" />
+    </RelativeLayout>
+    <View n1:background="@color/cx" n1:layout_width="fill_parent" n1:layout_height="@dimen/vx" n1:layout_marginTop="3.0dip" n1:layout_marginBottom="3.0dip" />
+    <androidx.recyclerview.widget.RecyclerView n1:id="@id/hgj" n1:layout_width="fill_parent" n1:layout_height="100.0dip" n1:layout_weight="1.0" />
+    <X.030i n1:textColor="@color/a61" n1:gravity="center" n1:layout_gravity="center_horizontal" n1:id="@id/tv_detection_submit" n1:background="@drawable/ek5" n1:layout_width="fill_parent" n1:layout_height="44.0dip" n1:layout_marginTop="10.0dip" n1:layout_marginBottom="8.0dip" n1:text="@null" style="@style/a_v" />
+</LinearLayout>

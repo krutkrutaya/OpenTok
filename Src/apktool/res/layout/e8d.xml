@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <RelativeLayout n1:id="@id/wc_" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <RelativeLayout n1:id="@id/we3" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <View n1:id="@id/yzf" n1:layout_width="fill_parent" n1:layout_height="0.0dip" />
+        <FrameLayout n1:id="@id/k8w" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_below="@id/yzf" n1:layout_centerHorizontal="true" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/nas" n1:paddingTop="10.0dip" n1:paddingBottom="10.0dip" n1:visibility="gone" n1:layout_width="56.0dip" n1:layout_height="44.0dip" n1:layout_below="@id/yzf" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" gdn="@raw/icon_arrow_left_ltr" ggv="?f6" />
+        <FrameLayout n1:id="@id/l2_" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <FrameLayout n1:id="@id/c6y" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_below="@id/k8w" />
+    </RelativeLayout>
+</FrameLayout>

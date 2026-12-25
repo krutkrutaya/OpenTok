@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:background="@drawable/al5" n1:paddingLeft="12.0dip" n1:paddingTop="11.0dip" n1:paddingRight="12.0dip" n1:paddingBottom="11.0dip" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="78.0dip" n1:layout_marginLeft="8.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginRight="8.0dip" n1:layout_marginBottom="8.0dip" n1:elevation="6.0dip" n1:layout_marginHorizontal="8.0dip" n1:layout_marginVertical="8.0dip" n1:paddingHorizontal="12.0dip" n1:paddingVertical="11.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/dce" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="56.0dip" n1:layout_height="56.0dip" n1:importantForAccessibility="no">
+        <X.039t n1:layout_gravity="center" n1:id="@id/dcg" n1:layout_width="48.0dip" n1:layout_height="48.0dip" fn6="?c6" gbo="y5j" />
+        <X.034p n1:layout_gravity="center" n1:id="@id/dcf" n1:visibility="gone" n1:layout_width="48.0dip" n1:layout_height="48.0dip" gcp="y5j" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|bottom" n1:id="@id/dcd" n1:background="@drawable/al4" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_bubble_announcement_fill" gdq="11.0dip" ge3="11.0dip" ggv="?a0p" />
+    </FrameLayout>
+    <LinearLayout n1:orientation="vertical" n1:id="@id/dcj" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:layout_marginStart="12.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="2" gcz="bke" />
+    </LinearLayout>
+    <X.031L n1:id="@id/dch" n1:layout_width="wrap_content" n1:layout_height="28.0dip" n1:minWidth="56.0dip" n1:text="@null" n1:layout_marginStart="12.0dip" gc6="true" gc9="tiny" gca="ufs" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/dci" n1:padding="4.0dip" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:contentDescription="@null" n1:layout_marginStart="12.0dip" gdn="@raw/icon_x_mark" gdq="16.0dip" ge3="16.0dip" ggv="?a33" />
+</LinearLayout>

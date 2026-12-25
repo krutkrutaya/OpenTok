@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.cardview.widget.CardView n1:id="@id/f2_" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" bj3="8.0dip" bj4="0.0dip" bj8="false" c5d="sac" c5j="sac" c62="sac" c66="sac">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/f29" n1:background="?fab" n1:padding="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <X.030i n1:textColor="?fan" n1:id="@id/f2a" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="16.0dip" n1:textDirection="locale" c62="sac" c66="sac" style="@style/ru" />
+            <LinearLayout n1:orientation="vertical" n1:id="@id/f2q" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5j="sac" c62="sac" c65="@id/f2a">
+                <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/f2o" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip">
+                    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/f2h" n1:layout_width="16.0dip" n1:layout_height="16.0dip" bzt="?egk" c0a="?fav" />
+                    <X.030i n1:textColor="?fan" n1:id="@id/f2j" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:textDirection="locale" n1:layout_marginStart="8.0dip" style="@style/sd" />
+                </LinearLayout>
+                <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/f2m" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip">
+                    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/f2f" n1:layout_width="16.0dip" n1:layout_height="16.0dip" bzt="?d9l" c0a="?fav" />
+                    <X.030i n1:textColor="?fan" n1:id="@id/f2c" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:textDirection="locale" n1:layout_marginStart="8.0dip" style="@style/sd" />
+                </LinearLayout>
+                <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/f2l" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip">
+                    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/f2e" n1:layout_width="16.0dip" n1:layout_height="16.0dip" bzt="?d54" c0a="?fav" />
+                    <X.030i n1:textColor="?fan" n1:id="@id/f2b" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:textDirection="locale" n1:layout_marginStart="8.0dip" style="@style/sd" />
+                </LinearLayout>
+                <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/f2p" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip">
+                    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/f2i" n1:layout_width="16.0dip" n1:layout_height="16.0dip" bzt="?ehr" c0a="?fav" />
+                    <X.030i n1:textColor="?fan" n1:id="@id/f2k" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:textDirection="locale" n1:layout_marginStart="8.0dip" style="@style/sd" />
+                </LinearLayout>
+                <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/f2n" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip">
+                    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/f2g" n1:layout_width="16.0dip" n1:layout_height="16.0dip" c0a="?fav" />
+                    <X.030i n1:textColor="?fan" n1:id="@id/f2d" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:textDirection="locale" n1:layout_marginStart="8.0dip" style="@style/sd" />
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.cardview.widget.CardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

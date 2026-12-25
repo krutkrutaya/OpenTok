@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:theme="@style/yz" n1:gravity="center_vertical" n1:orientation="horizontal" n1:paddingLeft="@dimen/vi" n1:paddingTop="16.0dip" n1:paddingRight="@dimen/vi" n1:paddingBottom="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="@dimen/vi" n1:paddingVertical="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="start|center" n1:id="@id/lxa" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="@dimen/w5" gdn="@raw/icon_color_live_two_person_fill" gdq="16.0dip" ge3="16.0dip" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="start|center" n1:id="@id/tv_hangup_info" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="2" n1:layout_weight="1.0" n1:textDirection="locale" n1:layoutDirection="inherit" gcz="bke" gey="11.0dip" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a3_" n1:ellipsize="end" n1:gravity="center" n1:layout_gravity="end|center" n1:id="@id/ebr" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:text="@string/ttlive_hangoutMulti_join_btn" n1:maxLines="1" n1:textDirection="locale" n1:layoutDirection="inherit" n1:layout_marginStart="4.0dip" gcz="bka" />
+</LinearLayout>

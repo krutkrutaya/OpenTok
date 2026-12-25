@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:paddingLeft="@dimen/vl" n1:paddingTop="@dimen/wb" n1:paddingRight="@dimen/vl" n1:focusable="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="@dimen/vl" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.039z n1:id="@id/tv_check_box" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:checked="false" gce="fmn" gcf="qcv" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/fjx" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginStart="@dimen/wb" n1:labelFor="@id/tv_check_box" gcz="bkc" />
+</LinearLayout>

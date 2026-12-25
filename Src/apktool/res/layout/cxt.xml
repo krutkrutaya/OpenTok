@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ss.android.ugc.aweme.views.RoundingCornerLayoutLL n1:gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/gqa" n1:padding="12.0dip" n1:layout_width="180.0dip" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0338 n1:id="@id/m2p" n1:layout_width="56.0dip" n1:layout_height="56.0dip" fn6="@drawable/cc4" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center" n1:id="@id/title_tv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:maxLines="2" gcz="bjw" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:gravity="center" n1:id="@id/hmm" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxLines="2" gcz="bkg" />
+    <X.031L n1:id="@id/h7_" n1:layout_width="fill_parent" n1:layout_height="32.0dip" n1:layout_marginTop="12.0dip" gca="x7g" />
+</com.ss.android.ugc.aweme.views.RoundingCornerLayoutLL>

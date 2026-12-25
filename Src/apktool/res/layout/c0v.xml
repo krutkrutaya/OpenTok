@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:layout_gravity="center_vertical" n1:orientation="horizontal" n1:paddingTop="4.0dip" n1:paddingBottom="4.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:layout_gravity="center_vertical" n1:id="@id/iz7" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="4.0dip" n1:text="@null" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="4.0dip" gcz="bkc" />
+        <FrameLayout n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+            <androidx.recyclerview.widget.RecyclerView n1:id="@id/tag_recycler_view" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+            <ImageView n1:layout_gravity="end|center" n1:id="@id/tag_mask" n1:background="@drawable/bl0" n1:visibility="gone" n1:layout_width="12.0dip" n1:layout_height="18.0dip" />
+        </FrameLayout>
+    </LinearLayout>
+</LinearLayout>

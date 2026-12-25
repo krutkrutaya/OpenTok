@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip">
+        <RelativeLayout n1:id="@id/hgs" n1:paddingBottom="10.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5e="@id/user_explain_list">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/hgr" n1:paddingBottom="10.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="24.0dip" n1:layout_marginEnd="24.0dip" gcz="bjq" />
+            <View n1:id="@id/him" n1:background="?od" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_marginTop="10.0dip" n1:layout_alignParentBottom="true" n1:layout_marginStart="24.0dip" n1:layout_marginEnd="24.0dip" />
+        </RelativeLayout>
+        <androidx.recyclerview.widget.RecyclerView n1:id="@id/user_explain_list" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="48.0dip" c65="@id/hgs" />
+        <RelativeLayout n1:id="@id/hh1" n1:background="?c6" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" c5d="sac" c65="@id/user_explain_list">
+            <RelativeLayout n1:id="@id/hh2" n1:layout_width="fill_parent" n1:layout_height="48.0dip">
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:layout_gravity="center_vertical" n1:id="@id/hh4" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_centerVertical="true" n1:layout_marginStart="16.0dip" n1:layout_toStartOf="@id/hh5" n1:layout_alignParentStart="true" gcz="bke" />
+                <com.bytedance.tux.icon.TuxIconView n1:id="@id/hh5" n1:focusable="false" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_centerVertical="true" n1:importantForAccessibility="no" n1:layout_marginEnd="70.0dip" n1:layout_alignParentEnd="true" gdn="@raw/icon_thumbs_up" ggv="?a33" />
+                <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/hh3" n1:focusable="false" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_centerVertical="true" n1:importantForAccessibility="no" n1:layout_marginEnd="20.0dip" n1:layout_alignParentEnd="true" gdn="@raw/icon_thumbs_down" ggv="?a33" />
+            </RelativeLayout>
+            <RelativeLayout n1:id="@id/hh7" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="48.0dip">
+                <com.bytedance.tux.icon.TuxIconView n1:id="@id/hh6" n1:layout_width="17.5dip" n1:layout_height="17.5dip" n1:layout_centerVertical="true" n1:layout_marginStart="16.0dip" n1:layout_alignParentStart="true" gdn="@raw/icon_tick_fill" ggv="?a1v" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_gravity="center_vertical" n1:id="@id/hh8" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_centerVertical="true" n1:layout_marginStart="41.0dip" n1:layout_alignParentStart="true" gcz="bke" />
+            </RelativeLayout>
+        </RelativeLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

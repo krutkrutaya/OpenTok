@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.02Kn n1:id="@id/gsf" n1:background="@color/zd" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/z77" n1:background="@color/zd" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:soundEffectsEnabled="false" />
+    <FrameLayout n1:id="@id/tag_layout" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <include layout="@layout/dh0" />
+        <include layout="@layout/dh1" />
+        <include layout="@layout/dn6" />
+        <include layout="@layout/dgu" />
+    </FrameLayout>
+    <LinearLayout n1:orientation="vertical" n1:id="@id/oad" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <LinearLayout n1:layout_gravity="bottom" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <include layout="@layout/ac2" />
+        <FrameLayout n1:id="@id/z3n" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    </LinearLayout>
+</X.02Kn>

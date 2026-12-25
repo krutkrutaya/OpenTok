@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="10.0dip" n1:layout_marginBottom="10.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="8.0dip" n1:layout_marginVertical="10.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/ycv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c62="sac" c66="sac">
+        <X.1WGa n1:theme="@style/tx" n1:id="@id/d9w" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:layout_marginEnd="8.0dip" bj3="@dimen/d9" bj4="0.0dip">
+            <X.030e n1:id="@id/d_s" n1:layout_width="fill_parent" n1:layout_height="fill_parent" frc="false" />
+        </X.1WGa>
+    </FrameLayout>
+    <LinearLayout n1:orientation="vertical" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c5u="1.0" c61="@id/ycv" c66="sac">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/title_tv" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxLines="1" n1:textAlignment="viewStart" gcz="bke" />
+        <View n1:id="@id/yqq" n1:layout_width="fill_parent" n1:layout_height="1.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:id="@id/hnr" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxLines="1" n1:singleLine="true" n1:textAlignment="viewStart" gcz="bkg" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

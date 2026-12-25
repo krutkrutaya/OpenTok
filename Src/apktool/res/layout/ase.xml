@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0NbB n1:id="@id/rni" n1:focusable="true" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingEnd="@dimen/ok" n1:screenReaderFocusable="true" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <RelativeLayout n1:id="@id/rms" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/oc" n1:layout_marginBottom="@dimen/oc" n1:layout_alignParentLeft="true" n1:layout_marginStart="@dimen/om" n1:layout_toStartOf="@id/rnh" n1:layout_alignParentStart="true">
+        <X.1MJg n1:id="@id/rmt" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_alignParentStart="true" />
+        <X.1MJp n1:id="@id/rmz" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/o1" n1:layout_marginBottom="@dimen/o1" n1:layout_toRightOf="@id/rmt" n1:layout_centerVertical="true" n1:layout_marginStart="9.0dip" n1:layout_toEndOf="@id/rmt" />
+    </RelativeLayout>
+    <X.1MJj n1:id="@id/rnh" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:layout_alignParentRight="true" n1:layout_marginStart="@dimen/o2" n1:layout_alignParentEnd="true" />
+    <X.1MLr n1:id="@id/rm8" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="10.0dip" n1:layout_below="@id/rms" n1:layout_marginStart="@dimen/o3" n1:layout_alignStart="@id/rms" n1:layout_alignEnd="@id/rnh" />
+</X.0NbB>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <View n1:id="@id/ygd" n1:background="?a0j" n1:layout_width="fill_parent" n1:layout_height="fill_parent"
+      xmlns:n1="http://schemas.android.com/apk/res/android" />
+    <LinearLayout n2:layout_gravity="center" n2:orientation="vertical" n2:id="@id/ygb" n2:background="@drawable/db7" n2:layout_width="302.0dip" n2:layout_height="wrap_content"
+      xmlns:n2="http://schemas.android.com/apk/res/android">
+        <com.bytedance.tux.input.TuxTextView n2:textColor="?a31" n2:gravity="center" n2:id="@id/yge" n2:layout_width="fill_parent" n2:layout_height="wrap_content" n2:layout_marginTop="28.0dip" n2:layout_marginStart="22.0dip" n2:layout_marginEnd="22.0dip" gcz="bjh" />
+        <LinearLayout n2:orientation="horizontal" n2:paddingBottom="14.0dip" n2:layout_width="fill_parent" n2:layout_height="wrap_content" n2:layout_marginTop="20.0dip" n2:paddingStart="14.0dip" n2:paddingEnd="14.0dip">
+            <X.031L n2:textColor="?a30" n2:id="@id/yga" n2:layout_width="0.0dip" n2:layout_height="44.0dip" n2:text="@null" n2:layout_weight="1.0" gc9="rjb" gca="rjb" gcz="bjw" />
+            <Space n2:layout_width="8.0dip" n2:layout_height="1.0dip" />
+            <X.031L n2:textColor="?f6" n2:id="@id/ygc" n2:layout_width="0.0dip" n2:layout_height="44.0dip" n2:layout_weight="1.0" gc9="rjb" gca="rjb" gcz="bjw" />
+        </LinearLayout>
+    </LinearLayout>
+</merge>

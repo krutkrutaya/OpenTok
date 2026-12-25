@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:background="@android:color/transparent" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/top_line" n1:background="@color/bv" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_alignParentTop="true" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_centerInParent="true">
+        <X.030i n1:textSize="17.0sp" n1:layout_gravity="left|center" n1:id="@id/tv_label_item_wheel_sym" n1:paddingTop="11.5dip" n1:paddingBottom="11.5dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:singleLine="true" c5d="sac" c5w="sac" c5z="@id/tv_label_item_wheel_num" c66="sac" />
+        <X.030i n1:textSize="17.0sp" n1:layout_gravity="right|center" n1:id="@id/tv_label_item_wheel_num" n1:paddingTop="11.5dip" n1:paddingBottom="11.5dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="6.0dip" n1:singleLine="true" c5d="sac" c5x="@id/tv_label_item_wheel_sym" c60="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <View n1:id="@id/e61" n1:background="@color/bv" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_alignParentBottom="true" />
+</RelativeLayout>

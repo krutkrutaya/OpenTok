@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0c6T n1:id="@id/wge" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/hnu" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c53="com.ss.android.ugc.tools.view.widget.ViewPagerBottomSheetBehavior">
+        <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <ViewStub n1:id="@id/ckc" n1:layout="@layout/a72" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+            <RelativeLayout n1:id="@id/kjr" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                <FrameLayout n1:id="@id/gp2" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_above="@id/qqr">
+                    <LinearLayout n1:orientation="vertical" n1:id="@id/cja" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                        <ViewStub n1:id="@id/view_stub_tns_notice" n1:layout="@layout/iya" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+                        <ViewStub n1:id="@id/view_stub_photo_educate_notice" n1:layout="@layout/iy4" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+                        <ViewStub n1:id="@id/view_stub_sticky_top_notice" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+                        <ViewStub n1:id="@id/view_stub_sticky_top_notice_v2" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+                        <FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                            <X.0dKg n1:id="@id/viewpager_choose_media" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+                        </FrameLayout>
+                    </LinearLayout>
+                    <ViewStub n1:layout_gravity="bottom" n1:id="@id/view_stub_multi_select_layout" n1:layout="@layout/iy_" n1:layout_width="wrap_content" n1:layout_height="38.0dip" n1:layout_marginBottom="8.0dip" n1:layout_marginStart="12.0dip" />
+                </FrameLayout>
+                <ViewStub n1:id="@id/view_stub_notice_view" n1:layout="@layout/adh" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_above="@id/qqr" />
+                <FrameLayout n1:id="@id/qqr" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_alignParentBottom="true">
+                    <X.035p n1:id="@id/qqq" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+                </FrameLayout>
+            </RelativeLayout>
+        </LinearLayout>
+        <X.0cLS n1:id="@id/ck3" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    </FrameLayout>
+    <FrameLayout n1:id="@id/fks" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ViewStub n1:id="@id/cju" n1:layout="@layout/ach" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</X.0c6T>

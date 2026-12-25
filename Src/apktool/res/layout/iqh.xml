@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="140.0dip" n1:layout_height="140.0dip" n1:layout_marginEnd="2.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.cardview.widget.CardView n1:layout_width="fill_parent" n1:layout_height="fill_parent" app:bj2="?a1e" app:bj3="@dimen/d9" app:bj4="0.0dip" xmlns:app="http://schemas.android.com/apk/res-auto">
+        <ImageView n1:id="@id/nzy" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" n1:importantForAccessibility="no" />
+    </androidx.cardview.widget.CardView>
+</FrameLayout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="@drawable/ds4" n1:layout_width="fill_parent" n1:layout_height="146.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0385 n1:id="@id/nhk" n1:layout_width="165.0dip" n1:layout_height="146.0dip" c5d="sac" c5j="sac" c66="sac" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/oco" n1:layout_width="wrap_content" n1:layout_height="17.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginStart="12.0dip" c62="sac" c66="sac">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/nhm" n1:layout_width="12.0dip" n1:layout_height="17.0dip" c62="sac" c66="sac" />
+        <X.030i n1:textColor="?ccg" n1:id="@id/tv_eoy_global_campaign_sub_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="4.0dip" c5d="sac" c61="@id/nhm" c66="sac" style="@style/sm" />
+        <FrameLayout n1:background="?cch" n1:layout_width="1.0dip" n1:layout_height="10.0dip" n1:layout_marginStart="4.0dip" c5d="sac" c61="@id/tv_eoy_global_campaign_sub_title" c66="sac" />
+        <X.030i n1:textColor="?ccg" n1:id="@id/tv_eoy_global_campaign_duration" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="8.0dip" c5d="sac" c61="@id/tv_eoy_global_campaign_sub_title" c66="sac" style="@style/sm" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.030i n1:textSize="14.0sp" n1:textColor="?cce" n1:ellipsize="end" n1:id="@id/tv_eoy_global_campaign_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" n1:maxLines="3" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="145.0dip" n1:autoSizeTextType="uniform" n1:autoSizeMinTextSize="12.0sp" c5j="sac" c62="sac" c65="@id/oco" style="@style/rx" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/ocm" n1:layout_width="140.0dip" n1:layout_height="33.0dip" n1:layout_marginTop="101.0dip" n1:layout_marginStart="12.0dip" c62="sac" c66="sac">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/nhj" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <X.030i n1:textColor="?cbk" n1:gravity="center" n1:id="@id/tv_eoy_global_campaign_level" n1:layout_width="36.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="8.0dip" n1:autoSizeTextType="uniform" n1:autoSizeMinTextSize="10.0sp" c5d="sac" c62="sac" c66="sac" style="@style/s0" />
+        <FrameLayout n1:id="@id/ocn" n1:background="?cch" n1:layout_width="1.0dip" n1:layout_height="10.0dip" n1:layout_marginStart="2.0dip" c5d="sac" c61="@id/tv_eoy_global_campaign_level" c66="sac" />
+        <ProgressBar n1:id="@id/j__" n1:layout_width="80.0dip" n1:layout_height="4.0dip" n1:layout_marginTop="8.0dip" n1:progressDrawable="@drawable/ds5" n1:layout_marginStart="8.0dip" c61="@id/tv_eoy_global_campaign_level" c66="sac" style="@style/a31" />
+        <X.030i n1:textColor="?cbk" n1:id="@id/tv_eoy_global_campaign_progress" n1:layout_width="wrap_content" n1:layout_height="14.0dip" n1:layout_marginTop="2.0dip" c62="@id/j__" c65="@id/j__" style="@style/sj" />
+        <X.030i n1:textColor="?cce" n1:id="@id/tv_eoy_global_campaign_target" n1:layout_width="wrap_content" n1:layout_height="14.0dip" n1:layout_marginTop="2.0dip" c61="@id/tv_eoy_global_campaign_progress" c65="@id/j__" style="@style/sj" />
+        <X.030i n1:textColor="?cce" n1:ellipsize="end" n1:id="@id/tv_eoy_global_campaign_reward_desc" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:layout_marginStart="5.0dip" c5d="sac" c61="@id/ocn" c66="sac" style="@style/sj" />
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/nhl" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginStart="2.0dip" n1:layout_marginEnd="7.0dip" c5d="sac" c5j="sac" c61="@id/tv_eoy_global_campaign_reward_desc" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.LinearLayoutCompat n1:orientation="vertical" n1:background="?es" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="175.0">
+            <View n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="35.0" />
+            <X.030i n1:textSize="18.0sp" n1:textColor="?f6" n1:gravity="center" n1:id="@id/ttlive_kyc_photo_side_hint" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="80.0" style="@style/a_c" />
+        </LinearLayout>
+        <FrameLayout n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="507.0">
+            <X.0LfG n1:id="@id/f3s" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            <FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layoutDirection="ltr">
+                <ImageView n1:layout_gravity="start|top" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_margin="24.0dip" fx5="@drawable/etb" />
+                <ImageView n1:layout_gravity="end|top" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_margin="24.0dip" fx5="@drawable/etd" />
+                <ImageView n1:layout_gravity="start|bottom" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_margin="24.0dip" fx5="@drawable/eta" />
+                <ImageView n1:layout_gravity="end|bottom" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_margin="24.0dip" fx5="@drawable/etc" />
+            </FrameLayout>
+        </FrameLayout>
+        <RelativeLayout n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="156.0">
+            <X.030i n1:textSize="18.0sp" n1:textColor="?f6" n1:layout_gravity="start" n1:id="@id/ttlive_kyc_cancel_btn" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_centerVertical="true" n1:layout_marginStart="14.0dip" n1:layout_alignParentStart="true" style="@style/a_c" />
+            <ImageView n1:id="@id/ttlive_kyc_take_photo_btn" n1:layout_width="80.0dip" n1:layout_height="80.0dip" n1:src="@drawable/ete" n1:layout_centerInParent="true" />
+        </RelativeLayout>
+        <View n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="34.0" />
+    </androidx.appcompat.widget.LinearLayoutCompat>
+    <X.01de n1:layout_gravity="center" n1:id="@id/ttlive_kyc_card_flip_lottie_view" n1:visibility="gone" n1:layout_width="247.0dip" n1:layout_height="500.0dip" n1:scaleType="centerCrop" c5d="sac" c5w="sac" c60="sac" c66="sac" fc2="false" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <X.030v n1:textAppearance="@style/sc" n1:textColor="?g9k" n1:gravity="center" n1:id="@id/ee7" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minWidth="10.0dip" n1:minHeight="@dimen/asq" n1:text="@null" n1:autoSizeMaxTextSize="@dimen/bba" />
+        <ImageView n1:id="@id/ee1" n1:background="#80ffffff" n1:layout_width="0.5dip" n1:layout_height="12.0dip" n1:layout_marginLeft="8.0dip" n1:layout_marginRight="8.0dip" n1:layout_marginHorizontal="8.0dip" />
+        <X.030v n1:textAppearance="@style/sc" n1:textColor="?g9k" n1:gravity="center" n1:id="@id/ee0" n1:layout_width="16.0dip" n1:layout_height="wrap_content" n1:minWidth="10.0dip" n1:minHeight="@dimen/asq" n1:text="@null" n1:autoSizeMaxTextSize="@dimen/bba" />
+    </LinearLayout>
+    <X.0385 n1:id="@id/ee6" n1:layout_width="23.0dip" n1:layout_height="28.0dip" n1:src="@drawable/dpb" n1:layout_marginStart="0.0dip" />
+</merge>

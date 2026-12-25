@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gi_">Aanzetten</string>
+    <string name="gia">%1$s werkt niet, tenzij je Google Play-services aanzet.</string>
+    <string name="gib">Google Play-services aanzetten</string>
+    <string name="gic">Installeren</string>
+    <string name="gid">%1$s kan niet worden uitgevoerd zonder Google Play-services, die je nog niet op je apparaat hebt.</string>
+    <string name="gie">Google Play-services ophalen</string>
+    <string name="gif">Beschikbaarheid van Google Play-services</string>
+    <string name="gig">Fout met Google Play-services</string>
+    <string name="gih">%1$s ondervindt problemen met Google Play-services. Probeer het opnieuw.</string>
+    <string name="gii">%1$s kan niet worden uitgevoerd zonder Google Play-services, die niet worden ondersteund op je apparaat.</string>
+    <string name="gij">Updaten</string>
+    <string name="gik">%1$s kan niet worden uitgevoerd, tenzij je Google Play-services updatet.</string>
+    <string name="gil">Google Play-services updaten</string>
+    <string name="gim">%1$s kan niet worden uitgevoerd zonder Google Play-services, die momenteel worden geüpdatet.</string>
+    <string name="gin">Er is een nieuwe versie van Google Play-services vereist. De update wordt binnenkort automatisch uitgevoerd.</string>
+    <string name="nqs">@android:string/ok</string>
+</resources>

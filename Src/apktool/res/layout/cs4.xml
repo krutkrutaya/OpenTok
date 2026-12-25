@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:layout_gravity="center" n1:id="@android:id/text1" n1:visibility="visible" n1:text="@string/yi5" gcz="bjo" style="@style/aem" />
+    <FrameLayout n1:layout_gravity="center" n1:id="@id/khk" n1:paddingLeft="12.0dip" n1:paddingRight="12.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minWidth="53.0dip">
+        <X.0338 n1:id="@id/net" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginLeft="32.0dip" n1:layout_marginStart="32.0dip" />
+        <X.0338 n1:id="@id/nes" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginStart="16.0dip" />
+        <X.0338 n1:id="@id/ner" n1:layout_width="24.0dip" n1:layout_height="24.0dip" />
+    </FrameLayout>
+    <View n1:id="@id/tv_tab_dot" n1:background="@drawable/bxt" n1:visibility="visible" n1:layout_width="8.0dip" n1:layout_height="8.0dip" n1:layout_marginTop="17.0dip" n1:layout_marginStart="-8.0dip" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:id="@id/tv_tab_dot_count" n1:background="@drawable/bxu" n1:paddingLeft="5.0dip" n1:paddingRight="5.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="15.0dip" n1:layout_marginLeft="-8.0dip" n1:layout_marginTop="13.0dip" n1:minWidth="16.0dip" n1:text="99+" n1:layout_marginStart="-8.0dip" gcz="bkg" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:id="@id/pfd" n1:background="@drawable/bxv" n1:paddingLeft="4.0dip" n1:paddingRight="4.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="14.0dip" n1:layout_marginLeft="-18.0dip" n1:layout_marginTop="13.0dip" n1:maxWidth="64.0dip" n1:minWidth="16.0dip" n1:text="LIVE" n1:layout_marginStart="-18.0dip" gcz="bkv" />
+</LinearLayout>

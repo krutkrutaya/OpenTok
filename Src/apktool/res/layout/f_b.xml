@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/wu6" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.08Zy n1:layout_gravity="center_vertical" n1:id="@id/bzv" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="5.0dip" n1:layout_marginStart="8.0dip" c5e="@id/wu7" c62="sac" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/bxi" n1:visibility="gone" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="4.0dip" c5d="@id/bzv" c61="@id/bzv" c66="@id/bzv" gdn="@raw/icon_link_fill" ggv="?a22" />
+    <X.032r n1:id="@id/bzi" n1:visibility="gone" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginBottom="5.0dip" n1:layout_marginEnd="8.0dip" bg2="rq8" bg3="@raw/icon_speaker_2_ltr" bg4="@null" bg5="?f6" bg6="@raw/icon_speaker_x_mark_ltr" bg7="@null" bg8="?f6" c5e="@id/wu7" c5j="sac" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/ri8" n1:visibility="gone" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:layout_marginBottom="5.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="8.0dip" c5e="@id/wu7" c5j="sac" gdn="@raw/icon_music_note_s_alt_slash" ggv="?f9" />
+    <FrameLayout n1:id="@id/wu7" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_alignParentBottom="true" c5d="sac" c62="sac">
+        <FrameLayout n1:id="@id/tt_search_bottom_slot" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        <X.1P1G n1:id="@id/s58" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="@dimen/alj" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/tij" n1:visibility="gone" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:layout_gravity="center|top" n1:id="@id/tii" n1:focusable="false" n1:clickable="false" n1:layout_width="100.0dip" n1:layout_height="40.0dip" n1:importantForAccessibility="no">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/tik" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" />
+    </FrameLayout>
+</FrameLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:paddingBottom="26.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/title_bar" n1:paddingBottom="22.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/ous" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" n1:layout_marginStart="4.0dip" gcz="bjw" />
+    <X.034G n1:id="@id/ou3" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" />
+    <X.032U n1:id="@id/ou2" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" n1:layout_marginHorizontal="32.0dip" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/hx5" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" n1:text="@null" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" n1:layout_marginStart="4.0dip" gcz="bjw" />
+    <X.034G n1:id="@id/hwy" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:hint="My link on TikTok" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" />
+    <X.032U n1:id="@id/hwx" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" n1:layout_marginHorizontal="32.0dip" />
+</LinearLayout>

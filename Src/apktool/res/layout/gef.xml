@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/o8u" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textSize="14.0dip" n1:textColor="?fan" n1:ellipsize="end" n1:id="@id/tv_date" n1:paddingBottom="20.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:singleLine="true" n1:includeFontPadding="false" n1:textIsSelectable="false" n1:textAlignment="viewStart" c62="sac" c66="sac" style="@style/a_v" />
+    <X.030i n1:textSize="14.0dip" n1:textColor="?faq" n1:id="@id/tv_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:includeFontPadding="false" n1:textIsSelectable="false" n1:textDirection="anyRtl" n1:textAlignment="viewStart" n1:layout_marginEnd="16.0dip" c62="sac" c65="@id/tv_date" style="@style/a_v" />
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginEnd="16.0dip" c62="sac" c65="@id/tv_title">
+        <X.030i n1:textSize="16.0dip" n1:textColor="?fao" n1:ellipsize="end" n1:id="@id/tv_content" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:includeFontPadding="false" n1:textIsSelectable="false" n1:textDirection="anyRtl" n1:textAlignment="viewStart" style="@style/a_x" />
+        <LinearLayout n1:orientation="horizontal" n1:paddingBottom="16.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip">
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/o01" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginStart="4.0dip" bzt="?euh" c0a="?f6_" />
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/o00" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginStart="16.0dip" bzt="?euh" c0a="?f6_" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<transition
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/zm" />
+    <item android:id="@id/view_bg" android:drawable="@drawable/dww" />
+</transition>

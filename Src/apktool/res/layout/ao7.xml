@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:layout_width="fill_parent" n1:layout_height="46.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.07ZM n1:id="@id/iap" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:layout_centerInParent="true" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?vl" n1:id="@id/tv_footer" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_centerInParent="true" gcz="bkc" />
+</RelativeLayout>

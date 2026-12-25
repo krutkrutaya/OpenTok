@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/c8r" n1:layout_width="fill_parent" n1:layout_height="52.0dip" />
+    <ViewStub n1:id="@id/bo5" n1:layout="@layout/ahr" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/l8q" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" c66="sac">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/l8r" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:contentDescription="@null" c62="sac" c66="sac" gdn="@raw/icon_tick_circle_fill" ggv="?a1v" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/l8s" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="@dimen/wb" c5j="sac" c61="@id/l8r" c66="sac" gcz="bka" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout n1:gravity="center_horizontal" n1:layout_gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/c8m" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <com.bytedance.lighten.loader.SmartImageView n1:id="@id/c8k" n1:visibility="visible" n1:layout_width="72.0dip" n1:layout_height="72.0dip" n1:layout_marginTop="@dimen/jh" n1:layout_marginEnd="32.0dip" c5j="sac" c66="sac" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="start" n1:id="@id/c8f" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/jh" n1:maxLines="3" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" c5k="@id/c8k" c62="sac" c66="sac" gcz="bk0" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:textColorLink="?a32" n1:ellipsize="end" n1:gravity="start" n1:id="@id/c8e" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/jg" n1:maxLines="2" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" c5k="@id/c8k" c62="sac" c65="@id/c8f" gcz="bk_" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="@dimen/je" n1:layout_marginRight="32.0dip" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip">
+            <X.150k n1:id="@id/c8j" n1:background="?a1f" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:maxLines="1" n1:paddingStart="@dimen/vi" c66="sac" c6c="1.0" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/c8o" n1:layout_width="wrap_content" n1:layout_height="48.0dip" n1:maxLines="1" c5j="sac" c66="sac" c6c="1.0" gcz="bjp" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/y2d" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <LinearLayout n1:orientation="horizontal" n1:id="@id/c8v" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="@dimen/jf" n1:layout_marginRight="32.0dip" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" c66="sac">
+                <com.bytedance.tux.icon.TuxIconView n1:id="@id/c8u" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="2.0dip" n1:contentDescription="@null" n1:layout_marginEnd="6.0dip" gdn="@raw/icon_exclamation_mark_triangle_fill" ggv="?a30" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?bm7" n1:id="@id/c8l" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="@integer/q" />
+            </LinearLayout>
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/rwq" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginBottom="8.0dip" n1:text="@null" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" c65="@id/c8v" gcz="bkc" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center_horizontal" n1:id="@id/px0" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginBottom="16.0dip" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" c65="@id/rwq" gcz="bjq" />
+            <LinearLayout n1:gravity="bottom" n1:id="@id/sp4" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5e="@id/c8q" c5w="sac" c60="sac" c65="@id/px0">
+                <X.1SI8 n1:id="@id/c8g" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+                <X.1SI9 n1:id="@id/c8w" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+            </LinearLayout>
+            <X.031L n1:enabled="false" n1:gravity="bottom" n1:id="@id/c8q" n1:layout_width="fill_parent" n1:layout_height="56.0dip" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="@dimen/je" n1:layout_marginRight="32.0dip" n1:layout_marginBottom="16.0dip" n1:text="@null" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" c5d="sac" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <FrameLayout n1:gravity="center" n1:layout_gravity="center" n1:id="@id/c8d" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginTop="11.0dip" n1:layout_marginBottom="35.0dip" n1:layout_weight="1.0" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" />
+    </LinearLayout>
+</LinearLayout>

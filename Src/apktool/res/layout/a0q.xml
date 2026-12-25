@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:id="@id/fjl" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:scaleType="centerInside" />
+    <com.bytedance.tux.input.TuxTextView n1:gravity="center_vertical" n1:id="@id/fjm" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minHeight="24.0dip" n1:layout_marginStart="4.0dip" />
+</LinearLayout>

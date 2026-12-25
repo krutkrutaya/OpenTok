@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:background="@drawable/el1" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/title_item" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <X.030i n1:textColor="?f8p" n1:layout_gravity="center" n1:id="@id/title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="17.0dip" n1:layout_marginBottom="17.0dip" n1:text="@null" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" style="@style/aa0" />
+    </FrameLayout>
+    <FrameLayout n1:id="@id/eix" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <X.030i n1:textColor="?f8i" n1:layout_gravity="center" n1:id="@id/eiw" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="17.0dip" n1:layout_marginBottom="17.0dip" n1:text="@null" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" style="@style/a_l" />
+    </FrameLayout>
+    <View n1:background="@color/bv" n1:layout_width="fill_parent" n1:layout_height="1.0dip" />
+    <FrameLayout n1:id="@id/ely" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <X.030i n1:textColor="?f8i" n1:layout_gravity="center" n1:id="@id/elx" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="17.0dip" n1:layout_marginBottom="17.0dip" n1:text="@null" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" style="@style/a_l" />
+    </FrameLayout>
+    <View n1:background="?c9r" n1:layout_width="fill_parent" n1:layout_height="8.0dip" />
+    <FrameLayout n1:id="@id/eem" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <X.030i n1:textColor="?f8n" n1:layout_gravity="center" n1:id="@id/eeg" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="17.0dip" n1:layout_marginBottom="17.0dip" n1:text="@null" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" style="@style/a_j" />
+    </FrameLayout>
+</LinearLayout>

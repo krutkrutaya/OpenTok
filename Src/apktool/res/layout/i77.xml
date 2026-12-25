@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/hwo" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:importantForAccessibility="no" c5e="@id/rof" c66="sac" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/rof" n1:background="@drawable/e48" n1:paddingTop="32.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="24.0dip" n1:paddingEnd="16.0dip" c5d="sac" c65="@id/hwo">
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/rok" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="@dimen/vl" c5e="@id/rol" c5j="sac" c62="sac">
+            <X.030i n1:textSize="15.0dip" n1:textColor="?fap" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" />
+            <X.030i n1:textSize="15.0dip" n1:textColor="?fap" n1:id="@id/roh" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="12.0dip" />
+        </LinearLayout>
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/rol" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="@dimen/vl" c5e="@id/rom" c5j="sac" c62="sac">
+            <X.030i n1:textSize="15.0dip" n1:textColor="?fap" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" />
+            <X.030i n1:textSize="15.0dip" n1:textColor="?fap" n1:id="@id/roi" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="12.0dip" />
+        </LinearLayout>
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/rom" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="78.0dip" c5d="sac" c5j="sac" c62="sac">
+            <X.030i n1:textSize="15.0dip" n1:textColor="?fap" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" />
+            <X.030i n1:textSize="15.0dip" n1:textColor="?fap" n1:id="@id/roj" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="12.0dip" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

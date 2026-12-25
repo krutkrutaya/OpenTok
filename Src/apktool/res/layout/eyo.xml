@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/xkp" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip">
+        <X.150k n1:id="@id/mtf" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:maxLines="1" n1:layout_weight="1.0" c1h="rjb" />
+        <com.bytedance.tux.icon.TuxIconView n1:gravity="center" n1:id="@id/ndd" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:contentDescription="clear_all" n1:layout_marginStart="8.0dip" gdn="@raw/icon_x_mark_circle_fill" gdq="20.0dip" ge3="20.0dip" ggv="?a38" />
+    </LinearLayout>
+    <LinearLayout n1:orientation="horizontal" n1:paddingTop="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/user_link_hint" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="Your link here" n1:layout_weight="1.0" gcz="bke" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tv_edit_length_hint" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="0/24" n1:layout_marginStart="8.0dip" gcz="bkc" />
+    </LinearLayout>
+    <X.10Pu n1:id="@id/mtg" n1:paddingTop="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" fv8="false" />
+</LinearLayout>

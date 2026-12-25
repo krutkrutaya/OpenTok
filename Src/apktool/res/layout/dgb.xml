@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.cardview.widget.CardView n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="8.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginRight="8.0dip" n1:layout_marginBottom="4.0dip" n1:layout_marginHorizontal="8.0dip" n1:layout_marginVertical="4.0dip" n1:outlineAmbientShadowColor="?pz" bj2="?a2s" bj3="@dimen/dz" bj4="4.0dip">
+        <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:paddingLeft="16.0dip" n1:paddingTop="14.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="14.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="16.0dip" n1:paddingVertical="14.0dip">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="start" n1:id="@id/d5h" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" gcz="bkc" />
+            <X.031L n1:id="@id/d5f" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="8.0dip" n1:layout_marginRight="8.0dip" n1:text="@null" n1:layout_marginHorizontal="8.0dip" gc9="tiny" gca="ufs" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/d5g" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:contentDescription="the close icon of dm auto archive guide inbox banner" gdn="@raw/icon_x_mark" ggv="?a33" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</FrameLayout>

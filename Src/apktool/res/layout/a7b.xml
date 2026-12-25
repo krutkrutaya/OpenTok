@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/u59" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="@dimen/vr" n1:layout_marginTop="@dimen/vt" n1:layout_marginRight="@dimen/vr" n1:layout_marginBottom="66.0dip" n1:text="By using AI Imagine, your prompts may be reused by other users. Due to multiple rounds of chatting, the prompts may be aggregated, modified, or rewritten by the AI into reusable ones." n1:layout_marginHorizontal="@dimen/vr" gcz="bk3" />
+</LinearLayout>

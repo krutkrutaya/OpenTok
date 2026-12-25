@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0353 n1:id="@id/kqh" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:scaleType="centerCrop" bc0="ffb" c5d="sac" c5j="sac" c62="sac" c66="sac" c67="0.0" fn7="ffb" />
+    <X.0353 n1:id="@id/dwi" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:scaleType="centerCrop" bc0="ff9" c5d="@id/kqh" c5j="@id/kqh" c62="@id/kqh" c66="@id/kqh" />
+    <X.0353 n1:id="@id/g1l" n1:layout_width="fill_parent" n1:layout_height="470.0dip" n1:alpha="0.9" c5d="@id/kqh" />
+    <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:id="@id/bt5" n1:paddingTop="110.0dip" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="20.0dip" n1:layout_marginRight="20.0dip" n1:layout_marginBottom="40.0dip" n1:layout_marginHorizontal="20.0dip" c5d="sac">
+        <LinearLayout n1:gravity="center" n1:orientation="horizontal" n1:id="@id/uzp" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="16.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:theme="@style/a0g" n1:textColor="?f_m" n1:ellipsize="end" n1:gravity="center" n1:id="@id/title" n1:visibility="invisible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="16.0dip" n1:maxWidth="350.0dip" n1:maxLines="3" gcz="bk0" gey="24.0sp" />
+        <X.031L n1:theme="@style/a0g" n1:id="@id/o2a" n1:visibility="invisible" n1:layout_width="240.0dip" n1:layout_height="40.0dip" n1:layout_marginBottom="@dimen/wb" gc6="true" gc9="o7y" gcz="bjw" />
+        <com.bytedance.tux.input.TuxTextView n1:theme="@style/a0g" n1:textColor="?f_m" n1:id="@id/hc6" n1:visibility="invisible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bkh" />
+    </LinearLayout>
+    <X.031L n1:theme="@style/a07" n1:ellipsize="end" n1:gravity="center" n1:id="@id/fyy" n1:paddingLeft="7.5dip" n1:paddingRight="7.5dip" n1:visibility="invisible" n1:layout_width="wrap_content" n1:layout_height="28.0dip" n1:layout_marginBottom="26.0dip" n1:minWidth="50.0dip" n1:maxLines="1" n1:layout_marginEnd="20.0dip" n1:backgroundTint="?f9b" n1:paddingHorizontal="7.5dip" c5d="@id/kqh" c5j="@id/kqh" c6a="110.0dip" c6b="50.0dip" gc5="true" gc6="true" gc9="rjb" gcz="bka" gey="10.0dip" />
+    <com.bytedance.tux.input.TuxTextView n1:theme="@style/a0g" n1:textColor="?f_m" n1:ellipsize="end" n1:id="@id/krl" n1:visibility="invisible" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="2" n1:layout_marginStart="20.0dip" n1:layout_marginEnd="8.0dip" c5d="@id/fyy" c5k="@id/fyy" c62="sac" c66="@id/fyy" gcz="bka" />
+    <ViewStub n1:id="@id/jgw" n1:layout="@layout/hi5" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="32.0dip" c5d="sac" c5j="sac" c62="sac" />
+</merge>

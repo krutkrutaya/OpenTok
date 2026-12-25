@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:visibility="gone" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="296.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/yzm" n1:background="@color/lz" n1:layout_width="fill_parent" n1:layout_height="0.0dip" />
+    <FrameLayout n1:id="@id/l4l" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="256.0dip">
+        <X.07Hf n1:layout_gravity="start|top" n1:id="@id/w70" n1:visibility="gone" n1:layout_width="50.0dip" n1:layout_height="fill_parent" n1:importantForAccessibility="no" />
+        <X.01de n1:layout_gravity="start|top" n1:id="@id/w6z" n1:visibility="gone" n1:layout_width="210.0dip" n1:layout_height="210.0dip" n1:scaleType="centerInside" n1:importantForAccessibility="no" n1:layout_marginStart="36.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:layout_gravity="start|top" n1:id="@id/w6y" n1:visibility="gone" n1:layout_width="192.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="218.0dip" n1:text="@null" n1:maxLines="2" n1:layout_marginStart="45.0dip" gcz="bje" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:layout_gravity="center|top" n1:id="@id/leg" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="72.0dip" n1:layout_marginRight="32.0dip" n1:textAlignment="center" n1:layout_marginHorizontal="32.0dip" gcz="bjs" />
+    </FrameLayout>
+</LinearLayout>

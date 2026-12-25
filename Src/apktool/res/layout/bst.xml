@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:orientation="vertical" n1:background="?es" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/lro" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:foreground="@color/a4c" n1:scaleType="centerCrop" fn7="ff9" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/pk6" n1:layout_width="fill_parent" n1:layout_height="209.0dip" />
+    <RelativeLayout n1:id="@id/wcm" n1:background="@drawable/bcv" n1:layout_width="72.0dip" n1:layout_height="72.0dip" n1:layout_below="@id/pk6" n1:layout_centerHorizontal="true" n1:layoutDirection="ltr">
+        <androidx.appcompat.widget.AppCompatImageView n1:id="@id/jus" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:src="@drawable/be3" n1:layout_centerInParent="true" />
+    </RelativeLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:id="@id/jut" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" n1:layout_below="@id/wcm" n1:layout_centerHorizontal="true" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" gcz="bjo" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f7" n1:gravity="center" n1:id="@id/jur" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_below="@id/jut" n1:layout_centerHorizontal="true" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" gcz="bk_" />
+    <X.031L n1:gravity="center" n1:id="@id/juu" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="190.0dip" n1:text="@null" n1:layout_below="@id/jur" n1:layout_centerHorizontal="true" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" gc9="o7y" gca="ufs" />
+    <X.031L n1:textColor="?f6" n1:gravity="center" n1:id="@id/juq" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:text="@null" n1:layout_below="@id/juu" n1:layout_centerHorizontal="true" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" gc9="o7y" gca="gk3" />
+</RelativeLayout>

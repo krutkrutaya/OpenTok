@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gi_">Aktifkan</string>
+    <string name="gia">%1$s tidak akan berfungsi jika layanan Google Play tidak diaktifkan.</string>
+    <string name="gib">Aktifkan layanan Google Play</string>
+    <string name="gic">Instal</string>
+    <string name="gid">%1$s tidak akan berjalan tanpa layanan Google Play, yang tidak ada di perangkat Anda.</string>
+    <string name="gie">Dapatkan layanan Google Play</string>
+    <string name="gif">Ketersediaan layanan Google Play</string>
+    <string name="gig">Kesalahan layanan Google Play</string>
+    <string name="gih">%1$s mengalami masalah dengan layanan Google Play. Coba lagi.</string>
+    <string name="gii">%1$s tidak akan berjalan tanpa layanan Google Play, yang tidak didukung oleh perangkat Anda.</string>
+    <string name="gij">Update</string>
+    <string name="gik">%1$s tidak akan berjalan jika layanan Google Play tidak diperbarui.</string>
+    <string name="gil">Perbarui layanan Google Play</string>
+    <string name="gim">%1$s tidak akan berjalan tanpa layanan Google Play, yang saat ini sedang diperbarui.</string>
+    <string name="gin">Perlu versi baru layanan Google Play. Akan segera memperbarui sendiri.</string>
+    <string name="nqs">@android:string/ok</string>
+</resources>

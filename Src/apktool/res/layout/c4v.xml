@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="65.0dip" n1:paddingStart="6.0dip" n1:paddingEnd="6.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.032Z n1:id="@id/i9l" n1:layout_width="40.0dip" n1:layout_height="53.0dip" c5d="sac" c62="sac" c66="sac" fn6="?a1f" frv="@dimen/d8" fry="?a1f" fs0="0.5dip" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="start" n1:id="@id/i9n" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="2" n1:textAlignment="viewStart" n1:layout_marginStart="8.0dip" c5e="@id/i9m" c5j="sac" c61="@id/i9l" c66="sac" c68="s6t" gcz="bkc" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:gravity="start" n1:id="@id/i9m" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="1.0dip" n1:maxLines="1" n1:textAlignment="viewStart" n1:layout_marginStart="8.0dip" c5d="sac" c5j="sac" c61="@id/i9l" c65="@id/i9n" c68="s6t" gcz="bkg" />
+</androidx.constraintlayout.widget.ConstraintLayout>

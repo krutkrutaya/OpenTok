@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:background="?a0z" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/q4a" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <RelativeLayout n1:id="@id/rv8" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:layout_width="0.0dip" n1:layout_height="52.0dip" n1:paddingHorizontal="16.0dip" c5j="sac" c62="sac" c66="sac">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_panel_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_centerInParent="true" gcz="bjl" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/m0u" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_centerVertical="true" n1:importantForAccessibility="no" n1:layout_alignParentEnd="true" gdn="@raw/icon_x_mark_small" gdq="24.0dip" ge3="24.0dip" ggv="?a30" />
+        </RelativeLayout>
+        <LinearLayout n1:orientation="vertical" n1:id="@id/e44" n1:background="?a0z" n1:paddingLeft="16.0dip" n1:paddingTop="12.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="12.0dip" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:elevation="4.0dip" n1:paddingHorizontal="16.0dip" c5d="sac" c5j="sac" c62="sac">
+            <LinearLayout n1:gravity="center" n1:orientation="horizontal" n1:id="@id/sc1" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="12.0dip">
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_pay_method_prefix" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bks" />
+                <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/m3u" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="4.0dip" gdn="@raw/icon_color_google" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_pay_method_provider" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="4.0dip" gcz="bks" />
+                <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/m3v" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="4.0dip" gdn="@raw/icon_chevron_down_small_fill" ggv="?a33" />
+            </LinearLayout>
+            <com.bytedance.tux.input.TuxTextView n1:enabled="false" n1:textColor="?a22" n1:gravity="center" n1:id="@id/ekd" n1:focusable="true" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:text="@null" n1:stateListAnimator="@null" gcz="bjw" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="center" n1:id="@id/tv_policy_text" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" gcz="bkr" />
+        </LinearLayout>
+        <X.02Ko n1:id="@id/wq8" n1:scrollbars="vertical" n1:clipToPadding="false" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:overScrollMode="never" c5e="@id/e44" c5j="sac" c62="sac" c65="@id/rv8" c67="0.0">
+            <LinearLayout n1:orientation="vertical" n1:paddingBottom="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <LinearLayout n1:orientation="vertical" n1:id="@id/zone_subscription" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip">
+                    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/zkf" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="16.0dip">
+                        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_subscription_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bka" />
+                        <X.0cfO n1:id="@id/tv_subscription_discount_tag" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="18.0dip" n1:layout_marginStart="@dimen/abd" />
+                    </LinearLayout>
+                    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/tv_subscription_sandbox_hint" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:text="[environment:sandbox]" n1:paddingHorizontal="16.0dip" />
+                    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tv_subscription_subtitle" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:paddingHorizontal="16.0dip" gcz="bkc" />
+                    <HorizontalScrollView n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:scrollbars="none" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:overScrollMode="never" n1:paddingHorizontal="16.0dip">
+                        <LinearLayout n1:orientation="horizontal" n1:id="@id/pps" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+                    </HorizontalScrollView>
+                    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tv_subscription_hint" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:paddingHorizontal="16.0dip" gcz="bkr" />
+                </LinearLayout>
+                <LinearLayout n1:orientation="vertical" n1:id="@id/zone_recharge" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip">
+                    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_recharge_title" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:paddingHorizontal="16.0dip" gcz="bka" />
+                    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/tv_recharge_sandbox_hint" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:text="[environment:sandbox]" n1:paddingHorizontal="16.0dip" />
+                    <HorizontalScrollView n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:scrollbars="none" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:overScrollMode="never" n1:paddingHorizontal="16.0dip">
+                        <LinearLayout n1:orientation="horizontal" n1:id="@id/poa" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+                    </HorizontalScrollView>
+                    <LinearLayout n1:orientation="vertical" n1:id="@id/vke" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" n1:paddingHorizontal="16.0dip">
+                        <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_recommended_tier_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_weight="1.0" gcz="bka" />
+                            <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/vh2" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+                                <com.bytedance.tux.icon.TuxIconView n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_bitmap_beans" />
+                                <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/tv_recharge_balance_summary" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="4.0dip" gcz="bkg" />
+                            </LinearLayout>
+                        </LinearLayout>
+                        <LinearLayout n1:orientation="vertical" n1:id="@id/vkd" n1:paddingTop="8.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                            <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/vkc" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:layout_width="fill_parent" n1:layout_height="51.0dip" n1:paddingHorizontal="16.0dip">
+                                <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center_vertical" n1:paddingTop="16.0dip" n1:paddingBottom="14.0dip" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:text="@null" n1:layout_weight="1.0" gcz="bkh" />
+                                <com.bytedance.tux.icon.TuxIconView n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_bitmap_beans" />
+                                <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_recommended_tier_amount" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="2.0dip" gcz="bjk" />
+                                <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tv_recommended_tier_price" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="12.0dip" gcz="bkg" />
+                            </LinearLayout>
+                            <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/tv_recommended_tier_hint" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:text="@null" gcz="bkg" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tv_recharge_hint" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:paddingHorizontal="16.0dip" gcz="bkr" />
+                </LinearLayout>
+                <LinearLayout n1:orientation="vertical" n1:id="@id/zone_access_pass" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip">
+                    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_access_pass_title" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:paddingHorizontal="16.0dip" gcz="bka" />
+                    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/tv_access_pass_sandbox_hint" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:text="[environment:sandbox]" n1:paddingHorizontal="16.0dip" />
+                    <HorizontalScrollView n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:scrollbars="none" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:overScrollMode="never" n1:paddingHorizontal="16.0dip">
+                        <LinearLayout n1:orientation="horizontal" n1:id="@id/phe" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+                    </HorizontalScrollView>
+                    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tv_access_pass_hint" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:paddingHorizontal="16.0dip" gcz="bkr" />
+                </LinearLayout>
+            </LinearLayout>
+        </X.02Ko>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <FrameLayout n1:id="@id/pu8" n1:background="?a0j" n1:focusable="true" n1:visibility="gone" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <X.034B n1:layout_gravity="center" n1:id="@id/ptn" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+    </FrameLayout>
+    <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:id="@id/jcv" n1:background="?a0z" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:gravity="center" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Content temporarily unavailable.\nPlease try again later." gcz="bk_" />
+        <X.031L n1:id="@id/el9" n1:layout_width="wrap_content" n1:layout_height="40.0dip" n1:layout_marginTop="16.0dip" n1:text="Retry" gc6="true" />
+        <X.031L n1:id="@id/egj" n1:layout_width="wrap_content" n1:layout_height="40.0dip" n1:layout_marginTop="8.0dip" n1:text="Dismiss" gc6="true" />
+    </LinearLayout>
+</FrameLayout>

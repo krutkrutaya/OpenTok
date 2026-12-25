@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:paddingBottom="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/ttv_purchase_method_title" n1:paddingBottom="8.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="16.0dip" c62="sac" c66="sac" gcz="bka" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/po7" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="8.0dip" n1:divider="@drawable/b_5" n1:showDividers="middle" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c62="sac" c65="@id/ttv_purchase_method_title" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/ppq" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginBottom="8.0dip" c62="sac" c65="@id/po7" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/template_content_background" n1:background="@drawable/dtz" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5i="1:1" c5j="sac" c62="sac" c66="sac" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/template_item_place_holder" n1:background="@drawable/e74" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginBottom="4.0dip" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="4.0dip" c5d="@id/template_content_background" c5j="@id/template_content_background" c62="@id/template_content_background" c66="@id/template_content_background" frv="12.0dip">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/nsh" n1:layout_width="36.0dip" n1:layout_height="36.0dip" bzt="@raw/icon_image_alt_1_fill" c5d="sac" c5j="sac" c62="sac" c66="sac" g6b="?f_1" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.0353 n1:id="@id/template_content_im" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_marginStart="38.0dip" n1:layout_marginEnd="38.0dip" c5e="@id/template_content_sub_title" c5i="1:1" c5j="@id/template_content_background" c62="@id/template_content_background" c66="@id/template_content_background" frv="12.0dip" />
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/template_content_more_icon" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="10.0dip" n1:layout_marginEnd="10.0dip" bzt="?dsw" c0a="?faq" c5j="@id/template_content_background" c66="@id/template_content_background" />
+    <X.0353 n1:id="@id/template_content_author_avatar" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginStart="10.0dip" c5d="@id/template_content_sub_title" c62="sac" c66="@id/template_content_sub_title" frc="true" />
+    <X.030i n1:textColor="?fap" n1:ellipsize="end" n1:id="@id/template_content_sub_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="12.0dip" n1:maxLines="1" n1:layout_marginStart="2.0dip" n1:layout_marginEnd="2.0dip" c5_="true" c5d="@id/template_content_background" c5k="@id/template_content_private_icon" c5s="0.0" c5t="s6t" c61="@id/template_content_author_avatar" c6s="10.0dip" style="@style/aa1" />
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/template_content_private_icon" n1:visibility="gone" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:layout_marginEnd="10.0dip" bzt="?ead" c5d="@id/template_content_author_avatar" c5j="sac" c61="@id/template_content_sub_title" c66="@id/template_content_author_avatar" g6b="?faq" />
+    <X.030i n1:id="@id/template_content_private_text" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c62="sac" c66="sac" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/template_content_under_review_icon" n1:visibility="gone" n1:layout_width="14.0dip" n1:layout_height="14.0dip" c62="sac" c66="sac" />
+    <X.030i n1:id="@id/template_content_under_review_text" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c62="sac" c66="sac" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/template_content_not_approved_icon" n1:visibility="gone" n1:layout_width="14.0dip" n1:layout_height="14.0dip" c62="sac" c66="sac" />
+    <X.030i n1:id="@id/template_content_not_approved_text" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c62="sac" c66="sac" />
+    <X.031L n1:id="@id/template_content_select_icon" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c62="sac" c66="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

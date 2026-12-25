@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat n1:gravity="center_horizontal" n1:orientation="vertical" n1:paddingLeft="12.0dip" n1:paddingRight="12.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:paddingHorizontal="12.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:id="@id/e9r" n1:background="@drawable/cl0" n1:padding="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" g_f="8.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_title_report" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" c62="sac" c66="sac" gcz="bjl" />
+        <X.033V n1:id="@id/nzx" n1:background="?a1f" n1:layout_width="0.0dip" n1:layout_height="40.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginEnd="3.0dip" c5k="@id/nzw" c62="sac" c65="@id/tv_title_report" g_f="6.0dip">
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_thumbs_up" ggv="?a30" />
+        </X.033V>
+        <X.033V n1:id="@id/nzw" n1:background="?a1f" n1:layout_width="0.0dip" n1:layout_height="40.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginStart="3.0dip" c5j="sac" c61="@id/nzx" c65="@id/tv_title_report" g_f="6.0dip">
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_thumbs_down" ggv="?a30" />
+        </X.033V>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tv_report_content" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" c62="sac" c65="@id/nzx" gcz="bk_" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.appcompat.widget.LinearLayoutCompat n1:orientation="vertical" n1:background="@drawable/cl0" n1:padding="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="17.0dip" n1:layout_marginBottom="32.0dip" g_f="8.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bjl" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:text="@null" gcz="bk_" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="32.0dip" n1:text="@null" gcz="bjl" />
+        <androidx.appcompat.widget.LinearLayoutCompat n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip">
+            <View n1:background="@drawable/cjw" n1:layout_width="4.0dip" n1:layout_height="4.0dip" n1:layout_margin="8.0dip" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bk_" />
+        </androidx.appcompat.widget.LinearLayoutCompat>
+        <androidx.appcompat.widget.LinearLayoutCompat n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip">
+            <View n1:background="@drawable/cjw" n1:layout_width="4.0dip" n1:layout_height="4.0dip" n1:layout_margin="8.0dip" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bk_" />
+        </androidx.appcompat.widget.LinearLayoutCompat>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="32.0dip" n1:text="@null" gcz="bjl" />
+        <androidx.appcompat.widget.LinearLayoutCompat n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip">
+            <View n1:background="@drawable/cjw" n1:layout_width="4.0dip" n1:layout_height="4.0dip" n1:layout_margin="8.0dip" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bk_" />
+        </androidx.appcompat.widget.LinearLayoutCompat>
+        <androidx.appcompat.widget.LinearLayoutCompat n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip">
+            <View n1:background="@drawable/cjw" n1:layout_width="4.0dip" n1:layout_height="4.0dip" n1:layout_margin="8.0dip" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bk_" />
+        </androidx.appcompat.widget.LinearLayoutCompat>
+    </androidx.appcompat.widget.LinearLayoutCompat>
+</androidx.appcompat.widget.LinearLayoutCompat>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="@dimen/vr" n1:paddingEnd="@dimen/vr" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:background="?f_0" n1:layout_width="fill_parent" n1:layout_height="0.5dip" c66="sac" />
+    <HorizontalScrollView n1:gravity="start" n1:id="@id/cxv" n1:scrollbars="none" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:minWidth="350.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac">
+        <LinearLayout n1:layout_gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+            <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:id="@id/cxp" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="130.0dip" n1:minWidth="70.0dip">
+                <X.030i n1:textSize="11.0dip" n1:textColor="?fav" n1:ellipsize="end" n1:gravity="center" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="127.0dip" n1:minWidth="10.0dip" n1:text="@null" n1:maxLines="1" style="@style/aa7" />
+                <X.0353 n1:layout_gravity="center" n1:id="@id/lxf" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:layout_marginTop="6.0dip" n1:layout_marginBottom="4.0dip" frc="true" fx5="@drawable/eox" />
+                <LinearLayout n1:gravity="center" n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+                    <X.030i n1:textSize="13.0dip" n1:textColor="?faq" n1:ellipsize="end" n1:layout_gravity="center_vertical" n1:id="@id/tv_official_name" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="115.0dip" n1:maxLines="1" style="@style/aa0" />
+                    <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center_vertical" n1:id="@id/lyk" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:layout_marginStart="2.0dip" bzt="?do_" />
+                </LinearLayout>
+            </LinearLayout>
+            <View n1:layout_gravity="center" n1:id="@id/otk" n1:background="?f_0" n1:layout_width="0.5dip" n1:layout_height="35.0dip" n1:layout_marginStart="@dimen/vi" n1:layout_marginEnd="@dimen/vi" />
+            <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:id="@id/cxu" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="130.0dip" n1:minWidth="70.0dip">
+                <X.030i n1:textSize="11.0dip" n1:textColor="?fav" n1:ellipsize="end" n1:gravity="center" n1:id="@id/tv_related_game" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="96.0dip" n1:minWidth="10.0dip" n1:maxLines="1" style="@style/aa7" />
+                <X.0353 n1:layout_gravity="center" n1:id="@id/lxu" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="6.0dip" frv="4.0dip" fx5="@drawable/eox" />
+                <LinearLayout n1:orientation="horizontal" n1:id="@id/ekt" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+                    <X.030i n1:textSize="13.0dip" n1:textColor="?faq" n1:ellipsize="end" n1:gravity="center" n1:layout_gravity="center_vertical" n1:id="@id/tv_related_game_name" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="84.0dip" n1:maxLines="1" n1:includeFontPadding="false" style="@style/aa0" />
+                    <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center_vertical" n1:id="@id/tv_related_game_name_arrow" n1:layout_width="12.0dip" n1:layout_height="12.0dip" bzt="?d8e" c0a="?faq" />
+                </LinearLayout>
+            </LinearLayout>
+            <View n1:layout_gravity="center" n1:id="@id/otm" n1:background="?f_0" n1:layout_width="0.5dip" n1:layout_height="35.0dip" n1:layout_marginStart="@dimen/vi" n1:layout_marginEnd="@dimen/vi" />
+            <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:id="@id/cxr" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minWidth="88.0dip">
+                <X.030i n1:textSize="11.0dip" n1:textColor="?fav" n1:ellipsize="end" n1:gravity="center" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minWidth="10.0dip" n1:text="@null" n1:maxLines="1" style="@style/aa7" />
+                <LinearLayout n1:gravity="center" n1:layout_gravity="center" n1:orientation="horizontal" n1:id="@id/svm" n1:layout_width="wrap_content" n1:layout_height="38.0dip" n1:minWidth="52.0dip" />
+                <LinearLayout n1:orientation="horizontal" n1:id="@id/ejs" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+                    <X.030i n1:textSize="13.0dip" n1:textColor="?faq" n1:gravity="center" n1:layout_gravity="center_vertical" n1:id="@id/tv_platforms" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:includeFontPadding="false" style="@style/aa0" />
+                    <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center_vertical" n1:layout_width="12.0dip" n1:layout_height="12.0dip" bzt="?d8e" c0a="?faq" />
+                </LinearLayout>
+            </LinearLayout>
+            <View n1:layout_gravity="center" n1:id="@id/otl" n1:background="?f_0" n1:layout_width="0.5dip" n1:layout_height="35.0dip" n1:layout_marginStart="@dimen/vi" n1:layout_marginEnd="@dimen/vi" />
+            <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:id="@id/cxi" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:minWidth="70.0dip">
+                <X.030i n1:textSize="11.0dip" n1:textColor="?fav" n1:ellipsize="end" n1:gravity="center" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minWidth="10.0dip" n1:text="@null" n1:maxLines="1" style="@style/aa7" />
+                <X.030i n1:textSize="26.0dip" n1:textColor="?faq" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/tv_min_age" n1:layout_width="wrap_content" n1:layout_height="38.0dip" style="@style/a_z" />
+                <X.030i n1:textSize="13.0dip" n1:textColor="?faq" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/tv_game_min_str" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:includeFontPadding="false" style="@style/aa0" />
+            </LinearLayout>
+        </LinearLayout>
+    </HorizontalScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

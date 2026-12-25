@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/fox" n1:layout_width="fill_parent" n1:layout_height="18.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/njl" n1:layout_width="14.0dip" n1:layout_height="14.0dip" bzt="?e1p" c0a="?f6" c5d="sac" c62="sac" c66="sac" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/tv_game_name" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:layout_marginStart="4.0dip" c5d="@id/njl" c61="@id/njl" c66="@id/njl" gcz="bk_" />
+    <View n1:id="@id/v_split_line" n1:background="?f6" n1:layout_width="1.0dip" n1:layout_height="10.0dip" n1:alpha="0.16" n1:layout_marginStart="4.0dip" c5d="@id/tv_game_name" c61="@id/tv_game_name" c66="@id/tv_game_name" />
+    <HorizontalScrollView n1:id="@id/lur" n1:scrollbars="none" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_marginStart="4.0dip" c5d="@id/v_split_line" c5j="sac" c61="@id/v_split_line" c66="@id/v_split_line">
+        <X.033m n1:orientation="horizontal" n1:id="@id/qqs" n1:layout_width="wrap_content" n1:layout_height="fill_parent">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/tv_game_guessing_details" n1:layout_width="wrap_content" n1:layout_height="fill_parent" gcz="bk_" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/tv_game_guessing_details_repeat" n1:layout_width="wrap_content" n1:layout_height="fill_parent" gcz="bk_" />
+        </X.033m>
+    </HorizontalScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

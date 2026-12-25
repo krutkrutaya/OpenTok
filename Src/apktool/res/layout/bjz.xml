@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/uwu" n1:layout_width="wrap_content" n1:layout_height="@dimen/vl" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?cb" n1:id="@id/uxn" n1:background="@drawable/b6j" n1:paddingTop="@dimen/vp" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:text="Flash sale" n1:paddingStart="@dimen/w1" n1:paddingEnd="@dimen/vi" c62="sac" gcz="bkv" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?hg" n1:id="@id/uwt" n1:background="?hc" n1:paddingLeft="@dimen/vi" n1:paddingTop="@dimen/vp" n1:paddingRight="@dimen/w1" n1:layout_width="wrap_content" n1:layout_height="fill_parent" c61="@id/uxn" gcz="bkv" />
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/ux6" n1:layout_width="10.0dip" n1:layout_height="wrap_content" c5d="@id/uwt" c5k="@id/uwt" c61="@id/uxn" c66="@id/uwt" />
+</androidx.constraintlayout.widget.ConstraintLayout>

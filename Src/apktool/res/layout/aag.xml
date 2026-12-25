@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:theme="@style/a07" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:layout_gravity="center" n1:orientation="horizontal" n1:id="@id/s_j" n1:padding="@dimen/vl" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <X.01de n1:id="@id/s_k" n1:layout_width="54.0dip" n1:layout_height="54.0dip" n1:contentDescription="@null" fc2="true" fcc="true" fce="@raw/tux_lottie_common_creation_ailoading_oral_large" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/s_l" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="16.0dip" n1:text="@null" gcz="bke" />
+    </LinearLayout>
+    <LinearLayout n1:gravity="center_horizontal" n1:layout_gravity="center" n1:orientation="vertical" n1:id="@id/s_o" n1:padding="@dimen/vl" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:gravity="center" n1:id="@id/rc4" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bjs" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a0s" n1:gravity="center" n1:id="@id/rc3" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:text="@null" gcz="bkc" />
+        <X.031L n1:id="@id/rc2" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" n1:text="@null" gc6="true" gc9="ydc" gca="x7g" ge1="@raw/icon_arrow_clockwise" />
+    </LinearLayout>
+    <LinearLayout n1:gravity="center" n1:layout_gravity="center" n1:orientation="vertical" n1:id="@id/s_7" n1:padding="@dimen/vl" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/s_9" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bjo" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/s_8" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/wb" n1:text="@null" gcz="bk_" />
+    </LinearLayout>
+</FrameLayout>

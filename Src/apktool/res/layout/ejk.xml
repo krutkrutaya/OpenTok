@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginBottom="12.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:ellipsize="end" n1:id="@id/tby" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" gcz="bjl" ggv="?a30" />
+    <LinearLayout n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="1.0dip">
+        <com.bytedance.lighten.loader.SmartImageView n1:layout_gravity="center" n1:id="@id/tb5" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:contentDescription="" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:id="@id/tbx" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="16.0dip" gcz="bkc" gey="10.0dip" />
+    </LinearLayout>
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/pnk" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" />
+</LinearLayout>

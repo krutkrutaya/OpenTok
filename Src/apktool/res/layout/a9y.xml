@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:theme="@style/yz" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="12.0dip" n1:layout_marginHorizontal="16.0dip" n1:layout_marginVertical="12.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center" n1:layout_gravity="center_horizontal" n1:orientation="horizontal" n1:id="@id/toast_layout" n1:paddingLeft="16.0dip" n1:paddingTop="12.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="12.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/qfv" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_weight="1.0" />
+        <X.031L n1:textSize="14.0sp" n1:id="@id/ip2" n1:layout_width="wrap_content" n1:layout_height="28.0dip" n1:layout_marginLeft="4.0dip" n1:layout_marginRight="4.0dip" n1:minWidth="73.0dip" n1:minHeight="28.0dip" n1:text="@null" n1:layout_marginStart="8.0dip" n1:layout_marginHorizontal="4.0dip" gc9="ydc" gca="ufs" gcz="bka" />
+    </LinearLayout>
+</FrameLayout>

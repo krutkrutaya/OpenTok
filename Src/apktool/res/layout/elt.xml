@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="horizontal" n1:id="@id/eot" n1:background="@drawable/czi" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/q83" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:layout_marginTop="6.0dip" n1:layout_marginBottom="6.0dip" n1:layout_marginStart="6.0dip" bc0="ff9" fn6="?a1f" frv="@dimen/cz" fry="?a1e" fs0="0.5dip" />
+    <LinearLayout n1:layout_gravity="center_vertical" n1:orientation="vertical" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="6.0dip" n1:layout_marginEnd="8.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="start" n1:id="@id/q89" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="140.0dip" n1:maxLines="1" gcz="bkh" />
+        <LinearLayout n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/q85" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:text="@null" c5d="@id/q83" c62="@id/q8_" c65="@id/q8_" gcz="bkr" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/q84" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:layout_marginStart="2.0dip" c61="@id/q85" c65="@id/q8_" gcz="bks" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/gjx" n1:layout_width="fill_parent" n1:layout_height="44.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/ngt" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="38.0dip" n1:layout_height="42.0dip" n1:contentDescription="@null" n1:paddingStart="9.0dip" n1:paddingEnd="12.0dip" n1:layout_marginEnd="4.0dip" c5d="sac" c5j="sac" c66="sac" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/ngv" n1:padding="12.0dip" n1:layout_width="44.0dip" n1:layout_height="44.0dip" n1:contentDescription="@null" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/ngx" n1:paddingLeft="9.0dip" n1:paddingTop="12.0dip" n1:paddingRight="9.0dip" n1:paddingBottom="12.0dip" n1:layout_width="34.0dip" n1:layout_height="42.0dip" n1:contentDescription="@null" n1:paddingHorizontal="9.0dip" c5d="sac" c5k="@id/ngw" c66="sac" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/ngw" n1:paddingLeft="9.0dip" n1:paddingTop="12.0dip" n1:paddingRight="9.0dip" n1:paddingBottom="12.0dip" n1:layout_width="34.0dip" n1:layout_height="42.0dip" n1:contentDescription="@null" n1:paddingHorizontal="9.0dip" c5d="sac" c5k="@id/ngt" c66="sac" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/ngu" n1:paddingLeft="9.0dip" n1:paddingTop="12.0dip" n1:paddingRight="9.0dip" n1:paddingBottom="12.0dip" n1:layout_width="34.0dip" n1:layout_height="42.0dip" n1:contentDescription="@null" n1:paddingHorizontal="9.0dip" c5d="sac" c5k="@id/ngx" c66="sac" />
+    <X.1WbI n1:id="@id/tv_time_container" n1:layout_width="500.0dip" n1:layout_height="44.0dip" c62="sac">
+        <LinearLayout n1:layout_gravity="start|center" n1:orientation="horizontal" n1:id="@id/pqd" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="16.0dip">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f8" n1:gravity="end" n1:id="@id/tv_current_time" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minWidth="35.0dip" n1:contentDescription="@null" gcz="bkc" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f9" n1:id="@id/tv_time_split" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:importantForAccessibility="no" n1:layout_marginStart="1.0dip" n1:layout_marginEnd="1.0dip" gcz="bkc" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?f9" n1:id="@id/tv_total_time" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:contentDescription="@null" gcz="bkc" />
+        </LinearLayout>
+    </X.1WbI>
+</androidx.constraintlayout.widget.ConstraintLayout>

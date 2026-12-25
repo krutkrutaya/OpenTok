@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:layout_gravity="center" n1:id="@id/j_4" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:scaleType="center" />
+    <com.bytedance.tux.input.TuxTextView n1:layout_gravity="center" n1:id="@id/j_5" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a1g" n1:ellipsize="end" n1:layout_gravity="center" n1:id="@id/ftt" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:textAllCaps="false" n1:paddingEnd="4.0dip" gcz="bjs" gey="12.0sp" />
+</FrameLayout>

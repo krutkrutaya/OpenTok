@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:id="@id/ttx" n1:background="@drawable/d08" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:paddingStart="20.0dip" n1:paddingEnd="20.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/ttr" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginEnd="@dimen/vl" c5d="sac" c5k="@id/tu7" c5s="0.0" c62="sac" c66="sac" c6_="wrap">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/tu4" n1:visibility="gone" n1:layout_width="30.0dip" n1:layout_height="30.0dip" n1:importantForAccessibility="no" bc0="k28" c5d="@id/tu0" c62="sac" c66="@id/tu0" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a31" n1:id="@id/tu0" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c62="sac" c66="sac" gcz="bje" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a31" n1:ellipsize="end" n1:id="@id/tu2" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxLines="1" n1:layout_marginStart="8.0dip" c5k="@id/tu3" c5s="0.0" c5t="s6t" c5u="1.0" c61="@id/tu0" c66="sac" c6_="wrap" gcz="bjo" gey="@dimen/vk" />
+        <X.0383 n1:id="@id/tu1" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="8.0dip" c61="@id/tu0" c65="@id/tu2" />
+        <X.033P n1:id="@id/tub" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="8.0dip" c61="@id/tu0" c65="@id/tu2" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/tu3" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:layout_marginTop="9.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="4.0dip" c5j="sac" c61="@id/tu2" c66="sac" gdn="@raw/icon_info_circle" ggv="?a38" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <View n1:id="@id/vertical_divider" n1:background="?a1e" n1:layout_width="1.0dip" n1:layout_height="30.0dip" c5d="sac" c5k="@id/tu7" c61="@id/ttr" c66="sac" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/tu7" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:layout_marginTop="2.0dip" c5j="sac" c66="sac">
+        <X.031h n1:id="@id/ttt" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" gbq="ydc" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tu5" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" gcz="bkg" />
+    </LinearLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tu6" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c66="sac" gcz="bkg" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:theme="@style/yl" n1:gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/wge" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="8.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:layout_gravity="center_horizontal" n1:layout_width="50.0dip" n1:layout_height="50.0dip" n1:src="@drawable/b1z" />
+    <LinearLayout n1:gravity="top" n1:layout_width="50.0dip" n1:layout_height="wrap_content">
+        <TextView n1:textSize="12.0sp" n1:textColor="?f6" n1:ellipsize="end" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/tv_name" n1:paddingTop="6.0dip" n1:layout_width="50.0dip" n1:layout_height="wrap_content" n1:text="@string/ttshortcut_widget_name" n1:maxLines="1" n1:includeFontPadding="false" n1:shadowColor="?ph" n1:shadowDx="1.0" n1:shadowDy="0.0" n1:shadowRadius="1.0" />
+    </LinearLayout>
+</LinearLayout>

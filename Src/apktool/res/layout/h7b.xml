@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:layout_gravity="center_horizontal" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layoutDirection="ltr" n1:layout_marginStart="-8.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:layout_marginStart="8.0dip">
+        <X.031L n1:textColor="@drawable/chw" n1:id="@id/ezi" n1:layout_marginTop="0.0dip" n1:text="1" n1:backgroundTint="@drawable/chv" gc9="qcv" gca="x7g" style="@style/ajq" />
+        <X.031L n1:textColor="@drawable/chw" n1:id="@id/ezl" n1:text="4" n1:backgroundTint="@drawable/chv" gc9="qcv" gca="x7g" style="@style/ajq" />
+        <X.031L n1:textColor="@drawable/chw" n1:id="@id/ezo" n1:text="7" n1:backgroundTint="@drawable/chv" gc9="qcv" gca="x7g" style="@style/ajq" />
+    </LinearLayout>
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:layout_marginStart="8.0dip">
+        <X.031L n1:textColor="@drawable/chw" n1:id="@id/ezj" n1:layout_marginTop="0.0dip" n1:text="2" n1:backgroundTint="@drawable/chv" gc9="qcv" gca="x7g" style="@style/ajq" />
+        <X.031L n1:textColor="@drawable/chw" n1:id="@id/ezm" n1:text="5" n1:backgroundTint="@drawable/chv" gc9="qcv" gca="x7g" style="@style/ajq" />
+        <X.031L n1:textColor="@drawable/chw" n1:id="@id/ezp" n1:text="8" n1:backgroundTint="@drawable/chv" gc9="qcv" gca="x7g" style="@style/ajq" />
+    </LinearLayout>
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:layout_marginStart="8.0dip">
+        <X.031L n1:textColor="@drawable/chw" n1:id="@id/ezk" n1:layout_marginTop="0.0dip" n1:text="3" n1:backgroundTint="@drawable/chv" gc9="qcv" gca="x7g" style="@style/ajq" />
+        <X.031L n1:textColor="@drawable/chw" n1:id="@id/ezn" n1:text="6" n1:backgroundTint="@drawable/chv" gc9="qcv" gca="x7g" style="@style/ajq" />
+        <X.031L n1:textColor="@drawable/chw" n1:id="@id/ezq" n1:text="9" n1:backgroundTint="@drawable/chv" gc9="qcv" gca="x7g" style="@style/ajq" />
+    </LinearLayout>
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:layout_marginStart="8.0dip">
+        <FrameLayout n1:layout_width="fill_parent" n1:layout_height="50.0dip">
+            <X.031L n1:textColor="@drawable/chw" n1:id="@id/f01" n1:layout_width="fill_parent" n1:layout_marginTop="0.0dip" n1:text="" n1:backgroundTint="@drawable/chv" gc9="qcv" gca="x7g" style="@style/ajq" />
+            <ImageView n1:layout_gravity="center" n1:layout_width="20.0dip" n1:layout_height="15.0dip" n1:src="@drawable/f09" />
+        </FrameLayout>
+        <X.031L n1:textColor="@drawable/chw" n1:gravity="center" n1:id="@id/ezh" n1:layout_height="110.0dip" n1:text="0" n1:backgroundTint="@drawable/chv" gc9="qcv" gca="x7g" style="@style/ajq" />
+    </LinearLayout>
+</LinearLayout>

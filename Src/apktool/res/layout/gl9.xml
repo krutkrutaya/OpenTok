@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.widget.RadiusLayout n1:id="@id/hnh" n1:layout_width="150.0dip" n1:layout_height="wrap_content" bpb="@dimen/vi" c5d="sac" c5j="sac" c62="sac" c66="sac">
+        <LinearLayout n1:orientation="vertical" n1:id="@id/epc" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:minHeight="80.0dip">
+            <X.030i n1:textColor="?fan" n1:layout_gravity="center_horizontal" n1:id="@id/tv_bullet_title" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_margin="8.0dip" style="@style/aa3" />
+            <View n1:id="@id/epe" n1:background="?f9z" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip" />
+            <X.1SjM n1:textColor="?fan" n1:textColorHint="?fav" n1:id="@id/hna" n1:paddingTop="8.0dip" n1:paddingBottom="4.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_weight="1.0" style="@style/aa5" />
+        </LinearLayout>
+    </com.bytedance.tux.widget.RadiusLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/deg" n1:background="?a0k" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:alpha="0.0" />
+    <FrameLayout n1:id="@id/gp2" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <X.07ZM n1:layout_gravity="center" n1:id="@id/iar" n1:visibility="gone" n1:layout_width="36.0dip" n1:layout_height="36.0dip" />
+        <LinearLayout n1:gravity="center_horizontal" n1:layout_gravity="center" n1:orientation="vertical" n1:id="@id/l5c" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:alpha="0.0">
+            <FrameLayout n1:id="@id/q49" n1:layout_width="296.0dip" n1:layout_height="456.0dip">
+                <View n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_margin="20.0dip" />
+                <X.1L2T n1:layout_gravity="center_horizontal" n1:id="@id/pza" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+                <com.bytedance.lighten.loader.SmartImageView n1:id="@id/f8w" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="fitEnd" n1:alpha="0.0" />
+                <X.1W79 n1:id="@id/cm8" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+                <com.bytedance.lighten.loader.SmartImageView n1:id="@id/y7o" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:alpha="0.0" />
+                <FrameLayout n1:layout_gravity="bottom" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="48.0dip" n1:layout_marginRight="48.0dip" n1:layout_marginBottom="44.0dip" n1:layout_marginHorizontal="48.0dip">
+                    <LinearLayout n1:gravity="start|bottom" n1:layout_gravity="bottom" n1:orientation="vertical" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="200.0dip" n1:layout_height="wrap_content">
+                        <X.0NA6 n1:ellipsize="end" n1:id="@id/vgm" n1:paddingTop="10.0dip" n1:paddingBottom="10.0dip" n1:layout_width="132.0dip" n1:layout_height="wrap_content" n1:hint="@null" n1:scrollHorizontally="true" n1:singleLine="true" n1:paddingVertical="10.0dip" />
+                        <X.0NA6 n1:layout_gravity="top" n1:id="@id/gpd" n1:layout_width="fill_parent" n1:layout_height="122.0dip" n1:layout_marginBottom="12.0dip" n1:hint="@null" n1:overScrollMode="never" />
+                        <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="32.0dip">
+                            <X.0NA6 n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/xe1" n1:layout_width="132.0dip" n1:layout_height="fill_parent" n1:hint="@null" n1:scrollHorizontally="true" n1:singleLine="true" n1:layout_marginEnd="12.0dip" />
+                            <Space n1:layout_width="0.0dip" n1:layout_height="1.0px" n1:layout_weight="1.0" />
+                            <X.031L n1:id="@id/hsv" n1:layout_width="56.0dip" n1:layout_height="fill_parent" gdq="16.0dip" ge1="@raw/icon_dices_fill" ge3="16.0dip" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </FrameLayout>
+            </FrameLayout>
+            <LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:layout_width="240.0dip" n1:layout_height="wrap_content">
+                <FrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                    <FrameLayout n1:id="@id/bpl" n1:layout_width="fill_parent" n1:layout_height="48.0dip">
+                        <X.031L n1:id="@id/bpj" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+                    </FrameLayout>
+                    <com.bytedance.tux.input.TuxTextView n1:textColor="?aje" n1:layout_gravity="center_horizontal" n1:id="@id/view_status_text" n1:visibility="gone" n1:layout_width="200.0dip" n1:layout_height="48.0dip" n1:text="@null" n1:textAlignment="center" n1:elegantTextHeight="false" n1:useLocalePreferredLineHeightForMinimum="false" />
+                </FrameLayout>
+                <X.031L n1:id="@id/fup" n1:layout_width="52.0dip" n1:layout_height="52.0dip" n1:layout_marginTop="88.0dip" gdq="24.0dip" ge1="@raw/icon_x_mark_fill_small" ge3="24.0dip" />
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+    <View n1:id="@id/ftq" n1:visibility="gone" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</FrameLayout>

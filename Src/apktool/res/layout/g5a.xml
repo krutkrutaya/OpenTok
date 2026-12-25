@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.00FH n1:id="@id/tako_drawer_layout" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <X.1A2Z n1:id="@id/q4_" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <X.02Kn n1:id="@id/wge" n1:background="?a21" n1:fitsSystemWindows="false" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/tako_fragment_root" n1:background="?a0z" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:splitMotionEvents="false">
+                    <FrameLayout n1:id="@id/gp2" n1:background="?a0z" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5e="@id/s_2" c5j="sac" c62="sac" c66="sac" />
+                    <FrameLayout n1:id="@id/qk9" n1:background="?a0z" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5e="@id/s_2" c5j="sac" c62="sac" c66="sac" />
+                    <FrameLayout n1:id="@id/iec" n1:background="?vo" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5e="@id/tako_input_area_barrier" c5j="sac" c62="sac" c66="sac" />
+                    <FrameLayout n1:id="@id/bou" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5e="@id/tako_input_area_barrier" c5j="sac" c62="sac" />
+                    <FrameLayout n1:id="@id/y7u" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5e="@id/tako_input_area_barrier" c5j="sac" c62="sac" />
+                    <FrameLayout n1:id="@id/e1t" n1:background="?a0z" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5e="@id/tako_input_area_barrier" c5j="sac" c62="sac" />
+                    <FrameLayout n1:id="@id/kdy" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5e="@id/tako_input_area_barrier" c5j="sac" c62="sac" />
+                    <X.01Y5 n1:id="@id/tako_input_area_barrier" n1:layout_width="wrap_content" n1:layout_height="wrap_content" bf3="false" bf4="APKTOOL_DUPLICATE_id_0x7f0a89b2" boi="mtx,tako_input_container_placeholder" />
+                    <X.01Y5 n1:id="@id/e2r" n1:layout_width="wrap_content" n1:layout_height="wrap_content" bf3="false" bf4="APKTOOL_DUPLICATE_id_0x7f0a89b2" boi="mtx,tako_input_container_placeholder,e1t" />
+                    <ViewStub n1:id="@id/tako_content_preview_compose_view_elevated_stub" n1:layout="@layout/g62" n1:inflatedId="@id/tako_content_preview_compose_view_elevated" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+                    <View n1:id="@id/tako_input_container_placeholder" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5e="@id/hub" c5j="sac" c62="sac" />
+                    <View n1:id="@id/tako_framework_light_bottom_overlay" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5e="@id/s_2" c5j="sac" c62="sac" c66="@id/mtx" />
+                    <FrameLayout n1:id="@id/mtx" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5e="@id/hub" c5j="sac" c62="sac" />
+                    <View n1:id="@id/tako_input_container_mask_for_optimize_input" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="20.0dip" c5e="@id/mtx" c5j="sac" c62="sac" />
+                    <View n1:id="@id/tako_framework_light_top_overlay" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="122.0dip" c5j="sac" c62="sac" c66="sac" />
+                    <FrameLayout n1:id="@id/title_container" n1:background="?a0z" n1:layout_width="fill_parent" n1:layout_height="52.5dip" c5j="sac" c62="sac" c66="sac" />
+                    <ViewStub n1:id="@id/ccb" n1:layout="@layout/g5y" n1:layout_width="fill_parent" n1:layout_height="156.0dip" c5e="@id/hub" c5j="sac" c62="sac" />
+                    <FrameLayout n1:id="@id/hub" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5e="@id/s_2" c5j="sac" c62="sac" />
+                    <FrameLayout n1:id="@id/s_2" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" />
+                    <FrameLayout n1:id="@id/fsh" n1:visibility="gone" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:elevation="12.0dip" c5d="sac" c5j="sac" c62="sac" />
+                    <X.07ZM n1:id="@id/tako_dual_loading_view" n1:visibility="gone" n1:layout_width="36.0dip" n1:layout_height="36.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+                <View n1:id="@id/qfm" n1:background="?a2m" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+                <FrameLayout n1:id="@id/qfl" n1:paddingTop="10.0dip" n1:visibility="gone" n1:fitsSystemWindows="false" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c53="com.google.android.material.bottomsheet.BottomSheetBehavior" />
+                <FrameLayout n1:id="@id/smz" n1:fitsSystemWindows="false" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c53="com.google.android.material.bottomsheet.BottomSheetBehavior" />
+                <FrameLayout n1:layout_gravity="bottom" n1:id="@id/e22" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+                <FrameLayout n1:id="@id/ub_" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            </X.02Kn>
+        </X.1A2Z>
+        <FrameLayout n1:layout_gravity="end" n1:id="@id/tako_conversation_list" n1:background="?a2o" n1:layout_width="wrap_content" n1:layout_height="fill_parent">
+            <com.ss.android.ugc.aweme.tako.multiconversation.TakoSubConversationDrawerView n1:id="@id/tako_drawer_content" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        </FrameLayout>
+    </X.00FH>
+    <X.1A2X n1:id="@id/knw" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</FrameLayout>

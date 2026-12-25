@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ss.android.ugc.aweme.base.widget.FixedRatioFrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" bxz="k2u" gjp="1.0" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.cardview.widget.CardView n1:id="@id/j3c" n1:padding="0.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_margin="3.0dip" bj2="?a0l" bj3="@dimen/d0" bj4="0.0dip" bj6="0.0dip" bot="0.0dip">
+        <FrameLayout n1:layout_gravity="center" n1:paddingTop="4.0dip" n1:layout_width="wrap_content" n1:layout_height="37.0dip">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:gravity="center" n1:layout_gravity="center|bottom" n1:id="@id/j4l" n1:layout_width="37.0dip" n1:layout_height="17.0dip" gcz="bke" />
+        </FrameLayout>
+    </androidx.cardview.widget.CardView>
+    <androidx.cardview.widget.CardView n1:id="@id/y3y" n1:padding="0.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_margin="3.0dip" bj2="?a0o" bj3="@dimen/d0" bj4="0.0dip" bj6="0.0dip" bot="0.0dip">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/y47" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" frv="@dimen/d0" />
+        <X.1IPi n1:id="@id/y4u" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/y4e" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" n1:alpha="0.5" fif="?a0j" frv="@dimen/d0" fry="?a0q" fs0="0.5dip" />
+        <FrameLayout n1:layout_gravity="center" n1:paddingTop="4.0dip" n1:layout_width="wrap_content" n1:layout_height="37.0dip">
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_horizontal" n1:id="@id/y49" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_thought_fill" gdq="@dimen/vl" ge3="@dimen/vl" ggv="?a0p" />
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_horizontal" n1:id="@id/y48" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_video_slash_fill" gdq="@dimen/vl" ge3="@dimen/vl" ggv="?a0q" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:gravity="center" n1:layout_gravity="center|bottom" n1:id="@id/y4z" n1:layout_width="37.0dip" n1:layout_height="17.0dip" gcz="bke" />
+        </FrameLayout>
+    </androidx.cardview.widget.CardView>
+    <FrameLayout n1:id="@id/qyv" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <androidx.cardview.widget.CardView n1:padding="0.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="2.0dip" n1:layout_marginBottom="2.0dip" n1:layout_marginStart="4.0dip" bj2="?a0o" bj3="@dimen/d0" bj4="0.0dip" bj6="0.0dip" bot="0.0dip">
+            <com.bytedance.lighten.loader.SmartImageView n1:id="@id/qyx" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" n1:alpha="0.5" frv="@dimen/d0" />
+            <X.1IPi n1:id="@id/qz4" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:alpha="0.5" />
+            <View n1:id="@id/qz1" n1:background="?a0i" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:alpha="0.5" />
+        </androidx.cardview.widget.CardView>
+        <androidx.cardview.widget.CardView n1:padding="0.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="1.0dip" n1:layout_marginBottom="1.0dip" n1:layout_marginEnd="2.5dip" bj2="?a0o" bj3="@dimen/d0" bj4="0.0dip" bj6="0.0dip" bot="0.0dip">
+            <com.bytedance.lighten.loader.SmartImageView n1:id="@id/qyw" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_margin="1.0dip" n1:scaleType="centerCrop" frv="@dimen/d0" />
+            <X.1IPi n1:id="@id/qz3" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_margin="1.0dip" />
+            <com.bytedance.lighten.loader.SmartImageView n1:id="@id/qz0" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_margin="1.0dip" n1:scaleType="centerCrop" fif="?a0i" frv="@dimen/d0" />
+            <com.bytedance.lighten.loader.SmartImageView n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" fif="?vo" frv="@dimen/d0" fry="?a0g" fs0="2.0dip" />
+            <FrameLayout n1:layout_gravity="center" n1:paddingTop="4.0dip" n1:layout_width="wrap_content" n1:layout_height="37.0dip" n1:layout_marginStart="1.0dip">
+                <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_horizontal" n1:id="@id/qyz" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_thought_fill" gdq="@dimen/vl" ge3="@dimen/vl" ggv="?a0p" />
+                <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_horizontal" n1:id="@id/qyy" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_video_slash_fill" gdq="@dimen/vl" ge3="@dimen/vl" ggv="?a0q" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:gravity="center" n1:layout_gravity="center|bottom" n1:id="@id/qz6" n1:layout_width="37.0dip" n1:layout_height="17.0dip" gcz="bke" />
+            </FrameLayout>
+        </androidx.cardview.widget.CardView>
+    </FrameLayout>
+</com.ss.android.ugc.aweme.base.widget.FixedRatioFrameLayout>

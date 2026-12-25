@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:background="@drawable/faz" n1:paddingTop="4.0dip" n1:paddingBottom="4.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minWidth="200.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/template_popup_add_remove_container" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/template_popup_template_ic" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginStart="16.0dip" bzt="?d34" c5d="sac" c62="sac" c66="sac" g6b="?fan" />
+        <X.0329 n1:textColor="?fan" n1:gravity="start|center" n1:id="@id/template_popup_add_remove_tv" n1:paddingTop="5.0dip" n1:paddingBottom="5.0dip" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="2" n1:paddingEnd="16.0dip" n1:layout_marginStart="8.0dip" c5d="sac" c5j="sac" c61="@id/template_popup_template_ic" c66="sac" style="@style/a_o" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/template_popup_private_status_container" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/template_popup_private_ic" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginStart="16.0dip" bzt="?ea_" c5d="sac" c62="sac" c66="sac" g6b="?fan" />
+        <X.0329 n1:textColor="?fan" n1:gravity="start|center" n1:id="@id/template_popup_private_status_tv" n1:paddingTop="5.0dip" n1:paddingBottom="5.0dip" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="2" n1:paddingEnd="16.0dip" n1:layout_marginStart="8.0dip" c5d="sac" c5j="sac" c61="@id/template_popup_private_ic" c66="sac" style="@style/a_o" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/template_popup_edit_container" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/template_popup_edit_ic" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginStart="16.0dip" bzt="?efp" c5d="sac" c62="sac" c66="sac" g6b="?fan" />
+        <X.0329 n1:textColor="?fan" n1:gravity="start|center" n1:id="@id/template_popup_edit_tv" n1:paddingTop="5.0dip" n1:paddingBottom="5.0dip" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="2" n1:paddingEnd="16.0dip" n1:layout_marginStart="8.0dip" c5d="sac" c5j="sac" c61="@id/template_popup_edit_ic" c66="sac" style="@style/a_o" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/template_popup_delete_container" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/template_popup_delete_ic" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginStart="16.0dip" bzt="?evy" c5d="sac" c62="sac" c66="sac" g6b="?far" />
+        <X.0329 n1:textColor="?far" n1:gravity="start|center" n1:id="@id/template_popup_delete_tv" n1:paddingTop="5.0dip" n1:paddingBottom="5.0dip" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="2" n1:paddingEnd="16.0dip" n1:layout_marginStart="8.0dip" c5d="sac" c5j="sac" c61="@id/template_popup_delete_ic" c66="sac" style="@style/a_o" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

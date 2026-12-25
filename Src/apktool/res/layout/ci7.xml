@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:id="@id/iu_" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <RelativeLayout n1:id="@id/video_anim_res_container" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="200.0dip" n1:layout_alignParentTop="true" />
+    <X.18gZ n1:layout_gravity="center" n1:id="@id/video_anim_loading" n1:background="?c2" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_gravity="end|top" n1:id="@id/video_anim_close_opt" n1:visibility="gone" n1:layout_width="52.0dip" n1:layout_height="52.0dip" n1:layout_alignParentTop="true" n1:layout_alignParentEnd="true">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/video_anim_close_opt_icon" n1:paddingTop="@dimen/vl" n1:paddingBottom="@dimen/vl" n1:layout_width="52.0dip" n1:layout_height="52.0dip" n1:contentDescription="@string/glu" n1:paddingStart="@dimen/vl" n1:paddingEnd="@dimen/vl" c5j="sac" c66="sac" gdn="@raw/icon_tick" gdq="@dimen/vr" ge3="@dimen/vr" ggv="?a30" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|top" n1:id="@id/video_anim_close" n1:padding="4.0dip" n1:layout_width="28.0dip" n1:layout_height="28.0dip" n1:layout_marginTop="11.0dip" n1:layout_alignParentTop="true" n1:importantForAccessibility="no" n1:layout_marginEnd="11.0dip" n1:layout_alignParentEnd="true" gdn="@raw/icon_x_mark" ggv="?f6" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/ryg" n1:visibility="gone" n1:layout_width="52.0dip" n1:layout_height="52.0dip" n1:contentDescription="@string/glu" c5j="sac" c66="sac" gdn="@raw/icon_tick" gdq="20.0dip" ge3="20.0dip" ggv="?a30" />
+    <RelativeLayout n1:id="@id/video_anim_seek_container" n1:layout_width="fill_parent" n1:layout_height="44.0dip" n1:layout_below="@id/video_anim_res_container" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip">
+        <include n1:layout_gravity="center_vertical" n1:id="@id/mk_" n1:visibility="gone" n1:layout_width="40.0dip" n1:layout_height="fill_parent" n1:layout_centerVertical="true" n1:layout_marginEnd="@dimen/w9" n1:layout_alignParentStart="true" layout="@layout/ci6" />
+        <include n1:gravity="end" n1:layout_gravity="center_vertical" n1:id="@id/s4x" n1:visibility="gone" n1:layout_width="40.0dip" n1:layout_height="fill_parent" n1:layout_centerVertical="true" n1:layout_marginStart="@dimen/w9" n1:layout_alignParentEnd="true" layout="@layout/ci6" />
+        <X.18mx n1:id="@id/video_anim_seek_bar" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:layout_centerVertical="true" n1:layout_toStartOf="@id/s4x" n1:layout_toEndOf="@id/mk_" />
+    </RelativeLayout>
+</RelativeLayout>

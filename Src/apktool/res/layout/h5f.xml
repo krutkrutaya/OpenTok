@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:paddingBottom="11.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textSize="15.0dip" n1:textColor="?f9a" n1:gravity="center_vertical" n1:id="@id/top_category_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" c62="sac" c66="sac" style="@style/a_k" />
+    <androidx.recyclerview.widget.RecyclerView n1:id="@id/fbx" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" c65="@id/top_category_title" />
+    <X.030i n1:textSize="15.0dip" n1:textColor="?f9a" n1:gravity="center_vertical" n1:id="@id/top_bottom_feed_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" n1:text="@null" c62="sac" c65="@id/fbx" style="@style/a_k" />
+</androidx.constraintlayout.widget.ConstraintLayout>

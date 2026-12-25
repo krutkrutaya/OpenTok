@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0385 n1:id="@id/kyv" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginStart="8.0dip" c5d="sac" c62="sac" c66="sac" />
+    <X.0YkO n1:textColor="?g_a" n1:ellipsize="marquee" n1:id="@id/kyz" n1:focusable="true" n1:focusableInTouchMode="true" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:singleLine="true" n1:layout_weight="1.0" n1:marqueeRepeatLimit="marquee_forever" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip" c5d="sac" c5k="@id/kyu" c61="@id/kyv" c66="sac" />
+    <X.030v n1:textColor="?g9k" n1:ellipsize="end" n1:id="@id/kyu" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:lines="1" n1:paddingEnd="5.0dip" n1:layout_marginEnd="8.0dip" c5d="sac" c5k="@id/kyx" c66="sac" style="@style/a_y" />
+    <X.0385 n1:id="@id/kyx" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:scaleType="centerInside" n1:layout_marginEnd="8.0dip" c5d="sac" c5j="sac" c66="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

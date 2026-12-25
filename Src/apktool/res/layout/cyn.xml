@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0Xb1 n1:id="@id/m_b" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="56.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/m_a" n1:background="?a1t" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <LinearLayout n1:gravity="center_vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <FrameLayout n1:id="@id/m_f" n1:layout_width="36.0dip" n1:layout_height="36.0dip">
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/fmv" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_ellipsis_single" ggv="?a1q" />
+            <ViewSwitcher n1:layout_gravity="center" n1:id="@id/m_e" n1:layout_width="12.0dip" n1:layout_height="12.0dip">
+                <com.bytedance.tux.icon.TuxIconView n1:id="@id/m_d" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:importantForAccessibility="no" gdn="@raw/icon_play_fill" ggv="?a1t" />
+                <com.bytedance.tux.icon.TuxIconView n1:id="@id/m_c" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:importantForAccessibility="no" gdn="@raw/icon_pause_fill" ggv="?a1t" />
+            </ViewSwitcher>
+        </FrameLayout>
+        <X.00H7 n1:layout_width="4.0dip" n1:layout_height="0.0dip" />
+        <X.0cDg n1:id="@id/m_h" n1:layout_width="0.0dip" n1:layout_height="14.0dip" n1:layout_weight="1.0" />
+        <X.00H7 n1:layout_width="4.0dip" n1:layout_height="0.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a3a" n1:id="@id/m_g" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minWidth="40.0dip" gcz="bka" />
+        <X.00H7 n1:layout_width="8.0dip" n1:layout_height="0.0dip" />
+    </LinearLayout>
+</X.0Xb1>

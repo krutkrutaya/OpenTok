@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gi_">Bật</string>
+    <string name="gia">%1$s sẽ không hoạt động nếu bạn không bật dịch vụ của Google Play.</string>
+    <string name="gib">Bật dịch vụ của Google Play</string>
+    <string name="gic">Cài đặt</string>
+    <string name="gid">%1$s sẽ không chạy nếu không có dịch vụ của Google Play. Thiết bị của bạn bị thiếu dịch vụ này.</string>
+    <string name="gie">Cài đặt dịch vụ của Google Play</string>
+    <string name="gif">Phạm vi cung cấp Dịch vụ Google Play</string>
+    <string name="gig">Lỗi dịch vụ của Google Play</string>
+    <string name="gih">%1$s đang gặp sự cố với Dịch vụ Google Play. Hãy thử lại.</string>
+    <string name="gii">%1$s sẽ không chạy nếu không có Dịch vụ Google Play. Thiết bị của bạn không hỗ trợ các dịch vụ này.</string>
+    <string name="gij">Cập nhật</string>
+    <string name="gik">%1$s sẽ không chạy trừ khi bạn cập nhật Dịch vụ Google Play.</string>
+    <string name="gil">Cập nhật dịch vụ của Google Play</string>
+    <string name="gim">%1$s sẽ không chạy nếu không có dịch vụ của Google Play. Dịch vụ này hiện đang cập nhật.</string>
+    <string name="gin">Cần phiên bản mới của dịch vụ Google Play. Dịch vụ sẽ sớm tự động cập nhật.</string>
+    <string name="nqs">@android:string/ok</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1ShI n1:layout_gravity="start|top" n1:id="@id/vmj" n1:background="@drawable/d5q" n1:focusable="true" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="180.0dip" n1:layout_marginTop="112.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="56.0dip">
+        <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="48.0dip">
+                <com.bytedance.tux.icon.TuxIconView n1:id="@id/vmp" n1:paddingTop="16.0dip" n1:paddingBottom="12.0dip" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:importantForAccessibility="no" n1:paddingStart="18.0dip" n1:paddingEnd="10.0dip" gdn="@raw/icon_control" gdq="20.0dip" ge3="20.0dip" ggv="?f6" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a0r" n1:ellipsize="end" n1:gravity="center" n1:id="@id/vm0" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:text="@null" n1:maxLines="1" n1:layout_weight="1.0" gcz="bkh" gg9="false" />
+                <com.bytedance.tux.icon.TuxIconView n1:id="@id/vlz" n1:paddingTop="16.0dip" n1:paddingBottom="12.0dip" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:importantForAccessibility="no" n1:paddingStart="11.0dip" n1:paddingEnd="17.0dip" gdn="@raw/icon_x_mark" gdq="20.0dip" ge3="20.0dip" ggv="?f6" />
+            </LinearLayout>
+            <FrameLayout n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0">
+                <ScrollView n1:id="@id/vmn" n1:scrollbars="none" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:fillViewport="true" n1:overScrollMode="never" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip">
+                    <com.bytedance.tux.input.TuxTextView n1:textColor="?a0r" n1:id="@id/vmo" n1:paddingTop="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:textAlignment="viewStart" n1:letterSpacing="0.0" gcz="bjl" gg9="false" />
+                </ScrollView>
+                <androidx.recyclerview.widget.RecyclerView n1:id="@id/vme" n1:visibility="gone" n1:scrollbars="none" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:overScrollMode="never" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" />
+                <include n1:id="@id/vmi" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" layout="@layout/dcj" />
+            </FrameLayout>
+        </LinearLayout>
+        <FrameLayout n1:layout_gravity="end|bottom" n1:id="@id/vml" n1:clipChildren="false" n1:layout_width="64.0dip" n1:layout_height="64.0dip">
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|bottom" n1:id="@id/vmk" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginBottom="6.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="6.0dip" gdn="@raw/icon_corner_handle_bar" gdq="20.0dip" ge3="20.0dip" ggv="?a0s" />
+        </FrameLayout>
+    </X.1ShI>
+</FrameLayout>

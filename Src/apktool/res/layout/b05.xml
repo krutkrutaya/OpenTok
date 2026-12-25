@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.033K n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:importantForAccessibility="no" n1:paddingStart="@dimen/ri" n1:paddingEnd="@dimen/ri" n1:screenReaderFocusable="false" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <RelativeLayout n1:id="@id/mta" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <View n1:id="@id/mtb" n1:background="@drawable/b4f" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_alignTop="@id/mt_" n1:layout_alignBottom="@id/mt_" n1:layout_marginStart="-8.0dip" n1:layout_marginEnd="-8.0dip" />
+        <X.0kLQ n1:id="@id/mt_" n1:paddingTop="16.0dip" n1:paddingBottom="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" bnt="fsp" />
+    </RelativeLayout>
+</X.033K>

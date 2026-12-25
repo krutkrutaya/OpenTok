@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:id="@id/wfo" n1:padding="4.0dip" n1:visibility="gone" n1:layout_width="44.0dip" n1:layout_height="44.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <RelativeLayout n1:background="@drawable/bci" n1:layout_width="36.0dip" n1:layout_height="36.0dip">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/lwr" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_centerInParent="true" gdn="@raw/icon_slash_rectangle_x_mark" ggv="?f7" />
+    </RelativeLayout>
+</RelativeLayout>

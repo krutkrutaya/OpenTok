@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_horizontal" n1:layout_gravity="center" n1:orientation="vertical" n1:layout_width="249.0dip" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/e_f" n1:paddingLeft="24.0dip" n1:paddingRight="24.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="12.0dip" n1:paddingHorizontal="24.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:ellipsize="end" n1:gravity="center" n1:id="@id/tv_brand_name" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="8.0dip" n1:maxLines="1" n1:layout_marginVertical="8.0dip" gcz="bjl" />
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/nbt" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="16.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="10.0dip" bc0="ffb" />
+    </FrameLayout>
+    <com.bytedance.tux.input.TuxTextView n1:ellipsize="end" n1:gravity="center" n1:id="@id/tv_article_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="12.0dip" n1:layout_marginRight="12.0dip" n1:layout_marginBottom="8.0dip" n1:maxLines="4" n1:layout_marginHorizontal="12.0dip" gcz="bjs" />
+    <com.bytedance.tux.input.TuxTextView n1:gravity="center" n1:id="@id/f06" n1:paddingLeft="16.0dip" n1:paddingTop="5.5dip" n1:paddingRight="16.0dip" n1:paddingBottom="5.5dip" n1:layout_width="156.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="12.0dip" n1:layout_marginRight="12.0dip" n1:layout_marginBottom="12.0dip" n1:text="@null" n1:layout_marginHorizontal="12.0dip" n1:paddingHorizontal="16.0dip" n1:paddingVertical="5.5dip" gcz="bke" />
+</LinearLayout>

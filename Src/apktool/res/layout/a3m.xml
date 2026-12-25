@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.13E0 n1:id="@id/vrh" n1:background="?a0t" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/qma" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/qnq" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/qmb" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <RelativeLayout n1:id="@id/qp4" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <X.05hh n1:id="@id/qp5" n1:background="?a0t" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_below="@id/vrj" gec="k2n" />
+            <include n1:id="@id/qnf" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_below="@id/vrj" gec="k2n" layout="@layout/e3m" />
+            <LinearLayout n1:gravity="center" n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="112.0dip" n1:layout_alignParentBottom="true" n1:layout_centerHorizontal="true">
+                <X.031L n1:gravity="center" n1:id="@id/vow" n1:paddingLeft="24.0dip" n1:paddingTop="14.0dip" n1:paddingRight="24.0dip" n1:paddingBottom="14.0dip" n1:visibility="gone" n1:layout_width="146.0dip" n1:layout_height="@dimen/w6" n1:layout_marginRight="24.0dip" n1:text="@null" gcz="bjl" />
+                <X.031L n1:gravity="center" n1:id="@id/ouq" n1:paddingLeft="24.0dip" n1:paddingTop="14.0dip" n1:paddingRight="24.0dip" n1:paddingBottom="14.0dip" n1:visibility="gone" n1:layout_width="146.0dip" n1:layout_height="@dimen/w6" n1:text="@null" gcz="bjl" ggv="?a1g" />
+            </LinearLayout>
+        </RelativeLayout>
+        <RelativeLayout n1:id="@id/qo1" n1:background="?a11" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <TextView n1:gravity="center" n1:id="@id/qo3" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="" n1:layout_centerInParent="true" />
+            <TextView n1:id="@id/qo2" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="" n1:layout_below="@id/qo3" n1:layout_centerHorizontal="true" />
+        </RelativeLayout>
+    </FrameLayout>
+    <RelativeLayout n1:id="@id/vrj" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/c2p" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        <X.0XDh n1:id="@id/qo5" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:layout_marginBottom="10.0dip" n1:layout_alignParentTop="true" n1:layout_alignParentEnd="true">
+            <X.13Nt n1:layout_gravity="center_vertical" n1:id="@id/qo4" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="32.0dip" />
+            <X.13Oe n1:layout_gravity="end|center" n1:id="@id/qm9" n1:layout_width="81.0dip" n1:layout_height="wrap_content" n1:layout_marginEnd="6.0dip" />
+        </X.0XDh>
+    </RelativeLayout>
+    <ScrollView n1:scrollbarStyle="insideInset" n1:id="@id/qnw" n1:visibility="gone" n1:scrollbars="vertical" n1:fadingEdge="vertical" n1:fadingEdgeLength="10.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="300.0dip" n1:layout_marginBottom="60.0dip">
+        <TextView n1:textSize="16.0sp" n1:id="@id/qnx" n1:padding="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="" n1:lineSpacingExtra="4.0dip" />
+    </ScrollView>
+    <FrameLayout n1:id="@id/qp_" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <ImageView n1:layout_gravity="end|bottom" n1:id="@id/qp9" n1:layout_width="104.0dip" n1:layout_height="48.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="50.0dip" n1:src="@drawable/cqt" n1:scaleType="fitCenter" n1:contentDescription="vconsole icon" />
+    </FrameLayout>
+    <FrameLayout n1:id="@id/qmp" n1:background="@drawable/cqx" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="60.0dip" n1:layout_marginRight="100.0dip">
+        <LinearLayout n1:orientation="vertical" n1:padding="5.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip">
+            <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <TextView n1:textSize="13.0sp" n1:textColor="@android:color/white" n1:gravity="right" n1:layout_width="110.0dip" n1:layout_height="wrap_content" n1:text="Client Key:" />
+                <TextView n1:textSize="13.0sp" n1:textStyle="bold" n1:textColor="@android:color/white" n1:id="@id/qmd" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="5.0dip" n1:text="" n1:layout_weight="1.0" />
+            </LinearLayout>
+            <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="5.0dip">
+                <TextView n1:textSize="13.0sp" n1:textColor="@android:color/white" n1:gravity="right" n1:layout_width="110.0dip" n1:layout_height="wrap_content" n1:text="FPS:" />
+                <TextView n1:textSize="13.0sp" n1:textStyle="bold" n1:textColor="@android:color/white" n1:id="@id/qmj" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="5.0dip" n1:text="" n1:layout_weight="1.0" />
+            </LinearLayout>
+            <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="5.0dip">
+                <TextView n1:textSize="13.0sp" n1:textColor="@android:color/white" n1:gravity="right" n1:layout_width="110.0dip" n1:layout_height="wrap_content" n1:text="SDK Version:" />
+                <TextView n1:textSize="13.0sp" n1:textStyle="bold" n1:textColor="@android:color/white" n1:id="@id/qmr" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="5.0dip" n1:text="" n1:layout_weight="1.0" />
+            </LinearLayout>
+            <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="5.0dip">
+                <TextView n1:textSize="13.0sp" n1:textColor="@android:color/white" n1:gravity="right" n1:layout_width="110.0dip" n1:layout_height="wrap_content" n1:text="System Info:" />
+                <TextView n1:textSize="13.0sp" n1:textStyle="bold" n1:textColor="@android:color/white" n1:id="@id/qnb" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="5.0dip" n1:text="" n1:layout_weight="1.0" />
+            </LinearLayout>
+            <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="5.0dip">
+                <TextView n1:textSize="13.0sp" n1:textColor="@android:color/white" n1:gravity="right" n1:layout_width="110.0dip" n1:layout_height="wrap_content" n1:text="Error:" />
+                <TextView n1:textSize="13.0sp" n1:textStyle="bold" n1:textColor="@android:color/white" n1:id="@id/qmg" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="5.0dip" n1:text="" n1:layout_weight="1.0" />
+            </LinearLayout>
+            <LinearLayout n1:orientation="horizontal" n1:id="@id/qmi" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="5.0dip">
+                <TextView n1:textSize="13.0sp" n1:textColor="@android:color/white" n1:gravity="right" n1:layout_width="110.0dip" n1:layout_height="wrap_content" n1:text="FP:" />
+                <TextView n1:textSize="13.0sp" n1:textColor="@android:color/white" n1:id="@id/qmh" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="5.0dip" n1:text="N/A" n1:layout_weight="1.0" />
+                <TextView n1:textSize="13.0sp" n1:textColor="@android:color/white" n1:id="@id/qn9" n1:padding="5.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Details >" />
+            </LinearLayout>
+            <LinearLayout n1:orientation="horizontal" n1:id="@id/qnd" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="5.0dip">
+                <TextView n1:textSize="13.0sp" n1:textColor="@android:color/white" n1:gravity="right" n1:layout_width="110.0dip" n1:layout_height="wrap_content" n1:text="TTI:" />
+                <TextView n1:textSize="13.0sp" n1:textColor="@android:color/white" n1:id="@id/qnc" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="5.0dip" n1:text="N/A" n1:layout_weight="1.0" />
+            </LinearLayout>
+            <LinearLayout n1:orientation="horizontal" n1:id="@id/qmf" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="5.0dip">
+                <TextView n1:textSize="13.0sp" n1:textColor="@android:color/white" n1:gravity="right" n1:layout_width="110.0dip" n1:layout_height="wrap_content" n1:text="Disable Domain Verification:" />
+                <TextView n1:textSize="13.0sp" n1:textStyle="bold" n1:textColor="@android:color/white" n1:id="@id/qme" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="5.0dip" n1:text="" n1:layout_weight="1.0" />
+            </LinearLayout>
+            <LinearLayout n1:orientation="horizontal" n1:id="@id/qmn" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="5.0dip">
+                <TextView n1:textSize="13.0sp" n1:textColor="@android:color/white" n1:gravity="right" n1:layout_width="110.0dip" n1:layout_height="wrap_content" n1:text="Enable IAP Mock:" />
+                <TextView n1:textSize="13.0sp" n1:textStyle="bold" n1:textColor="@android:color/white" n1:id="@id/qmm" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="5.0dip" n1:text="" n1:layout_weight="1.0" />
+            </LinearLayout>
+            <LinearLayout n1:orientation="horizontal" n1:id="@id/qna" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="5.0dip">
+                <TextView n1:textSize="13.0sp" n1:textColor="@android:color/white" n1:gravity="right" n1:layout_width="110.0dip" n1:layout_height="wrap_content" n1:text="Enable Subscription Mock:" />
+                <TextView n1:textSize="13.0sp" n1:textStyle="bold" n1:textColor="@android:color/white" n1:id="@id/qn_" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="5.0dip" n1:text="" n1:layout_weight="1.0" />
+            </LinearLayout>
+            <LinearLayout n1:orientation="horizontal" n1:id="@id/qml" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="5.0dip">
+                <TextView n1:textSize="13.0sp" n1:textColor="@android:color/white" n1:gravity="right" n1:layout_width="110.0dip" n1:layout_height="wrap_content" n1:text="Enable IAA Mock:" />
+                <TextView n1:textSize="13.0sp" n1:textStyle="bold" n1:textColor="@android:color/white" n1:id="@id/qmk" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="5.0dip" n1:text="" n1:layout_weight="1.0" />
+            </LinearLayout>
+            <TextView n1:textSize="13.0sp" n1:textColor="@android:color/white" n1:id="@id/qmc" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="5.0dip" n1:text="Client Cache: N/A" />
+            <TextView n1:textSize="13.0sp" n1:textColor="@android:color/white" n1:id="@id/qmq" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        </LinearLayout>
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|top" n1:id="@id/qmo" n1:layout_width="10.0dip" n1:layout_height="10.0dip" n1:layout_marginTop="5.0dip" n1:contentDescription="operation_close" n1:layout_marginEnd="5.0dip" gdn="@raw/icon_x_mark" ggv="@android:color/white" />
+    </FrameLayout>
+</X.13E0>

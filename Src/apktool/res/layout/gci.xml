@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/o8u" n1:padding="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.039t n1:id="@id/d8j" n1:layout_width="40.0dip" n1:layout_height="40.0dip" c62="sac" c66="sac" gbo="y5i" />
+    <com.bytedance.tux.input.TuxTextView n1:id="@id/r8f" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:layout_marginStart="8.0dip" c61="@id/d8j" c66="sac" gcz="bjs" />
+    <X.10Pw n1:id="@id/vck" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:layout_marginStart="8.0dip" c61="@id/d8j" c65="@id/r8f" />
+    <X.10ep n1:textColor="?a30" n1:id="@id/text" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" n1:textDirection="locale" n1:layout_marginStart="8.0dip" bls="5" c5j="sac" c61="@id/d8j" c65="@id/vck" gcz="bjq" />
+    <com.bytedance.tux.input.TuxTextView n1:id="@id/boh" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="5.0dip" n1:layout_marginStart="8.0dip" c61="@id/d8j" c65="@id/text" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a38" n1:id="@id/hc6" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginStart="8.0dip" c61="@id/d8j" c65="@id/boh" gcz="bk_" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a1g" n1:id="@id/io0" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="8.0dip" c5b="@id/hc6" c61="@id/hc6" gcz="bka" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a38" n1:id="@id/or5" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="4.0dip" c5d="@id/oqt" c5k="@id/oqt" c66="@id/oqt" gcz="bk_" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/oqt" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginTop="6.0dip" c5j="sac" c65="@id/boh" gdn="@raw/icon_heart" ggv="?a33" />
+</androidx.constraintlayout.widget.ConstraintLayout>

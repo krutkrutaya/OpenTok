@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:background="@drawable/em7" n1:paddingTop="20.0dip" n1:paddingBottom="50.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/ix5" n1:layout_width="fill_parent" n1:layout_height="58.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginHorizontal="16.0dip">
+        <X.0353 n1:id="@id/ix3" n1:layout_width="48.0dip" n1:layout_height="48.0dip" bc0="ff9" frv="12.0dip" />
+        <LinearLayout n1:orientation="vertical" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:layout_marginStart="12.0dip">
+            <X.030i n1:textColor="?che" n1:ellipsize="end" n1:id="@id/ix7" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:singleLine="true" style="@style/a_n" />
+            <X.030i n1:textColor="?cfu" n1:ellipsize="end" n1:id="@id/ix4" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:singleLine="true" style="@style/aa1" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip">
+        <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/vw4" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="52.0dip" n1:paddingHorizontal="16.0dip">
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_width="20.0dip" n1:layout_height="20.0dip" bzt="?e0o" c0a="?che" />
+            <X.030i n1:textColor="?che" n1:ellipsize="end" n1:paddingTop="6.0dip" n1:paddingBottom="6.0dip" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="2" n1:layout_weight="1.0" n1:layout_marginStart="8.0dip" n1:paddingVertical="6.0dip" style="@style/a_o" />
+        </LinearLayout>
+        <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/vtr" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="52.0dip" n1:paddingHorizontal="16.0dip">
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_width="20.0dip" n1:layout_height="20.0dip" bzt="?evy" c0a="?che" />
+            <X.030i n1:textColor="?che" n1:ellipsize="end" n1:paddingTop="6.0dip" n1:paddingBottom="6.0dip" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="2" n1:layout_weight="1.0" n1:layout_marginStart="8.0dip" n1:paddingVertical="6.0dip" style="@style/a_o" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

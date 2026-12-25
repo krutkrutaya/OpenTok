@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <FrameLayout n1:layout_gravity="start|bottom" n1:id="@id/z5v" n1:clipChildren="false" n1:layout_width="@dimen/a73" n1:layout_height="@dimen/a73" n1:layout_marginBottom="2.0dip" n1:rotation="-8.0" n1:layout_marginStart="8.0dip"
+      xmlns:n1="http://schemas.android.com/apk/res/android">
+        <X.0Lz6 n1:id="@id/z5w" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:importantForAccessibility="no" bc0="ff9" fn6="@drawable/cf7" fn7="ff9" frv="@dimen/d6" />
+        <ImageView n1:layout_gravity="center" n1:id="@id/z5r" n1:layout_width="@dimen/a6x" n1:layout_height="@dimen/a6w" n1:layout_marginTop="@dimen/a6v" n1:src="@drawable/dd9" n1:scaleType="fitXY" n1:importantForAccessibility="no" />
+    </FrameLayout>
+    <FrameLayout n2:layout_gravity="end|bottom" n2:id="@id/z5u" n2:clipChildren="false" n2:layout_width="@dimen/a73" n2:layout_height="@dimen/a73" n2:layout_marginBottom="2.0dip" n2:rotation="8.0" n2:layout_marginEnd="8.0dip"
+      xmlns:n2="http://schemas.android.com/apk/res/android">
+        <X.0Lz6 n2:id="@id/z5o" n2:layout_width="fill_parent" n2:layout_height="fill_parent" n2:importantForAccessibility="no" bc0="ff9" fn6="@drawable/cf7" fn7="ff9" frv="@dimen/d6" />
+        <ImageView n2:layout_gravity="center" n2:id="@id/z5q" n2:layout_width="@dimen/a6x" n2:layout_height="@dimen/a6w" n2:layout_marginTop="@dimen/a6v" n2:src="@drawable/dd9" n2:scaleType="fitXY" n2:importantForAccessibility="no" />
+    </FrameLayout>
+    <FrameLayout n3:layout_gravity="center|top" n3:id="@id/z5t" n3:clipChildren="false" n3:layout_width="@dimen/a70" n3:layout_height="@dimen/a70" n3:rotation="2.0"
+      xmlns:n3="http://schemas.android.com/apk/res/android">
+        <X.0Lz6 n3:id="@id/z5n" n3:layout_width="fill_parent" n3:layout_height="fill_parent" n3:importantForAccessibility="no" bc0="ff9" fn6="@drawable/cf7" fn7="ff9" />
+        <ImageView n3:layout_gravity="center" n3:id="@id/z5p" n3:layout_width="@dimen/a6u" n3:layout_height="@dimen/a6t" n3:layout_marginTop="@dimen/a6v" n3:src="@drawable/dd9" n3:scaleType="fitXY" n3:importantForAccessibility="no" />
+    </FrameLayout>
+</merge>

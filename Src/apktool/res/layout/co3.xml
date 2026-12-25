@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="?a0z" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/r9c" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c66="sac" />
+    <FrameLayout n1:id="@id/m12" n1:background="?a0z" n1:paddingTop="24.0dip" n1:paddingBottom="24.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c65="@id/r9c">
+        <com.bytedance.lighten.loader.SmartImageView n1:layout_gravity="center" n1:id="@id/n_b" n1:layout_width="96.0dip" n1:layout_height="96.0dip" n1:importantForAccessibility="no" frv="@dimen/d7" />
+    </FrameLayout>
+    <androidx.recyclerview.widget.RecyclerView n1:id="@id/wj7" n1:background="?a11" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:overScrollMode="never" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" c5e="@id/edw" c65="@id/m12" />
+    <X.031L n1:id="@id/edw" n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:layout_marginBottom="32.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5d="sac" gc6="true" gc9="o7y" gca="ufs" />
+    <FrameLayout n1:id="@id/qp_" n1:background="?a0z" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <ImageView n1:id="@id/qp9" n1:layout_width="104.0dip" n1:layout_height="48.0dip" n1:layout_marginBottom="16.0dip" n1:src="@drawable/cqt" n1:scaleType="fitCenter" n1:contentDescription="vconsole icon" n1:layout_marginEnd="16.0dip" c5e="@id/edw" c5j="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

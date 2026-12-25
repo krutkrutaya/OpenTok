@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="@color/a_5" n1:focusable="true" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="29.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textColor="@color/a9z" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/tv_alert_message_name" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:layout_marginStart="16.0dip" c62="sac" c66="sac" style="@style/a_j" />
+    <View n1:id="@id/voj" n1:background="@drawable/exz" n1:visibility="gone" n1:layout_width="8.0dip" n1:layout_height="8.0dip" n1:layout_marginStart="2.0dip" c61="@id/tv_alert_message_name" c66="@id/tv_alert_message_name" />
+    <X.0388 n1:id="@id/zso" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginRight="14.0dip" n1:checked="true" n1:layout_marginEnd="14.0dip" c5j="sac" c66="sac" />
+    <X.030i n1:textSize="11.0sp" n1:textColor="@color/a8c" n1:id="@id/tv_alert_message_describe" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginHorizontal="16.0dip" c62="sac" c65="@id/tv_alert_message_name" />
+    <View n1:id="@id/v_alert_message_line" n1:background="?g9t" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="1.0px" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginHorizontal="16.0dip" c62="sac" c65="@id/tv_alert_message_describe" />
+</androidx.constraintlayout.widget.ConstraintLayout>

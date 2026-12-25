@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/title_bar" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    <FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <X.033T n1:id="@id/x6a" n1:layout_width="fill_parent" n1:layout_height="40.0dip" g1_="?a30" g1e="2.0dip" g1i="wqy" g1l="12.0dip" g1m="12.0dip" />
+            <View n1:id="@id/orn" n1:background="?oc" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+            <X.0BV8 n1:id="@id/x6d" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        </LinearLayout>
+        <X.05hh n1:id="@id/r4m" n1:background="?cb" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" gec="k2n" />
+    </FrameLayout>
+</LinearLayout>

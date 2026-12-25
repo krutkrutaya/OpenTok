@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0vU0 n1:orientation="vertical" n1:background="@android:color/transparent" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/mbd" n1:background="@drawable/cbm" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="20.0dip" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" n1:elevation="6.0dip" n1:clipToOutline="true">
+        <LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/title_tv" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" n1:layout_marginStart="24.0dip" n1:layout_marginEnd="24.0dip" gcz="bjw" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="center" n1:id="@id/zh8" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:layout_marginStart="24.0dip" n1:layout_marginEnd="24.0dip" gcz="bk_" />
+            <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="38.0dip" n1:layout_marginTop="10.0dip" n1:layout_marginBottom="10.0dip">
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a35" n1:gravity="center" n1:id="@id/el2" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0" gcz="bka" />
+                <View n1:layout_gravity="center_vertical" n1:background="?a1e" n1:layout_width="1.0dip" n1:layout_height="24.0dip" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/efy" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:text="@null" n1:layout_weight="1.0" gcz="bka" />
+                <View n1:layout_gravity="center_vertical" n1:background="?a1e" n1:layout_width="1.0dip" n1:layout_height="24.0dip" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/edb" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:text="@null" n1:layout_weight="1.0" gcz="bka" />
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+</X.0vU0>

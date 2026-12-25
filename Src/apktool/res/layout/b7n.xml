@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/topBrandIcon" n1:layout_width="12.0dip" n1:layout_height="12.0dip" c5d="@id/e_6" c62="sac" c66="@id/e_6" />
+    <X.1L2W n1:textColor="?a30" n1:id="@id/e_6" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="TOP BRAND" n1:layout_marginStart="4.0dip" c5e="@id/e_5" c61="@id/topBrandIcon" c66="sac" gcz="bka" />
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/topBrandChevron" n1:visibility="gone" n1:layout_width="4.0dip" n1:layout_height="7.0dip" n1:layout_marginBottom="1.0dip" n1:layout_marginStart="4.0dip" c5d="@id/e_6" c61="@id/e_6" c66="@id/e_6" />
+    <X.1L2W n1:textColor="?a30" n1:id="@id/e_5" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="DERMATOLOGICAL DERMM" n1:maxLines="1" n1:letterSpacing="0.3" c5d="@id/e59" c62="@id/e_6" c65="@id/e_6" gcz="bku" />
+</androidx.constraintlayout.widget.ConstraintLayout>

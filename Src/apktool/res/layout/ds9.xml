@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/video_player_root_container" n1:background="?a0g" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/gp2" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <X.0fqI n1:id="@id/video_player" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginBottom="@dimen/vl" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+            <X.0367 n1:textColor="?a22" n1:id="@id/bpi" n1:layout_width="fill_parent" n1:layout_height="44.0dip" n1:layout_marginLeft="@dimen/vi" n1:layout_marginRight="@dimen/vi" n1:layout_marginBottom="@dimen/w5" n1:text="@null" n1:layout_marginHorizontal="@dimen/vi" c5d="sac" c5j="sac" c62="sac" style="@style/a8l" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </FrameLayout>
+    <include layout="@layout/dv4" />
+    <include layout="@layout/dv5" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/ljs" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/edt" n1:layout_width="@dimen/vv" n1:layout_height="@dimen/vv" n1:importantForAccessibility="no" n1:layout_marginStart="16.0dip" bzt="?d86" c0a="?a0p" c62="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

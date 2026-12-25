@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView n1:layout_width="fill_parent" n1:layout_height="wrap_content" bj2="@android:color/transparent" bj4="10.0dip" bot="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:background="@drawable/b3_" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <RelativeLayout n1:orientation="horizontal" n1:background="@drawable/b3b" n1:layout_width="fill_parent" n1:layout_height="110.0dip">
+            <FrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <androidx.appcompat.widget.AppCompatImageView n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:layout_marginLeft="12.0dip" n1:layout_marginTop="11.0dip" n1:layout_marginBottom="11.0dip" n1:scaleType="fitXY" n1:adjustViewBounds="false" n1:layout_marginStart="12.0dip" fx5="@drawable/b3k" />
+            </FrameLayout>
+            <TextView n1:textSize="52.0sp" n1:typeface="sans" n1:textColor="@color/hc" n1:gravity="center" n1:id="@id/gjf" n1:visibility="invisible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_centerInParent="true" n1:fontFamily="sans-serif-light" />
+            <ProgressBar n1:id="@id/uu3" n1:layout_width="wrap_content" n1:layout_height="0.0dip" n1:layout_alignTop="@id/gjf" n1:layout_alignBottom="@id/gjf" n1:layout_centerInParent="true" n1:layout_centerHorizontal="true" n1:layout_centerVertical="true" />
+        </RelativeLayout>
+        <TextView n1:id="@id/g29" n1:layout_marginLeft="90.0dip" n1:layout_marginTop="18.0dip" n1:layout_marginRight="90.0dip" n1:text="@null" n1:layout_marginStart="90.0dip" n1:layout_marginEnd="90.0dip" style="@style/abw" />
+        <TextView n1:textStyle="bold" n1:gravity="center_horizontal" n1:id="@id/g2_" n1:layout_width="fill_parent" n1:layout_marginTop="12.0dip" n1:text="@null" n1:layout_marginStart="0.0dip" n1:layout_marginEnd="0.0dip" style="@style/abw" />
+        <TextView n1:id="@id/g26" n1:layout_marginTop="12.0dip" style="@style/abw" />
+        <FrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="17.0dip" n1:layout_marginBottom="17.0dip">
+            <Button n1:textSize="18.0sp" n1:typeface="sans" n1:textStyle="bold" n1:textColor="@color/h4" n1:layout_gravity="center_horizontal" n1:id="@id/f5v" n1:background="@drawable/b3a" n1:focusable="true" n1:clickable="true" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minWidth="200.0dip" n1:text="@android:string/cancel" n1:textAllCaps="true" n1:fontFamily="sans-serif-medium" />
+        </FrameLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/wfw" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/touch_outside" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+    <RelativeLayout n1:id="@id/gqa" n1:background="@drawable/fbk" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxHeight="487.0dip">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/title_container" n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:layout_alignParentTop="true">
+            <X.030i n1:textSize="17.0sp" n1:textColor="@color/cy" n1:id="@id/title_tv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" bxt="e04" c5d="sac" c5j="sac" c5w="sac" c60="sac" c62="sac" c66="sac" style="@style/a_h" />
+            <RelativeLayout n1:id="@id/title_container_new" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c62="sac" c66="sac">
+                <FrameLayout n1:gravity="center_vertical" n1:layout_gravity="end|center" n1:id="@id/vg_select_all" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_centerVertical="true" n1:layout_alignParentEnd="true">
+                    <X.036b n1:textSize="14.0sp" n1:textColor="?a33" n1:gravity="center_vertical" n1:layout_gravity="end|center" n1:id="@id/ve5" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:checked="false" n1:text="@null" n1:paddingStart="4.0dip" n1:layout_marginEnd="16.0dip" style="@style/a9z" />
+                </FrameLayout>
+                <X.030i n1:textSize="17.0sp" n1:textColor="?a30" n1:ellipsize="end" n1:layout_gravity="start|center" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:lines="1" n1:layout_centerVertical="true" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" n1:layout_toStartOf="@id/vg_select_all" bxt="e04" style="@style/a_h" />
+            </RelativeLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <View n1:id="@id/hyn" n1:background="@color/a04" n1:layout_width="fill_parent" n1:layout_height="1.0dip" n1:layout_alignBottom="@id/title_container" c5w="sac" />
+        <X.034Y n1:gravity="center" n1:layout_gravity="center" n1:id="@id/wj0" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="54.0dip" n1:layout_below="@id/hyn" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" />
+    </RelativeLayout>
+</LinearLayout>

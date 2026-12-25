@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/gsd" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/icf" n1:background="@drawable/bsx" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5e="@id/trackPanelContainer" />
+    <FrameLayout n1:id="@id/trackPanelContainer" n1:layout_width="fill_parent" n1:layout_height="182.0dip" c5e="@id/icg" />
+    <View n1:id="@id/e5a" n1:layout_width="fill_parent" n1:layout_height="64.0dip" c5d="sac" c5j="sac" c62="sac" />
+    <X.1WbI n1:id="@id/icg" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="64.0dip" c5d="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

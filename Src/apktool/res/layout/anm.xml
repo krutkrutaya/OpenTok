@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.tux.widget.RadiusLayout n1:background="?a2y" n1:layout_width="fill_parent" n1:layout_height="50.0dip" n1:layout_marginTop="12.0dip" bpb="@dimen/d0" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/ewg" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="12.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/evp" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:maxLines="2" n1:layout_weight="1.0" n1:textAlignment="viewStart" n1:layout_marginEnd="12.0dip" gcz="bka" />
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/evk" n1:layout_width="28.0dip" n1:layout_height="fill_parent" n1:layout_marginRight="4.0dip">
+            <X.039s n1:id="@id/evl" n1:layout_width="14.0dip" n1:layout_height="14.0dip" be8="@drawable/c8i" c5d="sac" c5j="sac" c66="sac" fry="?a2y" fs0="1.0dip" />
+            <X.039s n1:id="@id/evm" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:layout_marginEnd="7.0dip" be8="@drawable/c8i" c5d="sac" c5j="@id/evl" c66="sac" fry="?a2y" fs0="1.0dip" />
+            <X.039s n1:id="@id/evn" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:layout_marginEnd="14.0dip" be8="@drawable/c8i" c5d="sac" c5j="@id/evl" c66="sac" fry="?a2y" fs0="1.0dip" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <X.031h n1:id="@id/evj" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="4.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a38" n1:gravity="end|center" n1:id="@id/evo" n1:layout_width="40.0dip" n1:layout_height="wrap_content" gcz="bka" />
+    </LinearLayout>
+</com.bytedance.tux.widget.RadiusLayout>

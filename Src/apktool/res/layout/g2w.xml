@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/tako_user_container" n1:layout_width="150.0dip" n1:layout_height="200.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.039t n1:id="@id/n74" n1:layout_width="70.0dip" n1:layout_height="70.0dip" n1:layout_marginTop="10.0dip" c5j="sac" c62="sac" c66="sac" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/tvNickName" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:maxWidth="124.0dip" n1:maxLines="1" n1:layout_marginStart="@dimen/vi" n1:layout_marginEnd="@dimen/vi" c5j="sac" c62="sac" c65="@id/n74" gcz="bk_" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/tvUserName" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:maxWidth="124.0dip" n1:maxLines="1" n1:layout_marginStart="@dimen/vi" n1:layout_marginEnd="@dimen/vi" c5j="sac" c62="sac" c65="@id/tvNickName" gcz="bkg" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/tvFollowerCount" n1:paddingTop="1.0dip" n1:paddingBottom="1.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:minHeight="13.0dip" n1:maxLines="1" n1:paddingStart="4.0dip" n1:paddingEnd="4.0dip" c5j="sac" c62="sac" c65="@id/tvUserName" gcz="bkg" />
+    <com.ss.android.ugc.aweme.relation.follow.ui.RelationButton n1:textColor="?f6" n1:id="@id/vrm" n1:layout_width="126.0dip" n1:layout_height="wrap_content" n1:layout_marginBottom="10.0dip" n1:text="Follow" c5d="sac" c5j="sac" c62="sac" gc9="ydc" gca="ufs" />
+</androidx.constraintlayout.widget.ConstraintLayout>

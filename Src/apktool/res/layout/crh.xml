@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/l2_" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.05UU n1:id="@id/viewpager" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <X.05rj n1:layout_gravity="bottom" n1:id="@id/q3s" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="@dimen/a8j" />
+    <include layout="@layout/crx" />
+    <ViewStub n1:id="@id/bwf" n1:layout="@layout/bku" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ViewStub n1:id="@id/bw7" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ViewStub n1:id="@id/bwd" n1:layout="@layout/cri" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ViewStub n1:id="@id/gh4" n1:layout="@layout/blw" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ViewStub n1:id="@id/mmq" n1:layout="@layout/dte" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <View n1:layout_gravity="bottom" n1:id="@id/ida" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="@dimen/vd" />
+</FrameLayout>

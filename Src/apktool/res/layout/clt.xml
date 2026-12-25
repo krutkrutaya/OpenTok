@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="@drawable/fps" n1:padding="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0ceq n1:id="@id/cover" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:layout_marginStart="8.0dip" c5d="sac" c62="sac" c66="sac" fuf="?a1f" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/m18" n1:background="@drawable/bvi" n1:visibility="gone" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:importantForAccessibility="no" c5d="@id/cover" c5j="@id/cover" c62="@id/cover" c66="@id/cover" gdn="@raw/icon_video_stack_plus_fill" gdq="28.0dip" ge3="28.0dip" ggv="?a31" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5_="true" c5d="@id/cover" c5k="@id/t7m" c61="@id/cover" c66="@id/cover" c68="s6t">
+        <com.bytedance.tux.input.TuxTextView n1:ellipsize="end" n1:id="@id/r8f" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="2" n1:layout_marginStart="12.0dip" bx2="0.0" c5_="true" c5e="@id/desc" c5j="sac" c5t="s6t" c62="sac" c66="sac" gcz="bjw" gey="12.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/desc" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:text="@null" n1:maxLines="2" n1:layout_marginStart="12.0dip" bx2="0.0" c5_="true" c5d="sac" c5j="sac" c5t="s6t" c62="sac" c65="@id/r8f" gcz="bk_" gey="12.0dip" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/t7m" n1:padding="2.0dip" n1:layout_width="22.0dip" n1:layout_height="22.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="12.0dip" c5d="@id/cover" c5j="sac" c66="@id/cover" gdn="@raw/icon_plus_small" ggv="?a32" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a22" n1:id="@id/APKTOOL_DUPLICATE_id_0x7f0a82d5" n1:paddingLeft="6.0dip" n1:paddingTop="1.5dip" n1:paddingRight="6.0dip" n1:paddingBottom="1.5dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginEnd="4.0dip" n1:paddingHorizontal="6.0dip" n1:paddingVertical="1.5dip" c5d="sac" c5k="@id/t7m" c66="sac" gcz="bks" />
+</androidx.constraintlayout.widget.ConstraintLayout>

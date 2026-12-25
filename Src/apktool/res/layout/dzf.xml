@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:theme="@style/yz" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.01de n1:layout_gravity="start|top" n1:id="@id/pz7" n1:layout_width="270.0dip" n1:layout_height="270.0dip" n1:layout_marginTop="11.0dip" n1:alpha="0.5" n1:importantForAccessibility="no" n1:layout_marginStart="-91.0dip" fc2="false" fcc="true" />
+    <X.01de n1:layout_gravity="start|top" n1:id="@id/pz6" n1:layout_width="270.0dip" n1:layout_height="270.0dip" n1:layout_marginTop="96.0dip" n1:alpha="0.5" n1:importantForAccessibility="no" n1:layout_marginStart="216.0dip" fc2="false" fcc="true" />
+    <LinearLayout n1:gravity="center_horizontal" n1:layout_gravity="top" n1:orientation="vertical" n1:id="@id/rfu" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="119.0dip" n1:paddingStart="64.0dip" n1:paddingEnd="64.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/tv_new_user_guide_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@string/ttlive_multiguest_HangoutTab_newuser_mask_title" n1:paddingStart="8.0dip" n1:paddingEnd="8.0dip" gcz="bk0" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:gravity="center" n1:id="@id/tv_new_user_guide_subtitle" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:text="@string/ttlive_multiguest_HangoutTab_newuser_mask_subtext" gcz="bka" />
+    </LinearLayout>
+</FrameLayout>

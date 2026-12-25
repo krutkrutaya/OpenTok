@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:theme="@style/yz" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:id="@id/s_2" n1:background="@drawable/djy" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:layout_alignParentBottom="true">
+        <RelativeLayout n1:id="@id/isu" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/m4v" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="18.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="16.0dip" n1:layout_alignParentEnd="true" gdn="@raw/icon_keyboard_chevron_down_obtuse" ggv="?a30" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/m4y" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="18.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="16.0dip" n1:layout_alignParentEnd="true" gdn="@raw/icon_tick_fill" ggv="?a30" />
+            <X.0311 n1:textSize="16.0dip" n1:textColor="?a30" n1:gravity="center_vertical" n1:id="@id/isy" n1:background="@drawable/djx" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:maxHeight="60.0dip" n1:minHeight="40.0dip" n1:hint="@null" n1:paddingStart="8.0dip" n1:paddingEnd="8.0dip" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" gcz="bjv" />
+            <View n1:id="@id/q9m" n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:layout_toStartOf="@id/m4v" />
+        </RelativeLayout>
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/oht" n1:paddingTop="4.0dip" n1:paddingBottom="4.0dip" n1:layout_width="fill_parent" n1:layout_height="52.0dip">
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/mi4" n1:layout_width="52.0dip" n1:layout_height="52.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_block" gdq="20.0dip" ge3="20.0dip" ggv="?a30" />
+            <View n1:id="@id/osq" n1:background="?a30" n1:focusableInTouchMode="true" n1:layout_width="0.5dip" n1:layout_height="24.0dip" n1:layout_marginTop="14.0dip" n1:alpha="0.2" />
+            <com.ss.android.ugc.tools.view.style.StyleTabLayout n1:id="@id/template_tab" n1:fadingEdgeLength="30.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="4.0dip" n1:requiresFadingEdge="horizontal" n1:layout_marginStart="0.0dip" g0z="@android:color/transparent" g14="jxf" g1_="?f6" g1e="0.0dip" g1h="30.0dip" g1i="wqy" g1l="0.0dip" g1m="0.0dip" g5r="@style/a3q" />
+        </LinearLayout>
+        <RelativeLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <androidx.viewpager.widget.ViewPager n1:id="@id/viewpager" n1:layout_width="fill_parent" n1:layout_height="200.0dip" />
+            <RelativeLayout n1:id="@id/w3u" n1:layout_width="fill_parent" n1:layout_height="200.0dip">
+                <LinearLayout n1:orientation="horizontal" n1:id="@id/w45" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="130.0dip" n1:layout_centerInParent="true">
+                    <com.bytedance.tux.icon.TuxIconView n1:id="@id/w3r" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:layout_marginTop="1.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_arrow_clockwise" ggv="?a30" />
+                    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/w41" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="5.0dip" gcz="bke" />
+                </LinearLayout>
+                <X.05hh n1:layout_gravity="center_vertical" n1:id="@id/text_template_loading_status" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginBottom="130.0dip" />
+            </RelativeLayout>
+        </RelativeLayout>
+    </LinearLayout>
+    <LinearLayout n1:id="@id/o6e" n1:layout_width="wrap_content" n1:layout_height="40.0dip" n1:layout_above="@id/s_2">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a0s" n1:gravity="center_vertical" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:text="@null" n1:alpha="0.6" n1:layout_marginStart="16.0dip" gcz="bkg" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/o6d" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:alpha="0.6" n1:importantForAccessibility="no" n1:layout_marginStart="4.0dip" gdn="@raw/icon_lemon8" gdw="true" ggv="?a30" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/rga" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:alpha="0.6" n1:importantForAccessibility="no" n1:layout_marginStart="4.0dip" gdn="@raw/icon_chevron_right_ltr" ggv="?a30" />
+    </LinearLayout>
+    <View n1:id="@id/q9n" n1:background="?a30" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:alpha="0.5" />
+</RelativeLayout>

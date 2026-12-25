@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat n1:gravity="center_horizontal" n1:orientation="horizontal" n1:id="@id/hj2" n1:background="@drawable/b4_" n1:focusable="true" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" n1:layout_marginBottom="24.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" n1:screenReaderFocusable="true" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/hj1" n1:focusable="false" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="12.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_trash_bin" ggv="?a30" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_gravity="center" n1:id="@id/hj3" n1:focusable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="12.0dip" n1:text="@null" n1:importantForAccessibility="no" n1:layout_marginStart="4.0dip" gcz="bjs" />
+</androidx.appcompat.widget.LinearLayoutCompat>

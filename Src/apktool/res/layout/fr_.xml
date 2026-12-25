@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/vlt" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.creativex.recorder.gesture.api.VideoRecordGestureLayout n1:id="@id/kuf" n1:saveEnabled="false" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <FrameLayout n1:id="@id/vly" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <FrameLayout n1:id="@id/vlg" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <FrameLayout n1:id="@id/vla" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <FrameLayout n1:id="@id/vli" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <FrameLayout n1:id="@id/vlx" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <X.01de n1:layout_gravity="center" n1:id="@id/ffr" n1:visibility="gone" n1:layout_width="100.0dip" n1:layout_height="100.0dip" fc2="true" fcc="true" fce="@raw/tux_lottie_common_creation_ailoading_oral_large" />
+    </com.bytedance.creativex.recorder.gesture.api.VideoRecordGestureLayout>
+</FrameLayout>

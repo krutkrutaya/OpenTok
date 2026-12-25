@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0Sch n1:textColor="?g9u" n1:gravity="center" n1:layout_gravity="start|bottom" n1:id="@id/qhf" n1:background="@drawable/e5b" n1:paddingLeft="6.0dip" n1:paddingRight="6.0dip" n1:visibility="invisible" n1:layout_width="wrap_content" n1:layout_height="24.0dip" n1:text="@null" n1:includeFontPadding="false" n1:paddingStart="6.0dip" n1:paddingEnd="6.0dip" n1:layout_marginStart="@dimen/b6f" style="@style/aa0" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android" />

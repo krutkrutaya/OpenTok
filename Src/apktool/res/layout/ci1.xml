@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:id="@id/volume_panel_layout" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="20.0dip" n1:layout_marginBottom="20.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.05hh n1:layout_gravity="center_vertical" n1:id="@id/iu9" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_centerInParent="true" />
+    <androidx.recyclerview.widget.RecyclerView n1:layout_gravity="center_vertical" n1:id="@id/vo3" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_centerInParent="true" />
+</RelativeLayout>

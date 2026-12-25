@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:layout_width="wrap_content" n1:layout_height="17.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/lyr" n1:visibility="gone" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:layout_marginEnd="4.0dip" gdn="@raw/icon_truck_moving_ltr" ggv="?a3_" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a3_" n1:id="@id/title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bke" />
+    <View n1:background="?oa" n1:layout_width="1.0dip" n1:layout_height="11.0dip" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="7.0dip" />
+</LinearLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.1Wb5 n1:id="@id/kuc" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:keepScreenOn="true" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:layout_gravity="center" n1:id="@id/cjr" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <X.0ptE n1:layout_gravity="center" n1:id="@id/texture_view" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <X.030b n1:id="@id/nzv" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" bc0="k28" />
+    <ImageView n1:layout_gravity="center" n1:id="@id/hjb" n1:visibility="gone" n1:layout_width="120.0dip" n1:layout_height="120.0dip" n1:src="@drawable/c6i" />
+    <X.033s n1:layout_gravity="center" n1:id="@id/pur" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+    <ViewStub n1:id="@id/view_stub_live_photo_switch" n1:layout="@layout/ixp" n1:inflatedId="@id/p8e" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+</X.1Wb5>

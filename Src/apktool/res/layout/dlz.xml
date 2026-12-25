@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:id="@id/vts" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="60.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/ngy" n1:layout_width="63.25dip" n1:layout_height="63.25dip" n1:layout_marginTop="-14.629974dip" n1:layout_marginStart="9.369995dip" />
+    <X.0btG n1:id="@id/nk6" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:layout_marginTop="20.0dip" n1:layout_marginStart="43.0dip" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/ly9" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:layout_marginTop="29.0dip" n1:rotation="15.0" n1:importantForAccessibility="no" n1:layout_marginStart="52.0dip" gdn="@raw/icon_color_ai_priority" gdq="18.0dip" ge3="18.0dip" />
+    <X.031L n1:textSize="14.0dip" n1:id="@id/tv_remove" n1:paddingLeft="12.0dip" n1:paddingRight="12.0dip" n1:layout_width="wrap_content" n1:layout_height="32.0dip" n1:text="@null" n1:layout_centerVertical="true" n1:layout_marginEnd="12.0dip" n1:layout_alignParentEnd="true" n1:paddingHorizontal="12.0dip" gc6="true" gca="x7g" />
+    <com.bytedance.tux.input.TuxTextView n1:id="@id/tv_select_photo" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_centerVertical="true" n1:layout_marginStart="80.0dip" n1:layout_marginEnd="8.0dip" n1:layout_toStartOf="@id/tv_remove" gcz="bk_" />
+</RelativeLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/m7m" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:id="@id/m7k" n1:padding="4.0dip" n1:layout_width="88.0dip" n1:layout_height="145.0dip">
+        <FrameLayout n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginBottom="4.0dip" n1:layout_weight="1.0">
+            <ImageView n1:id="@id/m7l" n1:background="@drawable/cbg" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:foreground="@drawable/cbg" n1:scaleType="centerCrop" n1:contentDescription="Android Logo" n1:clipToOutline="true" />
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/m7n" n1:visibility="gone" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_play_fill" gdw="true" ggv="?a0p" />
+        </FrameLayout>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="11.0dip" n1:text="@null" gcz="bkh" gey="10.0dip" />
+    </LinearLayout>
+</FrameLayout>

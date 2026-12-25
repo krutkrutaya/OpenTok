@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1OWO n1:id="@id/pbb" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?ie" n1:gravity="center" n1:id="@id/owf" n1:background="@drawable/cjy" n1:paddingLeft="12.0dip" n1:paddingRight="12.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="36.0dip" n1:text="@null" n1:layout_marginEnd="16.0dip" n1:paddingHorizontal="12.0dip" c5d="@id/l2p" c5j="sac" c66="@id/l2p" gcz="bjs" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="end|center" n1:id="@id/p3h" n1:background="@drawable/aug" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="36.0dip" n1:text="@null" n1:drawablePadding="4.0dip" n1:paddingStart="10.0dip" n1:paddingEnd="12.0dip" n1:layout_marginEnd="16.0dip" c5d="@id/l2p" c5j="sac" c66="@id/l2p" gcz="bjs" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/pf9" n1:layout_width="fill_parent" n1:layout_height="36.0dip" n1:layout_marginBottom="28.0dip" n1:layout_marginEnd="18.0dip" c5d="sac" c5j="sac" c62="sac">
+        <ImageView n1:id="@id/pbd" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5j="sac" />
+        <ImageView n1:id="@id/lx6" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="12.0dip" c5d="sac" c5k="@id/pbd" c6s="0.0dip" />
+        <ImageView n1:id="@id/lx5" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="12.0dip" c5d="sac" c5k="@id/lx6" c6s="0.0dip" />
+        <X.0ntC n1:id="@id/pf8" n1:visibility="gone" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:layout_marginEnd="12.0dip" c5d="sac" c5k="@id/lx5" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="end|center" n1:id="@id/pbc" n1:background="@drawable/aug" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="36.0dip" n1:text="@null" n1:drawablePadding="4.0dip" n1:alpha="0.34" n1:paddingStart="10.0dip" n1:paddingEnd="12.0dip" n1:layout_marginStart="16.0dip" c5d="sac" c62="sac" gcz="bjs" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="end|center" n1:id="@id/p3g" n1:background="@drawable/aug" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="36.0dip" n1:text="@null" n1:drawablePadding="4.0dip" n1:paddingStart="10.0dip" n1:paddingEnd="12.0dip" n1:layout_marginStart="12.0dip" c5d="@id/pbc" c61="@id/pbc" c66="@id/pbc" gcz="bjs" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.034a n1:layout_gravity="center" n1:id="@id/pu_" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <X.05hh n1:id="@id/vuy" n1:background="?a0g" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" b8i="?f6" />
+    <ImageView n1:id="@id/l2p" n1:padding="8.0dip" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:layout_marginTop="46.0dip" n1:src="@drawable/coy" n1:contentDescription="close page" n1:layout_marginStart="8.0dip" c62="sac" c66="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

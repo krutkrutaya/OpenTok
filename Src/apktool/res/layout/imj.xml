@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView n1:layout_width="fill_parent" n1:layout_height="0.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/k1q" n1:background="@drawable/e7z" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <ImageView n1:id="@id/lx0" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:layout_marginLeft="8.0dip" n1:src="@drawable/et2" n1:layout_marginStart="8.0dip" c5d="@id/title" c62="sac" c66="@id/title" />
+            <X.030i n1:textColor="?g9k" n1:layout_gravity="center_horizontal" n1:orientation="horizontal" n1:id="@id/title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="8.0dip" n1:layout_marginTop="8.0dip" n1:text="@null" n1:layout_marginStart="8.0dip" c61="@id/lx0" c66="sac" fq3="true" style="@style/aa1" />
+            <X.030i n1:textColor="?g9k" n1:gravity="start" n1:id="@id/x6u" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="9.0dip" n1:layout_marginTop="20.0dip" n1:layout_marginRight="9.0dip" n1:text="@null" n1:layout_marginStart="9.0dip" n1:layout_marginEnd="9.0dip" c5j="sac" c61="@id/x6w" c65="@id/title" fq3="true" style="@style/aa3" />
+            <X.030i n1:textColor="?g9m" n1:gravity="start" n1:id="@id/x6v" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="9.0dip" n1:layout_marginRight="9.0dip" n1:text="@null" n1:layout_marginStart="9.0dip" n1:layout_marginEnd="9.0dip" c5j="sac" c61="@id/x6w" c65="@id/x6u" fq3="true" style="@style/aa5" />
+            <ImageView n1:id="@id/x6w" n1:layout_width="32.0dip" n1:layout_height="29.0dip" n1:layout_marginLeft="12.0dip" n1:src="@drawable/fco" n1:layout_marginStart="12.0dip" c5d="@id/x6v" c5k="@id/x6u" c62="sac" c66="@id/x6u" />
+            <X.030i n1:textColor="?g9k" n1:gravity="start" n1:id="@id/third_step_content" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="9.0dip" n1:layout_marginTop="20.0dip" n1:layout_marginRight="9.0dip" n1:text="@null" n1:layout_marginStart="9.0dip" n1:layout_marginEnd="9.0dip" c5j="sac" c61="@id/third_step_img" c65="@id/x6v" fq3="true" style="@style/aa3" />
+            <X.030i n1:textColor="?g9m" n1:gravity="start" n1:id="@id/third_step_desc" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="9.0dip" n1:layout_marginRight="9.0dip" n1:text="@null" n1:layout_marginStart="9.0dip" n1:layout_marginEnd="9.0dip" c5j="sac" c61="@id/third_step_img" c65="@id/third_step_content" fq3="true" style="@style/aa5" />
+            <ImageView n1:id="@id/third_step_img" n1:layout_width="32.0dip" n1:layout_height="29.0dip" n1:layout_marginLeft="12.0dip" n1:src="@drawable/fcp" n1:layout_marginStart="12.0dip" c5d="@id/third_step_desc" c5k="@id/third_step_content" c62="sac" c66="@id/third_step_content" />
+            <View n1:layout_width="fill_parent" n1:layout_height="20.0dip" c65="@id/third_step_desc" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.03G6 n1:id="@id/xtc" n1:layout_width="fill_parent" n1:layout_height="wrap_content" b8l="?ch" c66="sac" ggf="text" />
+    <X.1USB n1:id="@id/xtd" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c65="@id/xtc" />
+    <FrameLayout n1:id="@id/v2w" n1:background="?ch" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" c5w="sac">
+        <X.031L n1:id="@id/v2x" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="12.0dip" n1:text="@null" n1:layout_marginHorizontal="16.0dip" n1:layout_marginVertical="12.0dip" gc9="o7y" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

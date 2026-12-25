@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="@drawable/cmf" n1:paddingTop="12.0dip" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="142.0dip" n1:layout_marginTop="12.0dip" n1:paddingStart="12.0dip" n1:paddingEnd="8.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="start" n1:layout_gravity="start" n1:id="@id/lh2" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxLines="2" n1:textAlignment="viewStart" n1:paddingEnd="4.0dip" n1:textFontWeight="700" c5j="sac" c62="sac" c66="sac" gcz="bk9" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:gravity="start" n1:layout_gravity="start" n1:id="@id/lh1" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:maxLines="1" n1:paddingEnd="4.0dip" n1:textFontWeight="400" c5j="sac" c62="sac" c65="@id/lh2" gcz="bkh" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/lh0" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac">
+        <X.0353 n1:gravity="center" n1:id="@id/neo" n1:padding="2.5dip" n1:layout_width="29.0dip" n1:layout_height="29.0dip" n1:importantForAccessibility="no" bc0="k2b" c5d="sac" c5k="@id/nep" c66="sac" frc="true" />
+        <X.0353 n1:gravity="center" n1:id="@id/nep" n1:background="@drawable/cnq" n1:padding="2.5dip" n1:visibility="gone" n1:layout_width="29.0dip" n1:layout_height="29.0dip" n1:importantForAccessibility="no" bc0="k2b" c5d="sac" c5k="@id/neq" c66="sac" frc="true" />
+        <X.0353 n1:gravity="center" n1:id="@id/neq" n1:background="@drawable/cnq" n1:padding="2.5dip" n1:visibility="gone" n1:layout_width="29.0dip" n1:layout_height="29.0dip" n1:importantForAccessibility="no" bc0="k2b" c5d="sac" c5k="@id/lh3" c66="sac" frc="true" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:gravity="center" n1:id="@id/lh3" n1:background="@drawable/co6" n1:visibility="gone" n1:layout_width="29.0dip" n1:layout_height="29.0dip" n1:textFontWeight="500" c5d="sac" c5j="sac" c66="sac" gcz="bkv" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

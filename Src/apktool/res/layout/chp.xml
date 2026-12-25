@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/iu5" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/jks" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="65.0dip" n1:alpha="1.0" c5j="sac" c62="sac" c66="sac">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:gravity="start" n1:id="@id/jku" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:text="Fade In" n1:layout_marginStart="20.0dip" n1:layout_marginEnd="20.0dip" c62="sac" c66="sac" gcz="bkc" />
+        <X.0QQL n1:id="@id/ypk" n1:layout_width="fill_parent" n1:layout_height="28.0dip" n1:layout_marginTop="4.0dip" n1:progress="0" n1:layout_marginStart="18.0dip" n1:layout_marginEnd="18.0dip" n1:thumbTint="?bm1" c5j="sac" c62="sac" c65="@id/jku" fgz="100" fh0="0" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:gravity="end" n1:id="@id/jkr" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:text="Duration" n1:layout_marginStart="20.0dip" n1:layout_marginEnd="20.0dip" c5j="sac" c66="sac" gcz="bkc" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/jkw" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="65.0dip" n1:layout_marginTop="16.0dip" n1:alpha="1.0" c5j="sac" c62="sac" c65="@id/jks">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:gravity="start" n1:id="@id/jky" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:text="Fade Out" n1:layout_marginStart="20.0dip" n1:layout_marginEnd="20.0dip" c62="sac" c66="sac" gcz="bkc" />
+        <X.0QQL n1:id="@id/ypl" n1:layout_width="fill_parent" n1:layout_height="28.0dip" n1:layout_marginTop="4.0dip" n1:progress="0" n1:layout_marginStart="18.0dip" n1:layout_marginEnd="18.0dip" n1:thumbTint="?bm1" c5j="sac" c62="sac" c65="@id/jky" fgz="100" fh0="0" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:gravity="end" n1:id="@id/jkv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:text="Duration" n1:layout_marginStart="20.0dip" n1:layout_marginEnd="20.0dip" c5j="sac" c66="sac" gcz="bkc" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

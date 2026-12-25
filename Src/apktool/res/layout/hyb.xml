@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/gl6" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ViewStub n1:id="@id/j31" n1:layout="@layout/gf_" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ViewStub n1:gravity="center" n1:layout_gravity="center" n1:orientation="vertical" n1:id="@id/cw0" n1:layout="@layout/hwn" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginLeft="4.0dip" n1:layout_marginRight="4.0dip" n1:layout_marginHorizontal="4.0dip" />
+    <ViewStub n1:gravity="center" n1:layout_gravity="center" n1:orientation="vertical" n1:id="@id/cah" n1:layout="@layout/hvv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="4.0dip" n1:layout_marginRight="4.0dip" n1:layout_marginHorizontal="4.0dip" />
+    <ViewStub n1:gravity="center" n1:layout_gravity="center" n1:orientation="vertical" n1:id="@id/lg5" n1:layout="@layout/hy8" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+    <FrameLayout n1:id="@id/k8h" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <ViewStub n1:gravity="center" n1:layout_gravity="center" n1:orientation="vertical" n1:id="@id/lbd" n1:layout="@layout/hya" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <include layout="@layout/hy_" />
+    </FrameLayout>
+</FrameLayout>

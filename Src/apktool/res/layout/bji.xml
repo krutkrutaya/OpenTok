@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:background="?a2o" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="16.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:paddingHorizontal="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="@dimen/bdc">
+        <View n1:id="@id/q4t" n1:background="?a1f" n1:layout_width="120.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="@dimen/vi" c5j="sac" c62="sac" c66="sac" />
+        <View n1:background="?a1f" n1:layout_width="227.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="8.0dip" c5j="sac" c62="sac" c65="@id/q4t" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="8.0dip" n1:importantForAccessibility="no" n1:layout_marginVertical="8.0dip" c5d="sac" c5j="sac" c66="sac" gdn="@raw/icon_x_mark_small" ggv="?a30" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <View n1:background="?a1f" n1:layout_width="138.0dip" n1:layout_height="18.0dip" n1:layout_marginTop="24.0dip" />
+    <include n1:id="@id/n2e" layout="@layout/bjj" />
+    <include n1:id="@id/n2f" layout="@layout/bjj" />
+    <include n1:id="@id/n2g" layout="@layout/bjj" />
+    <include n1:id="@id/n2h" layout="@layout/bjj" />
+    <include n1:id="@id/n2i" layout="@layout/bjj" />
+    <include n1:id="@id/n2j" layout="@layout/bjj" />
+    <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <View n1:background="?a1f" n1:layout_width="120.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="10.0dip" />
+        <View n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+        <View n1:background="?a1f" n1:layout_width="120.0dip" n1:layout_height="16.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginBottom="10.0dip" n1:paddingEnd="0.0dip" />
+    </LinearLayout>
+    <View n1:background="?a1f" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:layout_marginTop="8.0dip" />
+</LinearLayout>

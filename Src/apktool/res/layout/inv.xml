@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:paddingLeft="@dimen/vx" n1:paddingRight="@dimen/vx" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:id="@id/widget_shadow_icon" n1:layout_width="32.0dip" n1:layout_height="32.0dip" c5j="sac" c5w="sac" c60="sac" c62="sac" c66="sac" />
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/widget_icon" n1:layout_width="32.0dip" n1:layout_height="32.0dip" c5j="sac" c5w="sac" c60="sac" c62="sac" c66="sac" />
+    <View n1:id="@id/widget_red_dot" n1:background="@drawable/exz" n1:visibility="gone" n1:layout_width="8.0dip" n1:layout_height="8.0dip" n1:layout_marginStart="28.0dip" c62="@id/widget_icon" c66="sac" />
+    <X.030i n1:textSize="10.0dip" n1:textColor="?cce" n1:ellipsize="end" n1:gravity="center_horizontal" n1:id="@id/widget_text" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:maxLines="1" n1:shadowColor="?f8o" n1:shadowDy="1.0" n1:shadowRadius="2.0" bxt="qcv" c5w="sac" c60="sac" c65="@id/widget_icon" fq3="true" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?cce" n1:ellipsize="end" n1:gravity="center|bottom" n1:layout_gravity="center|bottom" n1:id="@id/tux_text" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:maxLines="1" n1:shadowColor="?f8o" n1:shadowDy="1.0" n1:shadowRadius="2.0" c5w="sac" c60="sac" c65="@id/widget_icon" gcz="bkv" gey="8.0dip" />
+</androidx.constraintlayout.widget.ConstraintLayout>

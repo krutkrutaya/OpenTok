@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="horizontal" n1:id="@id/ttlive_select_resolution_item_container" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:paddingHorizontal="16.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030i n1:textColor="?fan" n1:gravity="center_vertical" n1:layout_gravity="center_vertical" n1:id="@id/ttlive_select_resolution_item_text" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:textAlignment="viewStart" style="@style/a_o" />
+    <X.17QQ n1:layout_gravity="center_vertical" n1:id="@id/ttlive_select_resolution_item_rbtn" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:checked="true" style="@style/a_3" />
+</LinearLayout>

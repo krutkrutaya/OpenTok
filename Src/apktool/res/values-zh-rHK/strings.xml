@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gi_">啟用</string>
+    <string name="gia">你必須啟用 Google Play 服務，方可執行「%1$s」。</string>
+    <string name="gib">啟用 Google Play 服務</string>
+    <string name="gic">安裝</string>
+    <string name="gid">你的裝置尚未安裝 Google Play 服務，因此無法執行「%1$s」。</string>
+    <string name="gie">安裝 Google Play 服務</string>
+    <string name="gif">Google Play 服務的適用範圍</string>
+    <string name="gig">Google Play 服務錯誤</string>
+    <string name="gih">「%1$s」存取 Google Play 服務時發生問題。請稍後再試一次。</string>
+    <string name="gii">你的裝置不支援 Google Play 服務，因此無法執行「%1$s」。</string>
+    <string name="gij">更新</string>
+    <string name="gik">你必須更新「Google Play 服務」，才能執行 %1$s。</string>
+    <string name="gil">更新 Google Play 服務</string>
+    <string name="gim">正在更新 Google Play 服務，更新完成後方可執行「%1$s」。</string>
+    <string name="gin">需要使用新版本的 Google Play 服務。更新會即將自動開始。</string>
+    <string name="nqs">@android:string/ok</string>
+</resources>

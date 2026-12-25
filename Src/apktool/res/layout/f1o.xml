@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/umk" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/umq" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="246.0dip" n1:layout_height="240.0dip" c5j="sac" c62="sac" c66="sac">
+        <ImageView n1:layout_gravity="left|top" n1:id="@id/umn" n1:layout_width="74.0dip" n1:layout_height="74.0dip" n1:layout_marginTop="39.0dip" n1:src="@drawable/d28" n1:scaleType="centerCrop" n1:contentDescription="@null" n1:alpha="0.6" n1:rotation="7.02" n1:importantForAccessibility="no" n1:layoutDirection="ltr" />
+        <ImageView n1:layout_gravity="left|top" n1:id="@id/umo" n1:layout_width="81.91998dip" n1:layout_height="64.0dip" n1:layout_marginLeft="159.60999dip" n1:layout_marginTop="139.91dip" n1:src="@drawable/d29" n1:scaleType="centerCrop" n1:contentDescription="@null" n1:alpha="0.4" n1:rotation="-8.83" n1:importantForAccessibility="no" n1:layoutDirection="ltr" />
+        <com.bytedance.tux.widget.RadiusLayout n1:layout_gravity="start|top" n1:id="@id/uml" n1:layout_width="152.0dip" n1:layout_height="240.0dip" n1:layout_marginStart="48.0dip" bpb="@dimen/dl">
+            <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                <FrameLayout n1:id="@id/umt" n1:background="@drawable/d2_" n1:layout_width="123.0dip" n1:layout_height="4.0dip" n1:layout_marginTop="14.0dip" c5j="sac" c62="sac" c66="sac">
+                    <View n1:background="@drawable/d2a" n1:layout_width="51.0dip" n1:layout_height="fill_parent" />
+                </FrameLayout>
+                <X.032Z n1:id="@id/umm" n1:layout_width="84.0dip" n1:layout_height="84.0dip" n1:layout_marginTop="28.0dip" n1:scaleType="centerCrop" c5j="sac" c62="sac" c65="@id/umt" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="@android:color/white" n1:ellipsize="end" n1:gravity="center" n1:id="@id/umr" n1:layout_width="123.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:maxHeight="34.0dip" n1:text="@null" n1:maxLines="2" c5j="sac" c62="sac" c65="@id/umm" gcz="bkf" gg9="false" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="@android:color/white" n1:ellipsize="end" n1:gravity="center" n1:id="@id/ums" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="28.0dip" n1:lines="1" c5d="sac" c5j="sac" c62="sac" gcz="bkf" gg9="false" />
+                <FrameLayout n1:id="@id/ump" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:contentDescription="@null" c5d="sac" c5j="sac">
+                    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_pen_fill" ggv="@android:color/white" />
+                </FrameLayout>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.bytedance.tux.widget.RadiusLayout>
+    </FrameLayout>
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/umz" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" c5j="sac" c62="sac" c65="@id/umq">
+        <FrameLayout n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="24.0dip" n1:layout_height="24.0dip">
+            <X.039z n1:layout_gravity="center" n1:id="@id/umx" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:checked="true" gce="fmn" gcf="qcv" />
+        </FrameLayout>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center_vertical" n1:id="@id/umy" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="214.0dip" n1:text="@null" n1:maxLines="3" n1:layout_marginStart="8.0dip" n1:labelFor="@id/umx" gcz="bjw" />
+    </LinearLayout>
+    <LinearLayout n1:orientation="vertical" n1:id="@id/umv" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" n1:paddingStart="28.0dip" n1:paddingEnd="28.0dip" c5j="sac" c62="sac" c65="@id/umq">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center|bottom" n1:id="@id/umw" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:lines="1" gcz="bje" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="center" n1:id="@id/umu" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:text="@null" gcz="bkc" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

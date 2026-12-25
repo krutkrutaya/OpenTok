@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/bq9" n1:paddingLeft="14.0dip" n1:paddingRight="14.0dip" n1:layout_width="fill_parent" n1:layout_height="49.0dip" n1:paddingHorizontal="14.0dip">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/bqv" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginEnd="8.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:ellipsize="end" n1:id="@id/brg" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" gcz="bjw" gey="16.0sp" />
+    </LinearLayout>
+    <View n1:id="@id/bph" n1:background="?a1f" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="1.0dip" n1:layout_marginLeft="10.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginRight="10.0dip" n1:layout_marginBottom="4.0dip" n1:layout_marginHorizontal="10.0dip" n1:layout_marginVertical="4.0dip" c5j="sac" c62="sac" c65="@id/bq9" />
+</androidx.constraintlayout.widget.ConstraintLayout>

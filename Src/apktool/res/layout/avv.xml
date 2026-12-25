@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/e18" n1:layout_width="wrap_content" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/n45" n1:layout_width="wrap_content" n1:layout_height="fill_parent" c5d="sac" c5j="sac" c62="sac" c66="sac" giv="0.75" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/uue" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/men" n1:visibility="gone" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:contentDescription="broken_icon" n1:importantForAccessibility="no" c5d="sac" c5j="sac" c62="sac" c66="sac" c67="0.48" gdn="@raw/icon_image_broken_fill" ggv="?a0p" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a21" n1:id="@id/uut" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="55%" c5d="sac" c5j="sac" c62="sac" c66="sac" c67="0.48" gcz="bjp" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <View n1:background="@drawable/dk1" n1:layout_width="0.0dip" n1:layout_height="34.0dip" c5d="@id/n45" c5j="@id/n45" c62="@id/n45" />
+    <com.bytedance.tux.icon.TuxIconView n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginBottom="5.0dip" n1:contentDescription="ai_label" c5d="sac" c5j="sac" c62="sac" gdn="@raw/icon_ai_label" gdq="16.0dip" ge3="16.0dip" ggv="?a0p" />
+</androidx.constraintlayout.widget.ConstraintLayout>

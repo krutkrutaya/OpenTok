@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.recyclerview.widget.RecyclerView n1:id="@id/w2h" n1:scrollbars="vertical" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+    <LinearLayout n1:layout_gravity="bottom" n1:orientation="horizontal" n1:id="@id/x3e" n1:paddingTop="14.0dip" n1:paddingBottom="14.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="@dimen/vl" n1:paddingEnd="@dimen/vl">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_search_bottom" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bk_" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a1g" n1:id="@id/tv_address_manually" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bjq" />
+    </LinearLayout>
+</LinearLayout>

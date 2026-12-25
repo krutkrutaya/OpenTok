@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.0wCr n1:gravity="center" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/o6o" n1:paddingTop="8.0dip" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingVertical="8.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/znc" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="46.0dip" n1:layout_marginRight="46.0dip" n1:layout_marginHorizontal="46.0dip" gcz="bk_" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|center" n1:id="@id/znd" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:contentDescription="@null" n1:layout_marginEnd="16.0dip" gdn="@raw/icon_x_mark" ggv="?o9" />
+    </FrameLayout>
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center" n1:id="@id/zn_" n1:background="@drawable/cbk" n1:paddingTop="10.0dip" n1:paddingBottom="10.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:minWidth="298.0dip" n1:maxLines="2" n1:layout_marginStart="46.0dip" n1:layout_marginEnd="46.0dip" n1:paddingVertical="10.0dip" gcz="bk_" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center" n1:id="@id/zna" n1:background="@drawable/cbk" n1:paddingTop="10.0dip" n1:paddingBottom="10.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:minWidth="298.0dip" n1:maxLines="2" n1:layout_marginStart="46.0dip" n1:layout_marginEnd="46.0dip" n1:paddingVertical="10.0dip" gcz="bk_" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center" n1:id="@id/znb" n1:background="@drawable/cbk" n1:paddingTop="10.0dip" n1:paddingBottom="10.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:minWidth="298.0dip" n1:maxLines="2" n1:layout_marginStart="46.0dip" n1:layout_marginEnd="46.0dip" n1:paddingVertical="10.0dip" gcz="bk_" />
+</X.0wCr>

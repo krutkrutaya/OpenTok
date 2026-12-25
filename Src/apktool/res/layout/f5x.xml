@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:layout_gravity="top" n1:layout_width="fill_parent" n1:layout_height="52.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030O n1:id="@id/n76" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="24.0dip" n1:src="@drawable/c0k" n1:layout_centerVertical="true" n1:layout_marginStart="16.0dip" />
+    <X.031L n1:textColor="?f6" n1:id="@id/tvNext" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" n1:minWidth="72.0dip" n1:text="@string/o8c" n1:layout_centerVertical="true" n1:layout_marginEnd="16.0dip" n1:layout_alignParentEnd="true" gca="ufs" />
+</RelativeLayout>

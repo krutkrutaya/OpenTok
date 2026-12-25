@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1FvK n1:id="@id/zwu" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c66="sac" />
+    <X.08Q8 n1:id="@id/view_pager" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c65="@id/zwu" />
+    <View n1:id="@id/om_" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="@id/view_pager" c62="@id/view_pager" c66="@id/view_pager" />
+    <View n1:id="@id/w_2" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="@id/view_pager" c5j="@id/view_pager" c66="@id/view_pager" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/gl6" n1:clipChildren="false" n1:layout_width="wrap_content" n1:layout_height="40.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <RelativeLayout n1:layout_gravity="end|center" n1:id="@id/for" n1:clipChildren="false" n1:layout_width="40.0dip" n1:layout_height="40.0dip">
+        <FrameLayout n1:id="@id/k75" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_centerInParent="true">
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/niz" n1:layout_width="24.0dip" n1:layout_height="24.0dip" gdn="@raw/icon_footprint" ggv="?a30" />
+            <X.039t n1:id="@id/na0" n1:layout_width="24.0dip" n1:layout_height="24.0dip" />
+        </FrameLayout>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_number" n1:background="@drawable/d55" n1:paddingTop="0.0dip" n1:paddingBottom="0.0dip" n1:visibility="gone" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:lines="1" n1:layout_alignBottom="@id/k75" n1:paddingStart="2.0dip" n1:paddingEnd="2.0dip" n1:layout_marginStart="-6.0dip" n1:layout_toEndOf="@id/k75" gcz="bkq" />
+    </RelativeLayout>
+    <X.0KRq n1:layout_gravity="end|center" n1:id="@id/usz" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+</FrameLayout>

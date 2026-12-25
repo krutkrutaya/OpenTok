@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:gravity="center" n1:id="@android:id/text1" n1:paddingLeft="8.0dip" n1:paddingRight="8.0dip" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="58.0dip" n1:text="@null" n1:lines="1" n1:layout_centerVertical="true" n1:paddingStart="8.0dip" n1:paddingEnd="8.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" gcz="bjo" />
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@android:id/icon1" n1:visibility="gone" n1:layout_width="51.0dip" n1:layout_height="24.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <View n1:id="@id/tv_tab_dot" n1:visibility="gone" n1:layout_width="8.0dip" n1:layout_height="8.0dip" n1:layout_marginTop="17.0dip" c5j="sac" c66="sac" />
+    <View n1:id="@id/mpr" n1:background="@color/da" n1:layout_width="24.0dip" n1:layout_height="32.0dip" c5d="sac" c5j="sac" c66="sac" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:id="@id/tv_tab_dot_count" n1:visibility="gone" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="12.0dip" n1:layout_marginTop="15.0dip" n1:minWidth="16.0dip" n1:maxLines="1" n1:paddingStart="5.0dip" n1:paddingEnd="5.0dip" c5j="sac" c66="sac" gcz="bkv" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?cb" n1:gravity="center" n1:id="@id/tv_tab_dot_text" n1:visibility="gone" n1:clickable="false" n1:layout_width="wrap_content" n1:layout_height="14.0dip" n1:layout_marginTop="13.0dip" n1:maxWidth="64.0dip" n1:minWidth="16.0dip" n1:maxLines="1" n1:paddingStart="4.0dip" n1:paddingEnd="4.0dip" c5j="sac" c66="sac" gcz="bkv" />
+</androidx.constraintlayout.widget.ConstraintLayout>

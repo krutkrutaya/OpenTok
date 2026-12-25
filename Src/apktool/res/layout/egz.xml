@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/tjh" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/tj5" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/tj6" n1:layout_width="fill_parent" n1:layout_height="fill_parent" bc0="ff9" bw5="?a1f" c5j="sac" c62="sac" c66="sac" fn6="?a1f" frc="false" frv="@dimen/d6" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/tje" n1:visibility="gone" n1:layout_width="15.0dip" n1:layout_height="15.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginEnd="7.5dip" c5j="sac" c66="sac" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/tj7" n1:paddingLeft="2.0dip" n1:paddingTop="8.0dip" n1:paddingRight="2.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxLines="2" n1:textAlignment="viewStart" n1:paddingHorizontal="2.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/tj6" gcz="bke" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/tji" n1:paddingLeft="2.0dip" n1:paddingRight="2.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" n1:paddingHorizontal="2.0dip">
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/tjg" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0">
+            <X.039t n1:id="@id/tj1" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginEnd="4.0dip" fry="?a1f" fs0="0.5dip" />
+            <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/tj3" n1:layout_width="wrap_content" n1:layout_height="fill_parent">
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/tj2" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:maxLines="1" c5_="true" c5k="@id/tj0" c62="sac" c66="sac" gcz="bkr" />
+                <com.bytedance.tux.icon.TuxIconView n1:id="@id/tj0" n1:padding="2.0dip" n1:visibility="gone" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:contentDescription="blueV" c5j="sac" c5s="0.0" c61="@id/tj2" c66="sac" gdn="@raw/icon_color_verified_badge" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </LinearLayout>
+        <include n1:id="@id/tj8" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="8.0dip" layout="@layout/eh_" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:background="@drawable/e38" n1:paddingBottom="46.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="end" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginHorizontal="16.0dip">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/view_close" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="14.0dip" bzt="?eza" />
+    </LinearLayout>
+    <X.030i n1:textColor="@color/cy" n1:gravity="center_horizontal" n1:id="@id/tv_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="20.5dip" n1:layout_marginRight="32.0dip" n1:text="@null" n1:layout_marginHorizontal="32.0dip" style="@style/rr" />
+    <X.030i n1:textSize="15.0dip" n1:textColor="@color/a7a" n1:gravity="center_horizontal" n1:id="@id/tv_content" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginRight="32.0dip" n1:text="@null" n1:lineSpacingExtra="3.0dip" n1:layout_marginHorizontal="32.0dip" c5w="sac" c60="sac" c65="@id/tv_title" />
+    <androidx.recyclerview.widget.RecyclerView n1:id="@id/wl5" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="29.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginHorizontal="32.0dip" c5w="sac" c60="sac" c65="@id/tv_content" />
+    <X.0367 n1:id="@id/ed5" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="20.0dip" n1:layout_marginRight="32.0dip" n1:text="@null" n1:layout_marginHorizontal="32.0dip" c5w="sac" c60="sac" c65="@id/wl5" style="@style/a8l" />
+    <FrameLayout n1:id="@id/k88" n1:layout_width="fill_parent" n1:layout_height="44.0dip" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginHorizontal="32.0dip" c5w="sac" c60="sac" c65="@id/ed5">
+        <X.030i n1:textColor="@color/a7b" n1:layout_gravity="center" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" c5j="sac" c62="sac" c65="@id/ed5" style="@style/a_l" />
+    </FrameLayout>
+</LinearLayout>

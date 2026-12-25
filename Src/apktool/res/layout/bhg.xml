@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/gl6" n1:focusable="true" n1:focusableInTouchMode="true" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/us_order_submit_aggregation_gift_for_skus_layout" n1:background="@drawable/ba5" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" c5j="sac" c62="sac" c65="@id/us_order_submit_aggregation_only_gift_sku_list" frv="8.0dip" fry="?od" fs0="0.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/s3b" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" c66="sac" gcz="bkg" />
+        <View n1:id="@id/s3a" n1:background="?a1d" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_marginTop="10.0dip" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" c65="@id/s3b" />
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/us_order_submit_aggregation_main_skus_layout" n1:layout_width="fill_parent" n1:layout_height="40.0dip" n1:layout_marginLeft="12.0dip" n1:layout_marginTop="10.0dip" n1:layout_marginRight="12.0dip" n1:layout_marginBottom="10.0dip" n1:layout_marginHorizontal="12.0dip" n1:layout_marginVertical="10.0dip" c5d="sac" c65="@id/s3a">
+            <HorizontalScrollView n1:id="@id/us_order_submit_aggregation_main_sku_images_layout" n1:visibility="gone" n1:scrollbars="none" n1:clipToPadding="false" n1:layout_width="wrap_content" n1:layout_height="fill_parent" c62="sac" c66="sac">
+                <LinearLayout n1:orientation="horizontal" n1:id="@id/us_order_submit_aggregation_main_sku_images_list" n1:layout_width="wrap_content" n1:layout_height="fill_parent" />
+            </HorizontalScrollView>
+            <LinearLayout n1:orientation="vertical" n1:id="@id/s3c" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_marginStart="12.0dip" c5j="sac" c61="@id/us_order_submit_aggregation_main_sku_images_layout">
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/s3d" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:text="" n1:maxLines="1" gcz="bkg" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/s3e" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:text="white" gcz="bkg" />
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

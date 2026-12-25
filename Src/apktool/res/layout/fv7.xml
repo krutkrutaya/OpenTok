@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:layout_width="fill_parent" n1:layout_height="48.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/top_line" n1:background="?oe" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+    <RelativeLayout n1:padding="16.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/nc4" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_centerVertical="true" gdn="@raw/icon_story_camera_rounded" ggv="?a30" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_text" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="8.0dip" n1:layout_toStartOf="@id/ndg" n1:layout_toEndOf="@id/nc4" gcz="bke" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/ndg" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_centerVertical="true" n1:layout_marginStart="5.0dip" n1:layout_alignParentEnd="true" gdn="@raw/icon_x_mark_small" ggv="?a33" />
+    </RelativeLayout>
+    <View n1:id="@id/e61" n1:background="?oe" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_alignParentBottom="true" />
+</merge>

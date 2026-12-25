@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/fim" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:splitMotionEvents="false" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/fin" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/fj0" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:alpha="0.0" n1:importantForAccessibility="no" />
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/fj1" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:alpha="0.0" n1:importantForAccessibility="no" />
+        <FrameLayout n1:layout_gravity="bottom" n1:id="@id/ui_slot_panel_container" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.0dip" />
+        <LinearLayout n1:orientation="vertical" n1:id="@id/fia" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <FrameLayout n1:id="@id/fiq" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+            </LinearLayout>
+            <ViewStub n1:id="@id/fio" n1:layout="@layout/d2l" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+            <FrameLayout n1:id="@id/fi4" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0">
+                <X.10ch n1:id="@id/fii" n1:clipChildren="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                    <LinearLayout n1:orientation="vertical" n1:id="@id/fih" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                        <X.031g n1:id="@id/fiu" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+                        <LinearLayout n1:orientation="vertical" n1:id="@id/fir" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+                        <FrameLayout n1:id="@id/k5y" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" n1:splitMotionEvents="false" n1:translationZ="-1.0dip">
+                            <ViewStub n1:id="@id/vnt" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+                            <LinearLayout n1:layout_gravity="end" n1:orientation="vertical" n1:id="@id/ke0" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                                <LinearLayout n1:orientation="vertical" n1:id="@id/top_floating_notice" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+                                <LinearLayout n1:layout_gravity="end" n1:orientation="vertical" n1:id="@id/unread_tips_container" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip">
+                                    <LinearLayout n1:gravity="center_horizontal" n1:layout_gravity="end" n1:orientation="horizontal" n1:id="@id/unread_mention_tips" n1:padding="8.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="8.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginRight="8.0dip" n1:elevation="8.0dip">
+                                        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:importantForAccessibility="no" gdn="@raw/icon_chevron_up_double_fill" gdq="12.0dip" ge3="12.0dip" ggv="?a3_" />
+                                        <com.bytedance.tux.input.TuxTextView n1:textColor="?a3_" n1:layout_gravity="center_vertical" n1:id="@id/unread_mention_count" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="2.0dip" gcz="bke" />
+                                    </LinearLayout>
+                                    <LinearLayout n1:gravity="center_horizontal" n1:layout_gravity="end" n1:orientation="horizontal" n1:id="@id/unread_message_tips" n1:padding="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="8.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginRight="8.0dip" n1:layout_marginBottom="12.0dip" n1:elevation="8.0dip">
+                                        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:importantForAccessibility="no" gdn="@raw/icon_chevron_up_double_fill" gdq="12.0dip" ge3="12.0dip" ggv="?a3_" />
+                                        <com.bytedance.tux.input.TuxTextView n1:textColor="?a3_" n1:layout_gravity="center_vertical" n1:id="@id/unread_message_count" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="2.0dip" gcz="bke" />
+                                    </LinearLayout>
+                                </LinearLayout>
+                            </LinearLayout>
+                            <include layout="@layout/d49" />
+                            <FrameLayout n1:id="@id/za2" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="4.0dip" />
+                            <FrameLayout n1:id="@id/m98" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+                        </FrameLayout>
+                    </LinearLayout>
+                </X.10ch>
+                <include layout="@layout/cyf" />
+            </FrameLayout>
+        </LinearLayout>
+        <ViewStub n1:id="@id/qeq" n1:layout="@layout/d3p" n1:inflatedId="@id/qen" n1:layout_width="fill_parent" n1:layout_height="0.0dip" />
+        <LinearLayout n1:gravity="bottom" n1:orientation="vertical" n1:id="@id/fig" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <ViewStub n1:layout_gravity="bottom" n1:id="@id/m8v" n1:layout="@layout/cvm" n1:inflatedId="@id/m8u" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <ViewStub n1:id="@id/m7p" n1:layout="@layout/d25" n1:inflatedId="@id/cm9" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    </FrameLayout>
+    <ViewStub n1:layout_gravity="bottom" n1:id="@id/mb5" n1:layout="@layout/cvk" n1:inflatedId="@id/mb4" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/mci" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ViewStub n1:id="@id/md3" n1:layout="@layout/d4x" n1:inflatedId="@id/za3" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</FrameLayout>

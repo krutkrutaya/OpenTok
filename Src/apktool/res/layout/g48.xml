@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/oep" style="@style/ahg" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/qu8" n1:paddingTop="2.0dip" n1:paddingBottom="2.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="48.0dip" n1:layout_marginEnd="48.0dip" n1:paddingVertical="2.0dip" bdf="13.0dip" gcz="bkc" />
+</FrameLayout>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/fpe" n1:paddingLeft="12.0dip" n1:paddingTop="18.0dip" n1:paddingRight="12.0dip" n1:paddingBottom="24.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="12.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.031L n1:id="@id/eeg" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="6.0dip" c62="sac" c66="sac" gc6="true" gc9="tiny" gca="x7g" />
+    <X.031L n1:id="@id/end" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginEnd="6.0dip" c5j="sac" c66="sac" gc6="true" gc9="tiny" gca="ufs" />
+    <X.02Ko n1:id="@id/zr9" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="18.0dip" c59="true" c5j="sac" c62="sac" c65="@id/eeg">
+        <LinearLayout n1:orientation="vertical" n1:id="@id/pkw" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <LinearLayout n1:gravity="center" n1:id="@id/pkt" n1:background="@drawable/aow" n1:paddingLeft="16.0dip" n1:paddingTop="20.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="20.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="16.0dip" n1:paddingVertical="20.0dip">
+                <X.034N n1:orientation="vertical" n1:id="@id/tv_headline_one" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+            </LinearLayout>
+            <LinearLayout n1:gravity="center" n1:id="@id/pkv" n1:background="@drawable/aow" n1:paddingLeft="16.0dip" n1:paddingTop="20.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="20.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:paddingHorizontal="16.0dip" n1:paddingVertical="20.0dip">
+                <X.034N n1:orientation="vertical" n1:id="@id/tv_headline_two" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+            </LinearLayout>
+            <LinearLayout n1:gravity="center" n1:id="@id/pku" n1:background="@drawable/aow" n1:paddingLeft="16.0dip" n1:paddingTop="20.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="20.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:paddingHorizontal="16.0dip" n1:paddingVertical="20.0dip">
+                <X.034N n1:orientation="vertical" n1:id="@id/tv_headline_three" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+            </LinearLayout>
+        </LinearLayout>
+    </X.02Ko>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:gravity="center" n1:orientation="vertical" n1:id="@id/z0u" n1:layout_width="fill_parent" n1:layout_height="215.0dip" c5j="sac" c62="sac" c65="@id/eeg">
+        <X.07ZM n1:layout_gravity="center" n1:id="@id/pur" n1:layout_width="30.0dip" n1:layout_height="30.0dip" c5d="sac" c5w="sac" c60="sac" c66="sac" />
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/j3t" n1:layout_width="130.0dip" n1:layout_height="96.0dip" n1:layout_marginTop="31.0dip" n1:contentDescription="@null" bjh="true" bzt="@drawable/sk" c0a="?ezr" c5j="sac" c62="sac" c66="sac" />
+        <X.030i n1:textColor="?fan" n1:gravity="center_horizontal" n1:layout_gravity="center" n1:id="@id/j4e" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="70.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginRight="70.0dip" n1:text="@null" n1:layout_marginHorizontal="70.0dip" c5j="sac" c62="sac" c65="@id/j3t" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

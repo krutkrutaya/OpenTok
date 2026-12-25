@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/us_order_submit_aggregation_sku_pod_layout" n1:background="@drawable/b6k" n1:padding="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/us_order_submit_aggregation_sku_pod_header" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" c62="sac" c66="sac" gcz="bka" />
+    <View n1:id="@id/us_order_submit_aggregation_sku_pod_divider" n1:background="?a1e" n1:visibility="gone" n1:layout_width="1.0dip" n1:layout_height="9.0dip" n1:layout_marginStart="4.0dip" c5d="@id/us_order_submit_aggregation_sku_pod_header" c61="@id/us_order_submit_aggregation_sku_pod_header" c66="@id/us_order_submit_aggregation_sku_pod_header" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:id="@id/us_order_submit_aggregation_sku_pod_content" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="4.0dip" n1:layout_marginEnd="20.0dip" c5d="@id/us_order_submit_aggregation_sku_pod_header" c5k="@id/us_order_submit_aggregation_sku_pod_next_iv" c61="@id/us_order_submit_aggregation_sku_pod_divider" c66="@id/us_order_submit_aggregation_sku_pod_header" gcz="bkg" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/us_order_submit_aggregation_sku_pod_next_iv" n1:layout_width="6.0dip" n1:layout_height="12.0dip" n1:importantForAccessibility="no" c5d="sac" c5j="sac" c66="sac" gdn="@raw/icon_chevron_right_slim_thin_ltr" ggv="?a33" />
+</androidx.constraintlayout.widget.ConstraintLayout>

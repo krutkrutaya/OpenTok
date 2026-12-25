@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.03GZ n1:id="@id/y6r" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="8.0dip" gg1="4.0dip" gg4="88.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.LinearLayoutCompat n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/piz" n1:paddingLeft="8.0dip" n1:paddingRight="8.0dip" n1:layout_width="wrap_content" n1:layout_height="28.0dip">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/lyr" n1:visibility="gone" n1:layout_width="12.0dip" n1:layout_height="12.0dip" gdq="12.0dip" ge3="12.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:ellipsize="end" n1:id="@id/textView" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="153.0dip" n1:singleLine="true" />
+    </androidx.appcompat.widget.LinearLayoutCompat>
+</X.03GZ>

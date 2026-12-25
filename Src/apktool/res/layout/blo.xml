@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/gka" n1:background="?c1" n1:focusable="true" n1:focusableInTouchMode="true" n1:fitsSystemWindows="true" n1:descendantFocusability="beforeDescendants" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <include n1:id="@id/top_title_bar_new" n1:layout_width="fill_parent" n1:layout_height="52.0dip" c5j="sac" c62="sac" c66="sac" layout="@layout/bm9" />
+    <FrameLayout n1:id="@id/t5s" n1:background="@color/ff" n1:layout_width="fill_parent" n1:layout_height="1.0dip" c5j="sac" c62="sac" c65="@id/top_title_bar_new">
+        <com.ss.android.ugc.aweme.views.RoundedFrameLayout n1:layout_gravity="center" n1:id="@id/wgy" n1:background="?cl" n1:layout_width="120.0dip" n1:layout_height="fill_parent" frx="4.0dip">
+            <FrameLayout n1:id="@id/video_view_new" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/video_play_btn_new" n1:visibility="gone" n1:layout_width="36.0dip" n1:layout_height="36.0dip" gdn="@raw/icon_play_fill" gdw="true" ggv="?f6" />
+        </com.ss.android.ugc.aweme.views.RoundedFrameLayout>
+    </FrameLayout>
+    <LinearLayout n1:orientation="vertical" n1:id="@id/ipq" n1:background="@color/ff" n1:layout_width="fill_parent" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/t5s">
+        <FrameLayout n1:id="@id/fec" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginTop="12.0dip" n1:layout_weight="1.0">
+            <androidx.recyclerview.widget.RecyclerView n1:id="@id/ipe" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginBottom="78.0dip" />
+            <View n1:layout_gravity="bottom" n1:id="@id/l4q" n1:background="@drawable/b26" n1:layout_width="fill_parent" n1:layout_height="51.0dip" n1:layout_marginBottom="78.0dip" />
+            <X.05hh n1:id="@id/puj" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            <include n1:id="@id/feg" n1:visibility="gone" layout="@layout/blu" />
+            <include n1:id="@id/s2l" n1:visibility="gone" layout="@layout/blr" />
+            <include n1:id="@id/translation_bottom_button_container" n1:visibility="gone" layout="@layout/bls" />
+            <include n1:id="@id/w46" n1:visibility="gone" layout="@layout/blt" />
+        </FrameLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

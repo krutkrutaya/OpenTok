@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0353 n1:id="@id/na0" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:scaleType="centerCrop" c5d="sac" c5i="W,1:1" c5j="sac" c62="sac" c66="sac" />
+    <View n1:id="@id/v_tooltip_anchor" n1:visibility="invisible" n1:layout_width="1.0dip" n1:layout_height="1.0dip" c5d="@id/na0" c5j="@id/na0" c62="@id/na0" c66="@id/na0" c67="0.35" />
+</androidx.constraintlayout.widget.ConstraintLayout>

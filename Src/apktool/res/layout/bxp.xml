@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/h3s" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <RelativeLayout n1:layout_gravity="center" n1:id="@id/h4b" n1:background="@drawable/bim" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:clipToOutline="true">
+        <ImageView n1:id="@id/h4_" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="centerCrop" n1:contentDescription="@null" />
+        <LinearLayout n1:orientation="vertical" n1:background="@drawable/bip" n1:paddingTop="24.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_alignParentBottom="true" n1:paddingStart="10.0dip" n1:paddingEnd="10.0dip">
+            <TextView n1:textSize="13.0sp" n1:textStyle="bold" n1:textColor="#ffffffff" n1:ellipsize="end" n1:id="@id/h4d" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxLines="1" n1:includeFontPadding="false" />
+            <TextView n1:textSize="11.0sp" n1:textColor="#ccffffff" n1:ellipsize="end" n1:id="@id/h4c" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:maxLines="1" n1:includeFontPadding="false" />
+            <ProgressBar n1:id="@id/h4a" n1:layout_width="fill_parent" n1:layout_height="4.0dip" n1:layout_marginTop="6.0dip" n1:max="100" n1:indeterminate="false" n1:progressDrawable="@drawable/bin" style="?android:progressBarStyleHorizontal" />
+        </LinearLayout>
+        <ImageView n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:layout_marginTop="12.0dip" n1:src="@drawable/bg8" n1:scaleType="fitCenter" n1:contentDescription="@null" n1:layout_marginStart="12.0dip" />
+    </RelativeLayout>
+</FrameLayout>

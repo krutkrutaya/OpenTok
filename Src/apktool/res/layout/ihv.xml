@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <FrameLayout n1:layout_gravity="center_horizontal" n1:id="@id/gvi" n1:background="@drawable/fmb" n1:visibility="gone" n1:layout_width="64.0dip" n1:layout_height="17.0dip"
+      xmlns:n1="http://schemas.android.com/apk/res/android">
+        <X.030i n1:textSize="10.0dip" n1:textColor="?cce" n1:layout_gravity="center|top" n1:id="@id/gvp" n1:layout_width="wrap_content" n1:layout_height="wrap_content" style="@style/sk" />
+        <X.038L n1:layout_gravity="center" n1:id="@id/fu1" n1:visibility="gone" n1:layout_width="12.0dip" n1:layout_height="14.0dip" />
+    </FrameLayout>
+    <X.0cEl n2:id="@id/lss" n2:scrollbars="none" n2:layout_width="fill_parent" n2:layout_height="wrap_content" n2:layout_marginTop="4.0dip" n2:layout_marginBottom="2.0dip" n2:overScrollMode="never"
+      xmlns:n2="http://schemas.android.com/apk/res/android" />
+</merge>

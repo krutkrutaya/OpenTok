@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.030b n1:id="@id/qcs" n1:layout_width="fill_parent" n1:layout_height="fill_parent" bc0="ff9" fn6="@drawable/aq6" />
+    <LinearLayout n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginRight="5.0dip" n1:layout_marginBottom="5.0dip" n1:layout_alignParentRight="true" n1:layout_alignParentBottom="true" n1:layout_marginEnd="5.0dip" n1:layout_alignParentEnd="true">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center_vertical" n1:id="@id/video_duration" n1:background="@null" n1:paddingLeft="7.0dip" n1:paddingRight="7.0dip" n1:layout_width="wrap_content" n1:layout_height="18.0dip" n1:layout_marginBottom="5.0dip" n1:shadowColor="?es" n1:shadowDx="5.0" n1:shadowDy="5.0" n1:shadowRadius="6.0" n1:paddingStart="7.0dip" n1:paddingEnd="7.0dip" gcz="bkg" />
+    </LinearLayout>
+    <View n1:id="@id/unvalid_cover" n1:background="@color/om" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_alignLeft="@id/qcs" n1:layout_alignTop="@id/qcs" n1:layout_alignRight="@id/qcs" n1:layout_alignBottom="@id/qcs" n1:layout_alignStart="@id/qcs" n1:layout_alignEnd="@id/qcs" />
+    <View n1:id="@id/x9y" n1:background="@color/t2" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/k7_" n1:layout_width="44.0dip" n1:layout_height="44.0dip" n1:layout_alignParentRight="true" n1:layout_alignParentEnd="true">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?fa" n1:gravity="center" n1:layout_gravity="end" n1:id="@id/mgl" n1:background="@drawable/atr" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:layout_marginTop="6.0dip" n1:layout_marginRight="6.0dip" n1:layout_marginEnd="6.0dip" gcz="bkc" />
+    </FrameLayout>
+</RelativeLayout>

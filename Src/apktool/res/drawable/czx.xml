@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns="">
+    <item n1:state_activated="true"
+      xmlns:n1="http://schemas.android.com/apk/res/android">
+        <shape n1:shape="rectangle">
+            <corners n1:radius="@dimen/d7" />
+            <stroke n1:width="1.5dip" n1:color="?a1c" />
+        </shape>
+    </item>
+    <item>
+        <shape n2:shape="rectangle"
+          xmlns:n2="http://schemas.android.com/apk/res/android">
+            <corners n2:radius="@dimen/d7" />
+            <stroke n2:width="1.0dip" n2:color="?a1e" />
+        </shape>
+    </item>
+</selector>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_gravity="center" n1:layout_width="wrap_content" n1:layout_height="30.0dip" n1:layout_marginRight="@dimen/are" n1:layout_marginEnd="@dimen/are" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:layout_gravity="center" n1:id="@id/n_u" n1:layout_width="24.0dip" n1:layout_height="24.0dip" c5d="sac" c5j="sac" c5w="sac" c60="sac" c62="sac" c66="sac" />
+    <X.0SfW n1:id="@id/d1n" n1:visibility="gone" n1:layout_width="25.0dip" n1:layout_height="25.0dip" c5d="@id/n_u" c5j="@id/n_u" c5w="@id/n_u" c60="@id/n_u" c62="@id/n_u" c66="@id/n_u" fbk="@dimen/vx" />
+    <X.030i n1:textSize="8.0dip" n1:textColor="@color/bd" n1:gravity="center" n1:id="@id/tv_audience_contribute_num" n1:background="@drawable/eay" n1:visibility="gone" n1:layout_width="25.0dip" n1:layout_height="10.0dip" c5d="@id/n_u" c5j="@id/n_u" c5w="@id/n_u" c60="@id/n_u" c62="@id/n_u" />
+    <X.030i n1:textSize="9.0dip" n1:ellipsize="none" n1:gravity="center" n1:id="@id/tv_audience_contribute_num_new" n1:visibility="gone" n1:layout_width="20.0dip" n1:layout_height="@dimen/vi" n1:maxWidth="@dimen/vr" n1:maxLines="1" n1:includeFontPadding="false" n1:lineSpacingExtra="0.0dip" bdg="7.0dip" bdi="2.0dip" bdj="uniform" c5d="@id/n_u" c5j="@id/n_u" c62="@id/n_u" />
+</androidx.constraintlayout.widget.ConstraintLayout>

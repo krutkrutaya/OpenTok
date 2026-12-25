@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.02Kn n1:id="@id/lqs" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <androidx.recyclerview.widget.RecyclerView n1:id="@id/hbc" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c53="com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior" />
+    </X.02Kn>
+    <X.05hh n1:id="@id/lrf" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</FrameLayout>

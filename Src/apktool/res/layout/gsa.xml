@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="@dimen/b25" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.10fi n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:layout_width="@dimen/b21" n1:layout_height="fill_parent" n1:layout_marginLeft="@dimen/b22" n1:layout_marginRight="@dimen/b24">
+        <X.030i n1:textSize="15.0dip" n1:textColor="@color/be" n1:gravity="center" n1:id="@id/vvw" n1:paddingTop="16.0dip" n1:paddingBottom="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" style="@style/a_l" />
+        <View n1:id="@id/hxu" n1:background="@color/bb" n1:layout_width="307.0dip" n1:layout_height="0.5dip" />
+        <X.030i n1:textSize="15.0dip" n1:textColor="@color/be" n1:gravity="center" n1:id="@id/r5s" n1:paddingTop="16.0dip" n1:paddingBottom="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" style="@style/a_l" />
+        <View n1:id="@id/hxv" n1:background="@color/bb" n1:layout_width="307.0dip" n1:layout_height="0.5dip" />
+        <X.030i n1:textSize="15.0dip" n1:textColor="@color/be" n1:gravity="center" n1:id="@id/o5p" n1:paddingTop="16.0dip" n1:paddingBottom="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" style="@style/a_l" />
+        <View n1:id="@id/hxw" n1:background="@color/bb" n1:layout_width="307.0dip" n1:layout_height="0.5dip" />
+    </LinearLayout>
+</FrameLayout>

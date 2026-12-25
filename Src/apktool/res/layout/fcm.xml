@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tv_time" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5e="@id/tv_description" c62="sac" c66="sac" c68="s6t" gcz="bjs" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a38" n1:id="@id/tv_divider" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="|" n1:layout_marginStart="4.0dip" c5d="@id/tv_time" c61="@id/tv_time" c66="@id/tv_time" gcz="bjs" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/tv_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:textDirection="locale" n1:layout_marginStart="4.0dip" c5d="@id/tv_time" c5j="sac" c61="@id/tv_divider" c66="@id/tv_time" gcz="bjs" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/tv_description" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="2.0dip" n1:maxLines="3" n1:textDirection="locale" c5d="sac" c5j="sac" c62="@id/tv_time" c65="@id/tv_time" gcz="bjq" />
+</androidx.constraintlayout.widget.ConstraintLayout>

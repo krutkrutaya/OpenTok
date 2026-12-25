@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/wge" n1:background="?a0j" n1:paddingBottom="325.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1WGa n1:theme="@style/tx" n1:id="@id/video_layout" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_marginTop="117.0dip" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" bj2="?f6" bj3="@dimen/d0" c5d="sac" c5i="h,3:4" c5j="sac" c5p="360.0dip" c62="sac" c66="sac" c6a="270.0dip" g04="?f6" g07="2.0dip">
+        <X.1VM5 n1:id="@id/nml" n1:layout_width="fill_parent" n1:layout_height="fill_parent" frv="0.0dip" />
+        <X.0Axs n1:id="@id/video_view" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layerType="hardware" />
+        <X.033s n1:layout_gravity="center" n1:id="@id/pur" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:layout_gravity="center|bottom" n1:id="@id/grn" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="4.0dip" gcz="bjg" />
+    </X.1WGa>
+</androidx.constraintlayout.widget.ConstraintLayout>

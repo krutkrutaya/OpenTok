@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:paddingRight="1.5dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0bWL n1:id="@id/qcs" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <View n1:background="@drawable/aqy" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:layout_gravity="start|bottom" n1:background="@drawable/au9" n1:layout_width="fill_parent" n1:layout_height="25.0dip">
+        <include n1:layout_width="fill_parent" n1:layout_height="25.0dip" layout="@layout/bwq" />
+    </FrameLayout>
+</FrameLayout>

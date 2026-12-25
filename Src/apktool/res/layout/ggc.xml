@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/dp3" n1:background="@drawable/duf" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c66="@id/r9c" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:orientation="horizontal" n1:id="@id/r9c" n1:layout_width="fill_parent" n1:layout_height="48.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginBottom="4.0dip" n1:layout_marginVertical="4.0dip" c5e="@id/dki" c5j="sac" c62="sac">
+        <ImageView n1:layout_gravity="center_vertical" n1:id="@id/fsy" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:src="@drawable/dve" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="12.0dip" c5d="sac" c62="sac" c66="sac" />
+        <X.0329 n1:textColor="@color/bd" n1:layout_gravity="center" n1:id="@id/title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" c66="sac" style="@style/a_h" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <View n1:id="@id/dki" n1:background="?ccc" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:color="?ccc" c5j="sac" c62="sac" c65="@id/r9c" />
+    <ViewStub n1:id="@id/dp2" n1:layout="@layout/ggb" n1:inflatedId="@id/dp2" n1:layout_width="fill_parent" n1:layout_height="258.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/dki" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/view_stub" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="12.0dip" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="8.0dip" c5e="@id/r9c" c62="sac">
+        <ViewStub n1:id="@id/kpd" n1:visibility="gone" n1:layout="@layout/i8g" n1:inflatedId="@id/kpd" n1:layout_width="fill_parent" n1:layout_height="65.0dip" n1:layout_marginLeft="8.0dip" n1:layout_marginRight="8.0dip" n1:layout_marginBottom="8.0dip" n1:layout_marginHorizontal="8.0dip" c5d="sac" c62="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

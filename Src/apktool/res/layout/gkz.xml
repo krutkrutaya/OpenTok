@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.02Ko n1:id="@id/gpm" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="48.0dip" n1:fillViewport="true">
+        <X.0bBO n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+            <X.034N n1:layout_gravity="center" n1:id="@id/gpy" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minWidth="@dimen/vx" />
+        </X.0bBO>
+    </X.02Ko>
+    <X.0iCH n1:layout_gravity="end|center" n1:id="@id/gpx" n1:visibility="gone" n1:layout_width="40.0dip" n1:layout_height="210.0dip">
+        <X.0i75 n1:id="@id/gpw" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxHeight="22.0dip" n1:thumb="@drawable/bua" n1:splitTrack="false" />
+    </X.0iCH>
+</FrameLayout>

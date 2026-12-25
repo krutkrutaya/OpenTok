@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/mfc" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/zpr" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <SurfaceView n1:id="@id/zph" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="@dimen/w_" n1:layout_marginBottom="130.0dip" />
+    <X.030b n1:id="@id/np7" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="@dimen/w_" n1:layout_marginBottom="130.0dip" n1:scaleType="fitCenter" />
+    <FrameLayout n1:id="@id/p8d" n1:background="@color/da" n1:visibility="invisible" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+        <include layout="@layout/axj" />
+    </FrameLayout>
+    <FrameLayout n1:id="@id/n3m" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ViewStub n1:id="@id/view_stub_item_edit_sticker_container_new_engine" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <com.ss.android.ugc.aweme.shortvideo.cut.videoeditv2.InterceptFrameLayout n1:id="@id/iqa" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:id="@id/h5y" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <View n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    <FrameLayout n1:id="@id/w4f" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</FrameLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:background="?c1" n1:layout_width="fill_parent" n1:layout_height="83.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/tv_full_screen_current_time" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_centerVertical="true" n1:layout_marginStart="16.0dip" n1:layout_alignParentStart="true" n1:fontFeatureSettings="tnum" gcz="bkh" />
+    <SeekBar n1:id="@id/x93" n1:background="@null" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:maxHeight="3.0dip" n1:progressDrawable="@drawable/brp" n1:minHeight="3.0dip" n1:thumb="@drawable/brs" n1:layout_centerHorizontal="true" n1:paddingStart="8.0dip" n1:paddingEnd="8.0dip" n1:layout_toStartOf="@id/tv_full_screen_total_time" n1:layout_toEndOf="@id/tv_full_screen_current_time" n1:splitTrack="false" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/tv_full_screen_total_time" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_centerVertical="true" n1:paddingEnd="16.0dip" n1:layout_toStartOf="@id/nj3" n1:layout_alignParentEnd="true" n1:fontFeatureSettings="tnum" gcz="bkh" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/nj3" n1:visibility="gone" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:layout_centerVertical="true" n1:contentDescription="new exit full screen icon" n1:layout_marginEnd="12.0dip" n1:layout_alignParentEnd="true" />
+</RelativeLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/web_automation_payment_item" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/web_automation_payment_selector" n1:background="@drawable/a9d" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:focusable="true" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="60.0dip" n1:foreground="?ftn" n1:paddingHorizontal="16.0dip" n1:clipToOutline="true">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/web_automation_payment_icon" n1:layout_width="32.0dip" n1:layout_height="24.0dip" n1:contentDescription="@null" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?vd" n1:ellipsize="end" n1:id="@id/web_automation_payment_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_weight="1.0" n1:layout_marginStart="16.0dip" gcz="bjq" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/web_automation_payment_chevron" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:contentDescription="@null" n1:layout_marginStart="8.0dip" gdn="@raw/icon_chevron_right_offset_ltr" ggv="?a1c" />
+    </LinearLayout>
+    <View n1:id="@id/web_automation_cvv_divider" n1:background="?bz" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="1.0dip" />
+    <FrameLayout n1:id="@id/web_automation_cvv_container" n1:background="@drawable/a9e" n1:paddingLeft="16.0dip" n1:paddingRight="16.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="60.0dip" n1:paddingHorizontal="16.0dip" n1:clipToOutline="true" />
+</LinearLayout>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:tag="5018:95566" n1:padding="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.cardview.widget.CardView n1:id="@id/haz" n1:tag="5018:95567" n1:layout_width="fill_parent" n1:layout_height="wrap_content" bj2="?a11" bj3="@dimen/d7" bj4="0.0dip">
+        <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/pg4" n1:tag="5018:95568" n1:paddingTop="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="12.0dip" n1:paddingEnd="12.0dip">
+                <TextView n1:textSize="15.0sp" n1:textStyle="bold" n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/tvShippingTitle" n1:tag="5018:95570" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:layout_weight="1.0" n1:fontFamily="sans-serif-medium" n1:letterSpacing="0.004" n1:lineHeight="20.0sp" />
+                <TextView n1:textSize="14.0sp" n1:textColor="?a32" n1:ellipsize="end" n1:id="@id/ecj" n1:tag="5018:95571" n1:background="?ftn" n1:visibility="invisible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:fontFamily="sans-serif" n1:lineHeight="18.0sp" />
+            </LinearLayout>
+            <LinearLayout n1:orientation="vertical" n1:id="@id/pfj" n1:tag="5018:95573" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="12.0dip" n1:paddingEnd="12.0dip">
+                <TextView n1:textSize="13.0sp" n1:textColor="?a32" n1:id="@id/tvAddressLine1" n1:tag="5018:95575" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:fontFamily="sans-serif" n1:letterSpacing="0.01" n1:lineHeight="17.0sp" />
+                <TextView n1:textSize="13.0sp" n1:textColor="?a32" n1:id="@id/tvAddressLine2" n1:tag="5018:95576" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:fontFamily="sans-serif" n1:letterSpacing="0.01" n1:lineHeight="17.0sp" />
+            </LinearLayout>
+            <TextView n1:textSize="16.0sp" n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center" n1:id="@id/ed0" n1:tag="8174:240289" n1:background="@drawable/fnt" n1:paddingLeft="20.0dip" n1:paddingTop="8.0dip" n1:paddingRight="20.0dip" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="40.0dip" n1:layout_marginBottom="12.0dip" n1:foreground="?ftn" n1:text="@null" n1:maxLines="1" n1:alpha="0.8" n1:fontFamily="sans-serif-medium" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" n1:letterSpacing="0.001875" n1:paddingHorizontal="20.0dip" n1:paddingVertical="8.0dip" n1:lineHeight="21.0sp" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</LinearLayout>

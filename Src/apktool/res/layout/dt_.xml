@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.02Ko n1:id="@id/cdc" n1:background="?fah" n1:paddingLeft="8.0dip" n1:paddingTop="8.0dip" n1:paddingRight="8.0dip" n1:paddingBottom="24.0dip" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:fillViewport="true" n1:paddingHorizontal="8.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:background="@drawable/dnl" n1:padding="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="66.0dip">
+            <X.030i n1:textColor="?fan" n1:id="@id/cdf" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginEnd="16.0dip" n1:labelFor="@id/cde" c5d="sac" c5k="@id/cde" c62="sac" c66="sac" c8d="20.799988dip" style="@style/s4" />
+            <X.0388 n1:id="@id/cde" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:contentDescription="@null" c5d="sac" c5j="sac" c66="sac" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <LinearLayout n1:orientation="vertical" n1:background="@drawable/dnl" n1:paddingLeft="16.0dip" n1:paddingTop="20.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="20.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:paddingHorizontal="16.0dip" n1:paddingVertical="20.0dip">
+            <X.030i n1:textColor="?fan" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:accessibilityHeading="true" c8d="20.799988dip" style="@style/s4" />
+            <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip">
+                <X.030i n1:textColor="?fap" n1:gravity="center_horizontal" n1:layout_width="22.0dip" n1:layout_height="wrap_content" n1:text="@null" c8d="19.5dip" style="@style/rz" />
+                <X.030i n1:textColor="?fap" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_weight="1.0" c8d="19.5dip" style="@style/rz" />
+            </LinearLayout>
+            <X.0385 n1:id="@id/cdd" n1:layout_width="190.18dip" n1:layout_height="150.0dip" n1:layout_marginTop="4.0dip" n1:layout_marginBottom="9.0dip" n1:scaleType="fitCenter" n1:importantForAccessibility="no" n1:layout_marginStart="76.0dip" n1:layout_marginEnd="76.0dip" />
+            <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip">
+                <X.030i n1:textColor="?fap" n1:gravity="center_horizontal" n1:layout_width="22.0dip" n1:layout_height="wrap_content" n1:text="@null" c8d="19.5dip" style="@style/rz" />
+                <X.030i n1:textColor="?fap" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_weight="1.0" c8d="19.5dip" style="@style/rz" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout n1:orientation="vertical" n1:background="@drawable/dnl" n1:paddingLeft="16.0dip" n1:paddingTop="20.0dip" n1:paddingRight="16.0dip" n1:paddingBottom="20.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:paddingHorizontal="16.0dip" n1:paddingVertical="20.0dip">
+            <X.030i n1:textColor="?fan" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:accessibilityHeading="true" c8d="20.799988dip" style="@style/s4" />
+            <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip">
+                <X.030i n1:textColor="?fap" n1:gravity="center_horizontal" n1:layout_width="22.0dip" n1:layout_height="wrap_content" n1:text="@null" c8d="19.5dip" style="@style/rz" />
+                <X.030i n1:textColor="?fap" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_weight="1.0" c8d="19.5dip" style="@style/rz" />
+            </LinearLayout>
+            <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip">
+                <X.030i n1:textColor="?fap" n1:gravity="center_horizontal" n1:layout_width="22.0dip" n1:layout_height="wrap_content" n1:text="@null" c8d="19.5dip" style="@style/rz" />
+                <X.030i n1:textColor="?fap" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_weight="1.0" c8d="19.5dip" style="@style/rz" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</X.02Ko>

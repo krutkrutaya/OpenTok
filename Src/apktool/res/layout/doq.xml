@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/video_image_longer_video_tips" n1:background="?cb" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/video_image_one_minute_video_tips_text" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="8.0dip" n1:text="Go beyond 1 minute to create even more engaging content." gcz="bkc" />
+    <View n1:id="@id/hya" n1:background="?oa" n1:layout_width="fill_parent" n1:layout_height="1.0px" c65="@id/video_image_longer_video_tips" />
+</LinearLayout>

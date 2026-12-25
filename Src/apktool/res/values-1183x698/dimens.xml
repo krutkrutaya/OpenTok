@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="jy">1.0dip</dimen>
+    <dimen name="jz">10.0dip</dimen>
+    <dimen name="k0">12.0dip</dimen>
+    <dimen name="k1">13.0dip</dimen>
+    <dimen name="k3">15.0dip</dimen>
+    <dimen name="k4">150.0dip</dimen>
+    <dimen name="k5">16.0dip</dimen>
+    <dimen name="k9">20.0dip</dimen>
+    <dimen name="k_">21.0dip</dimen>
+    <dimen name="ka">24.0dip</dimen>
+    <dimen name="kb">25.0dip</dimen>
+    <dimen name="kc">30.0dip</dimen>
+    <dimen name="kd">31.0dip</dimen>
+    <dimen name="ke">32.0dip</dimen>
+    <dimen name="kf">33.0dip</dimen>
+    <dimen name="ki">40.0dip</dimen>
+    <dimen name="kj">48.0dip</dimen>
+    <dimen name="kk">49.0dip</dimen>
+    <dimen name="kl">5.0dip</dimen>
+    <dimen name="km">5.5dip</dimen>
+    <dimen name="ko">72.0dip</dimen>
+    <dimen name="kp">8.0dip</dimen>
+</resources>

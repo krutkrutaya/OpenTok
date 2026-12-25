@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:paddingLeft="12.0dip" n1:paddingTop="16.0dip" n1:paddingRight="12.0dip" n1:paddingBottom="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="12.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/wrl" n1:layout_width="72.0dip" n1:layout_height="wrap_content" c5d="sac" c62="sac" c66="sac" gcz="bk_" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:gravity="end" n1:id="@id/wrk" n1:layout_width="225.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginEnd="8.0dip" c5d="sac" c5k="@id/wrj" c66="sac" gcz="bkg" />
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/wrj" n1:layout_width="12.0dip" n1:layout_height="12.0dip" n1:contentDescription="details of items and gifts " c5d="sac" c5j="sac" c66="sac" gdn="@raw/icon_chevron_right_offset_ltr" ggv="?a33" />
+</androidx.constraintlayout.widget.ConstraintLayout>

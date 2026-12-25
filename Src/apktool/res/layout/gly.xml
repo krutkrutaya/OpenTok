@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0329 n1:textColor="?f8n" n1:id="@id/tv_match_mode_info_guide" n1:background="@drawable/dzt" n1:paddingLeft="12.0dip" n1:paddingTop="8.0dip" n1:paddingRight="12.0dip" n1:paddingBottom="8.0dip" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="12.0dip" n1:layout_marginHorizontal="16.0dip" n1:paddingHorizontal="12.0dip" n1:paddingVertical="8.0dip" c5e="@id/q_a" c5j="sac" c62="sac" c66="sac" />
+    <X.17HY n1:id="@id/q_a" n1:layout_width="0.0dip" n1:layout_height="202.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5e="@id/prq" c5j="sac" c62="sac" c66="sac" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/prq" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" c5j="sac" c62="sac" c65="@id/q_a">
+        <X.030i n1:textColor="?f8i" n1:ellipsize="end" n1:gravity="start" n1:id="@id/xa2" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip" n1:text="@null" n1:maxLines="1" n1:layout_marginHorizontal="16.0dip" style="@style/a_l" />
+        <androidx.recyclerview.widget.RecyclerView n1:id="@id/ouw" n1:layout_width="fill_parent" n1:layout_height="40.0dip" n1:layout_marginTop="24.0dip" n1:layout_marginStart="16.0dip" />
+    </LinearLayout>
+    <X.15xY n1:id="@id/q_7" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" c5e="@id/ehu" c5j="sac" c62="sac" c65="@id/prq" />
+    <X.0367 n1:id="@id/ehu" n1:layout_width="0.0dip" n1:layout_height="44.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5j="sac" c62="sac" c65="@id/q_7" style="@style/a9l" />
+    <androidx.compose.ui.platform.ComposeView n1:id="@id/hb6" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5j="sac" c62="sac" c65="@id/q_7" />
+</androidx.constraintlayout.widget.ConstraintLayout>

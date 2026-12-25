@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_gravity="center_horizontal" n1:id="@id/wfi" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:id="@id/dsg" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/drv" n1:padding="9.0dip" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:layout_marginTop="12.0dip" n1:contentDescription="@null" n1:layout_marginEnd="12.0dip" c5j="sac" c66="sac" gdn="@raw/icon_x_mark_small" ggv="?f9" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/mos" n1:visibility="gone" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginStart="12.0dip" c62="sac" c66="sac" gdn="@raw/icon_info_circle" gdq="16.0dip" ge3="16.0dip" ggv="?f9" />
+    <X.00DK n1:orientation="horizontal" n1:id="@id/lfy" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5n="0.23" />
+    <com.ss.android.ugc.aweme.base.ui.SmartAvatarImageView n1:layout_gravity="center" n1:id="@id/dri" n1:layout_width="0.0dip" n1:layout_height="0.0dip" n1:layout_marginTop="8.0dip" c5i="1" c5j="sac" c62="sac" c65="@id/lfy" c6_="sh4" c6c="0.35" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:ellipsize="end" n1:gravity="center" n1:id="@id/ds8" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:maxLines="1" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5j="sac" c62="sac" c65="@id/dri" gcz="bjh" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a0s" n1:ellipsize="end" n1:gravity="center" n1:id="@id/dsf" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:maxLines="2" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5j="sac" c62="sac" c65="@id/ds8" gcz="bke" />
+    <X.1MTV n1:id="@id/zro" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" n1:layout_marginBottom="12.0dip" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" c5d="sac" c5j="sac" c62="sac" c65="@id/dsf" c67="1.0" />
+    <X.0BAq n1:textColor="?f9" n1:gravity="center" n1:id="@id/tv_swipe_up" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" c5d="sac" c5j="sac" c62="sac" c65="@id/zro" c67="1.0" gcz="bk_" gdt="14.0dip" ge1="@raw/icon_chevron_up_double_fill" ge6="14.0dip" ggy="?f9" />
+</androidx.constraintlayout.widget.ConstraintLayout>

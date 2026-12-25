@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0355 n1:id="@id/deg" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" byi="@array/ap" byk="j66" byl="@array/aq" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <X.0biq n1:id="@id/qf6" n1:fadingEdge="vertical" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:requiresFadingEdge="vertical" c5d="@id/keh" c5j="sac" c62="sac" c66="sac" />
+    <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:id="@id/keh" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="34.0dip" n1:minWidth="64.0dip" n1:minHeight="64.0dip" c5d="sac" c5j="sac" c62="sac">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center" n1:id="@id/keg" n1:layout_width="34.0dip" n1:layout_height="34.0dip" n1:rotation="180.0" bzt="?d7t" c0a="@color/bd" />
+        <X.0329 n1:textColor="@color/bd" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/kej" n1:layout_width="wrap_content" n1:layout_height="wrap_content" style="@style/a_x" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

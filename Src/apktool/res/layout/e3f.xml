@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <LinearLayout n1:id="@id/qm_" n1:layout_width="fill_parent" n1:layout_height="wrap_content"
+      xmlns:n1="http://schemas.android.com/apk/res/android">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/mjm" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:contentDescription="operation_more" gdn="@raw/icon_ellipsis_horizontal" ggv="?a30" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/mjo" n1:layout_width="1.0dip" n1:layout_height="20.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_vertical_line" ggv="?a1e" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/mjl" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:contentDescription="operation_close" gdn="@raw/icon_x_mark" ggv="?a30" />
+    </LinearLayout>
+</merge>

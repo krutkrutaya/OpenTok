@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/us4" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ScrollView n1:id="@id/uqn" n1:scrollbars="none" n1:layout_width="100.0dip" n1:layout_height="wrap_content" c5k="@id/uo7" c62="sac" c66="sac">
+        <LinearLayout n1:orientation="vertical" n1:id="@id/uqo" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <LinearLayout n1:orientation="vertical" n1:id="@id/s6z" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+                <LinearLayout n1:orientation="horizontal" n1:id="@id/lj5" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                    <LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/s6x" n1:paddingLeft="10.0dip" n1:paddingRight="10.0dip" n1:visibility="gone" n1:layout_width="275.0dip" n1:layout_height="wrap_content" n1:paddingHorizontal="10.0dip" />
+                    <LinearLayout n1:gravity="start" n1:orientation="vertical" n1:id="@id/uqm" n1:visibility="visible" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="10.0dip" />
+                </LinearLayout>
+                <LinearLayout n1:gravity="center" n1:orientation="horizontal" n1:id="@id/s70" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/uo7" n1:padding="10.0dip" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="Header" c5e="@id/hym" c5j="sac" c5t="yuv" c61="@id/uqn" c66="sac">
+        <com.bytedance.tux.input.TuxTextView n1:id="@id/uo8" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gcz="bje" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/uo5" n1:visibility="gone" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:layout_marginTop="8.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_arrow_triangle_down_large_fill" ggv="?es" />
+    </LinearLayout>
+    <X.0BXM n1:id="@id/text_navigation" n1:layout_width="fill_parent" n1:layout_height="40.0dip" c5j="sac" c62="sac" c65="@id/uqn" g1_="?a30" g1c="false" g1g="0.0dip" g1l="0.0dip" g1m="0.0dip" />
+    <View n1:id="@id/hym" n1:background="?od" n1:layout_width="0.0dip" n1:layout_height="0.5dip" n1:layout_alignParentBottom="true" c5e="@id/wr4" c5j="sac" c62="@id/uo7" c65="@id/uo7" />
+    <X.0BXp n1:id="@id/wr4" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="@id/uo7" c65="@id/uo7" />
+    <View n1:id="@id/us6" n1:background="?od" n1:layout_width="0.5dip" n1:layout_height="0.0dip" c5d="@id/wr4" c61="@id/uqn" c66="@id/uo7" />
+    <View n1:id="@id/video_list_cover" n1:background="?a2n" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="@id/wr4" c5j="@id/wr4" c62="@id/wr4" c66="@id/wr4" />
+    <View n1:id="@id/us5" n1:background="?od" n1:layout_width="0.0dip" n1:layout_height="0.5dip" c5j="sac" c62="sac" c66="sac" />
+    <FrameLayout n1:id="@id/une" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="16.0dip" c5d="sac" c5j="@id/wr4" c62="@id/wr4" />
+</androidx.constraintlayout.widget.ConstraintLayout>

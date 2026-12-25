@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:focusable="true" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1OBX n1:id="@id/gl6" n1:focusable="true" n1:clickable="true" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac">
+        <include n1:id="@id/bop" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" layout="@layout/dxo" />
+        <X.0c0C n1:id="@id/sw8" n1:layout_width="48.0dip" n1:layout_height="48.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:id="@id/lb6" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="21.0dip" n1:text="@null" c5e="@id/time_tips" c5j="sac" c62="sac" gcz="bjw" />
+        <X.035L n1:id="@id/time_tips" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="56.0dip" c5e="@id/bop" c5j="sac" c62="sac" />
+    </X.1OBX>
+    <com.bytedance.tux.status.loading.TuxSpinner n1:id="@id/sx8" n1:layout_width="32.0dip" n1:layout_height="32.0dip" c5e="@id/sx9" c5j="sac" c62="sac" c66="sac" c68="s6t" ggv="?f6" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/sx9" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:text="0KB/s" n1:shadowColor="?pz" n1:shadowDx="0.0" n1:shadowDy="1.0" n1:shadowRadius="1.0" c5d="sac" c5j="sac" c62="sac" c65="@id/sx8" gcz="bk_" />
+    <X.01Y7 n1:id="@id/swx" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+    <View n1:id="@id/video_error_mask" n1:background="?es" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <ImageView n1:id="@id/sxm" n1:layout_width="48.0dip" n1:layout_height="48.0dip" c5e="@id/sxn" c5j="@id/video_error_mask" c62="@id/video_error_mask" c66="@id/video_error_mask" c68="s6t" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f8" n1:id="@id/sxn" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:text="@null" n1:shadowColor="?pz" n1:shadowDx="0.0" n1:shadowDy="1.0" n1:shadowRadius="1.0" c5d="@id/video_error_mask" c5j="@id/video_error_mask" c62="@id/video_error_mask" c65="@id/sxm" gcz="bk_" />
+    <X.01Y7 n1:id="@id/video_error" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+    <View n1:id="@id/video_retry_mask" n1:background="?es" n1:layout_width="0.0dip" n1:layout_height="0.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <ImageView n1:id="@id/sxo" n1:layout_width="32.0dip" n1:layout_height="32.0dip" c5e="@id/sxp" c5j="@id/video_retry_mask" c62="@id/video_retry_mask" c66="@id/video_retry_mask" c68="s6t" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:id="@id/sxp" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:text="@null" n1:shadowColor="?pz" n1:shadowDx="0.0" n1:shadowDy="1.0" n1:shadowRadius="1.0" c5d="@id/video_retry_mask" c5j="@id/video_retry_mask" c62="@id/video_retry_mask" c65="@id/sxo" gcz="bk_" />
+    <X.01Y7 n1:id="@id/video_retry" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+</androidx.constraintlayout.widget.ConstraintLayout>

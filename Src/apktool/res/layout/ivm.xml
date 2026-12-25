@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:theme="@style/yl" n1:id="@id/wg6" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:id="@id/ivl" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:importantForAccessibility="no" />
+    <LinearLayout n1:gravity="center" n1:layout_gravity="center" n1:orientation="vertical" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="40.0dip" n1:layout_marginEnd="40.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?if" n1:ellipsize="end" n1:gravity="center" n1:layout_gravity="center_horizontal" n1:id="@id/sos" n1:focusable="true" n1:focusableInTouchMode="true" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="20.0dip" n1:maxLines="3" n1:shadowColor="?a0i" n1:shadowDx="0.0" n1:shadowDy="0.8" n1:shadowRadius="1.0" n1:importantForAccessibility="yes" gcz="bjk" />
+        <X.031L n1:enabled="true" n1:id="@id/try_btn" n1:layout_width="wrap_content" n1:layout_height="wrap_content" gc6="true" gc9="o7y" gca="x7g" gdq="20.0dip" ge1="@raw/icon_camera_fill" ge3="20.0dip" />
+    </LinearLayout>
+</FrameLayout>

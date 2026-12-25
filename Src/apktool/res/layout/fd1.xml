@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="?a21" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:splitMotionEvents="false" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.1Wk5 n1:id="@id/nmp" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginTop="52.0dip" bc0="k28" c5e="@id/fpj" c5j="sac" c62="sac" c66="sac" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a0p" n1:gravity="center_vertical" n1:id="@id/tv_view_full" n1:paddingLeft="8.0dip" n1:paddingTop="4.0dip" n1:paddingRight="8.0dip" n1:paddingBottom="4.0dip" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="25.0dip" n1:layout_marginBottom="@dimen/a7f" n1:drawablePadding="4.0dip" n1:layout_marginEnd="@dimen/a7g" n1:paddingHorizontal="8.0dip" n1:paddingVertical="4.0dip" c5d="@id/nmp" c5j="@id/nmp" gcz="bke" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/fpj" n1:layout_width="fill_parent" n1:layout_height="@dimen/a7d" n1:layout_marginBottom="@dimen/a7e" c5d="sac" c5j="sac" c62="sac">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/tv_image_desc" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginRight="16.0dip" n1:maxLines="2" n1:textDirection="locale" n1:layout_marginHorizontal="16.0dip" c5j="sac" c62="sac" c66="sac" gcz="bjw" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/tv_lemon8_from" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:minHeight="20.0dip" n1:maxLines="1" n1:textDirection="locale" c5_="true" c5k="@id/mvs" c5s="0.0" c5t="s6t" c62="@id/tv_image_desc" c65="@id/tv_image_desc" gcz="bkc" />
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/mvs" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" c5j="@id/tv_image_desc" c5t="s6t" c61="@id/tv_lemon8_from" c65="@id/tv_image_desc">
+            <FrameLayout n1:id="@id/wxc" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5_="true" c5d="sac" c5k="@id/wx9" c5s="0.0" c5t="s6t" c62="sac" />
+            <FrameLayout n1:id="@id/wx9" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c5s="0.0" c61="@id/wxc" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

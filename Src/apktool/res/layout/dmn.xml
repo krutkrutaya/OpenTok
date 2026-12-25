@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.02Ko n1:id="@id/go7" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:padding="@dimen/a_i" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <X.030i n1:textColor="?g_d" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Basic Attribute" n1:paddingVertical="12.0dip" style="@style/aa0" />
+        <X.1bmO n1:orientation="vertical" n1:background="?g9c" n1:paddingLeft="8.0dip" n1:paddingRight="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="8.0dip" fp5="8.0dip">
+            <LinearLayout n1:orientation="vertical" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingVertical="12.0dip">
+                <X.030i n1:textColor="?g_a" n1:gravity="center" n1:paddingTop="5.0dip" n1:paddingBottom="5.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Height Mode" n1:paddingVertical="5.0dip" style="@style/a_j" />
+                <X.08Oo n1:id="@id/lmi" n1:tag="@id/lmh" n1:layout_width="fill_parent" n1:layout_height="wrap_content" fv1="qjo">
+                    <X.0367 n1:id="@id/lmh" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Max 6" style="@style/a95" />
+                    <X.0367 n1:id="@id/lmg" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Fixed 7" style="@style/a9r" />
+                </X.08Oo>
+                <X.030i n1:textColor="?g_d" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="If max 6 is selected, the opened sheet can be at most 6 percent of the screen. If fixed 7 is selected, the opened sheet is fixed 7 percent of the screen. Both under portrait screen." style="@style/aa1" />
+            </LinearLayout>
+            <LinearLayout n1:orientation="vertical" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingVertical="12.0dip">
+                <FrameLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                    <X.030i n1:textColor="?g_a" n1:gravity="center" n1:layout_gravity="start|center" n1:paddingTop="5.0dip" n1:paddingBottom="5.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Fullscreen" n1:paddingVertical="5.0dip" style="@style/a_j" />
+                    <X.0388 n1:layout_gravity="end|center" n1:id="@id/kon" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+                </FrameLayout>
+                <X.030i n1:textColor="?g_d" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="The opened sheet can pull up to fullscreen." style="@style/aa1" />
+            </LinearLayout>
+            <LinearLayout n1:orientation="vertical" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingVertical="12.0dip">
+                <FrameLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                    <X.030i n1:textColor="?g_a" n1:gravity="center" n1:layout_gravity="start|center" n1:paddingTop="5.0dip" n1:paddingBottom="5.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Floating Nav Bar" n1:paddingVertical="5.0dip" style="@style/a_j" />
+                    <X.0388 n1:layout_gravity="end|center" n1:id="@id/kdu" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+                </FrameLayout>
+                <X.030i n1:textColor="?g_d" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="If checked, the nav bar will overlay above the content instead of being placed to the top of the content." style="@style/aa1" />
+            </LinearLayout>
+            <LinearLayout n1:orientation="vertical" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingVertical="12.0dip">
+                <FrameLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                    <X.030i n1:textColor="?g_a" n1:gravity="center" n1:layout_gravity="start|center" n1:paddingTop="5.0dip" n1:paddingBottom="5.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Show Back Icon" n1:paddingVertical="5.0dip" style="@style/a_j" />
+                    <X.0388 n1:layout_gravity="end|center" n1:id="@id/y0n" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+                </FrameLayout>
+                <X.030i n1:textColor="?g_d" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="The opened sheet will show go back icon." style="@style/aa1" />
+            </LinearLayout>
+            <LinearLayout n1:orientation="vertical" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingVertical="12.0dip">
+                <FrameLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                    <X.030i n1:textColor="?g_a" n1:gravity="center" n1:layout_gravity="start|center" n1:paddingTop="5.0dip" n1:paddingBottom="5.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Show Close Icon" n1:paddingVertical="5.0dip" style="@style/a_j" />
+                    <X.0388 n1:layout_gravity="end|center" n1:id="@id/y0u" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+                </FrameLayout>
+                <X.030i n1:textColor="?g_d" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="The opened sheet will show close icon." style="@style/aa1" />
+            </LinearLayout>
+            <LinearLayout n1:orientation="vertical" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingVertical="12.0dip">
+                <FrameLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                    <X.030i n1:textColor="?g_a" n1:gravity="center" n1:layout_gravity="start|center" n1:paddingTop="5.0dip" n1:paddingBottom="5.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Dark Theme" n1:paddingVertical="5.0dip" style="@style/a_j" />
+                    <X.0388 n1:layout_gravity="end|center" n1:id="@id/hc1" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+                </FrameLayout>
+                <X.030i n1:textColor="?g_d" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="The opened sheet will be shown under dark theme." style="@style/aa1" />
+            </LinearLayout>
+        </X.1bmO>
+        <X.030i n1:textColor="?g_d" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Bottom Function" n1:paddingVertical="12.0dip" style="@style/aa0" />
+        <X.1bmO n1:orientation="vertical" n1:background="?g9c" n1:paddingLeft="8.0dip" n1:paddingRight="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="8.0dip" fp5="8.0dip">
+            <LinearLayout n1:orientation="vertical" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingVertical="12.0dip">
+                <FrameLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                    <X.030i n1:textColor="?g_a" n1:gravity="center" n1:layout_gravity="start|center" n1:paddingTop="5.0dip" n1:paddingBottom="5.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Visible When Keyboard Show" n1:paddingVertical="5.0dip" style="@style/a_j" />
+                    <X.0388 n1:layout_gravity="end|center" n1:id="@id/y0o" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+                </FrameLayout>
+                <X.030i n1:textColor="?g_d" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="The bottom function will still be shown under input mode." style="@style/aa1" />
+            </LinearLayout>
+            <LinearLayout n1:orientation="vertical" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingVertical="12.0dip">
+                <X.030i n1:textColor="?g_a" n1:gravity="center" n1:paddingTop="5.0dip" n1:paddingBottom="5.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Bottom Function Style" n1:paddingVertical="5.0dip" style="@style/a_j" />
+                <X.08Oo n1:id="@id/e53" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" fv1="qjo">
+                    <X.0367 n1:id="@id/e51" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Style 1" style="@style/a9r" />
+                    <X.0367 n1:id="@id/e52" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Style 2" style="@style/a9r" />
+                </X.08Oo>
+                <X.030i n1:textColor="?g_d" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Style 1 shows horizontal buttons. Style 2 shows vertical buttons." style="@style/aa1" />
+            </LinearLayout>
+            <LinearLayout n1:orientation="vertical" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingVertical="12.0dip">
+                <X.030i n1:textColor="?g_a" n1:gravity="center" n1:paddingTop="5.0dip" n1:paddingBottom="5.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Header Type Style" n1:paddingVertical="5.0dip" style="@style/a_j" />
+                <X.08Oo n1:id="@id/lk6" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" fv1="qjo">
+                    <X.0367 n1:id="@id/lk3" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Default" style="@style/a9r" />
+                    <X.0367 n1:id="@id/lk4" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Center radius" style="@style/a9r" />
+                    <X.0367 n1:id="@id/lk5" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="left radius" style="@style/a9r" />
+                </X.08Oo>
+                <X.030i n1:textColor="?g_d" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Style 1 shows horizontal buttons. Style 2 shows vertical buttons." style="@style/aa1" />
+            </LinearLayout>
+        </X.1bmO>
+        <X.030i n1:textColor="?g_d" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Header Configuration" n1:paddingVertical="12.0dip" style="@style/aa0" />
+        <X.1bmO n1:orientation="vertical" n1:background="?g9c" n1:paddingLeft="8.0dip" n1:paddingRight="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="8.0dip" fp5="8.0dip">
+            <LinearLayout n1:orientation="vertical" n1:id="@id/title_layout" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingVertical="12.0dip">
+                <X.030i n1:textColor="?g_a" n1:gravity="center" n1:paddingTop="5.0dip" n1:paddingBottom="5.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Title" n1:paddingVertical="5.0dip" style="@style/a_j" />
+                <FrameLayout n1:layout_width="fill_parent" n1:layout_height="48.0dip">
+                    <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                        <com.bytedance.android.live.design.widget.LiveEditText n1:textSize="15.0sp" n1:textColor="?g_a" n1:textColorHint="?g_b" n1:gravity="start|center" n1:layout_gravity="start|center" n1:id="@id/title_edit_text" n1:background="@null" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:hint="Input the title text" n1:singleLine="true" n1:layout_weight="1.0" n1:imeOptions="actionSend|flagNoExtractUi" n1:textCursorDrawable="@drawable/eky" n1:textAlignment="viewStart" style="@style/a_j" />
+                        <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="start|center" n1:id="@id/title_clear_icon" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginStart="9.0dip" bzt="?ez7" c0a="?g_b" />
+                    </LinearLayout>
+                    <View n1:layout_gravity="bottom" n1:background="?g9p" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+                </FrameLayout>
+                <X.030i n1:textColor="?g_d" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="If the title is set, the tab bar configuration is not working." style="@style/aa1" />
+            </LinearLayout>
+            <LinearLayout n1:orientation="vertical" n1:id="@id/zlz" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingVertical="12.0dip">
+                <X.030i n1:textColor="?g_a" n1:gravity="center" n1:paddingTop="5.0dip" n1:paddingBottom="5.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Subtitle" n1:paddingVertical="5.0dip" style="@style/a_j" />
+                <FrameLayout n1:layout_width="fill_parent" n1:layout_height="48.0dip">
+                    <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                        <com.bytedance.android.live.design.widget.LiveEditText n1:textSize="15.0sp" n1:textColor="?g_a" n1:textColorHint="?g_b" n1:gravity="start|center" n1:layout_gravity="start|center" n1:id="@id/zls" n1:background="@null" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:hint="Input the subtitle text" n1:singleLine="true" n1:layout_weight="1.0" n1:imeOptions="actionSend|flagNoExtractUi" n1:textCursorDrawable="@drawable/eky" n1:textAlignment="viewStart" style="@style/a_j" />
+                        <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="start|center" n1:id="@id/zlm" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginStart="9.0dip" bzt="?ez7" c0a="?g_b" />
+                    </LinearLayout>
+                    <View n1:layout_gravity="bottom" n1:background="?g9p" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+                </FrameLayout>
+                <X.030i n1:textColor="?g_d" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="If the subtitle is set, the tab bar configuration is not working." style="@style/aa1" />
+            </LinearLayout>
+            <LinearLayout n1:orientation="vertical" n1:id="@id/tabs_configuration_layout" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingVertical="12.0dip">
+                <X.030i n1:textColor="?g_a" n1:gravity="center" n1:paddingTop="5.0dip" n1:paddingBottom="5.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Tab" n1:paddingVertical="5.0dip" style="@style/a_j" />
+                <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                    <FrameLayout n1:layout_width="0.0dip" n1:layout_height="48.0dip" n1:layout_weight="1.0">
+                        <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                            <com.bytedance.android.live.design.widget.LiveEditText n1:textSize="15.0sp" n1:textColor="?g_a" n1:textColorHint="?g_b" n1:gravity="start|center" n1:layout_gravity="start|center" n1:id="@id/tabs_title_edit_text" n1:background="@null" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:hint="Input the tab text" n1:singleLine="true" n1:layout_weight="1.0" n1:imeOptions="actionSend|flagNoExtractUi" n1:textCursorDrawable="@drawable/eky" n1:textAlignment="viewStart" style="@style/a_j" />
+                            <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="start|center" n1:id="@id/tabs_title_clear_icon" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginStart="9.0dip" bzt="?ez7" c0a="?g_b" />
+                            <X.0367 n1:layout_gravity="start|center" n1:id="@id/tabs_title_ok_button" n1:layout_width="48.0dip" n1:layout_height="wrap_content" n1:text="Ok" n1:layout_marginStart="9.0dip" style="@style/a9u" />
+                        </LinearLayout>
+                        <View n1:layout_gravity="bottom" n1:background="?g9p" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+                    </FrameLayout>
+                    <X.030i n1:textColor="?g_d" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="8.0dip" n1:layout_marginRight="8.0dip" n1:text="or" n1:layout_marginHorizontal="8.0dip" style="@style/aa1" />
+                    <X.0367 n1:id="@id/tabs_choose_icon_button" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Choos an Icon" style="@style/a95" />
+                </LinearLayout>
+                <X.08Oo n1:id="@id/zxw" n1:tag="@id/lmh" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="5.0dip" bwp="wrap" fv1="qjo" />
+                <X.030i n1:textColor="?g_d" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="You can add text tab or icon tab." style="@style/aa1" />
+            </LinearLayout>
+            <LinearLayout n1:orientation="vertical" n1:id="@id/yyb" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingVertical="12.0dip">
+                <X.030i n1:textColor="?g_a" n1:gravity="center" n1:paddingTop="5.0dip" n1:paddingBottom="5.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Start Text Button" n1:paddingVertical="5.0dip" style="@style/a_j" />
+                <FrameLayout n1:layout_width="fill_parent" n1:layout_height="48.0dip">
+                    <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                        <com.bytedance.android.live.design.widget.LiveEditText n1:textSize="15.0sp" n1:textColor="?g_a" n1:textColorHint="?g_b" n1:gravity="start|center" n1:layout_gravity="start|center" n1:id="@id/yya" n1:background="@null" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:hint="Input the start button text" n1:singleLine="true" n1:layout_weight="1.0" n1:imeOptions="actionSend|flagNoExtractUi" n1:textCursorDrawable="@drawable/eky" n1:textAlignment="viewStart" style="@style/a_j" />
+                        <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="start|center" n1:id="@id/yy_" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginStart="9.0dip" bzt="?ez7" c0a="?g_b" />
+                    </LinearLayout>
+                    <View n1:layout_gravity="bottom" n1:background="?g9p" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+                </FrameLayout>
+                <X.030i n1:textColor="?g_d" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="You can add a start text button." style="@style/aa1" />
+            </LinearLayout>
+            <LinearLayout n1:orientation="vertical" n1:id="@id/yxc" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingVertical="12.0dip">
+                <X.030i n1:textColor="?g_a" n1:gravity="center" n1:paddingTop="5.0dip" n1:paddingBottom="5.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Start Icon" n1:paddingVertical="5.0dip" style="@style/a_j" />
+                <X.0367 n1:id="@id/yxb" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Choose an Icon" style="@style/a95" />
+                <X.08Oo n1:id="@id/yxd" n1:tag="@id/lmh" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="5.0dip" bwp="wrap" fv1="qjo" />
+                <X.030i n1:textColor="?g_d" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="You can add a start icon. If choose back icon, the icon will act as going back." style="@style/aa1" />
+            </LinearLayout>
+            <LinearLayout n1:orientation="vertical" n1:id="@id/j69" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingVertical="12.0dip">
+                <X.030i n1:textColor="?g_a" n1:gravity="center" n1:paddingTop="5.0dip" n1:paddingBottom="5.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="End Text Button" n1:paddingVertical="5.0dip" style="@style/a_j" />
+                <FrameLayout n1:layout_width="fill_parent" n1:layout_height="48.0dip">
+                    <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                        <com.bytedance.android.live.design.widget.LiveEditText n1:textSize="15.0sp" n1:textColor="?g_a" n1:textColorHint="?g_b" n1:gravity="start|center" n1:layout_gravity="start|center" n1:id="@id/j68" n1:background="@null" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:hint="Input the end button text" n1:singleLine="true" n1:layout_weight="1.0" n1:imeOptions="actionSend|flagNoExtractUi" n1:textCursorDrawable="@drawable/eky" n1:textAlignment="viewStart" style="@style/a_j" />
+                        <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="start|center" n1:id="@id/j67" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginStart="9.0dip" bzt="?ez7" c0a="?g_b" />
+                    </LinearLayout>
+                    <View n1:layout_gravity="bottom" n1:background="?g9p" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+                </FrameLayout>
+                <X.030i n1:textColor="?g_d" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="You can add an end text button." style="@style/aa1" />
+            </LinearLayout>
+            <LinearLayout n1:orientation="vertical" n1:id="@id/j5u" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingVertical="12.0dip">
+                <X.030i n1:textColor="?g_a" n1:gravity="center" n1:paddingTop="5.0dip" n1:paddingBottom="5.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="End Icon" n1:paddingVertical="5.0dip" style="@style/a_j" />
+                <X.0367 n1:id="@id/j5t" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Choose an Icon" style="@style/a95" />
+                <X.08Oo n1:id="@id/j5w" n1:tag="@id/lmh" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="5.0dip" bwp="wrap" fv1="qjo" />
+                <X.030i n1:textColor="?g_d" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="You can add an end icon. If choose close icon, the icon will act as closing sheet stack." style="@style/aa1" />
+            </LinearLayout>
+            <LinearLayout n1:orientation="vertical" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingVertical="12.0dip">
+                <FrameLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                    <X.030i n1:textColor="?g_a" n1:gravity="center" n1:layout_gravity="start|center" n1:paddingTop="5.0dip" n1:paddingBottom="5.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Nav Bar Separator" n1:paddingVertical="5.0dip" style="@style/a_j" />
+                    <X.0388 n1:layout_gravity="end|center" n1:id="@id/xec" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:checked="true" />
+                </FrameLayout>
+                <X.030i n1:textColor="?g_d" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="If checked, a separator will be shown for non floating nav bar." style="@style/aa1" />
+            </LinearLayout>
+        </X.1bmO>
+        <X.030i n1:textColor="?g_d" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Live Sheet" n1:paddingVertical="12.0dip" style="@style/aa0" />
+        <X.1bmO n1:orientation="vertical" n1:background="?g9c" n1:paddingLeft="8.0dip" n1:paddingTop="12.0dip" n1:paddingRight="8.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="8.0dip" n1:paddingVertical="12.0dip" fp5="8.0dip">
+            <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <X.0367 n1:id="@id/s5i" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Overlay" style="@style/a95" />
+                <X.0367 n1:id="@id/r_z" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Navigate" n1:layout_marginStart="4.0dip" style="@style/a95" />
+            </LinearLayout>
+            <X.030i n1:textColor="?g_d" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Choose a launch mode, a new sheet with the chosen configuration will be shown." style="@style/aa1" />
+        </X.1bmO>
+        <X.030i n1:textColor="?g_d" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Spark Sheet" n1:paddingVertical="12.0dip" style="@style/aa0" />
+        <X.1bmO n1:orientation="vertical" n1:background="?g9c" n1:paddingLeft="8.0dip" n1:paddingTop="12.0dip" n1:paddingRight="8.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="8.0dip" n1:paddingVertical="12.0dip" fp5="8.0dip">
+            <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <X.0367 n1:id="@id/yrd" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Overlay" style="@style/a95" />
+                <X.0367 n1:id="@id/yr6" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Navigate" n1:layout_marginStart="4.0dip" style="@style/a95" />
+            </LinearLayout>
+            <FrameLayout n1:layout_width="fill_parent" n1:layout_height="48.0dip">
+                <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                    <com.bytedance.android.live.design.widget.LiveEditText n1:textSize="15.0sp" n1:textColor="?g_a" n1:textColorHint="?g_b" n1:gravity="start|center" n1:layout_gravity="start|center" n1:id="@id/yr4" n1:background="@null" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:text="400" n1:hint="Input the spark loading height" n1:singleLine="true" n1:layout_weight="1.0" n1:inputType="number" n1:imeOptions="actionSend|flagNoExtractUi" n1:textCursorDrawable="@drawable/eky" n1:textAlignment="viewStart" style="@style/a_j" />
+                    <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="start|center" n1:id="@id/yr3" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginStart="9.0dip" bzt="?ez7" c0a="?g_b" />
+                </LinearLayout>
+                <View n1:layout_gravity="bottom" n1:background="?g9p" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+            </FrameLayout>
+            <X.08Oo n1:id="@id/yr5" n1:tag="@id/yr1" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" fv1="qjo">
+                <X.0367 n1:id="@id/yr1" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="400" style="@style/a9r" />
+                <X.0367 n1:id="@id/yr2" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="600" style="@style/a9r" />
+            </X.08Oo>
+            <X.030i n1:textColor="?g_d" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Choose a launch mode, a spark sheet will be shown." style="@style/aa1" />
+        </X.1bmO>
+        <X.030i n1:textColor="?g_d" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Spark Offline Sheet" n1:paddingVertical="12.0dip" style="@style/aa0" />
+        <X.1bmO n1:orientation="vertical" n1:background="?g9c" n1:paddingLeft="8.0dip" n1:paddingTop="12.0dip" n1:paddingRight="8.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="8.0dip" n1:paddingVertical="12.0dip" fp5="8.0dip">
+            <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <X.0367 n1:id="@id/yrc" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Overlay" style="@style/a95" />
+                <X.0367 n1:id="@id/yrb" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Navigate" n1:layout_marginStart="4.0dip" style="@style/a95" />
+            </LinearLayout>
+            <FrameLayout n1:layout_width="fill_parent" n1:layout_height="48.0dip">
+                <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                    <com.bytedance.android.live.design.widget.LiveEditText n1:textSize="15.0sp" n1:textColor="?g_a" n1:textColorHint="?g_b" n1:gravity="start|center" n1:layout_gravity="start|center" n1:id="@id/yr_" n1:background="@null" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:text="400" n1:hint="Input the spark loading height" n1:singleLine="true" n1:layout_weight="1.0" n1:inputType="number" n1:imeOptions="actionSend|flagNoExtractUi" n1:textCursorDrawable="@drawable/eky" n1:textAlignment="viewStart" style="@style/a_j" />
+                    <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="start|center" n1:id="@id/yr9" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginStart="9.0dip" bzt="?ez7" c0a="?g_b" />
+                </LinearLayout>
+                <View n1:layout_gravity="bottom" n1:background="?g9p" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+            </FrameLayout>
+            <X.08Oo n1:id="@id/yra" n1:tag="@id/yr7" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" fv1="qjo">
+                <X.0367 n1:id="@id/yr7" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="400" style="@style/a9r" />
+                <X.0367 n1:id="@id/yr8" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="600" style="@style/a9r" />
+            </X.08Oo>
+            <X.030i n1:textColor="?g_d" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Choose a launch mode, a spark offline sheet will be shown." style="@style/aa1" />
+        </X.1bmO>
+        <X.030i n1:textColor="?g_d" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Schema" n1:paddingVertical="12.0dip" style="@style/aa0" />
+        <X.1bmO n1:orientation="vertical" n1:background="?g9c" n1:paddingLeft="8.0dip" n1:paddingTop="12.0dip" n1:paddingRight="8.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="8.0dip" n1:paddingVertical="12.0dip" fp5="8.0dip">
+            <FrameLayout n1:layout_width="fill_parent" n1:layout_height="48.0dip">
+                <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                    <com.bytedance.android.live.design.widget.LiveEditText n1:textSize="15.0sp" n1:textColor="?g_a" n1:textColorHint="?g_b" n1:gravity="start|center" n1:layout_gravity="start|center" n1:id="@id/wox" n1:background="@null" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:hint="Input the schema" n1:singleLine="true" n1:layout_weight="1.0" n1:imeOptions="actionSend|flagNoExtractUi" n1:textCursorDrawable="@drawable/eky" n1:textAlignment="viewStart" style="@style/a_j" />
+                    <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="start|center" n1:id="@id/wow" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginStart="9.0dip" bzt="?ez7" c0a="?g_b" />
+                </LinearLayout>
+                <View n1:layout_gravity="bottom" n1:background="?g9p" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+            </FrameLayout>
+            <X.0367 n1:id="@id/woy" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" n1:text="Go" style="@style/a95" />
+            <X.030i n1:textColor="?g_d" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Open a schema." style="@style/aa1" />
+        </X.1bmO>
+        <X.030i n1:textColor="?g_d" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Lorem Sheet" n1:paddingVertical="12.0dip" style="@style/aa0" />
+        <X.1bmO n1:orientation="vertical" n1:background="?g9c" n1:paddingLeft="8.0dip" n1:paddingTop="12.0dip" n1:paddingRight="8.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="8.0dip" n1:paddingVertical="12.0dip" fp5="8.0dip">
+            <FrameLayout n1:layout_width="fill_parent" n1:layout_height="48.0dip">
+                <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+                    <com.bytedance.android.live.design.widget.LiveEditText n1:textSize="15.0sp" n1:textColor="?g_a" n1:textColorHint="?g_b" n1:gravity="start|center" n1:layout_gravity="start|center" n1:id="@id/pyi" n1:background="@null" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:text="500" n1:hint="Input the character count" n1:singleLine="true" n1:layout_weight="1.0" n1:inputType="number" n1:imeOptions="actionSend|flagNoExtractUi" n1:textCursorDrawable="@drawable/eky" n1:textAlignment="viewStart" style="@style/a_j" />
+                    <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="start|center" n1:id="@id/pyh" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginStart="9.0dip" bzt="?ez7" c0a="?g_b" />
+                </LinearLayout>
+                <View n1:layout_gravity="bottom" n1:background="?g9p" n1:layout_width="fill_parent" n1:layout_height="0.5dip" />
+            </FrameLayout>
+            <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip">
+                <X.0367 n1:id="@id/pyg" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Overlay" style="@style/a95" />
+                <X.0367 n1:id="@id/pyf" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Navigate" n1:layout_marginStart="4.0dip" style="@style/a95" />
+            </LinearLayout>
+            <X.030i n1:textColor="?g_d" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="Choose a launch mode, a specified count character sheet will be shown. Intended for testing adaptive max 6 sheet." style="@style/aa1" />
+        </X.1bmO>
+    </LinearLayout>
+</X.02Ko>

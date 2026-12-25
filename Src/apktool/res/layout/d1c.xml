@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:layout_width="56.0dip" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:ellipsize="end" n1:gravity="center" n1:id="@id/mcn" n1:visibility="invisible" n1:layout_width="100.0dip" n1:layout_height="wrap_content" n1:layout_marginBottom="16.0dip" n1:maxLines="1" />
+    <FrameLayout n1:id="@id/mer" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_margin="8.0dip" n1:transformPivotX="20.0dip" n1:transformPivotY="40.0dip">
+        <X.039t n1:id="@id/mcm" n1:layout_width="wrap_content" n1:layout_height="wrap_content" fn6="@drawable/cek" gbo="y5i" />
+        <com.bytedance.tux.widget.RadiusLayout n1:layout_width="wrap_content" n1:layout_height="wrap_content" bpb="@dimen/d5">
+            <X.0R1G n1:id="@id/civ" n1:visibility="gone" n1:layout_width="40.0dip" n1:layout_height="40.0dip" />
+        </com.bytedance.tux.widget.RadiusLayout>
+    </FrameLayout>
+</LinearLayout>

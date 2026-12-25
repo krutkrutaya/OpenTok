@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/o7m" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/top_bar" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginStart="56.0dip" c5j="sac" c62="sac" c66="sac">
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/edt" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_centerVertical="true" n1:importantForAccessibility="no" n1:layout_alignParentStart="true" bzt="?d86" c0a="?a0p" />
+            <LinearLayout n1:orientation="vertical" n1:id="@id/video_info_container" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <LinearLayout n1:orientation="horizontal" n1:id="@id/video_title_container" n1:layout_width="462.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="@dimen/vi">
+                    <X.030i n1:textColor="?f6" n1:ellipsize="end" n1:id="@id/video_title" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="" n1:maxLines="1" n1:layout_weight="1.0" style="@style/sc" />
+                    <X.030i n1:textColor="?f7" n1:layout_gravity="end|bottom" n1:id="@id/title_expand_toggle" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c62="sac" style="@style/a_x" />
+                </LinearLayout>
+                <LinearLayout n1:orientation="horizontal" n1:id="@id/h1t" n1:layout_width="462.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/w5" n1:layout_marginStart="@dimen/vi">
+                    <X.030i n1:textColor="?f6" n1:ellipsize="end" n1:id="@id/h4k" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="" n1:maxLines="1" n1:layout_weight="1.0" style="@style/sa" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+        <X.0fq6 n1:id="@id/x92" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="56.0dip" n1:layout_marginRight="56.0dip" n1:layout_marginBottom="20.0dip" n1:translationY="14.0dip" n1:translationZ="10.0dip" n1:elevation="10.0dip" n1:layout_marginHorizontal="56.0dip" c5e="@id/sw_" c5j="sac" c62="sac" />
+        <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/sw_" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="21.0dip" n1:layout_marginStart="46.0dip" c5d="sac" c62="sac">
+            <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/sx1" n1:padding="@dimen/vf" n1:layout_width="44.0dip" n1:layout_height="44.0dip" bzt="?efj" c0a="?f6" />
+            <LinearLayout n1:layout_gravity="center_vertical" n1:id="@id/video_duration_secondary" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+                <X.030i n1:textColor="?f6" n1:gravity="center" n1:id="@id/h90" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minWidth="38.0dip" style="@style/aa0" />
+                <X.030i n1:textColor="?cce" n1:gravity="center" n1:id="@id/h8z" n1:layout_width="6.0dip" n1:layout_height="20.0dip" n1:text="/" n1:layout_marginStart="10.0dip" n1:layout_marginEnd="10.0dip" style="@style/aa0" />
+                <X.030i n1:textColor="?ccg" n1:id="@id/total_video_time_secondary" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:minWidth="34.0dip" style="@style/a_y" />
+            </LinearLayout>
+        </LinearLayout>
+        <View n1:id="@id/top_gradient" n1:layout_width="fill_parent" n1:layout_height="120.0dip" c5j="sac" c62="sac" c66="sac" />
+        <View n1:id="@id/e56" n1:layout_width="fill_parent" n1:layout_height="200.0dip" c5d="sac" c5j="sac" c62="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.07ZM n1:id="@id/psk" n1:layout_width="36.0dip" n1:layout_height="36.0dip" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+</androidx.constraintlayout.widget.ConstraintLayout>

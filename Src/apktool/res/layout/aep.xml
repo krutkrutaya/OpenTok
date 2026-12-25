@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <include n1:id="@id/lj6" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginStart="@dimen/kr" n1:layout_marginEnd="@dimen/kr" c5j="sac" c62="sac" c66="sac" layout="@layout/afo" />
+    <androidx.recyclerview.widget.RecyclerView n1:id="@id/qhr" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="@dimen/ks" n1:layout_marginBottom="@dimen/kq" n1:overScrollMode="never" n1:layout_marginStart="@dimen/kr" n1:layout_marginEnd="@dimen/kr" />
+    <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:id="@id/theOnePanelOneAccountRoot" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5e="@id/pm9" c62="sac" c66="sac">
+        <X.039s n1:id="@id/theOnePanelOneAccountAvatar" n1:layout_width="@dimen/k6" n1:layout_height="@dimen/k6" n1:layout_marginBottom="28.0dip" n1:scaleType="fitCenter" fn6="@drawable/ezj" fn7="k28" fry="?a1e" fs0="0.5dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/theOnePanelOneAccountDesc" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:layout_marginStart="@dimen/ke" n1:layout_marginEnd="@dimen/ke" gcz="bk0" gey="1.0dip" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/theOnePanelOneAccountUsername" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="36.0dip" n1:maxLines="2" n1:layout_marginStart="@dimen/ke" n1:layout_marginEnd="@dimen/ke" gcz="bk0" gey="24.0dip" />
+        <X.031L n1:textSize="16.0dip" n1:id="@id/theOnePanelOneAccountPrimaryButton" n1:layout_width="fill_parent" n1:layout_height="@dimen/kj" n1:text="@null" n1:layout_marginStart="60.0dip" n1:layout_marginEnd="60.0dip" gca="ufs" />
+        <X.031L n1:textSize="16.0dip" n1:id="@id/theOnePanelOneAccountSecondaryButton" n1:layout_width="fill_parent" n1:layout_height="@dimen/kj" n1:text="@null" n1:layout_marginStart="60.0dip" n1:layout_marginEnd="60.0dip" gca="x7g" />
+    </LinearLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/theOnePanelAddAccountRoot" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="20.0dip" c5e="@id/theOnePanelManageAccountButton" c65="@id/qhr">
+        <View n1:background="?a1e" n1:layout_width="0.0dip" n1:layout_height="@dimen/jy" n1:layout_marginBottom="8.0dip" c62="sac" c65="sac" c66="sac" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/theOnePanelAddAccountIcon" n1:layout_width="56.0dip" n1:layout_height="56.0dip" n1:importantForAccessibility="no" n1:layout_marginStart="@dimen/kr" c5d="sac" c62="sac" c66="sac" gdn="@raw/icon_plus" gdq="20.0dip" ge3="20.0dip" ggv="?a30" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/theOnePanelAddAccountDesc" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="@dimen/kr" c5d="sac" c5j="sac" c5s="0.0" c61="@id/theOnePanelAddAccountIcon" c66="sac" c6_="wrap" gcz="bjs" />
+        <View n1:background="?a1e" n1:layout_width="0.0dip" n1:layout_height="@dimen/jy" n1:layout_marginTop="8.0dip" n1:layout_marginStart="@dimen/kr" n1:layout_marginEnd="@dimen/kr" c5j="sac" c62="sac" c65="@id/theOnePanelAddAccountIcon" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <X.031L n1:textSize="16.0dip" n1:id="@id/theOnePanelManageAccountFinishButton" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="@dimen/kj" n1:layout_marginLeft="32.0dip" n1:layout_marginRight="32.0dip" n1:layout_marginBottom="30.0dip" n1:text="@null" c5d="sac" gca="ufs" />
+    <X.031L n1:textSize="15.0dip" n1:id="@id/theOnePanelManageAccountButton" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="@dimen/kj" n1:layout_marginBottom="20.0dip" n1:text="@null" c5e="@id/pm9" gca="x7g" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="center" n1:id="@id/pm9" n1:background="?cl" n1:layout_width="fill_parent" n1:layout_height="60.0dip" n1:text="@null" n1:layout_alignParentBottom="true" c5d="sac" gcz="bjq" />
+    <View n1:id="@id/hy4" n1:background="?oe" n1:layout_width="fill_parent" n1:layout_height="0.5dip" c5e="@id/pm9" />
+</androidx.constraintlayout.widget.ConstraintLayout>

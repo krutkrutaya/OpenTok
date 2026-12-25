@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <ViewStub n1:id="@id/huk" n1:layout="@layout/g65" n1:inflatedId="@id/huj" n1:layout_width="fill_parent" n1:layout_height="fill_parent"
+      xmlns:n1="http://schemas.android.com/apk/res/android" />
+    <ViewStub n2:id="@id/xq2" n2:layout="@layout/g71" n2:inflatedId="@id/xq3" n2:layout_width="fill_parent" n2:layout_height="fill_parent"
+      xmlns:n2="http://schemas.android.com/apk/res/android" />
+    <ViewStub n3:id="@id/tako_content_preview_compose_view_stub" n3:layout="@layout/g61" n3:inflatedId="@id/tako_content_preview_compose_view" n3:layout_width="fill_parent" n3:layout_height="fill_parent"
+      xmlns:n3="http://schemas.android.com/apk/res/android" />
+</merge>

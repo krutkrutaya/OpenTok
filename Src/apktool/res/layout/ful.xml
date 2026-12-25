@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.ss.android.ugc.aweme.story.highlights.widget.StoryHighlightsCoverView n1:layout_gravity="center_horizontal" n1:id="@id/gzx" n1:layout_width="98.0dip" n1:layout_height="98.0dip" />
+    <X.0311 n1:enabled="true" n1:textColor="?a30" n1:textColorHint="?a38" n1:gravity="start|center" n1:layout_gravity="center_horizontal" n1:id="@id/je8" n1:focusable="true" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="13.5dip" n1:layout_marginBottom="13.5dip" n1:hint="@null" n1:maxLines="1" n1:inputType="text" n1:layout_marginVertical="13.5dip" gcz="bjv" />
+    <X.031L n1:layout_gravity="center_horizontal" n1:id="@id/efn" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="@dimen/vl" n1:layout_marginTop="@dimen/vf" n1:layout_marginRight="@dimen/vl" n1:layout_marginBottom="@dimen/vl" n1:text="@null" n1:layout_marginHorizontal="@dimen/vl" gc9="o7y" gca="ufs" />
+</LinearLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/l7q" n1:layout_width="fill_parent" n1:layout_height="56.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.ss.android.ugc.aweme.avatar.AvatarComponentView n1:id="@id/l7p" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:layout_marginStart="12.0dip" c5d="sac" c62="sac" c66="sac" gbo="y5i" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?vf" n1:ellipsize="end" n1:id="@id/l7t" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:textAlignment="viewStart" n1:layout_marginStart="8.0dip" c5_="true" c5e="@id/l68" c5k="@id/l7u" c5s="0.0" c5t="s6t" c61="@id/l7p" c66="@id/l7p" c68="s6t" gcz="bjs" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?vh" n1:id="@id/l7u" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:textAlignment="viewStart" c5d="@id/l7t" c5k="@id/l7s" c61="@id/l7t" c66="@id/l7t" gcz="bkh" />
+    <LinearLayout n1:gravity="start|center" n1:orientation="horizontal" n1:id="@id/l68" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="8.0dip" c5d="@id/l7p" c5k="@id/l7s" c61="@id/l7p" c65="@id/l7t">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:id="@id/l69" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:contentDescription="im_group_chat_subtitle_icon" n1:layout_marginEnd="2.0dip" gdn="@raw/icon_two_same_person" ggv="?a33" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?vh" n1:id="@id/l7r" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="1.0dip" n1:maxLines="1" n1:singleLine="true" n1:layout_weight="1.0" n1:textAlignment="viewStart" n1:layout_marginStart="2.0dip" gcz="bkc" />
+    </LinearLayout>
+    <X.00DK n1:orientation="vertical" n1:id="@id/l7s" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5m="60.0dip" />
+</androidx.constraintlayout.widget.ConstraintLayout>

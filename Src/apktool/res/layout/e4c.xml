@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:background="?a11" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/f6h" n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_gravity="center_vertical" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_weight="1.0" n1:labelFor="@id/f6i" gcz="bjw" />
+        <X.0326 n1:enabled="true" n1:layout_gravity="center_vertical" n1:id="@id/f6i" n1:clickable="true" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginLeft="8.0dip" n1:layout_marginRight="1.0dip" n1:checked="false" gfc="?a1d" />
+    </LinearLayout>
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/o76" n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_gravity="center_vertical" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_weight="1.0" n1:labelFor="@id/o77" gcz="bjw" />
+        <X.0326 n1:enabled="true" n1:layout_gravity="center_vertical" n1:id="@id/o77" n1:clickable="true" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginLeft="8.0dip" n1:layout_marginRight="1.0dip" n1:checked="false" gfc="?a1d" />
+    </LinearLayout>
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/dus" n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_gravity="center_vertical" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_weight="1.0" n1:labelFor="@id/dut" gcz="bjw" />
+        <X.0326 n1:enabled="true" n1:layout_gravity="center_vertical" n1:id="@id/dut" n1:clickable="true" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginLeft="8.0dip" n1:layout_marginRight="1.0dip" n1:checked="false" gfc="?a1d" />
+    </LinearLayout>
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/unresponsive" n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_gravity="center_vertical" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_weight="1.0" n1:labelFor="@id/unresponsive_radio" gcz="bjw" />
+        <X.0326 n1:enabled="true" n1:layout_gravity="center_vertical" n1:id="@id/unresponsive_radio" n1:clickable="true" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginLeft="8.0dip" n1:layout_marginRight="1.0dip" n1:checked="false" gfc="?a1d" />
+    </LinearLayout>
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/yd5" n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_gravity="center_vertical" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_weight="1.0" n1:labelFor="@id/yd6" gcz="bjw" />
+        <X.0326 n1:enabled="true" n1:layout_gravity="center_vertical" n1:id="@id/yd6" n1:clickable="true" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginLeft="8.0dip" n1:layout_marginRight="1.0dip" n1:checked="false" gfc="?a1d" />
+    </LinearLayout>
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/s42" n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip">
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_gravity="center_vertical" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_weight="1.0" n1:labelFor="@id/s4f" gcz="bjw" />
+        <X.0326 n1:enabled="true" n1:layout_gravity="center_vertical" n1:id="@id/s4f" n1:clickable="true" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginLeft="8.0dip" n1:layout_marginRight="1.0dip" n1:checked="false" gfc="?a1d" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gi_">Activează</string>
+    <string name="gia">%1$s nu va funcționa decât dacă activezi serviciile Google Play.</string>
+    <string name="gib">Activează serviciile Google Play</string>
+    <string name="gic">Instalează</string>
+    <string name="gid">%1$s nu va rula fără serviciile Google Play, care lipsesc de pe dispozitivul tău.</string>
+    <string name="gie">Descarcă serviciile Google Play</string>
+    <string name="gif">Disponibilitatea serviciilor Google Play</string>
+    <string name="gig">Eroare a serviciilor Google Play</string>
+    <string name="gih">%1$s întâmpină probleme privind serviciile Google Play. Încearcă din nou.</string>
+    <string name="gii">%1$s nu va rula fără serviciile Google Play, care nu sunt acceptate de dispozitivul tău.</string>
+    <string name="gij">Actualizează</string>
+    <string name="gik">%1$s nu va rula decât dacă actualizezi serviciile Google Play.</string>
+    <string name="gil">Actualizează serviciile Google Play</string>
+    <string name="gim">%1$s nu va rula fără serviciile Google Play, care momentan se actualizează.</string>
+    <string name="gin">Este necesară o nouă versiune a serviciilor Google Play. Se vor actualiza automat în curând.</string>
+    <string name="nqs">@android:string/ok</string>
+</resources>

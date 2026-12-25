@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.09Tm n1:layout_gravity="center" n1:id="@id/k96" n1:layout_width="56.0dip" n1:layout_height="56.0dip">
+        <X.039t n1:layout_gravity="center" n1:id="@id/d_o" n1:layout_width="48.0dip" n1:layout_height="48.0dip" fry="?od" fs0="0.5dip" />
+    </X.09Tm>
+    <X.039n n1:layout_gravity="end|bottom" n1:id="@id/bty" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginBottom="1.0dip" n1:layout_marginEnd="1.0dip" bbv="?os" bdn="true" bsy="true" c16="?a38" fzq="?cb" fzr="3.0dip" />
+</FrameLayout>

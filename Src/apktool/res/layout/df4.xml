@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/top_intro_ll" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginLeft="56.0dip" n1:layout_marginRight="56.0dip" n1:layout_marginHorizontal="56.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <include n1:id="@id/top_status_bar_container" layout="@layout/df3" />
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/top_intro_title_ll" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/onc" n1:paddingLeft="12.0dip" n1:paddingRight="12.0dip" n1:paddingBottom="24.0dip" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:contentDescription="@null" n1:layout_marginStart="-12.0dip" n1:paddingHorizontal="12.0dip" gdn="@raw/icon_chevron_left_offset_ltr" gdq="24.0dip" ge3="24.0dip" ggv="?f6" />
+        <FrameLayout n1:id="@id/top_avatar_layout" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+        <X.1BdX n1:orientation="vertical" n1:id="@id/dcb" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+            <X.05uE n1:id="@id/hmp" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+            <X.05uE n1:id="@id/d3z" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+            <X.05uE n1:id="@id/d3t" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+        </X.1BdX>
+        <View n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="end|center" n1:id="@id/ysm" n1:padding="12.0dip" n1:layout_width="64.0dip" n1:layout_height="48.0dip" n1:layout_marginEnd="4.0dip" gcz="bjs" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/wae" n1:padding="14.0dip" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:contentDescription="@null" n1:layout_marginEnd="-14.0dip" gdn="@raw/icon_arrows_to_center" gdq="20.0dip" ge3="20.0dip" ggv="?f6" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:orientation="vertical" n1:layout_width="44.0dip" n1:layout_height="44.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_horizontal" n1:id="@id/kou" n1:layout_width="fill_parent" n1:layout_height="44.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_text_stroke" ggv="?f6" />
+    <X.01de n1:layout_gravity="center_horizontal" n1:id="@id/qtt" n1:visibility="gone" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="10.0dip" fc_="creation_motion_text_stickers_Icon_tux_lottie.json" fcc="false" />
+</FrameLayout>

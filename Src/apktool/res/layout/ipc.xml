@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge n1:id="@id/dj7" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/dij" n1:visibility="visible" n1:layout_width="20.0dip" n1:layout_height="20.0dip" c5d="sac" c62="sac" c66="sac" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/dj0" n1:visibility="visible" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="2" n1:layout_marginStart="6.0dip" c5d="sac" c5k="@id/dip" c5s="0.0" c61="@id/dij" c66="sac" gcz="bke" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/dip" n1:visibility="gone" n1:layout_width="16.0dip" n1:layout_height="16.0dip" c5d="sac" c5j="sac" c66="sac" />
+</merge>

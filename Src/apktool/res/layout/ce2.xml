@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:background="?a2o" n1:layout_width="fill_parent" n1:layout_height="520.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/iq5" n1:layout_width="fill_parent" n1:layout_height="44.0dip" c5j="sac" c62="sac" c66="sac" />
+    <X.030e n1:id="@id/iy3" n1:layout_width="132.0dip" n1:layout_height="132.0dip" n1:layout_marginTop="36.0dip" c5j="sac" c62="sac" c65="@id/iq5" fn6="@color/ar" frv="24.0dip" />
+    <FrameLayout n1:id="@id/ivx" n1:layout_width="32.0dip" n1:layout_height="32.0dip" n1:layout_marginTop="104.0dip" n1:layout_marginStart="104.0dip" c62="@id/iy3" c66="@id/iy3">
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:layout_width="16.0dip" n1:layout_height="16.0dip" gdn="@raw/icon_pen" ggv="?f6" />
+    </FrameLayout>
+    <X.0ahT n1:id="@id/iwn" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="40.0dip" n1:layout_marginBottom="100.0dip" c5j="sac" c62="sac" c65="@id/iy3" />
+</androidx.constraintlayout.widget.ConstraintLayout>

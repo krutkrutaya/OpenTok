@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="8.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/wsd" n1:background="?a2w" n1:paddingLeft="12.0dip" n1:paddingTop="12.0dip" n1:paddingRight="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingHorizontal="12.0dip" n1:paddingVertical="12.0dip">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/wse" n1:layout_width="92.0dip" n1:layout_height="92.0dip" bc0="ff9" c5d="sac" c62="sac" c66="sac" frv="@dimen/d1" />
+        <com.bytedance.tux.widget.RadiusLayout n1:id="@id/wsf" n1:background="?gh" n1:layout_width="92.0dip" n1:layout_height="92.0dip" n1:importantForAccessibility="no" bpb="@dimen/d1" c5d="@id/wse" c5j="@id/wse" c62="@id/wse" c66="@id/wse" />
+        <X.1NmR n1:id="@id/wsi" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="12.0dip" c5j="sac" c61="@id/wse" c66="@id/wse" />
+        <X.0kPg n1:id="@id/wsg" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginStart="12.0dip" c5j="sac" c61="@id/wse" c66="@id/wse" />
+        <X.01Y5 n1:id="@id/wsh" n1:layout_width="wrap_content" n1:layout_height="wrap_content" bf4="e21" boi="wsi,wsg" />
+        <X.1NpD n1:id="@id/wsj" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="5.0dip" n1:layout_marginStart="12.0dip" c5_="true" c5j="sac" c5s="0.0" c61="@id/wse" c65="@id/wsh" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/wsk" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="12.0dip" c5_="true" c5d="@id/wse" c5j="sac" c61="@id/wse" gcz="bkc" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <View n1:id="@id/wsc" n1:focusable="false" n1:visibility="gone" n1:clickable="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:importantForAccessibility="no" />
+</FrameLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/c8s" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/c8r" n1:layout_width="fill_parent" n1:layout_height="52.0dip" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_gravity="center_horizontal" n1:id="@id/c8n" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/c8k" n1:visibility="visible" n1:layout_width="72.0dip" n1:layout_height="72.0dip" n1:layout_marginTop="@dimen/so" n1:layout_marginEnd="32.0dip" c5j="sac" c66="sac" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:gravity="start" n1:id="@id/c8f" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/so" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" c5k="@id/c8k" c5s="0.0" c62="sac" c66="sac" gcz="bjl" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:textColorLink="?a32" n1:gravity="start" n1:id="@id/c8e" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/sn" n1:layout_marginStart="32.0dip" n1:layout_marginEnd="32.0dip" c5k="@id/c8k" c62="sac" c65="@id/c8f" gcz="bk_" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout n1:layout_gravity="center_horizontal" n1:orientation="vertical" n1:id="@id/pzv" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+</LinearLayout>

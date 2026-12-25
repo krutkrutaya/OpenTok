@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/j21" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_margin="@dimen/vx" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0354 n1:id="@id/j2c" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_margin="@dimen/vx" c5d="sac" c62="sac" c66="sac" g_f="8.0dip" />
+    <X.0354 n1:id="@id/j2d" n1:background="?f_1" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_margin="@dimen/vx" c5d="sac" c62="sac" c66="sac" g_f="8.0dip" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/j2a" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5j="sac" c66="sac">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/j28" n1:layout_width="@dimen/vn" n1:layout_height="@dimen/vn" n1:layout_marginTop="5.0dip" n1:layout_marginEnd="5.0dip" bzt="?ez8" c0a="?f9a" c5j="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/j2b" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c5j="sac">
+        <X.0385 n1:id="@id/zhb" n1:background="@drawable/edz" n1:layout_width="@dimen/vr" n1:layout_height="@dimen/vr" n1:layout_marginBottom="@dimen/vx" n1:layout_marginEnd="@dimen/vx" c5d="sac" c5j="sac" />
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/zha" n1:layout_width="@dimen/vj" n1:layout_height="@dimen/vj" n1:layout_marginBottom="5.0dip" n1:layout_marginEnd="5.0dip" bzt="?efr" c0a="?cce" c5d="sac" c5j="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/j26" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" n1:layout_marginStart="6.0dip" c62="sac" c66="sac">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/guk" n1:layout_width="@dimen/vj" n1:layout_height="@dimen/vj" bzt="?d9l" c0a="?f_m" c5d="sac" c62="sac" c66="sac" />
+        <X.030i n1:textColor="?f_m" n1:id="@id/gum" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="2.0dip" c5d="sac" c61="@id/guk" c66="sac" style="@style/a_x" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/j2s" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c62="sac" c66="sac">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/j2r" n1:layout_width="@dimen/vl" n1:layout_height="@dimen/vl" n1:layout_marginTop="4.0dip" n1:layout_marginStart="4.0dip" c62="sac" c66="sac" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/znh" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="sac" c62="sac">
+        <View n1:id="@id/white_circle" n1:background="@drawable/dvp" n1:layout_width="24.0dip" n1:layout_height="24.0dip" c62="sac" c66="sac" />
+        <X.0353 n1:id="@id/zng" n1:layout_width="@dimen/vr" n1:layout_height="@dimen/vr" n1:layout_marginTop="2.0dip" n1:layout_marginStart="2.0dip" bw5="@drawable/erv" bw6="ff9" c62="sac" c66="sac" fn6="?g9w" frc="true" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

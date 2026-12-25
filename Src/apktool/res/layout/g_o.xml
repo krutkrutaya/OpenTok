@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:paddingLeft="@dimen/aqf" n1:paddingRight="@dimen/aqf" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <X.0323 n1:textColor="@color/yh" n1:gravity="center" n1:id="@id/tv_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c5w="sac" c60="sac" c62="sac" c66="sac" c67="0.3" g8g="qcv" style="@style/aib" />
+    <X.0323 n1:textColor="@color/yq" n1:gravity="center" n1:id="@id/tv_desc" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" c5d="sac" c5j="sac" c5w="sac" c60="sac" c62="sac" c65="@id/tv_title" c67="0.0" style="@style/ai8" />
+</androidx.constraintlayout.widget.ConstraintLayout>

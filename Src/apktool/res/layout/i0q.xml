@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<X.02Ko n1:id="@id/sh_" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:fillViewport="true" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/xvb" n1:layout_width="52.0dip" n1:layout_height="52.0dip" c5j="sac" c62="sac" c66="sac" />
+        <X.030i n1:textColor="?fan" n1:ellipsize="end" n1:id="@id/xvd" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:maxLines="1" c5j="sac" c62="sac" c65="@id/xvb" style="@style/a_a" />
+        <X.030i n1:textColor="?fan" n1:gravity="start" n1:id="@id/xvc" n1:layout_width="320.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" c5j="sac" c62="sac" c65="@id/xvd" style="@style/a_j" />
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/xva" n1:background="@drawable/e8c" n1:padding="16.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip" c5j="sac" c62="sac" c65="@id/xvc">
+            <X.030i n1:textColor="?fan" n1:ellipsize="end" n1:id="@id/warning_reason_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxLines="1" c5j="@id/xva" c62="@id/xva" c66="@id/xva" style="@style/a_x" />
+            <X.030i n1:textColor="?fap" n1:id="@id/warning_reason_info" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" c5j="@id/xva" c62="@id/xva" c65="@id/warning_reason_title" style="@style/a_v" />
+            <X.030i n1:textColor="?fan" n1:ellipsize="end" n1:id="@id/warning_not_allowed_tittle" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:maxLines="1" c5j="@id/xva" c62="@id/xva" c65="@id/warning_reason_info" style="@style/a_x" />
+            <X.030i n1:textColor="?fap" n1:id="@id/warning_not_allowed_text" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" c5j="@id/xva" c62="@id/xva" c65="@id/warning_not_allowed_tittle" style="@style/a_v" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</X.02Ko>

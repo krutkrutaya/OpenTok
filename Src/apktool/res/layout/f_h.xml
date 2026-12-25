@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/tt_search_ad_hybrid_card_container" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/liy" n1:background="?a0z" n1:layout_width="0.0dip" n1:layout_height="8.0dip" c5j="sac" c62="sac" c66="sac" />
+    <FrameLayout n1:id="@id/tt_search_ad_hybrid_card" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" c5j="sac" c62="sac" c65="@id/liy" />
+    <com.bytedance.lighten.loader.SmartImageView n1:id="@id/bwm" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="12.0dip" n1:layout_marginVertical="12.0dip" bc0="ke9" fn6="?c_" />
+</androidx.constraintlayout.widget.ConstraintLayout>

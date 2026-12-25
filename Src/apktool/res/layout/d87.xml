@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <TextView n1:textStyle="bold" n1:gravity="center" n1:layout_gravity="start|top" n1:id="@id/slg" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="200.0dip" n1:minWidth="64.0dip" n1:minHeight="40.0dip" n1:text="Chat" n1:paddingStart="12.0dip" n1:paddingEnd="12.0dip" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/slj" n1:padding="12.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="60.0dip" n1:layout_marginBottom="5.0dip" n1:layout_marginStart="5.0dip" n1:layout_marginEnd="5.0dip">
+        <TextView n1:id="@id/slb" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:textIsSelectable="true" />
+        <ScrollView n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:fillViewport="true" n1:layout_weight="1.0">
+            <LinearLayout n1:orientation="vertical" n1:id="@id/sla" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+        </ScrollView>
+        <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="48.0dip">
+            <TextView n1:textStyle="bold" n1:gravity="center" n1:id="@id/sli" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:text="COPY" n1:layout_weight="1.0" n1:layout_marginEnd="4.0dip" />
+            <TextView n1:textStyle="bold" n1:gravity="center" n1:id="@id/slh" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:text="CLOSE" n1:layout_weight="1.0" n1:layout_marginStart="4.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout n1:orientation="vertical" n1:id="@id/sle" n1:padding="12.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="60.0dip" n1:layout_marginBottom="5.0dip" n1:layout_marginStart="5.0dip" n1:layout_marginEnd="5.0dip">
+        <ScrollView n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:fillViewport="true" n1:layout_weight="1.0">
+            <TextView n1:id="@id/slf" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:textIsSelectable="true" n1:fontFamily="monospace" />
+        </ScrollView>
+        <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="48.0dip">
+            <TextView n1:textStyle="bold" n1:gravity="center" n1:id="@id/sld" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:text="COPY" n1:layout_weight="1.0" n1:layout_marginEnd="4.0dip" />
+            <TextView n1:textStyle="bold" n1:gravity="center" n1:id="@id/slc" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:text="CLOSE" n1:layout_weight="1.0" n1:layout_marginStart="4.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

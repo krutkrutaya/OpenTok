@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:padding="@dimen/vl" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/m2p" n1:layout_width="18.0dip" n1:layout_height="18.0dip" n1:layout_marginTop="1.0dip" c62="sac" c66="sac" g6b="?f8j" />
+    <X.030i n1:textColor="?f8i" n1:id="@id/text_tv" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:includeFontPadding="false" n1:layout_marginStart="8.0dip" c5d="@id/m2p" c61="@id/m2p" c66="@id/m2p" style="@style/s4" />
+    <View n1:id="@id/voj" n1:background="@drawable/es_" n1:visibility="gone" n1:layout_width="8.0dip" n1:layout_height="8.0dip" n1:layout_marginStart="-1.0dip" c61="@id/text_tv" c66="@id/text_tv" />
+    <X.030i n1:textColor="?f8r" n1:id="@id/hmm" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:includeFontPadding="false" n1:lineSpacingExtra="5.0dip" c5k="@id/v_w" c62="@id/text_tv" c65="@id/text_tv" style="@style/a_y" />
+    <X.0326 n1:id="@id/v_w" n1:layout_width="24.0dip" n1:layout_height="24.0dip" c5d="@id/text_tv" c5j="sac" c66="@id/text_tv" />
+</androidx.constraintlayout.widget.ConstraintLayout>

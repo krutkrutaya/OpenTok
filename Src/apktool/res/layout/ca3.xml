@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_margin="6.0dip" bj2="?a11" bj3="@dimen/d6" bj4="0.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/pft" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="6.0dip" n1:layout_marginBottom="6.0dip">
+        <FrameLayout n1:layout_gravity="center|top" n1:layout_width="70.0dip" n1:layout_height="78.0dip" n1:layout_marginStart="11.0dip" n1:layout_marginEnd="6.0dip">
+            <com.bytedance.lighten.loader.SmartImageView n1:id="@id/n8k" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+            <View n1:layout_gravity="bottom" n1:id="@id/gzu" n1:layout_width="fill_parent" n1:layout_height="17.0dip" />
+        </FrameLayout>
+        <LinearLayout n1:gravity="start|top" n1:orientation="vertical" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/tvKeyMessage" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="11.0dip" n1:maxLines="1" gcz="bk9" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/tvSummary" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:maxLines="2" gcz="bkr" />
+        </LinearLayout>
+        <X.031L n1:gravity="center" n1:id="@id/ech" n1:layout_width="wrap_content" n1:layout_height="28.0dip" n1:minWidth="60.0dip" n1:text="@null" n1:paddingStart="15.0dip" n1:paddingEnd="15.0dip" n1:layout_marginStart="6.0dip" n1:layout_marginEnd="12.0dip" gc5="true" gc9="ydc" />
+    </LinearLayout>
+    <include layout="@layout/car" />
+</androidx.cardview.widget.CardView>

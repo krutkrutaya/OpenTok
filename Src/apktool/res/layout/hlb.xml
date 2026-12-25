@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/nau" n1:background="?cbz" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/prl" n1:paddingLeft="12.0dip" n1:paddingRight="12.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:paddingHorizontal="12.0dip">
+        <androidx.appcompat.widget.AppCompatImageView n1:layout_gravity="center_vertical" n1:id="@id/nnq" n1:visibility="visible" n1:layout_width="38.0dip" n1:layout_height="42.0dip" n1:scaleType="centerCrop" n1:layout_marginEnd="8.0dip" />
+        <X.0Ju0 n1:layout_gravity="center_vertical" n1:id="@id/tv_tip_guide" n1:scrollbars="none" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" n1:overScrollMode="never" n1:layout_marginEnd="8.0dip" />
+        <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="center_vertical" n1:id="@id/nkl" n1:layout_width="12.0dip" n1:layout_height="12.0dip" bzt="?d8e" c0a="#ffffffff" />
+        <X.0367 n1:textColor="?g9k" n1:layout_gravity="center_vertical" n1:id="@id/ehg" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" bky="true" style="@style/a9b" />
+    </LinearLayout>
+    <View n1:layout_gravity="bottom" n1:id="@id/v_bottom_gradient_line" n1:background="@drawable/f9k" n1:layout_width="fill_parent" n1:layout_height="1.0dip" />
+</FrameLayout>

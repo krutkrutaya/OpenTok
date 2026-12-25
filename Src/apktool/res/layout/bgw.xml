@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:background="?a2u" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/gl6" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/title_container" n1:layout_width="fill_parent" n1:layout_height="64.0dip" c66="sac">
+            <com.bytedance.tux.navigation.TuxNavBar n1:id="@id/title_bar" n1:layout_width="fill_parent" n1:layout_height="52.0dip" n1:paddingStart="@dimen/w5" b5y="?a30" b5z="@integer/g" c5d="sac" c62="sac" c66="sac" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/text" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/wb" n1:paddingStart="@dimen/vr" n1:paddingEnd="@dimen/vr" c5j="sac" c62="sac" c65="@id/title_container" gcz="bk_" />
+        <X.1TqU n1:id="@id/u97" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginTop="@dimen/vj" n1:layout_marginStart="@dimen/vl" n1:layout_marginEnd="@dimen/vl" c4y="androidx.recyclerview.widget.LinearLayoutManager" c5e="@id/e3w" c62="sac" c65="@id/text" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?p1" n1:gravity="center_horizontal" n1:id="@id/s4v" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="10.0dip" c5e="@id/e3w" c5j="sac" c62="sac" gcz="bk_" />
+        <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/e3w" n1:background="?a2u" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" c62="sac">
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a38" n1:id="@id/f20" n1:visibility="gone" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:maxLines="2" n1:layout_marginStart="@dimen/vv" n1:layout_marginEnd="@dimen/vv" c5j="sac" c62="sac" c66="sac" gcz="bk_" />
+            <X.031L n1:id="@id/e3f" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="@dimen/vv" n1:textAlignment="center" n1:layout_marginStart="@dimen/vv" n1:layout_marginEnd="@dimen/vv" c5d="sac" c65="@id/f20" c6w="22.0dip" gc9="o7y" gca="ufs" gcz="?a22" ggv="?f6" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <X.05hh n1:id="@id/z0u" n1:background="?cb" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" gec="k2n" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

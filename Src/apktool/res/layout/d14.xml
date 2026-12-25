@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:paddingTop="4.0dip" n1:layout_width="fill_parent" n1:layout_height="68.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/rdm" n1:layout_width="0.0dip" n1:layout_height="fill_parent" c5k="@id/rdj" c62="sac">
+        <com.ss.android.ugc.aweme.avatar.AvatarComponentView n1:id="@id/m9w" n1:layout_width="56.0dip" n1:layout_height="56.0dip" n1:layout_marginStart="12.0dip" c5d="sac" c62="sac" c66="sac" gbo="y5j" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/rdk" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:textDirection="locale" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="12.0dip" c5e="@id/rdl" c5j="sac" c61="@id/m9w" c66="sac" c68="s6t" gcz="bjs" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:ellipsize="end" n1:id="@id/rdl" n1:paddingLeft="5.0dip" n1:paddingTop="1.0dip" n1:paddingRight="5.0dip" n1:paddingBottom="1.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="3.0dip" n1:maxLines="1" n1:layout_marginStart="8.0dip" n1:layout_marginEnd="12.0dip" n1:paddingHorizontal="5.0dip" n1:paddingVertical="1.0dip" c5_="true" c5d="sac" c5j="sac" c5s="0.0" c61="@id/m9w" c65="@id/rdk" gcz="bkg" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.ss.android.ugc.aweme.relation.follow.ui.RelationButton n1:id="@id/rdj" n1:visibility="gone" n1:layout_width="88.0dip" n1:layout_height="wrap_content" c5d="sac" c5k="@id/rdi" c66="sac" gc6="true" gc9="ydc" gca="ufs" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/rdi" n1:paddingTop="20.0dip" n1:paddingBottom="20.0dip" n1:focusable="false" n1:layout_width="52.0dip" n1:layout_height="64.0dip" n1:importantForAccessibility="no" n1:paddingStart="12.0dip" n1:paddingEnd="16.0dip" n1:paddingVertical="20.0dip" c5d="sac" c5j="sac" c66="sac" gdn="@raw/icon_ellipsis_horizontal" ggv="?a38" />
+</androidx.constraintlayout.widget.ConstraintLayout>

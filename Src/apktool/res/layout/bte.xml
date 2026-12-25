@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <View n1:id="@id/video_creation_intervention_divider" n1:background="?a1e" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_alignParentTop="true" />
+    <RelativeLayout n1:id="@id/video_creation_intervention_tip_container" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="12.0dip" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip">
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/video_creation_intervention_dismiss" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_alignParentTop="true" n1:importantForAccessibility="no" n1:layout_marginStart="12.0dip" n1:layout_alignParentEnd="true" gdn="@raw/icon_x_mark" ggv="?a33" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/video_creation_intervention_tip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_alignParentTop="true" n1:layout_toStartOf="@id/video_creation_intervention_dismiss" n1:layout_alignParentStart="true" gcz="bk_" />
+        <com.bytedance.tux.input.TuxTextView n1:id="@id/video_creation_intervention_learn_more_url" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_below="@id/video_creation_intervention_tip" n1:layout_toStartOf="@id/video_creation_intervention_dismiss" n1:layout_alignParentStart="true" />
+    </RelativeLayout>
+</LinearLayout>

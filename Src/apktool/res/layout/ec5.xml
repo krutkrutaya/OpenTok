@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="?es" n1:fitsSystemWindows="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/stc" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5d="sac" c5j="sac" c62="sac" c66="sac">
+        <X.1Vp2 n1:id="@id/ste" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginTop="100.0dip" n1:contentDescription="Texture view to render preview image" c5j="sac" c62="sac" c66="sac" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/sta" n1:layout_width="70.0dip" n1:layout_height="70.0dip" n1:contentDescription="Take picture button" c5d="sac" c5j="sac" c5s="0.5" c62="sac" c66="sac" c67="0.96" gdn="@drawable/d6e" gdq="70.0dip" ge3="70.0dip" ggv="?ek" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/st3" n1:layout_width="50.0dip" n1:layout_height="50.0dip" n1:contentDescription="Switch camera type button" n1:layout_marginEnd="20.0dip" c5d="@id/sta" c5j="sac" c66="@id/sta" gdn="@raw/icon_camera_flip_camera" gdq="20.0dip" ge3="20.0dip" ggv="?a37" />
+        <com.bytedance.tux.icon.TuxIconView n1:id="@id/st5" n1:layout_width="50.0dip" n1:layout_height="50.0dip" n1:contentDescription="Click on this to have no flash" c5d="sac" c5j="sac" c5s="0.04" c62="sac" c66="sac" c67="0.039" gdn="@raw/icon_flash_slash_fill" gdq="20.0dip" ge3="20.0dip" ggv="?a37" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a22" n1:id="@id/st2" n1:padding="20.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="20.0dip" n1:text="@string/fs2" c5d="@id/sta" c62="sac" c66="@id/sta" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/std" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5d="sac" c5j="sac" c62="sac" c66="sac">
+        <ImageView n1:id="@id/st8" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="100.0dip" n1:scaleType="fitStart" c5j="sac" c62="sac" c66="sac" />
+        <com.bytedance.tux.input.TuxTextView n1:id="@id/st4" n1:background="?vo" n1:layout_width="0.0dip" n1:layout_height="80.0dip" n1:layout_marginBottom="28.0dip" n1:text="" c5d="sac" c5j="sac" c62="sac" c66="sac" c67="1.0" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a22" n1:gravity="start" n1:id="@id/st9" n1:padding="20.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" c5d="@id/st4" c5j="@id/st4" c5s="0.05" c62="@id/st4" c66="@id/st4" c67="0.5" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a22" n1:gravity="end" n1:id="@id/stb" n1:padding="20.0dip" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" c5d="@id/st4" c5j="@id/st4" c5s="0.95" c62="@id/st4" c66="@id/st4" c67="0.5" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
