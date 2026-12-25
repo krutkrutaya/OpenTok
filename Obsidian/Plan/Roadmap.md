@@ -40,15 +40,24 @@
 - [ ] [[Frontend/UI and Resources]] — screen map (from manifest, for reconstruction)
 
 ## Stage 4 — Reconstruction (acceptance = full feature parity)
-- [ ] Buildable project (gradle) with two flavors:
-  - clone — open client applicationId (installs next to TikTok)
-  - orig — TikTok applicationId (replaces TikTok)
+- [ ] Buildable project (gradle) with four flavors:
+  - clone-foss — own applicationId, no Google services (arm64)
+  - clone-compatible — own applicationId, GMS push, max device coverage (v7a+arm64, low minSdk)
+  - orig-foss — TikTok applicationId, no Google services
+  - orig-compatible — TikTok applicationId, GMS push, max device coverage
 - [ ] CI build job (apktool b / gradle assemble), green
 - [ ] UI 1:1: same resources, same layouts, same screen logic
+- [ ] Kotlin layer: mod menu, new screens, our features (reconstruction layer)
+- [ ] **Rebranding pass**: all "TikTokYou" mentions/names → OpenTok (ModStrings en/ru/uk, labels, UA `TTMod-Config` → `OpenTok-Config`, about/community strings)
 - [ ] **Full feature parity** — every TTYou feature must work identically (see [[Frontend/Full Feature Parity]]):
   region spoof, ghost mode, DM feed, feed filters, search cleanup, downloads (DASH, no watermark), save photo,
   comment stickers, caption/audio ad skip, unsent messages, profile block bypass/cleanup, auto streak, badges,
   UI hide, experiment overrides, RemoteConfig live toggles, mod menu, TikTok auth, RU region patch
+- [ ] Licensing on release: MIT for our code + NOTICE for TikTok assets + Stage 6 disclaimer
+
+## v7a / old Android note
+
+The reference APK is arm64-v8a only (295 libs). The `compatible` flavors need armeabi-v7a libraries for 32-bit devices: fetch from the official v7a TikTok 48.2.4 build (same versionCode) during the compatible-flavor stage. If unavailable, compatible ships arm64-only with an honest runtime message. FOSS neutralizes GMS calls (fallback push via the app's own channel or none).
 
 ## Stage 5 — New features (after the base)
 - [ ] On request — add on top of the reconstructed base

@@ -4,10 +4,18 @@
 
 ## Variants
 
-| Variant | applicationId | Purpose |
-|---|---|---|
-| `OpenTok-clone.apk` | `com.opentok.app` | installs alongside TikTok / TikTokYou |
-| `OpenTok-orig.apk` | `com.zhiliaoapp.musically` (as shipped) | replaces TikTok entirely |
+Four flavors (planned; two are wired in CI at the `apktool-build` stage):
+
+| Variant | applicationId | Services | Devices |
+|---|---|---|---|
+| `OpenTok-clone-foss` | `com.opentok.app` | no Google services | arm64 |
+| `OpenTok-clone-compatible` | `com.opentok.app` | GMS push | v7a+arm64, low minSdk |
+| `OpenTok-orig-foss` | `com.zhiliaoapp.musically` (as shipped) | no Google services | arm64 |
+| `OpenTok-orig-compatible` | `com.zhiliaoapp.musically` (as shipped) | GMS push | v7a+arm64, low minSdk |
+
+Note: the reference APK is arm64-only; v7a libraries for the compatible flavors must be taken from the official v7a TikTok 48.2.4 build (same versionCode). Until then compatible flavors build arm64-only.
+
+Also planned: a rebranding pass renaming every TikTokYou mention to OpenTok (strings, labels, UA) before the first stable build.
 
 ## How it works
 

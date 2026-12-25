@@ -5,9 +5,12 @@ Working knowledge base of the OpenTok project: reconstructing the TikTokYou 5.3 
 ## Navigation
 
 - [[Plan/Roadmap]] — project stages, done / next
+- [[Plan/Gaps and Ideas]] — critical gaps (signing, updates, test matrix) and ideas
+- [[Plan/Workflow]] — day-to-day loop, feature work, releases
 - [[Architecture/APK Overview]] — what's inside TikTok_You-5.3(48.2.4).apk
 - [[Architecture/TikTokYou Mod]] — how the mod differs from stock TikTok
 - [[Architecture/Build Pipeline]] — how CI builds clone/orig APKs
+- [[Architecture/Kotlin Layer]] — our Kotlin code plan on top of the smali base
 - [[Frontend/UI and Resources]] — 1:1 interface, resources, localization
 - [[Backend/TikTok Servers]] — how the client talks to TikTok's servers
 - [[Backend/TTYou Mod Servers]] — api.ttyou.app, RemoteConfig, live features
