@@ -1,0 +1,73 @@
+.class public final LX/0Nya;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# static fields
+.field public static final LIZ:LX/0Nya;
+
+.field public static final LIZIZ:Lcom/ss/android/ugc/aweme/comment/experiment/HighLightSmartPrefetchConfig;
+
+.field public static final LIZJ:LX/02zH;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 7
+
+    new-instance v0, LX/0Nya;
+
+    invoke-direct {v0}, LX/0Nya;-><init>()V
+
+    sput-object v0, LX/0Nya;->LIZ:LX/0Nya;
+
+    new-instance v0, Lcom/ss/android/ugc/aweme/comment/experiment/HighLightSmartPrefetchConfig;
+
+    const/4 v5, 0x0
+
+    const/4 v1, 0x0
+
+    const/high16 v2, 0x3f800000    # 1.0f
+
+    const-wide/16 v3, 0x0
+
+    move v6, v1
+
+    invoke-direct/range {v0 .. v6}, Lcom/ss/android/ugc/aweme/comment/experiment/HighLightSmartPrefetchConfig;-><init>(IFJLjava/util/List;I)V
+
+    sput-object v0, LX/0Nya;->LIZIZ:Lcom/ss/android/ugc/aweme/comment/experiment/HighLightSmartPrefetchConfig;
+
+    new-instance v0, LX/0Nyc;
+
+    invoke-direct {v0}, LX/0Nyc;-><init>()V
+
+    invoke-static {v0}, LX/02zF;->LIZJ(Lkotlin/jvm/functions/Function0;)LX/02zH;
+
+    move-result-object v0
+
+    sput-object v0, LX/0Nya;->LIZJ:LX/02zH;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static LIZ()Lcom/ss/android/ugc/aweme/comment/experiment/HighLightSmartPrefetchConfig;
+    .locals 1
+
+    sget-object v0, LX/0Nya;->LIZJ:LX/02zH;
+
+    invoke-interface {v0}, LX/02zH;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/ss/android/ugc/aweme/comment/experiment/HighLightSmartPrefetchConfig;
+
+    return-object v0
+.end method

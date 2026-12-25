@@ -1,0 +1,49 @@
+.class public final LX/0NDd;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LX/0NDc;
+
+
+# instance fields
+.field public final synthetic LIZ:LX/0NE5;
+
+
+# direct methods
+.method public constructor <init>(LX/0NE5;)V
+    .locals 0
+
+    iput-object p1, p0, LX/0NDd;->LIZ:LX/0NE5;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final LIZ()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final LIZIZ(I)V
+    .locals 1
+
+    const/4 v0, 0x1
+
+    if-ne p1, v0, :cond_0
+
+    iget-object v0, p0, LX/0NDd;->LIZ:LX/0NE5;
+
+    invoke-virtual {v0}, LX/0NE5;->LIZIZ()V
+
+    iget-object v0, p0, LX/0NDd;->LIZ:LX/0NE5;
+
+    invoke-virtual {v0}, LX/0NE5;->LIZLLL()V
+
+    :cond_0
+    return-void
+.end method
