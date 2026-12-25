@@ -1,0 +1,42 @@
+.class public final Lcom/ss/android/ugc/aweme/ecommerce/anchor/settings/EcStickerCategorySetting$EcStickerCategoryConfig;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/ss/android/ugc/aweme/ecommerce/anchor/settings/EcStickerCategorySetting;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "EcStickerCategoryConfig"
+.end annotation
+
+
+# instance fields
+.field public final enableCategory:Z
+    .annotation runtime LX/03EW;
+        value = "enable_category"
+    .end annotation
+.end field
+
+.field public final enableGuide:Z
+    .annotation runtime LX/03EW;
+        value = "enable_guide"
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(ZZ)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-boolean p1, p0, Lcom/ss/android/ugc/aweme/ecommerce/anchor/settings/EcStickerCategorySetting$EcStickerCategoryConfig;->enableGuide:Z
+
+    iput-boolean p2, p0, Lcom/ss/android/ugc/aweme/ecommerce/anchor/settings/EcStickerCategorySetting$EcStickerCategoryConfig;->enableCategory:Z
+
+    return-void
+.end method

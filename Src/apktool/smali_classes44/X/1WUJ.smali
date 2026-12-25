@@ -1,0 +1,46 @@
+.class public final synthetic LX/1WUJ;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = LX/1WzX;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1001
+    name = "c"
+.end annotation
+
+
+# static fields
+.field public static final synthetic LIZ:[I
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 3
+
+    invoke-static {}, LX/1WUB;->values()[LX/1WUB;
+
+    move-result-object v0
+
+    array-length v0, v0
+
+    new-array v2, v0, [I
+
+    sget-object v0, LX/1WUB;->PLAYBACK_STATE_STOPPED:LX/1WUB;
+
+    invoke-virtual {v0}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v1
+
+    const/4 v0, 0x1
+
+    aput v0, v2, v1
+
+    sput-object v2, LX/1WUJ;->LIZ:[I
+
+    return-void
+.end method

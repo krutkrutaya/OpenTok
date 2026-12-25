@@ -1,0 +1,77 @@
+.class public final LX/1XKv;
+.super LX/02zD;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function1;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LX/02zD;",
+        "Lkotlin/jvm/functions/Function1<",
+        "Ljava/lang/Float;",
+        "Lkotlin/Unit;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic LL:LX/0O7h;
+
+.field public final synthetic LLJJIJI:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(LX/0O7h;Ljava/lang/String;)V
+    .locals 1
+
+    iput-object p1, p0, LX/1XKv;->LL:LX/0O7h;
+
+    iput-object p2, p0, LX/1XKv;->LLJJIJI:Ljava/lang/String;
+
+    const/4 v0, 0x1
+
+    invoke-direct {p0, v0}, LX/02zD;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 4
+
+    check-cast p1, Ljava/lang/Number;
+
+    invoke-virtual {p1}, Ljava/lang/Number;->floatValue()F
+
+    move-result v0
+
+    iget-object v3, p0, LX/1XKv;->LL:LX/0O7h;
+
+    iget-object v2, p0, LX/1XKv;->LLJJIJI:Ljava/lang/String;
+
+    invoke-static {v0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, Ljava/lang/Float;->floatValue()F
+
+    move-result v1
+
+    invoke-interface {v3}, LX/0O7h;->LJIILLIIL()LX/1XKW;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v1, v2}, LX/1XKW;->LJFF(FLjava/lang/String;)V
+
+    :cond_0
+    sget-object v0, Lkotlin/Unit;->LIZ:Lkotlin/Unit;
+
+    return-object v0
+.end method

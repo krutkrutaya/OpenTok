@@ -1,0 +1,46 @@
+.class public final enum LX/1beG;
+.super Lp1o/s;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lp1o/s;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x4011
+    name = null
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 2
+
+    const-string v1, "FAST"
+
+    const/4 v0, 0x5
+
+    invoke-direct {p0, v1, v0}, Lp1o/s;-><init>(Ljava/lang/String;I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final description()Ljava/lang/String;
+    .locals 1
+
+    const-string v0, "faster"
+
+    return-object v0
+.end method
+
+.method public final value()F
+    .locals 1
+
+    const/high16 v0, 0x40000000    # 2.0f
+
+    return v0
+.end method

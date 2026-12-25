@@ -1,0 +1,64 @@
+.class public final LX/1bIB;
+.super LX/02zD;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function1;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LX/02zD;",
+        "Lkotlin/jvm/functions/Function1<",
+        "Lcom/ss/android/ugc/aweme/inbox/skylight/plat/InboxSkylightListState;",
+        "Lcom/ss/android/ugc/aweme/inbox/skylight/plat/InboxSkylightListState;",
+        ">;"
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    const/4 v0, 0x1
+
+    invoke-direct {p0, v0}, LX/02zD;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 9
+
+    move-object v1, p1
+
+    check-cast v1, Lcom/ss/android/ugc/aweme/inbox/skylight/plat/InboxSkylightListState;
+
+    new-instance v7, LX/084X;
+
+    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    invoke-direct {v7, v0}, LX/084X;-><init>(Ljava/lang/Object;)V
+
+    iget-object v2, v1, Lcom/ss/android/ugc/aweme/inbox/skylight/plat/InboxSkylightListState;->listState:LX/0JG3;
+
+    iget-object v3, v1, Lcom/ss/android/ugc/aweme/inbox/skylight/plat/InboxSkylightListState;->selectedCellPosition:LX/084X;
+
+    iget-object v4, v1, Lcom/ss/android/ugc/aweme/inbox/skylight/plat/InboxSkylightListState;->lifecycleFreeScrollPosition:LX/084X;
+
+    iget-object v5, v1, Lcom/ss/android/ugc/aweme/inbox/skylight/plat/InboxSkylightListState;->itemDeleteEvent:LX/084X;
+
+    iget-object v6, v1, Lcom/ss/android/ugc/aweme/inbox/skylight/plat/InboxSkylightListState;->onResumeNotRefreshingEvent:LX/084X;
+
+    iget-object v8, v1, Lcom/ss/android/ugc/aweme/inbox/skylight/plat/InboxSkylightListState;->pushInnerFeedRefreshEvent:LX/084X;
+
+    invoke-virtual/range {v1 .. v8}, Lcom/ss/android/ugc/aweme/inbox/skylight/plat/InboxSkylightListState;->copy(LX/0JG3;LX/084X;LX/084X;LX/084X;LX/084X;LX/084X;LX/084X;)Lcom/ss/android/ugc/aweme/inbox/skylight/plat/InboxSkylightListState;
+
+    move-result-object v0
+
+    return-object v0
+.end method

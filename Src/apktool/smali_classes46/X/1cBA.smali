@@ -1,0 +1,176 @@
+.class public final LX/1cBA;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LX/17r0;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "LX/17r0<",
+        "LX/17fq;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final LIZ:LX/17qw;
+
+.field public final LIZIZ:Lcom/bytedance/android/live/liveinteract/match/service/ILiveMatchService;
+
+.field public final LIZJ:I
+
+
+# direct methods
+.method public constructor <init>(LX/17qw;Lcom/bytedance/android/live/liveinteract/match/service/ILiveMatchService;I)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LX/1cBA;->LIZ:LX/17qw;
+
+    iput-object p2, p0, LX/1cBA;->LIZIZ:Lcom/bytedance/android/live/liveinteract/match/service/ILiveMatchService;
+
+    iput p3, p0, LX/1cBA;->LIZJ:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final LIZ()Z
+    .locals 2
+
+    iget-object v1, p0, LX/1cBA;->LIZ:LX/17qw;
+
+    sget-object v0, LX/17qw;->NORMAL:LX/17qw;
+
+    if-ne v1, v0, :cond_0
+
+    iget-object v0, p0, LX/1cBA;->LIZIZ:Lcom/bytedance/android/live/liveinteract/match/service/ILiveMatchService;
+
+    invoke-interface {v0}, Lcom/bytedance/android/live/liveinteract/match/service/ILiveMatchService;->VW1()LX/0RXi;
+
+    move-result-object v1
+
+    sget-object v0, LX/0RXi;->MATCH_TYPE_INDIVIDUAL:LX/0RXi;
+
+    if-ne v1, v0, :cond_0
+
+    iget v1, p0, LX/1cBA;->LIZJ:I
+
+    const/4 v0, 0x3
+
+    if-ne v1, v0, :cond_0
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final execute()LX/17fq;
+    .locals 19
+
+    sget-object v1, Lcom/bytedance/android/livesdk/livesetting/linkmic/match/MatchStartAnimationRuleSetting;->INSTANCE:Lcom/bytedance/android/livesdk/livesetting/linkmic/match/MatchStartAnimationRuleSetting;
+
+    const-string v0, "normal_individual_3"
+
+    invoke-virtual {v1, v0}, Lcom/bytedance/android/livesdk/livesetting/linkmic/match/MatchStartAnimationRuleSetting;->getRuleConfig(Ljava/lang/String;)Lcom/bytedance/android/livesdk/livesetting/linkmic/match/MatchStartAnimationRuleSetting$RuleConfig;
+
+    move-result-object v3
+
+    new-instance v4, LX/17fq;
+
+    if-eqz v3, :cond_0
+
+    iget-object v5, v3, Lcom/bytedance/android/livesdk/livesetting/linkmic/match/MatchStartAnimationRuleSetting$RuleConfig;->geckoChannel:Ljava/lang/String;
+
+    if-nez v5, :cond_1
+
+    :cond_0
+    const-string v5, "tiktok_live_interaction_demand_7"
+
+    :cond_1
+    if-eqz v3, :cond_2
+
+    iget-object v6, v3, Lcom/bytedance/android/livesdk/livesetting/linkmic/match/MatchStartAnimationRuleSetting$RuleConfig;->fileName:Ljava/lang/String;
+
+    if-nez v6, :cond_3
+
+    :cond_2
+    const-string v6, "ttlive_individual_match_start_ani_3.zip"
+
+    :cond_3
+    if-eqz v3, :cond_4
+
+    iget-object v7, v3, Lcom/bytedance/android/livesdk/livesetting/linkmic/match/MatchStartAnimationRuleSetting$RuleConfig;->avatarArray:Ljava/util/List;
+
+    if-nez v7, :cond_5
+
+    :cond_4
+    const-string v2, "image_4"
+
+    const-string v1, "image_0"
+
+    const-string v0, "image_2"
+
+    filled-new-array {v1, v0, v2}, [Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/0304;->LJIIJJI([Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object v7
+
+    :cond_5
+    if-eqz v3, :cond_6
+
+    iget-object v8, v3, Lcom/bytedance/android/livesdk/livesetting/linkmic/match/MatchStartAnimationRuleSetting$RuleConfig;->winStreakArray:Ljava/util/List;
+
+    if-nez v8, :cond_7
+
+    :cond_6
+    sget-object v8, LX/03FD;->INSTANCE:LX/03FD;
+
+    :cond_7
+    if-eqz v3, :cond_8
+
+    iget-object v9, v3, Lcom/bytedance/android/livesdk/livesetting/linkmic/match/MatchStartAnimationRuleSetting$RuleConfig;->leagueArray:Ljava/util/List;
+
+    if-nez v9, :cond_9
+
+    :cond_8
+    sget-object v9, LX/03FD;->INSTANCE:LX/03FD;
+
+    :cond_9
+    const/4 v10, 0x0
+
+    const/4 v11, 0x0
+
+    const/16 v18, 0x3fe0
+
+    move-object v12, v11
+
+    move-object v13, v11
+
+    move-object v14, v11
+
+    move-object v15, v11
+
+    move-object/from16 v16, v11
+
+    move/from16 v17, v10
+
+    invoke-direct/range {v4 .. v18}, LX/17fq;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/util/List;Ljava/util/List;ZLjava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;ZI)V
+
+    return-object v4
+.end method
