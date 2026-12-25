@@ -1,0 +1,48 @@
+package X;
+
+import android.view.Surface;
+import android.widget.FrameLayout;
+import java.util.HashMap;
+
+/* renamed from: X.1JBD, reason: invalid class name */
+/* loaded from: D:\OpenTok\work\dex\classes37.dex */
+public final class C1JBD implements InterfaceC99650CcT {
+    public final /* synthetic */ FrameLayout LL;
+
+    public C1JBD(FrameLayout frameLayout) {
+        this.LL = frameLayout;
+    }
+
+    @Override // X.InterfaceC99650CcT
+    public final /* synthetic */ void Xq() {
+    }
+
+    @Override // X.InterfaceC99650CcT
+    public final /* synthetic */ 07XV getCustomSurfaceLifecycleListener() {
+        return null;
+    }
+
+    @Override // X.InterfaceC99650CcT
+    public final HashMap getParams() {
+        return new HashMap();
+    }
+
+    @Override // X.InterfaceC99650CcT
+    public final FrameLayout getPlayViewContainer() {
+        return this.LL;
+    }
+
+    @Override // X.InterfaceC99650CcT
+    public final /* synthetic */ Surface getSurface() {
+        return null;
+    }
+
+    @Override // X.InterfaceC99650CcT
+    public final /* synthetic */ void h9() {
+    }
+
+    @Override // X.InterfaceC99650CcT
+    public final boolean pe() {
+        return true;
+    }
+}

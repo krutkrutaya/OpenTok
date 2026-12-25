@@ -1,0 +1,10 @@
+package X;
+
+import java.util.Map;
+import kotlin.Pair;
+
+/* renamed from: X.14h9, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes31.dex */
+public final class C1733014h9 {
+    public static final Map<String, String> LIZ = 02y9.LJIIJJI(new Pair[]{new Pair("fil", "https://sf16-sg.tiktokcdn.com/obj/eden-sg/hthyk_ayvoz_jnw/ljhwZthlaukjlkulzlp/tt_%E5%AE%89%E5%8D%93_PH.mp4"), new Pair("tl", "https://sf16-sg.tiktokcdn.com/obj/eden-sg/hthyk_ayvoz_jnw/ljhwZthlaukjlkulzlp/tt_%E5%AE%89%E5%8D%93_PH.mp4"), new Pair("ar", "https://sf16-sg.tiktokcdn.com/obj/eden-sg/hthyk_ayvoz_jnw/ljhwZthlaukjlkulzlp/tt_%E5%AE%89%E5%8D%93_ar.mp4"), new Pair("de", "https://sf16-sg.tiktokcdn.com/obj/eden-sg/hthyk_ayvoz_jnw/ljhwZthlaukjlkulzlp/tt_%E5%AE%89%E5%8D%93_de-DE.mp4"), new Pair("en", "https://sf16-sg.tiktokcdn.com/obj/eden-sg/hthyk_ayvoz_jnw/ljhwZthlaukjlkulzlp/tt_%E5%AE%89%E5%8D%93_en.mp4"), new Pair("es", "https://sf16-sg.tiktokcdn.com/obj/eden-sg/hthyk_ayvoz_jnw/ljhwZthlaukjlkulzlp/tt_%E5%AE%89%E5%8D%93_es.mp4"), new Pair("fr", "https://sf16-sg.tiktokcdn.com/obj/eden-sg/hthyk_ayvoz_jnw/ljhwZthlaukjlkulzlp/tt_%E5%AE%89%E5%8D%93_fr.mp4"), new Pair("id", "https://sf16-sg.tiktokcdn.com/obj/eden-sg/hthyk_ayvoz_jnw/ljhwZthlaukjlkulzlp/tt_%E5%AE%89%E5%8D%93_id-ID.mp4"), new Pair("it", "https://sf16-sg.tiktokcdn.com/obj/eden-sg/hthyk_ayvoz_jnw/ljhwZthlaukjlkulzlp/tt_%E5%AE%89%E5%8D%93_it-IT.mp4"), new Pair("ja", "https://sf16-sg.tiktokcdn.com/obj/eden-sg/hthyk_ayvoz_jnw/ljhwZthlaukjlkulzlp/tt_%E5%AE%89%E5%8D%93_ja-JP.mp4"), new Pair("ko", "https://sf16-sg.tiktokcdn.com/obj/eden-sg/hthyk_ayvoz_jnw/ljhwZthlaukjlkulzlp/tt_%E5%AE%89%E5%8D%93_kr.mp4"), new Pair("pt", "https://sf16-sg.tiktokcdn.com/obj/eden-sg/hthyk_ayvoz_jnw/ljhwZthlaukjlkulzlp/tt_%E5%AE%89%E5%8D%93_pt.mp4"), new Pair("th", "https://sf16-sg.tiktokcdn.com/obj/eden-sg/hthyk_ayvoz_jnw/ljhwZthlaukjlkulzlp/tt_%E5%AE%89%E5%8D%93_th-TH.mp4"), new Pair("vi", "https://sf16-sg.tiktokcdn.com/obj/eden-sg/hthyk_ayvoz_jnw/ljhwZthlaukjlkulzlp/tt_%E5%AE%89%E5%8D%93_vi-VN.mp4")});
+}

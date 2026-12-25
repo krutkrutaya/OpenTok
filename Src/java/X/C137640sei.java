@@ -1,0 +1,106 @@
+package X;
+
+import java.util.HashMap;
+
+/* renamed from: X.0sei, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes26.dex */
+public final class C137640sei {
+    public static final HashMap<String, Integer> LIZ;
+
+    static {
+        HashMap<String, Integer> map = new HashMap<>();
+        map.put("check_mic_camera", 2131860881);
+        map.put("guest_new_joined", 2131860883);
+        map.put("guest_kick_out", 2131860255);
+        map.put("guest_count", 2131860884);
+        map.put("max_guest_count_reached", 2131860882);
+        map.put("layout_finish_setting", 2131860870);
+        map.put("layout_ongoing", 2131860869);
+        map.put("expand_ongoing", 2131860861);
+        map.put("expand_finished", 2131860862);
+        map.put("countdown_ongoing_one", 2131860849);
+        map.put("countdown_finished_one", 2131860847);
+        map.put("countdown_finished_all", 2131860846);
+        map.put("countdown_for_all_ongoing", 2131860844);
+        map.put("countdown_for_all_reach_goal_one", 2131860842);
+        map.put("countdown_for_all_finished", 2131860843);
+        map.put("guest_showdown_ongoing", 2131860866);
+        map.put("guest_showdown_publishing", 2131860868);
+        map.put("guest_showdown_finished", 2131860865);
+        map.put("liveshow_ongoing", 2131860878);
+        map.put("liveshow_change_user", 2131860880);
+        map.put("liveshow_finished", 2131860877);
+        map.put("noticeboard_ongoing", 2131860901);
+        map.put("noticeboard_finish_setting", 2131860903);
+        map.put("noticeboard_finished", 2131860902);
+        map.put("noticeboard_start_setting", 2131860902);
+        map.put("wallpaper_ongoing", 2131860939);
+        map.put("wallpaper_finish_setting", 2131860941);
+        map.put("wallpaper_finished", 2131860940);
+        map.put("priority_gift_ongoing", 2131860921);
+        map.put("priority_gift_finished", 2131860920);
+        map.put("cohost_ongoing", 2131860835);
+        map.put("cohost_finished", 2131860834);
+        map.put("cohost_count", 2131860836);
+        map.put("catch_beans_finished", 2131860887);
+        map.put("catch_beans_ongoing", 2131860888);
+        map.put("match_finished", 2131860962);
+        map.put("match_ongoing", 2131860889);
+        map.put("take_the_stage_finished", 2131860890);
+        map.put("take_the_stage_ongoing", 2131860891);
+        map.put("enhance_ongoing", 2131860859);
+        map.put("enhance_finish_setting", 2131860860);
+        map.put("enhance_finished", 2131860858);
+        map.put("effects_ongoing", 2131860855);
+        map.put("effects_finish_setting", 2131860856);
+        map.put("effects_finished", 2131860857);
+        map.put("sticker_ongoing", 2131860928);
+        map.put("sticker_finish_setting", 2131860927);
+        map.put("sticker_finished", 2131860929);
+        map.put("music_ongoing", 2131860894);
+        map.put("music_finish_setting", 2131860892);
+        map.put("music_finished", 2131860893);
+        map.put("voice_effect_ongoing", 2131860936);
+        map.put("voice_effect_finish_setting", 2131860938);
+        map.put("voice_effect_finished", 2131860937);
+        map.put("sound_effect_ongoing", 2131860926);
+        map.put("background_ongoing", 2131860832);
+        map.put("background_finish_setting", 2131860831);
+        map.put("background_finished", 2131860833);
+        map.put("live_goal_ongoing", 2131860875);
+        map.put("live_goal_achieved_one", 2131860874);
+        map.put("live_goal_achieved_all", 2131860873);
+        map.put("live_goal_deleted", 2131860876);
+        map.put("goody_bag_ongoing", 2131860864);
+        map.put("goody_bag_finished", 2131860863);
+        map.put("treasure_box_ongoing", 2131860935);
+        map.put("treasure_box_finished_one", 2131860934);
+        map.put("treasure_box_finished_all", 2131860933);
+        map.put("quick_poll_ongoing", 2131860917);
+        map.put("quick_poll_finished", 2131860916);
+        map.put("text_poll_ongoing", 2131860919);
+        map.put("text_poll_finished", 2131860918);
+        map.put("gift_poll_ongoing", 2131860915);
+        map.put("gift_poll_finished", 2131860914);
+        map.put("lightning_qa_ongoing", 2131860872);
+        map.put("lightning_qa_finished", 2131860871);
+        map.put("draw_guess_ongoing", 2131860854);
+        map.put("draw_guess_finished", 2131860853);
+        map.put("ai_wallpaper_ongoing", 2131860827);
+        map.put("ai_wallpaper_finished", 2131860826);
+        map.put("boards_ongoing", 2131860901);
+        map.put("boards_finished", 2131860902);
+        map.put("header_ongoing", 2131860291);
+        map.put("header_finish_setting", 2131860290);
+        map.put("header_finished", 2131860293);
+        map.put("share_panel_open", 2131860294);
+        map.put("live_shared", 2131860292);
+        map.put("cover_ongoing", 2131860289);
+        map.put("title_ongoing", 2131860296);
+        map.put("never", 2131860841);
+        map.put("countdown_check", 2131860825);
+        map.put("all_decoration_succeeded", 2131860270);
+        map.put("partial_decoration_succeeded", 2131860271);
+        LIZ = map;
+    }
+}

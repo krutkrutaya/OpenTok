@@ -1,0 +1,12 @@
+package X;
+
+import java.util.Collections;
+import java.util.List;
+import java.util.Map;
+import kotlin.Pair;
+
+/* renamed from: X.0Y8z, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes17.dex */
+public final class C62410Y8z {
+    public static final Map<Integer, List<Integer>> LIZ = 02y9.LJIIJJI(new Pair[]{new Pair(2131380366, 0304.LJIIJJI(new Integer[]{2131380385, 2131380402, 2131380341, 2131380373, 2131380404, 2131380407, 2131380378, 2131380411})), new Pair(2131380369, 0304.LJIIJJI(new Integer[]{2131380382, 2131380396, 2131380349, 2131380412, 2131380384, 2131380405})), new Pair(2131380368, 0304.LJIIJJI(new Integer[]{2131380377, 2131380362, 2131380375, 2131380376, 2131380387, 2131380395, 2131380353, 2131380355, 2131380347, 2131380388, 2131380345, 2131380386, 2131380378, 2131380411})), new Pair(2131380370, 0304.LJIIJJI(new Integer[]{2131380380, 2131380364, 2131380352, 2131380403, 2131380361})), new Pair(2131380367, 0304.LJIIJJI(new Integer[]{2131380377, 2131380383, 2131380406, 2131380346, 2131380344, 2131380351, 2131380342, 2131380343, 2131380357, 2131380360})), new Pair(2131380365, Collections.singletonList(2131380350))});
+}

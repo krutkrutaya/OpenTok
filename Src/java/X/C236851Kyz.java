@@ -1,0 +1,29 @@
+package X;
+
+import com.bytedance.android.live.liveinteract.multiguestv3.main.play.playbook.playentity.AIWallpaperEntity;
+import com.bytedance.android.livesdk.util.PlayEntityUtilKt;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function1;
+
+/* renamed from: X.1Kyz, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes38.dex */
+public final class C236851Kyz extends C02zD implements Function1<Integer, Unit> {
+    public final /* synthetic */ AIWallpaperEntity LL;
+    public final /* synthetic */ 0sdN LLJJIJI;
+    public final /* synthetic */ C03KJ<InterfaceC236541KyU> LLJJIJIIJIL;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C236851Kyz(AIWallpaperEntity aIWallpaperEntity, 0sdN r3, C03KJ<InterfaceC236541KyU> c03kj) {
+        super(1);
+        this.LL = aIWallpaperEntity;
+        this.LLJJIJI = r3;
+        this.LLJJIJIIJIL = c03kj;
+    }
+
+    @Override // kotlin.jvm.functions.Function1
+    public final Unit invoke(Integer num) {
+        num.intValue();
+        PlayEntityUtilKt.LJII(this.LL, 2, this.LLJJIJI, this.LLJJIJIIJIL.element, true);
+        return Unit.LIZ;
+    }
+}

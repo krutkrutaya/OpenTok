@@ -1,0 +1,20 @@
+package X;
+
+import java.util.Map;
+import kotlin.jvm.functions.Function1;
+
+/* renamed from: X.1NE8, reason: invalid class name */
+/* loaded from: D:\OpenTok\work\dex\classes39.dex */
+public final class C1NE8 extends 02zD implements Function1<0Nxl, 0Nxl> {
+    public final /* synthetic */ 0NvL LL;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C1NE8(0NvL r2) {
+        super(1);
+        this.LL = r2;
+    }
+
+    public final Object invoke(Object obj) {
+        return 0Nxl.LIZ((0Nxl) obj, (Map) null, (084X) null, (084X) null, new 084X(this.LL), (084X) null, (084X) null, (084X) null, (084X) null, (084X) null, 497);
+    }
+}

@@ -1,0 +1,40 @@
+package X;
+
+import com.ss.android.ugc.aweme.shortvideo.ShortVideoContext;
+
+/* renamed from: X.0tiv, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes27.dex */
+public final class C165730tiv {
+    public static final /* synthetic */ int LIZ = 0;
+
+    public static void LIZ(ShortVideoContext shortVideoContext) {
+        C165740tiw c165740tiwLIZIZ = shortVideoContext.cameraComponentModel.LIZIZ(shortVideoContext.LJI());
+        synchronized (c165740tiwLIZIZ) {
+            c165740tiwLIZIZ.LJI = true;
+        }
+    }
+
+    /* JADX WARN: Removed duplicated region for block: B:105:0x0194  */
+    /* JADX WARN: Removed duplicated region for block: B:113:0x01c2  */
+    /* JADX WARN: Removed duplicated region for block: B:117:0x01c9 A[Catch: all -> 0x0237, TryCatch #0 {, blocks: (B:4:0x0017, B:7:0x001f, B:10:0x0026, B:14:0x002f, B:18:0x0039, B:24:0x0045, B:27:0x004f, B:41:0x0074, B:43:0x007a, B:45:0x0080, B:47:0x0084, B:48:0x0088, B:49:0x008e, B:51:0x0094, B:53:0x0098, B:54:0x009c, B:57:0x00be, B:60:0x00c8, B:63:0x00d3, B:76:0x00fa, B:77:0x0113, B:79:0x0119, B:85:0x0149, B:87:0x014f, B:90:0x015a, B:99:0x0173, B:101:0x0186, B:93:0x0164, B:100:0x0182, B:102:0x018a, B:103:0x018e, B:106:0x0196, B:108:0x019c, B:110:0x01a2, B:111:0x01a6, B:130:0x0214, B:131:0x0218, B:133:0x0229, B:117:0x01c9, B:118:0x01da, B:120:0x01e0, B:122:0x01e8, B:124:0x01ee, B:128:0x0200, B:126:0x01f6, B:129:0x020f, B:64:0x00d8, B:69:0x00e4, B:71:0x00ea, B:73:0x00f0, B:75:0x00f6, B:29:0x0055, B:56:0x00a6, B:37:0x0062, B:39:0x0068, B:40:0x006c), top: B:139:0x0017 }] */
+    /* JADX WARN: Removed duplicated region for block: B:133:0x0229 A[Catch: all -> 0x0237, TRY_LEAVE, TryCatch #0 {, blocks: (B:4:0x0017, B:7:0x001f, B:10:0x0026, B:14:0x002f, B:18:0x0039, B:24:0x0045, B:27:0x004f, B:41:0x0074, B:43:0x007a, B:45:0x0080, B:47:0x0084, B:48:0x0088, B:49:0x008e, B:51:0x0094, B:53:0x0098, B:54:0x009c, B:57:0x00be, B:60:0x00c8, B:63:0x00d3, B:76:0x00fa, B:77:0x0113, B:79:0x0119, B:85:0x0149, B:87:0x014f, B:90:0x015a, B:99:0x0173, B:101:0x0186, B:93:0x0164, B:100:0x0182, B:102:0x018a, B:103:0x018e, B:106:0x0196, B:108:0x019c, B:110:0x01a2, B:111:0x01a6, B:130:0x0214, B:131:0x0218, B:133:0x0229, B:117:0x01c9, B:118:0x01da, B:120:0x01e0, B:122:0x01e8, B:124:0x01ee, B:128:0x0200, B:126:0x01f6, B:129:0x020f, B:64:0x00d8, B:69:0x00e4, B:71:0x00ea, B:73:0x00f0, B:75:0x00f6, B:29:0x0055, B:56:0x00a6, B:37:0x0062, B:39:0x0068, B:40:0x006c), top: B:139:0x0017 }] */
+    /* JADX WARN: Removed duplicated region for block: B:35:0x005f  */
+    /* JADX WARN: Removed duplicated region for block: B:43:0x007a A[Catch: all -> 0x0237, TryCatch #0 {, blocks: (B:4:0x0017, B:7:0x001f, B:10:0x0026, B:14:0x002f, B:18:0x0039, B:24:0x0045, B:27:0x004f, B:41:0x0074, B:43:0x007a, B:45:0x0080, B:47:0x0084, B:48:0x0088, B:49:0x008e, B:51:0x0094, B:53:0x0098, B:54:0x009c, B:57:0x00be, B:60:0x00c8, B:63:0x00d3, B:76:0x00fa, B:77:0x0113, B:79:0x0119, B:85:0x0149, B:87:0x014f, B:90:0x015a, B:99:0x0173, B:101:0x0186, B:93:0x0164, B:100:0x0182, B:102:0x018a, B:103:0x018e, B:106:0x0196, B:108:0x019c, B:110:0x01a2, B:111:0x01a6, B:130:0x0214, B:131:0x0218, B:133:0x0229, B:117:0x01c9, B:118:0x01da, B:120:0x01e0, B:122:0x01e8, B:124:0x01ee, B:128:0x0200, B:126:0x01f6, B:129:0x020f, B:64:0x00d8, B:69:0x00e4, B:71:0x00ea, B:73:0x00f0, B:75:0x00f6, B:29:0x0055, B:56:0x00a6, B:37:0x0062, B:39:0x0068, B:40:0x006c), top: B:139:0x0017 }] */
+    /* JADX WARN: Removed duplicated region for block: B:59:0x00c6 A[ADDED_TO_REGION] */
+    /* JADX WARN: Removed duplicated region for block: B:64:0x00d8 A[Catch: all -> 0x0237, TryCatch #0 {, blocks: (B:4:0x0017, B:7:0x001f, B:10:0x0026, B:14:0x002f, B:18:0x0039, B:24:0x0045, B:27:0x004f, B:41:0x0074, B:43:0x007a, B:45:0x0080, B:47:0x0084, B:48:0x0088, B:49:0x008e, B:51:0x0094, B:53:0x0098, B:54:0x009c, B:57:0x00be, B:60:0x00c8, B:63:0x00d3, B:76:0x00fa, B:77:0x0113, B:79:0x0119, B:85:0x0149, B:87:0x014f, B:90:0x015a, B:99:0x0173, B:101:0x0186, B:93:0x0164, B:100:0x0182, B:102:0x018a, B:103:0x018e, B:106:0x0196, B:108:0x019c, B:110:0x01a2, B:111:0x01a6, B:130:0x0214, B:131:0x0218, B:133:0x0229, B:117:0x01c9, B:118:0x01da, B:120:0x01e0, B:122:0x01e8, B:124:0x01ee, B:128:0x0200, B:126:0x01f6, B:129:0x020f, B:64:0x00d8, B:69:0x00e4, B:71:0x00ea, B:73:0x00f0, B:75:0x00f6, B:29:0x0055, B:56:0x00a6, B:37:0x0062, B:39:0x0068, B:40:0x006c), top: B:139:0x0017 }] */
+    /* JADX WARN: Removed duplicated region for block: B:68:0x00e1  */
+    /* JADX WARN: Removed duplicated region for block: B:79:0x0119 A[Catch: all -> 0x0237, TryCatch #0 {, blocks: (B:4:0x0017, B:7:0x001f, B:10:0x0026, B:14:0x002f, B:18:0x0039, B:24:0x0045, B:27:0x004f, B:41:0x0074, B:43:0x007a, B:45:0x0080, B:47:0x0084, B:48:0x0088, B:49:0x008e, B:51:0x0094, B:53:0x0098, B:54:0x009c, B:57:0x00be, B:60:0x00c8, B:63:0x00d3, B:76:0x00fa, B:77:0x0113, B:79:0x0119, B:85:0x0149, B:87:0x014f, B:90:0x015a, B:99:0x0173, B:101:0x0186, B:93:0x0164, B:100:0x0182, B:102:0x018a, B:103:0x018e, B:106:0x0196, B:108:0x019c, B:110:0x01a2, B:111:0x01a6, B:130:0x0214, B:131:0x0218, B:133:0x0229, B:117:0x01c9, B:118:0x01da, B:120:0x01e0, B:122:0x01e8, B:124:0x01ee, B:128:0x0200, B:126:0x01f6, B:129:0x020f, B:64:0x00d8, B:69:0x00e4, B:71:0x00ea, B:73:0x00f0, B:75:0x00f6, B:29:0x0055, B:56:0x00a6, B:37:0x0062, B:39:0x0068, B:40:0x006c), top: B:139:0x0017 }] */
+    /* JADX WARN: Removed duplicated region for block: B:99:0x0173 A[Catch: all -> 0x0237, PHI: r2
+  0x0173: PHI (r2v11 java.lang.String) = (r2v8 java.lang.String), (r2v13 java.lang.String) binds: [B:95:0x016b, B:91:0x0160] A[DONT_GENERATE, DONT_INLINE], TryCatch #0 {, blocks: (B:4:0x0017, B:7:0x001f, B:10:0x0026, B:14:0x002f, B:18:0x0039, B:24:0x0045, B:27:0x004f, B:41:0x0074, B:43:0x007a, B:45:0x0080, B:47:0x0084, B:48:0x0088, B:49:0x008e, B:51:0x0094, B:53:0x0098, B:54:0x009c, B:57:0x00be, B:60:0x00c8, B:63:0x00d3, B:76:0x00fa, B:77:0x0113, B:79:0x0119, B:85:0x0149, B:87:0x014f, B:90:0x015a, B:99:0x0173, B:101:0x0186, B:93:0x0164, B:100:0x0182, B:102:0x018a, B:103:0x018e, B:106:0x0196, B:108:0x019c, B:110:0x01a2, B:111:0x01a6, B:130:0x0214, B:131:0x0218, B:133:0x0229, B:117:0x01c9, B:118:0x01da, B:120:0x01e0, B:122:0x01e8, B:124:0x01ee, B:128:0x0200, B:126:0x01f6, B:129:0x020f, B:64:0x00d8, B:69:0x00e4, B:71:0x00ea, B:73:0x00f0, B:75:0x00f6, B:29:0x0055, B:56:0x00a6, B:37:0x0062, B:39:0x0068, B:40:0x006c), top: B:139:0x0017 }] */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public static com.ss.android.ugc.aweme.shortvideo.beauty.BeautySnapshot LIZIZ(com.ss.android.ugc.aweme.shortvideo.ShortVideoContext r22, com.ss.android.ugc.aweme.shortvideo.beauty.BeautySnapshot r23) {
+        /*
+            Method dump skipped, instructions count: 570
+            To view this dump add '--comments-level debug' option
+        */
+        throw new UnsupportedOperationException("Method not decompiled: X.C165730tiv.LIZIZ(com.ss.android.ugc.aweme.shortvideo.ShortVideoContext, com.ss.android.ugc.aweme.shortvideo.beauty.BeautySnapshot):com.ss.android.ugc.aweme.shortvideo.beauty.BeautySnapshot");
+    }
+}

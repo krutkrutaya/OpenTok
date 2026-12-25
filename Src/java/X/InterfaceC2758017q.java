@@ -1,0 +1,7 @@
+package X;
+
+/* renamed from: X.017q, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes.dex */
+public interface InterfaceC2758017q<T> {
+    T get();
+}

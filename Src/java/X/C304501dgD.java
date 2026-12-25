@@ -1,0 +1,11 @@
+package X;
+
+/* renamed from: X.1dgD, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes47.dex */
+public final class C304501dgD extends AbstractC304511dgE {
+    public static final /* synthetic */ int LIZ = 0;
+
+    static {
+        new C304501dgD();
+    }
+}

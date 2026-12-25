@@ -1,0 +1,26 @@
+package X;
+
+import android.view.View;
+import java.util.List;
+import kotlin.jvm.functions.Function0;
+
+/* renamed from: X.0Lxq, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes12.dex */
+public final class C01220Lxq extends 02zD implements Function0<List<? extends View>> {
+    public final /* synthetic */ 0K6m LL;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C01220Lxq(0K6m r2) {
+        super(0);
+        this.LL = r2;
+    }
+
+    public final Object invoke() {
+        01Y7 r2 = (01Y7) this.LL.LLLF.getValue();
+        if (r2 == null) {
+            return null;
+        }
+        0K54 r0 = this.LL.T();
+        return 1MUU.LIZ(r2, r0 != null ? r0.getWrapper() : null);
+    }
+}

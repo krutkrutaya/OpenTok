@@ -1,0 +1,16 @@
+package X;
+
+/* renamed from: X.0YIk, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes17.dex */
+public final class C64860YIk<T> implements 03C7 {
+    public static final C64860YIk<T> LL = new C64860YIk<>();
+
+    public final void accept(Object obj) {
+        02xm.LIZ("GameLivePauseBroadcastHelper@4c29.startPushPauseStatus$2");
+        StringBuilder sbLIZ = 02y4.LIZ();
+        sbLIZ.append("startPushPauseStatus error, message: ");
+        sbLIZ.append(((Throwable) obj).getMessage());
+        06Q7.LJ("GameLivePauseBroadcastHelper", 02y4.LIZIZ(sbLIZ));
+        02xm.LIZIZ("GameLivePauseBroadcastHelper@4c29.startPushPauseStatus$2");
+    }
+}

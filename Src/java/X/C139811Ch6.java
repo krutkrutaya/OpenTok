@@ -1,0 +1,6 @@
+package X;
+
+/* renamed from: X.1Ch6, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes35.dex */
+public final class C139811Ch6 {
+}

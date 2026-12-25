@@ -1,0 +1,63 @@
+package X;
+
+import android.app.PendingIntent;
+import android.content.BroadcastReceiver;
+import android.content.ComponentName;
+import android.content.Context;
+import android.content.Intent;
+import android.os.Build;
+import android.support.v4.media.session.MediaControllerCompat;
+import android.support.v4.media.session.MediaSessionCompat;
+import android.view.KeyEvent;
+
+/* renamed from: X.01P9, reason: invalid class name */
+/* loaded from: D:\OpenTok\work\dex\classes.dex */
+public final class C01P9 extends BroadcastReceiver {
+    public static final /* synthetic */ int LIZ = 0;
+
+    public static PendingIntent LIZ(Context context, ComponentName componentName, long j) {
+        int i;
+        if (componentName == null) {
+            return null;
+        }
+        if (j == 4) {
+            i = 126;
+        } else if (j == 2) {
+            i = 127;
+        } else if (j == 32) {
+            i = 87;
+        } else if (j == 16) {
+            i = 88;
+        } else if (j == 1) {
+            i = 86;
+        } else if (j == 64) {
+            i = 90;
+        } else if (j == 8) {
+            i = 89;
+        } else {
+            if (j != 512) {
+                return null;
+            }
+            i = 85;
+        }
+        Intent intent = new Intent("android.intent.action.MEDIA_BUTTON");
+        intent.setComponent(componentName);
+        intent.putExtra("android.intent.extra.KEY_EVENT", new KeyEvent(0, i));
+        intent.addFlags(268435456);
+        return C128000fM.Ke(i, Build.VERSION.SDK_INT >= 31 ? 33554432 : 0, context, intent);
+    }
+
+    public static void LIZIZ(MediaSessionCompat mediaSessionCompat, Intent intent) {
+        if (mediaSessionCompat == null || intent == null || !"android.intent.action.MEDIA_BUTTON".equals(intent.getAction()) || !intent.hasExtra("android.intent.extra.KEY_EVENT")) {
+            return;
+        }
+        KeyEvent keyEvent = (KeyEvent) intent.getParcelableExtra("android.intent.extra.KEY_EVENT");
+        MediaControllerCompat mediaControllerCompat = mediaSessionCompat.LIZIZ;
+        if (keyEvent != null) {
+            mediaControllerCompat.LIZ.LIZ.dispatchMediaButtonEvent(keyEvent);
+        } else {
+            mediaControllerCompat.getClass();
+            throw new IllegalArgumentException("KeyEvent may not be null");
+        }
+    }
+}

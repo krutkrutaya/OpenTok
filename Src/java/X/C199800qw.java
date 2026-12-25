@@ -1,0 +1,57 @@
+package X;
+
+import com.bytedance.mt.protector.impl.collections.ListProtector;
+import java.util.ArrayList;
+
+/* renamed from: X.00qw, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes.dex */
+public final class C199800qw {
+    public static final C199800qw LIZIZ = new C199800qw(0);
+    public static final C199800qw LIZJ = new C199800qw(1);
+    public static final C199800qw LIZLLL = new C199800qw(2);
+    public final int LIZ;
+
+    public C199800qw(int i) {
+        this.LIZ = i;
+    }
+
+    public final boolean LIZ(C199800qw c199800qw) {
+        int i = this.LIZ;
+        return (c199800qw.LIZ | i) == i;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        return (obj instanceof C199800qw) && this.LIZ == ((C199800qw) obj).LIZ;
+    }
+
+    public final int hashCode() {
+        return this.LIZ;
+    }
+
+    public final String toString() {
+        if (this.LIZ == 0) {
+            return "TextDecoration.None";
+        }
+        ArrayList arrayList = new ArrayList();
+        if ((this.LIZ & 1) != 0) {
+            arrayList.add("Underline");
+        }
+        if ((this.LIZ & 2) != 0) {
+            arrayList.add("LineThrough");
+        }
+        if (arrayList.size() == 1) {
+            StringBuilder sbLIZ = C753602y4.LIZ();
+            sbLIZ.append("TextDecoration.");
+            sbLIZ.append((String) ListProtector.get(arrayList, 0));
+            return C753602y4.LIZIZ(sbLIZ);
+        }
+        StringBuilder sbLIZ2 = C753602y4.LIZ();
+        sbLIZ2.append("TextDecoration[");
+        sbLIZ2.append(C246000yO.LIZ(arrayList, ", ", null, 62));
+        sbLIZ2.append(']');
+        return C753602y4.LIZIZ(sbLIZ2);
+    }
+}

@@ -1,0 +1,244 @@
+package X;
+
+import java.util.LinkedHashMap;
+import java.util.Map;
+
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* renamed from: X.075n, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes4.dex */
+public final class EnumC3317075n {
+    public static final EnumC3317075n CDID_TEST_DATA;
+    public static final EnumC3317075n COHORT_NEW_USER_MODE;
+    public static final EnumC3317075n CONSENT_BOX_IGNORE_LIST;
+    public static final EnumC3317075n CONSENT_BOX_POLICY_FRAMEWORK;
+    public static final C3328075y Companion;
+    public static final EnumC3317075n DAILY_LOGIN;
+    public static final EnumC3317075n DEVICE_CONSENT_DECISION_NUJ_X_PNS_SPLIT;
+    public static final EnumC3317075n ECOMMERCE_LANDING_PAGE_DATA;
+    public static final EnumC3317075n FCP_POPUP_ENABLE_RULES;
+    public static final EnumC3317075n FEED_CARD_BACKGROUND_MUSIC_DATA;
+    public static final EnumC3317075n FEED_REFRESH_DATA;
+    public static final EnumC3317075n FIRST_LIKE_TOAST_DATA;
+    public static final EnumC3317075n FOLLOW_TRENDING_CREATORS;
+    public static final EnumC3317075n FORCE_LOGIN;
+    public static final EnumC3317075n GENDER_SELECTION_CDID_DID_AB;
+    public static final EnumC3317075n INCREASE_LOGIN_NOTIFY;
+    public static final EnumC3317075n INTEREST_JOINT_REVERSAL;
+    public static final EnumC3317075n INTEREST_REQUEST_CONFIG;
+    public static final EnumC3317075n INTEREST_SELECTION_NEW_ETS;
+    public static final EnumC3317075n INTEREST_SELECTION_V2;
+    public static final /* synthetic */ EnumC3317075n[] LLJJIJI;
+    public static final /* synthetic */ 02yl LLJJIJIIJIL;
+    public static final EnumC3317075n LOGIN_GUIDE_COMMENTS;
+    public static final EnumC3317075n LOGIN_GUIDE_PROFILE;
+    public static final EnumC3317075n LOGIN_GUIDE_SEARCH;
+    public static final EnumC3317075n LOGIN_PLATFORM_DATA;
+    public static final EnumC3317075n LOGIN_PLATFORM_EXPERIMENT;
+    public static final EnumC3317075n LOW_ACTIVE_SURVEY;
+    public static final EnumC3317075n LOW_ACTIVITY_INTEREST_SELECTION;
+    public static final EnumC3317075n NON_FORCED_REGION_QUICK_LOGIN;
+    public static final EnumC3317075n NUJ_CONFIG_REFACTOR;
+    public static final EnumC3317075n NUJ_POPUP_CLEAN;
+    public static final EnumC3317075n NUJ_QUICK_LOGIN;
+    public static final EnumC3317075n NUJ_REFACTOR;
+    public static final EnumC3317075n NUJ_SIMPLIFY_IOS_EU;
+    public static final EnumC3317075n NUJ_SIMPLIFY_IOS_US;
+    public static final EnumC3317075n ON_BOARDING_FLOW_DATA;
+    public static final EnumC3317075n OPTIMIZE_IS_SKIP_DISPLAY;
+    public static final EnumC3317075n OPTIMIZE_NUJ_LOGIN_AGE_GATE;
+    public static final EnumC3317075n PERSONALIZED_NUJ_V2_DATA;
+    public static final EnumC3317075n PNS_AGE_RANGE;
+    public static final EnumC3317075n PREDICT_SCORE_PROGRESS_BAR_DATA;
+    public static final EnumC3317075n PREVIOUS_LOGIN_DATA;
+    public static final EnumC3317075n REDUCE_LOGIN_NOTIFICATION_PLUGIN;
+    public static final EnumC3317075n REFACTOR_NUJ_FRAMEWORK;
+    public static final EnumC3317075n REMOVE_IS_DATA;
+    public static final EnumC3317075n REVERSE_NUJ_DATA;
+    public static final EnumC3317075n SERVER_PAD_STATUS_DATA;
+    public static final EnumC3317075n SHORTCUTS_DATA;
+    public static final EnumC3317075n SHOULD_SKIP_CONSENT;
+    public static final EnumC3317075n SIGNUP_AVATAR_ANDROID;
+    public static final EnumC3317075n SIGNUP_SCENARIO_ADAPTATION_FIRST;
+    public static final EnumC3317075n SIGNUP_SCENARIO_ADAPTATION_SHOOT;
+    public static final EnumC3317075n SLOGAN_DELAY;
+    public static final EnumC3317075n SMART_FORCE_LOGIN;
+    public static final EnumC3317075n SMART_PUSH;
+    public static final EnumC3317075n SP_IS_VIDEO_TAG;
+    public static final EnumC3317075n SP_REVAMP_INTEREST_SELECTION;
+    public static final EnumC3317075n SP_SIGNUP_NICKNAME_ANDROID;
+    public static final EnumC3317075n SP_TABLET_ONBOARDING_UX_WIDTH;
+    public static final EnumC3317075n STRATEGY_DATA;
+    public static final EnumC3317075n TABLETS_QR_CODE_LOGIN;
+    public static final EnumC3317075n TOOLTIP_PROTECTION;
+    public static final EnumC3317075n UB_TRACKING_CONFIG;
+    public static final EnumC3317075n UNIVERSAL_POPUP_MULTI_INSTANCE_CONSENT_FRAMEWORK_EXPERIMENT;
+    public static final EnumC3317075n US_VIDEO_LANGUAGE;
+    public static final EnumC3317075n VIDEO_TUTORIAL_DATA;
+    public static final Map<Integer, EnumC3317075n> pluginMap;
+    public final int LL;
+
+    /* JADX WARN: Type inference failed for: r0v130, types: [X.075y] */
+    static {
+        EnumC3317075n enumC3317075n = new EnumC3317075n("VIDEO_TUTORIAL_DATA", 0, 1005);
+        VIDEO_TUTORIAL_DATA = enumC3317075n;
+        EnumC3317075n enumC3317075n2 = new EnumC3317075n("FIRST_LIKE_TOAST_DATA", 1, 1006);
+        FIRST_LIKE_TOAST_DATA = enumC3317075n2;
+        EnumC3317075n enumC3317075n3 = new EnumC3317075n("ON_BOARDING_FLOW_DATA", 2, 1009);
+        ON_BOARDING_FLOW_DATA = enumC3317075n3;
+        EnumC3317075n enumC3317075n4 = new EnumC3317075n("SHORTCUTS_DATA", 3, 1011);
+        SHORTCUTS_DATA = enumC3317075n4;
+        EnumC3317075n enumC3317075n5 = new EnumC3317075n("REVERSE_NUJ_DATA", 4, 1014);
+        REVERSE_NUJ_DATA = enumC3317075n5;
+        EnumC3317075n enumC3317075n6 = new EnumC3317075n("PERSONALIZED_NUJ_V2_DATA", 5, 1015);
+        PERSONALIZED_NUJ_V2_DATA = enumC3317075n6;
+        EnumC3317075n enumC3317075n7 = new EnumC3317075n("NON_FORCED_REGION_QUICK_LOGIN", 6, 1019);
+        NON_FORCED_REGION_QUICK_LOGIN = enumC3317075n7;
+        EnumC3317075n enumC3317075n8 = new EnumC3317075n("CDID_TEST_DATA", 7, 1024);
+        CDID_TEST_DATA = enumC3317075n8;
+        EnumC3317075n enumC3317075n9 = new EnumC3317075n("TOOLTIP_PROTECTION", 8, 1025);
+        TOOLTIP_PROTECTION = enumC3317075n9;
+        EnumC3317075n enumC3317075n10 = new EnumC3317075n("REMOVE_IS_DATA", 9, 1026);
+        REMOVE_IS_DATA = enumC3317075n10;
+        EnumC3317075n enumC3317075n11 = new EnumC3317075n("PREDICT_SCORE_PROGRESS_BAR_DATA", 10, 1028);
+        PREDICT_SCORE_PROGRESS_BAR_DATA = enumC3317075n11;
+        EnumC3317075n enumC3317075n12 = new EnumC3317075n("PREVIOUS_LOGIN_DATA", 11, 1029);
+        PREVIOUS_LOGIN_DATA = enumC3317075n12;
+        EnumC3317075n enumC3317075n13 = new EnumC3317075n("COHORT_NEW_USER_MODE", 12, 1030);
+        COHORT_NEW_USER_MODE = enumC3317075n13;
+        EnumC3317075n enumC3317075n14 = new EnumC3317075n("SMART_FORCE_LOGIN", 13, 1035);
+        SMART_FORCE_LOGIN = enumC3317075n14;
+        EnumC3317075n enumC3317075n15 = new EnumC3317075n("SMART_PUSH", 14, 1036);
+        SMART_PUSH = enumC3317075n15;
+        EnumC3317075n enumC3317075n16 = new EnumC3317075n("STRATEGY_DATA", 15, 1037);
+        STRATEGY_DATA = enumC3317075n16;
+        EnumC3317075n enumC3317075n17 = new EnumC3317075n("LOGIN_PLATFORM_DATA", 16, 1038);
+        LOGIN_PLATFORM_DATA = enumC3317075n17;
+        EnumC3317075n enumC3317075n18 = new EnumC3317075n("ECOMMERCE_LANDING_PAGE_DATA", 17, 1039);
+        ECOMMERCE_LANDING_PAGE_DATA = enumC3317075n18;
+        EnumC3317075n enumC3317075n19 = new EnumC3317075n("OPTIMIZE_IS_SKIP_DISPLAY", 18, 1041);
+        OPTIMIZE_IS_SKIP_DISPLAY = enumC3317075n19;
+        EnumC3317075n enumC3317075n20 = new EnumC3317075n("DAILY_LOGIN", 19, 1042);
+        DAILY_LOGIN = enumC3317075n20;
+        EnumC3317075n enumC3317075n21 = new EnumC3317075n("LOW_ACTIVITY_INTEREST_SELECTION", 20, 1047);
+        LOW_ACTIVITY_INTEREST_SELECTION = enumC3317075n21;
+        EnumC3317075n enumC3317075n22 = new EnumC3317075n("LOW_ACTIVE_SURVEY", 21, 1048);
+        LOW_ACTIVE_SURVEY = enumC3317075n22;
+        EnumC3317075n enumC3317075n23 = new EnumC3317075n("FOLLOW_TRENDING_CREATORS", 22, 1049);
+        FOLLOW_TRENDING_CREATORS = enumC3317075n23;
+        EnumC3317075n enumC3317075n24 = new EnumC3317075n("SHOULD_SKIP_CONSENT", 23, 1051);
+        SHOULD_SKIP_CONSENT = enumC3317075n24;
+        EnumC3317075n enumC3317075n25 = new EnumC3317075n("FEED_REFRESH_DATA", 24, 1052);
+        FEED_REFRESH_DATA = enumC3317075n25;
+        EnumC3317075n enumC3317075n26 = new EnumC3317075n("US_VIDEO_LANGUAGE", 25, 1053);
+        US_VIDEO_LANGUAGE = enumC3317075n26;
+        EnumC3317075n enumC3317075n27 = new EnumC3317075n("FEED_CARD_BACKGROUND_MUSIC_DATA", 26, 1055);
+        FEED_CARD_BACKGROUND_MUSIC_DATA = enumC3317075n27;
+        EnumC3317075n enumC3317075n28 = new EnumC3317075n("SERVER_PAD_STATUS_DATA", 27, 1056);
+        SERVER_PAD_STATUS_DATA = enumC3317075n28;
+        EnumC3317075n enumC3317075n29 = new EnumC3317075n("INTEREST_REQUEST_CONFIG", 28, 1057);
+        INTEREST_REQUEST_CONFIG = enumC3317075n29;
+        EnumC3317075n enumC3317075n30 = new EnumC3317075n("FCP_POPUP_ENABLE_RULES", 29, 1058);
+        FCP_POPUP_ENABLE_RULES = enumC3317075n30;
+        EnumC3317075n enumC3317075n31 = new EnumC3317075n("INTEREST_JOINT_REVERSAL", 30, 1060);
+        INTEREST_JOINT_REVERSAL = enumC3317075n31;
+        EnumC3317075n enumC3317075n32 = new EnumC3317075n("GENDER_SELECTION_CDID_DID_AB", 31, 1061);
+        GENDER_SELECTION_CDID_DID_AB = enumC3317075n32;
+        EnumC3317075n enumC3317075n33 = new EnumC3317075n("REFACTOR_NUJ_FRAMEWORK", 32, 1022003);
+        REFACTOR_NUJ_FRAMEWORK = enumC3317075n33;
+        EnumC3317075n enumC3317075n34 = new EnumC3317075n("FORCE_LOGIN", 33, 1022007);
+        FORCE_LOGIN = enumC3317075n34;
+        EnumC3317075n enumC3317075n35 = new EnumC3317075n("REDUCE_LOGIN_NOTIFICATION_PLUGIN", 34, 1022012);
+        REDUCE_LOGIN_NOTIFICATION_PLUGIN = enumC3317075n35;
+        EnumC3317075n enumC3317075n36 = new EnumC3317075n("NUJ_POPUP_CLEAN", 35, 1022018);
+        NUJ_POPUP_CLEAN = enumC3317075n36;
+        EnumC3317075n enumC3317075n37 = new EnumC3317075n("UB_TRACKING_CONFIG", 36, 1022023);
+        UB_TRACKING_CONFIG = enumC3317075n37;
+        EnumC3317075n enumC3317075n38 = new EnumC3317075n("INCREASE_LOGIN_NOTIFY", 37, 1022029);
+        INCREASE_LOGIN_NOTIFY = enumC3317075n38;
+        EnumC3317075n enumC3317075n39 = new EnumC3317075n("SP_REVAMP_INTEREST_SELECTION", 38, 1022033);
+        SP_REVAMP_INTEREST_SELECTION = enumC3317075n39;
+        EnumC3317075n enumC3317075n40 = new EnumC3317075n("INTEREST_SELECTION_NEW_ETS", 39, 1022035);
+        INTEREST_SELECTION_NEW_ETS = enumC3317075n40;
+        EnumC3317075n enumC3317075n41 = new EnumC3317075n("SLOGAN_DELAY", 40, 1022038);
+        SLOGAN_DELAY = enumC3317075n41;
+        EnumC3317075n enumC3317075n42 = new EnumC3317075n("OPTIMIZE_NUJ_LOGIN_AGE_GATE", 41, 1022040);
+        OPTIMIZE_NUJ_LOGIN_AGE_GATE = enumC3317075n42;
+        EnumC3317075n enumC3317075n43 = new EnumC3317075n("SIGNUP_SCENARIO_ADAPTATION_FIRST", 42, 1022041);
+        SIGNUP_SCENARIO_ADAPTATION_FIRST = enumC3317075n43;
+        EnumC3317075n enumC3317075n44 = new EnumC3317075n("SIGNUP_SCENARIO_ADAPTATION_SHOOT", 43, 1022042);
+        SIGNUP_SCENARIO_ADAPTATION_SHOOT = enumC3317075n44;
+        EnumC3317075n enumC3317075n45 = new EnumC3317075n("LOGIN_GUIDE_PROFILE", 44, 1022043);
+        LOGIN_GUIDE_PROFILE = enumC3317075n45;
+        EnumC3317075n enumC3317075n46 = new EnumC3317075n("LOGIN_GUIDE_SEARCH", 45, 1022044);
+        LOGIN_GUIDE_SEARCH = enumC3317075n46;
+        EnumC3317075n enumC3317075n47 = new EnumC3317075n("LOGIN_GUIDE_COMMENTS", 46, 1022045);
+        LOGIN_GUIDE_COMMENTS = enumC3317075n47;
+        EnumC3317075n enumC3317075n48 = new EnumC3317075n("SP_IS_VIDEO_TAG", 47, 1022046);
+        SP_IS_VIDEO_TAG = enumC3317075n48;
+        EnumC3317075n enumC3317075n49 = new EnumC3317075n("NUJ_QUICK_LOGIN", 48, 1023001);
+        NUJ_QUICK_LOGIN = enumC3317075n49;
+        EnumC3317075n enumC3317075n50 = new EnumC3317075n("SP_SIGNUP_NICKNAME_ANDROID", 49, 2000006);
+        SP_SIGNUP_NICKNAME_ANDROID = enumC3317075n50;
+        EnumC3317075n enumC3317075n51 = new EnumC3317075n("SIGNUP_AVATAR_ANDROID", 50, 3000001);
+        SIGNUP_AVATAR_ANDROID = enumC3317075n51;
+        EnumC3317075n enumC3317075n52 = new EnumC3317075n("CONSENT_BOX_IGNORE_LIST", 51, 4000005);
+        CONSENT_BOX_IGNORE_LIST = enumC3317075n52;
+        EnumC3317075n enumC3317075n53 = new EnumC3317075n("UNIVERSAL_POPUP_MULTI_INSTANCE_CONSENT_FRAMEWORK_EXPERIMENT", 52, 4000009);
+        UNIVERSAL_POPUP_MULTI_INSTANCE_CONSENT_FRAMEWORK_EXPERIMENT = enumC3317075n53;
+        EnumC3317075n enumC3317075n54 = new EnumC3317075n("LOGIN_PLATFORM_EXPERIMENT", 53, 4000014);
+        LOGIN_PLATFORM_EXPERIMENT = enumC3317075n54;
+        EnumC3317075n enumC3317075n55 = new EnumC3317075n("CONSENT_BOX_POLICY_FRAMEWORK", 54, 4000019);
+        CONSENT_BOX_POLICY_FRAMEWORK = enumC3317075n55;
+        EnumC3317075n enumC3317075n56 = new EnumC3317075n("SP_TABLET_ONBOARDING_UX_WIDTH", 55, 6000001);
+        SP_TABLET_ONBOARDING_UX_WIDTH = enumC3317075n56;
+        EnumC3317075n enumC3317075n57 = new EnumC3317075n("TABLETS_QR_CODE_LOGIN", 56, 6000002);
+        TABLETS_QR_CODE_LOGIN = enumC3317075n57;
+        EnumC3317075n enumC3317075n58 = new EnumC3317075n("DEVICE_CONSENT_DECISION_NUJ_X_PNS_SPLIT", 57, 4000022);
+        DEVICE_CONSENT_DECISION_NUJ_X_PNS_SPLIT = enumC3317075n58;
+        EnumC3317075n enumC3317075n59 = new EnumC3317075n("NUJ_REFACTOR", 58, 1022003);
+        NUJ_REFACTOR = enumC3317075n59;
+        EnumC3317075n enumC3317075n60 = new EnumC3317075n("NUJ_SIMPLIFY_IOS_EU", 59, 1022025);
+        NUJ_SIMPLIFY_IOS_EU = enumC3317075n60;
+        EnumC3317075n enumC3317075n61 = new EnumC3317075n("NUJ_SIMPLIFY_IOS_US", 60, 1022026);
+        NUJ_SIMPLIFY_IOS_US = enumC3317075n61;
+        EnumC3317075n enumC3317075n62 = new EnumC3317075n("NUJ_CONFIG_REFACTOR", 61, 5000001);
+        NUJ_CONFIG_REFACTOR = enumC3317075n62;
+        EnumC3317075n enumC3317075n63 = new EnumC3317075n("PNS_AGE_RANGE", 62, 1054);
+        PNS_AGE_RANGE = enumC3317075n63;
+        EnumC3317075n enumC3317075n64 = new EnumC3317075n("INTEREST_SELECTION_V2", 63, 1059);
+        INTEREST_SELECTION_V2 = enumC3317075n64;
+        EnumC3317075n[] enumC3317075nArr = {enumC3317075n, enumC3317075n2, enumC3317075n3, enumC3317075n4, enumC3317075n5, enumC3317075n6, enumC3317075n7, enumC3317075n8, enumC3317075n9, enumC3317075n10, enumC3317075n11, enumC3317075n12, enumC3317075n13, enumC3317075n14, enumC3317075n15, enumC3317075n16, enumC3317075n17, enumC3317075n18, enumC3317075n19, enumC3317075n20, enumC3317075n21, enumC3317075n22, enumC3317075n23, enumC3317075n24, enumC3317075n25, enumC3317075n26, enumC3317075n27, enumC3317075n28, enumC3317075n29, enumC3317075n30, enumC3317075n31, enumC3317075n32, enumC3317075n33, enumC3317075n34, enumC3317075n35, enumC3317075n36, enumC3317075n37, enumC3317075n38, enumC3317075n39, enumC3317075n40, enumC3317075n41, enumC3317075n42, enumC3317075n43, enumC3317075n44, enumC3317075n45, enumC3317075n46, enumC3317075n47, enumC3317075n48, enumC3317075n49, enumC3317075n50, enumC3317075n51, enumC3317075n52, enumC3317075n53, enumC3317075n54, enumC3317075n55, enumC3317075n56, enumC3317075n57, enumC3317075n58, enumC3317075n59, enumC3317075n60, enumC3317075n61, enumC3317075n62, enumC3317075n63, enumC3317075n64};
+        LLJJIJI = enumC3317075nArr;
+        LLJJIJIIJIL = new 02yl(enumC3317075nArr);
+        Companion = new Object() { // from class: X.075y
+        };
+        EnumC3317075n[] enumC3317075nArrValues = values();
+        int iLIZLLL = 02y8.LIZLLL(enumC3317075nArrValues.length);
+        LinkedHashMap linkedHashMap = new LinkedHashMap(iLIZLLL < 16 ? 16 : iLIZLLL);
+        for (EnumC3317075n enumC3317075n65 : enumC3317075nArrValues) {
+            linkedHashMap.put(Integer.valueOf(enumC3317075n65.LL), enumC3317075n65);
+        }
+        pluginMap = linkedHashMap;
+    }
+
+    public EnumC3317075n(String str, int i, int i2) {
+        this.LL = i2;
+    }
+
+    public static 02yk<EnumC3317075n> getEntries() {
+        return LLJJIJIIJIL;
+    }
+
+    public static EnumC3317075n valueOf(String str) {
+        return (EnumC3317075n) 07Xq.LIZ(EnumC3317075n.class, str);
+    }
+
+    public static EnumC3317075n[] values() {
+        return (EnumC3317075n[]) LLJJIJI.clone();
+    }
+
+    public final int getValue() {
+        return this.LL;
+    }
+}

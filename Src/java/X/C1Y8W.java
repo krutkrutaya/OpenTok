@@ -1,0 +1,18 @@
+package X;
+
+import kotlin.Unit;
+import kotlin.jvm.functions.Function1;
+
+/* renamed from: X.1Y8W, reason: invalid class name */
+/* loaded from: D:\OpenTok\work\dex\classes45.dex */
+public final /* synthetic */ class C1Y8W extends 03Js implements 039F<0FTn, 0Eoa, 1H5H, C241751Y7u, Function1<? super C241751Y7u, ? extends Unit>, Unit> {
+    public C1Y8W(Object obj) {
+        super(5, obj, C1Y87.class, "onFileSynthesised", "onFileSynthesised$im_camera_entrance_release(Lcom/bytedance/im/core/message/core/metrics/model/MessageEventTracer;Lcom/bytedance/im/core/message/core/model/Message;Lcom/ss/android/ugc/aweme/creation/config/DMSyntheticResult;Lcom/ss/android/ugc/aweme/creation/publish/VideoCardTemplateAndAttachmentWrapper;Lkotlin/jvm/functions/Function1;)V", 0);
+    }
+
+    public final Object invoke(Object obj, Object obj2, Object obj3, Object obj4, Object obj5) {
+        ((02zp) this).receiver.getClass();
+        C1Y87.LIZLLL((0FTn) obj, (0Eoa) obj2, (1H5H) obj3, (C241751Y7u) obj4, (Function1) obj5);
+        return Unit.LIZ;
+    }
+}

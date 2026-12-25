@@ -1,0 +1,23 @@
+package X;
+
+import com.ss.android.ugc.aweme.autocaption.refactor.CLACaptionAssemV2;
+import com.ss.android.ugc.aweme.feed.assem.desc.TranslationAbility;
+import kotlin.jvm.functions.Function0;
+
+/* renamed from: X.08jb, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes5.dex */
+public final class C587908jb extends C02zD implements Function0<TranslationAbility> {
+    public final /* synthetic */ CLACaptionAssemV2 LL;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C587908jb(CLACaptionAssemV2 cLACaptionAssemV2) {
+        super(0);
+        this.LL = cLACaptionAssemV2;
+    }
+
+    /* JADX WARN: Type inference failed for: r0v3, types: [X.03dX, com.ss.android.ugc.aweme.feed.assem.desc.TranslationAbility] */
+    @Override // kotlin.jvm.functions.Function0
+    public final TranslationAbility invoke() {
+        return 04nN.LIZ((InterfaceC115303cw) this.LL.LLLII.getValue(), TranslationAbility.class, (String) null);
+    }
+}

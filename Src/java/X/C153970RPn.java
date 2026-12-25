@@ -1,0 +1,11 @@
+package X;
+
+/* renamed from: X.0RPn, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes14.dex */
+public final class C153970RPn {
+    public static final 02zH LIZ = 02zF.LIZJ(new C153980RPo());
+
+    public static boolean LIZ() {
+        return ((Number) LIZ.getValue()).intValue() == 1;
+    }
+}

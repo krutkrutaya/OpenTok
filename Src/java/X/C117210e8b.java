@@ -1,0 +1,55 @@
+package X;
+
+import com.ss.android.ugc.aweme.profile.model.User;
+import com.ss.android.ugc.aweme.service.IMentionMixSearchService;
+import java.util.List;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function2;
+
+@09Vr(c = "com.ss.android.ugc.aweme.social.thought.ui.mention.ThoughtMentionCandidateSource$search$1$remote$1$1$sug$1", f = "ThoughtMentionCandidateSource.kt", l = {93}, m = "invokeSuspend")
+/* renamed from: X.0e8b, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes20.dex */
+public final class C117210e8b extends 03z8 implements Function2<033M, 03z4<? super List<? extends User>>, Object> {
+    public int LL;
+    public final /* synthetic */ IMentionMixSearchService LLJJIJI;
+    public final /* synthetic */ String LLJJIJIIJIL;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C117210e8b(IMentionMixSearchService iMentionMixSearchService, String str, 03z4<? super C117210e8b> r4) {
+        super(2, r4);
+        this.LLJJIJI = iMentionMixSearchService;
+        this.LLJJIJIIJIL = str;
+    }
+
+    public final 03z4<Unit> create(Object obj, 03z4<?> r5) {
+        return new C117210e8b(this.LLJJIJI, this.LLJJIJIIJIL, r5);
+    }
+
+    public final Object invoke(Object obj, Object obj2) {
+        return create(obj, (03z4) obj2).invokeSuspend(Unit.LIZ);
+    }
+
+    public final Object invokeSuspend(Object obj) {
+        02xm.LIZ("ThoughtMentionCandidateSource@4beb.search$1$remote$1$1$sug$1");
+        Object objLJFF = 042Q.LJFF();
+        int i = this.LL;
+        if (i == 0) {
+            042g.LIZIZ(obj);
+            C117370e8r c117370e8r = C117370e8r.LIZ;
+            C117220e8c c117220e8c = new C117220e8c(this.LLJJIJI, this.LLJJIJIIJIL, null);
+            this.LL = 1;
+            obj = c117370e8r.LIZJ("sug search", c117220e8c, this);
+            if (obj == objLJFF) {
+                02xm.LIZIZ("ThoughtMentionCandidateSource@4beb.search$1$remote$1$1$sug$1");
+                return objLJFF;
+            }
+        } else {
+            if (i != 1) {
+                throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+            }
+            042g.LIZIZ(obj);
+        }
+        02xm.LIZIZ("ThoughtMentionCandidateSource@4beb.search$1$remote$1$1$sug$1");
+        return obj;
+    }
+}

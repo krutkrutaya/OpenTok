@@ -1,0 +1,16 @@
+package X;
+
+import kotlin.Unit;
+import kotlin.jvm.functions.Function1;
+
+/* renamed from: X.0gd2, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes21.dex */
+public final class C128590gd2 extends 02zD implements Function1<C0iPI, Unit> {
+    public C128590gd2() {
+        super(1);
+    }
+
+    public final /* bridge */ /* synthetic */ Object invoke(Object obj) {
+        return Unit.LIZ;
+    }
+}

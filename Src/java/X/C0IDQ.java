@@ -1,0 +1,20 @@
+package X;
+
+import com.bytedance.android.livesdk.comp.impl.pcs.business.growth.decoration.core.contenteditor.scenery.imageselector.picture.SceneryPictureViewModel;
+import kotlin.jvm.functions.Function0;
+
+/* renamed from: X.0iDQ, reason: invalid class name */
+/* loaded from: D:\OpenTok\work\dex\classes21.dex */
+public final class C0iDQ extends 02zD implements Function0<039i<SceneryPictureViewModel>> {
+    public final /* synthetic */ 039i LL;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C0iDQ(039i r2) {
+        super(0);
+        this.LL = r2;
+    }
+
+    public /* bridge */ /* synthetic */ Object invoke() {
+        return this.LL;
+    }
+}

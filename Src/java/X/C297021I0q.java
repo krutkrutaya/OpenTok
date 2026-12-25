@@ -1,0 +1,27 @@
+package X;
+
+@09Vr(c = "com.ss.android.ugc.aweme.socialgame.impl.playable.PlayablePageLoadCoordinator", f = "PlayablePageLoadCoordinator.kt", l = {410}, m = "loadPage")
+/* renamed from: X.1I0q, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes37.dex */
+public final class C297021I0q extends 03z6 {
+    public C1I1B LL;
+    public int LLJJIJI;
+    public /* synthetic */ Object LLJJIJIIJIL;
+    public final /* synthetic */ C297001I0o LLJJIJIL;
+    public int LLJJJ;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C297021I0q(C297001I0o c297001I0o, 03z4<? super C297021I0q> r2) {
+        super(r2);
+        this.LLJJIJIL = c297001I0o;
+    }
+
+    public final Object invokeSuspend(Object obj) {
+        C751802xm.LIZ("PlayablePageLoadCoordinator@1e93.loadPage$1");
+        this.LLJJIJIIJIL = obj;
+        this.LLJJJ |= Integer.MIN_VALUE;
+        Object objLJ = this.LLJJIJIL.LJ(null, null, 0, this);
+        C751802xm.LIZIZ("PlayablePageLoadCoordinator@1e93.loadPage$1");
+        return objLJ;
+    }
+}

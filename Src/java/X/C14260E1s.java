@@ -1,0 +1,10 @@
+package X;
+
+import com.ss.android.ugc.aweme.experiment.SlidePage;
+
+/* renamed from: X.0E1s, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes8.dex */
+public final class C14260E1s {
+    public static final SlidePage LIZ = new SlidePage(null, null);
+    public static final 02zH LIZIZ = 02zF.LIZJ(new C14270E1t());
+}

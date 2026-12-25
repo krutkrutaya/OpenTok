@@ -1,0 +1,12 @@
+package X;
+
+/* renamed from: X.0V2o, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes16.dex */
+public final class C32160V2o<T> implements 03C7 {
+    public static final C32160V2o<T> LL = new C32160V2o<>();
+
+    public final /* bridge */ /* synthetic */ void accept(Object obj) {
+        02xm.LIZ("SubInfoRepoOperator@bd49.operator$1$fetchSubInfo$3");
+        02xm.LIZIZ("SubInfoRepoOperator@bd49.operator$1$fetchSubInfo$3");
+    }
+}

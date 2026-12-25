@@ -1,0 +1,26 @@
+package X;
+
+/* renamed from: X.12ha, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes30.dex */
+public final class C1565612ha implements InterfaceC1565912hd {
+    public final boolean LIZ = false;
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        return (obj instanceof C1565612ha) && this.LIZ == ((C1565612ha) obj).LIZ;
+    }
+
+    public final int hashCode() {
+        return 00fM.T2(this.LIZ);
+    }
+
+    public final String toString() {
+        StringBuilder sbLIZ = 02y4.LIZ();
+        sbLIZ.append("SelectAlbumElement(faceDetectionEnabled=");
+        sbLIZ.append(this.LIZ);
+        sbLIZ.append(')');
+        return 02y4.LIZIZ(sbLIZ);
+    }
+}

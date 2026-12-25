@@ -1,0 +1,24 @@
+package X;
+
+/* renamed from: X.13Vz, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes31.dex */
+public /* synthetic */ class C1423413Vz {
+    public static final /* synthetic */ int[] LIZ;
+
+    static {
+        int[] iArr = new int[0cmK.values().length];
+        try {
+            iArr[0cmK.DENIED_PERMANENT.ordinal()] = 1;
+        } catch (NoSuchFieldError unused) {
+        }
+        try {
+            iArr[0cmK.THIS_OPERATION_NOT_PERMITTED.ordinal()] = 2;
+        } catch (NoSuchFieldError unused2) {
+        }
+        try {
+            iArr[0cmK.GRANTED.ordinal()] = 3;
+        } catch (NoSuchFieldError unused3) {
+        }
+        LIZ = iArr;
+    }
+}

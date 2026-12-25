@@ -1,0 +1,16 @@
+package webcast.api.room;
+
+import X.03EW;
+
+/* loaded from: D:\OpenTok\work\dex\classes16.dex */
+public final class HistoryCommentRequest {
+
+    @03EW("count")
+    public long count;
+
+    @03EW("cursor")
+    public String cursor = "";
+
+    @03EW("room_id")
+    public long roomId;
+}

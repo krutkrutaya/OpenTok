@@ -1,0 +1,93 @@
+package X;
+
+import android.content.Context;
+import com.ss.android.ugc.aweme.mediachoose.helper.MediaModel;
+import com.ss.android.ugc.aweme.shortvideo.mvtemplate.choosemedia.model.TikTokMediaModel;
+import java.util.List;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function2;
+
+@InterfaceC349109Vr(c = "com.ss.android.ugc.aweme.shortvideo.mvtemplate.choosemedia.restore.AlbumSelectionRestoreComponent$loadFromSuppliedIds$2$videoDeferred$1", f = "AlbumSelectionRestoreComponent.kt", l = {507}, m = "invokeSuspend")
+/* renamed from: X.0aqr, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes19.dex */
+public final class C146210aqr extends 03z8 implements Function2<033M, 03z4<? super Unit>, Object> {
+    public Object LL;
+    public 03uy LLJJIJI;
+    public C145510apj LLJJIJIIJIL;
+    public Object LLJJIJIL;
+    public int LLJJJ;
+    public final /* synthetic */ Context LLJJJIL;
+    public final /* synthetic */ List<String> LLJJJJ;
+    public final /* synthetic */ 03uy LLJJJJJIL;
+    public final /* synthetic */ C145510apj LLJJJJLIIL;
+    public final /* synthetic */ List<TikTokMediaModel> LLJJL;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C146210aqr(Context context, C145510apj c145510apj, List list, List list2, 03z4 r6, 03uy r7) {
+        super(2, r6);
+        this.LLJJJIL = context;
+        this.LLJJJJ = list;
+        this.LLJJJJJIL = r7;
+        this.LLJJJJLIIL = c145510apj;
+        this.LLJJL = list2;
+    }
+
+    public final 03z4<Unit> create(Object obj, 03z4<?> r9) {
+        return new C146210aqr(this.LLJJJIL, this.LLJJJJLIIL, this.LLJJJJ, this.LLJJL, r9, this.LLJJJJJIL);
+    }
+
+    public final Object invoke(Object obj, Object obj2) {
+        return create(obj, (03z4) obj2).invokeSuspend(Unit.LIZ);
+    }
+
+    public final Object invokeSuspend(Object obj) throws Throwable {
+        List<MediaModel> listLJIIIIZZ;
+        03uy r5;
+        C145510apj c145510apj;
+        List<TikTokMediaModel> list;
+        02xm.LIZ("AlbumSelectionRestoreComponent@8c7.loadFromSuppliedIds$2$videoDeferred$1");
+        Object objLJFF = 042Q.LJFF();
+        int i = this.LLJJJ;
+        if (i == 0) {
+            042g.LIZIZ(obj);
+            listLJIIIIZZ = C041204Nd.LJIIIIZZ(this.LLJJJIL, -1, 0, new 0Mox((String) null, this.LLJJJJ, 0L, 0L, (String) null, (String) null, (String[]) null, false, false, false, 1021), false, -1);
+            r5 = this.LLJJJJJIL;
+            c145510apj = this.LLJJJJLIIL;
+            list = this.LLJJL;
+            this.LL = listLJIIIIZZ;
+            this.LLJJIJI = r5;
+            this.LLJJIJIIJIL = c145510apj;
+            this.LLJJIJIL = list;
+            this.LLJJJ = 1;
+            if (r5.LIZLLL((Object) null, this) == objLJFF) {
+                02xm.LIZIZ("AlbumSelectionRestoreComponent@8c7.loadFromSuppliedIds$2$videoDeferred$1");
+                return objLJFF;
+            }
+        } else {
+            if (i != 1) {
+                throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+            }
+            list = (List) this.LLJJIJIL;
+            c145510apj = this.LLJJIJIIJIL;
+            r5 = this.LLJJIJI;
+            listLJIIIIZZ = (List) this.LL;
+            042g.LIZIZ(obj);
+        }
+        try {
+            c145510apj.LLJLL = listLJIIIIZZ.size();
+            for (MediaModel mediaModel : listLJIIIIZZ) {
+                C139470afz c139470afz = TikTokMediaModel.Companion;
+                C148060atq c148060atqV3 = c145510apj.v3();
+                c139470afz.getClass();
+                list.add(C139470afz.LIZJ(c148060atqV3, mediaModel));
+            }
+            r5.LIZJ((Object) null);
+            Unit unit = Unit.LIZ;
+            02xm.LIZIZ("AlbumSelectionRestoreComponent@8c7.loadFromSuppliedIds$2$videoDeferred$1");
+            return unit;
+        } catch (Throwable th) {
+            r5.LIZJ((Object) null);
+            throw th;
+        }
+    }
+}

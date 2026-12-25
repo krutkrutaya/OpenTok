@@ -1,0 +1,23 @@
+package X;
+
+import com.ss.android.ugc.feed.platform.cell.interact.FcpProtocolAbility;
+import com.ss.android.ugc.feed.platform.cell.interact.decision.BaseFcpDecisionContainer;
+import kotlin.jvm.functions.Function0;
+
+/* renamed from: X.08no, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes5.dex */
+public final class C614008no extends C02zD implements Function0<FcpProtocolAbility> {
+    public final /* synthetic */ BaseFcpDecisionContainer<RECEIVER> LL;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C614008no(BaseFcpDecisionContainer<RECEIVER> baseFcpDecisionContainer) {
+        super(0);
+        this.LL = baseFcpDecisionContainer;
+    }
+
+    /* JADX WARN: Type inference failed for: r0v2, types: [X.03dX, com.ss.android.ugc.feed.platform.cell.interact.FcpProtocolAbility] */
+    @Override // kotlin.jvm.functions.Function0
+    public final FcpProtocolAbility invoke() {
+        return 04nN.LIZ(04nN.LJIIL(this.LL), FcpProtocolAbility.class, (String) null);
+    }
+}

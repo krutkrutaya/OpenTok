@@ -1,0 +1,75 @@
+package X;
+
+import kotlin.jvm.functions.Function1;
+
+/* renamed from: X.1aSv, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes46.dex */
+public final class C292041aSv extends 0BRj {
+    public static final C292041aSv LIZ = new C292041aSv();
+    public static final 05k0 LIZIZ = 05k7.LJIIIIZZ("ams_unique_id", (Function1) null);
+    public static final 05k0 LIZJ = 05k7.LJFF("app_state", (Function1) null);
+    public static final 05k0 LIZLLL = 05k7.LJIIIIZZ("browser_type", (Function1) null);
+    public static final 05k0 LJ = 05k7.LJIIIIZZ("change_to_url", (Function1) null);
+    public static final 05k0 LJFF = 05k7.LJIIIIZZ("channel_name", (Function1) null);
+    public static final 05k0 LJI = 05k7.LJIIIIZZ("close_reason", (Function1) null);
+    public static final 05k0 LJII = 05k7.LJIIIIZZ("confidence_level", (Function1) null);
+    public static final 05k0 LJIIIIZZ = 05k7.LJIIIIZZ("current_node_id", (Function1) null);
+    public static final 05k0 LJIIIZ = 05k7.LJIIIIZZ("current_phase", (Function1) null);
+    public static final 05k0 LJIIJ = 05k7.LJFF("current_tab_index", (Function1) null);
+    public static final 05k0 LJIIJJI = 05k7.LJIIIIZZ("current_url", (Function1) null);
+    public static final 05k0 LJIIL = 05k7.LJIIIIZZ("es_config", (Function1) null);
+    public static final 05k0 LJIILIIL = 05k7.LJIIIIZZ("es_visible", (Function1) null);
+    public static final 05k0 LJIILJJIL = 05k7.LJFF("first_page", (Function1) null);
+    public static final 05k0 LJIILL = 05k7.LJFF("iab_type", (Function1) null);
+    public static final 05k0 LJIILLIIL = 05k7.LJIIIIZZ("idfa", (Function1) null);
+    public static final 05k0 LJIIZILJ = 05k7.LJFF("is_background", (Function1) null);
+    public static final 05k0 LJIJ = 05k7.LJFF("is_web_url", (Function1) null);
+    public static final 05k0 LJIJI = 05k7.LJFF("ix_to_externalurl", (Function1) null);
+    public static final 05k0 LJIJJ = 05k7.LJFF("jump_times", (Function1) null);
+    public static final 05k0 LJIJJLI = 05k7.LJFF("landing_page_style", (Function1) null);
+    public static final 05k0 LJIL = 05k7.LJFF("loading_status", (Function1) null);
+    public static final 05k0 LJJ = 05k7.LJIIIIZZ("login_context", (Function1) null);
+    public static final 05k0 LJJI = 05k7.LJIIIIZZ("login_id", (Function1) null);
+    public static final 05k0 LJJIFFI = 05k7.LJIIIIZZ("login_method", (Function1) null);
+    public static final 05k0 LJJII = 05k7.LJIIIIZZ("login_payment_candidates", (Function1) null);
+    public static final 05k0 LJJIII = 05k7.LJIIIIZZ("login_payment_confirmed_nodes", (Function1) null);
+    public static final 05k0 LJJIIJ = 05k7.LJIIIIZZ("login_type", (Function1) null);
+    public static final 05k0 LJJIIJZLJL = 05k7.LJIIIIZZ("lp_refer", (Function1) null);
+    public static final 05k0 LJJIIZ = 05k7.LJIIIIZZ("next_url", (Function1) null);
+    public static final 05k0 LJJIIZI = 05k7.LJIIIIZZ("node_evidence", (Function1) null);
+    public static final 05k0 LJJIJ = 05k7.LJIIIIZZ("node_name", (Function1) null);
+    public static final 05k0 LJJIJIIJI = 05k7.LJIIIIZZ("node_status", (Function1) null);
+    public static final 05k0 LJJIJIIJIL = 05k7.LJFF("page_count", (Function1) null);
+    public static final 05k0 LJJIJIL = 05k7.LJFF("page_source", (Function1) null);
+    public static final 05k0 LJJIJL = 05k7.LJFF("page_visible_status", (Function1) null);
+    public static final 05k0 LJJIJLIJ = 05k7.LJIIIIZZ("payment_context", (Function1) null);
+    public static final 05k0 LJJIL = 05k7.LJIIIIZZ("payment_id", (Function1) null);
+    public static final 05k0 LJJIZ = 05k7.LJIIIIZZ("payment_method", (Function1) null);
+    public static final 05k0 LJJJ = 05k7.LJIIIIZZ("payment_type", (Function1) null);
+    public static final 05k0 LJJJI = 05k7.LJFF("preload_status", (Function1) null);
+    public static final 05k0 LJJJIL = 05k7.LJIIIIZZ("reason", (Function1) null);
+    public static final 05k0 LJJJJ = 05k7.LJIIIIZZ("render_type", (Function1) null);
+    public static final 05k0 LJJJJI = 05k7.LJIIIIZZ("result", (Function1) null);
+    public static final 05k0 LJJJJIZL = 05k7.LJIIIIZZ("session_id", (Function1) null);
+    public static final 05k0 LJJJJJ = 05k7.LJFF("sheet_ratio", (Function1) null);
+    public static final 05k0 LJJJJJL = 05k7.LJIIIIZZ("system_start_timestamp", (Function1) null);
+    public static final 05k0 LJJJJL = 05k7.LJFF("total_tab_count", (Function1) null);
+    public static final 05k0 LJJJJLI = 05k7.LJFF("total_visible_duration", (Function1) null);
+    public static final 05k0 LJJJJLL = 05k7.LJIIIIZZ("vendor_id", (Function1) null);
+    public static final 05k0 LJJJJZ = 05k7.LJIIIIZZ("web_url", (Function1) null);
+    public static final 05k0 LJJJJZI = 05k7.LJIIIIZZ("page_type", (Function1) null);
+    public static final 05k0 LJJJLIIL = 05k7.LJIIIIZZ("provider", (Function1) null);
+    public static final 05k0 LJJJLL = 05k7.LJIIIIZZ("presentation", (Function1) null);
+    public static final 05k0 LJJJLZIJ = 05k7.LJIIIIZZ("field_type", (Function1) null);
+    public static final 05k0 LJJJZ = 05k7.LJIIIIZZ("action_type", (Function1) null);
+    public static final 05k0 LJJL = 05k7.LJIIIIZZ("entry_mode", (Function1) null);
+    public static final 05k0 LJJLI = 05k7.LJIIIIZZ("navigation_type", (Function1) null);
+    public static final 05k0 LJJLIIIIJ = 05k7.LJIIIIZZ("signal_type", (Function1) null);
+    public static final 05k0 LJJLIIIJ = 05k7.LJIIIIZZ("exit_method", (Function1) null);
+    public static final 05k0 LJJLIIIJILLIZJL = 05k7.LJIIIIZZ("is_forced_login", (Function1) null);
+    public static final 05k0 LJJLIIIJJI = 05k7.LJIIIIZZ("trigger_node_id", (Function1) null);
+    public static final 05k0 LJJLIIIJJIZ = 05k7.LJFF("trigger_gap_ms", (Function1) null);
+    public static final 05k0 LJJLIIIJL = 05k7.LJIIIIZZ("navigation_id", (Function1) null);
+    public static final 05k0 LJJLIIIJLJLI = 05k7.LJIIIIZZ("result_trigger", (Function1) null);
+    public static final 05k0 LJJLIIIJLLLLLLLZ = 05k7.LJIIIIZZ("evidence_sources", (Function1) null);
+}

@@ -1,0 +1,13 @@
+package X;
+
+import com.bytedance.android.livesdk.userinfowidget.LiveRoomUserInfoWidget;
+
+/* renamed from: X.0nvc, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes24.dex */
+public final /* synthetic */ class C76690nvc implements 03C7 {
+    public final void accept(Object obj) {
+        String str = LiveRoomUserInfoWidget.F0;
+        02xm.LIZ("LiveRoomUserInfoWidget@476a.onLoginEvent$2L");
+        02xm.LIZIZ("LiveRoomUserInfoWidget@476a.onLoginEvent$2L");
+    }
+}

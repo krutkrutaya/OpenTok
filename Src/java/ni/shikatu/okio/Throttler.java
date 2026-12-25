@@ -1,0 +1,166 @@
+package ni.shikatu.okio;
+
+import java.io.IOException;
+import java.io.InterruptedIOException;
+import java.util.concurrent.locks.Condition;
+import java.util.concurrent.locks.ReentrantLock;
+import ni.shikatu.kotlin.Metadata;
+import ni.shikatu.kotlin.Unit;
+import ni.shikatu.kotlin.jvm.internal.Intrinsics;
+import ni.shikatu.okhttp3.internal.url._UrlKt;
+
+/* compiled from: Throttler.kt */
+@Metadata(d1 = {"\u00006\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\t\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0002\n\u0002\b\t\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\u0018\u00002\u00020\u0001B\u0011\b\u0000\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005B\t\b\u0016¢\u0006\u0004\b\u0004\u0010\u0006J$\u0010\u0007\u001a\u00020\u00122\u0006\u0010\u0007\u001a\u00020\u00032\b\b\u0002\u0010\b\u001a\u00020\u00032\b\b\u0002\u0010\t\u001a\u00020\u0003H\u0007J\u0015\u0010\u0013\u001a\u00020\u00032\u0006\u0010\u0014\u001a\u00020\u0003H\u0000¢\u0006\u0002\b\u0015J\u001d\u0010\u0016\u001a\u00020\u00032\u0006\u0010\u0017\u001a\u00020\u00032\u0006\u0010\u0014\u001a\u00020\u0003H\u0000¢\u0006\u0002\b\u0018J\f\u0010\u0019\u001a\u00020\u0003*\u00020\u0003H\u0002J\f\u0010\u001a\u001a\u00020\u0003*\u00020\u0003H\u0002J\u000e\u0010\u001b\u001a\u00020\u001c2\u0006\u0010\u001b\u001a\u00020\u001cJ\u000e\u0010\u001d\u001a\u00020\u001e2\u0006\u0010\u001d\u001a\u00020\u001eR\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0003X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0003X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0003X\u0082\u000e¢\u0006\u0002\n\u0000R\u0011\u0010\n\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\rR\u0011\u0010\u000e\u001a\u00020\u000f¢\u0006\b\n\u0000\u001a\u0004\b\u0010\u0010\u0011¨\u0006\u001f"}, d2 = {"Lni/shikatu/okio/Throttler;", _UrlKt.FRAGMENT_ENCODE_SET, "allocatedUntil", _UrlKt.FRAGMENT_ENCODE_SET, "<init>", "(J)V", "()V", "bytesPerSecond", "waitByteCount", "maxByteCount", "lock", "Ljava/util/concurrent/locks/ReentrantLock;", "getLock", "()Ljava/util/concurrent/locks/ReentrantLock;", "condition", "Ljava/util/concurrent/locks/Condition;", "getCondition", "()Ljava/util/concurrent/locks/Condition;", _UrlKt.FRAGMENT_ENCODE_SET, "take", "byteCount", "take$okio", "byteCountOrWaitNanos", "now", "byteCountOrWaitNanos$okio", "nanosToBytes", "bytesToNanos", "source", "Lni/shikatu/okio/Source;", "sink", "Lni/shikatu/okio/Sink;", "ni.shikatu.okio"}, k = 1, mv = {2, 2, 0}, xi = 48)
+/* loaded from: D:\OpenTok\work\dex\classes60.dex */
+public final class Throttler {
+    private long allocatedUntil;
+    private long bytesPerSecond;
+    private final Condition condition;
+    private final ReentrantLock lock;
+    private long maxByteCount;
+    private long waitByteCount;
+
+    public Throttler() {
+        this(System.nanoTime());
+    }
+
+    public Throttler(long j) {
+        this.allocatedUntil = j;
+        this.waitByteCount = 8192L;
+        this.maxByteCount = 262144L;
+        this.lock = new ReentrantLock();
+        Condition conditionNewCondition = this.lock.newCondition();
+        Intrinsics.checkNotNullExpressionValue(conditionNewCondition, "newCondition(...)");
+        this.condition = conditionNewCondition;
+    }
+
+    public static /* synthetic */ void bytesPerSecond$default(Throttler throttler, long j, long j2, long j3, int i, Object obj) {
+        throttler.bytesPerSecond(j, (i & 2) != 0 ? throttler.waitByteCount : j2, (i & 4) != 0 ? throttler.maxByteCount : j3);
+    }
+
+    private final long bytesToNanos(long j) {
+        return (1000000000 * j) / this.bytesPerSecond;
+    }
+
+    private final long nanosToBytes(long j) {
+        return (this.bytesPerSecond * j) / 1000000000;
+    }
+
+    public final long byteCountOrWaitNanos$okio(long j, long j2) {
+        if (this.bytesPerSecond == 0) {
+            return j2;
+        }
+        long jMax = Math.max(this.allocatedUntil - j, 0L);
+        long jNanosToBytes = this.maxByteCount - nanosToBytes(jMax);
+        if (jNanosToBytes >= j2) {
+            this.allocatedUntil = j + jMax + bytesToNanos(j2);
+            return j2;
+        }
+        if (jNanosToBytes >= this.waitByteCount) {
+            this.allocatedUntil = bytesToNanos(this.maxByteCount) + j;
+            return jNanosToBytes;
+        }
+        long jMin = Math.min(this.waitByteCount, j2);
+        long jBytesToNanos = bytesToNanos(jMin - this.maxByteCount) + jMax;
+        if (jBytesToNanos != 0) {
+            return -jBytesToNanos;
+        }
+        this.allocatedUntil = bytesToNanos(this.maxByteCount) + j;
+        return jMin;
+    }
+
+    public final void bytesPerSecond(long j) {
+        bytesPerSecond$default(this, j, 0L, 0L, 6, null);
+    }
+
+    public final void bytesPerSecond(long j, long j2) {
+        bytesPerSecond$default(this, j, j2, 0L, 4, null);
+    }
+
+    public final void bytesPerSecond(long j, long j2, long j3) {
+        ReentrantLock reentrantLock = this.lock;
+        reentrantLock.lock();
+        try {
+            if (!(j >= 0)) {
+                throw new IllegalArgumentException("Failed requirement.".toString());
+            }
+            if (!(j2 > 0)) {
+                throw new IllegalArgumentException("Failed requirement.".toString());
+            }
+            if (!(j3 >= j2)) {
+                throw new IllegalArgumentException("Failed requirement.".toString());
+            }
+            this.bytesPerSecond = j;
+            this.waitByteCount = j2;
+            this.maxByteCount = j3;
+            this.condition.signalAll();
+            Unit unit = Unit.INSTANCE;
+        } finally {
+            reentrantLock.unlock();
+        }
+    }
+
+    public final Condition getCondition() {
+        return this.condition;
+    }
+
+    public final ReentrantLock getLock() {
+        return this.lock;
+    }
+
+    public final Sink sink(Sink sink) {
+        Intrinsics.checkNotNullParameter(sink, "sink");
+        return new ForwardingSink(sink) { // from class: ni.shikatu.okio.Throttler.sink.1
+            @Override // ni.shikatu.okio.ForwardingSink, ni.shikatu.okio.Sink
+            public void write(Buffer buffer, long j) throws IOException {
+                Intrinsics.checkNotNullParameter(buffer, "source");
+                long j2 = j;
+                while (j2 > 0) {
+                    try {
+                        long jTake$okio = this.take$okio(j2);
+                        super.write(buffer, jTake$okio);
+                        j2 -= jTake$okio;
+                    } catch (InterruptedException e) {
+                        Thread.currentThread().interrupt();
+                        throw new InterruptedIOException("interrupted");
+                    }
+                }
+            }
+        };
+    }
+
+    public final Source source(Source source) {
+        Intrinsics.checkNotNullParameter(source, "source");
+        return new ForwardingSource(source) { // from class: ni.shikatu.okio.Throttler.source.1
+            @Override // ni.shikatu.okio.ForwardingSource, ni.shikatu.okio.Source
+            public long read(Buffer buffer, long j) throws InterruptedIOException {
+                Intrinsics.checkNotNullParameter(buffer, "sink");
+                try {
+                    return super.read(buffer, this.take$okio(j));
+                } catch (InterruptedException e) {
+                    Thread.currentThread().interrupt();
+                    throw new InterruptedIOException("interrupted");
+                }
+            }
+        };
+    }
+
+    public final long take$okio(long j) {
+        if (!(j > 0)) {
+            throw new IllegalArgumentException("Failed requirement.".toString());
+        }
+        ReentrantLock reentrantLock = this.lock;
+        reentrantLock.lock();
+        while (true) {
+            try {
+                long jByteCountOrWaitNanos$okio = byteCountOrWaitNanos$okio(System.nanoTime(), j);
+                if (jByteCountOrWaitNanos$okio >= 0) {
+                    return jByteCountOrWaitNanos$okio;
+                }
+                this.condition.awaitNanos(-jByteCountOrWaitNanos$okio);
+            } finally {
+                reentrantLock.unlock();
+            }
+        }
+    }
+}

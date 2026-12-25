@@ -1,0 +1,9 @@
+package X;
+
+import com.google.gson.reflect.TypeToken;
+import com.ss.android.ugc.aweme.ecommerce.base.osp.payment.ActivateHelper;
+
+/* renamed from: X.0jWj, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes22.dex */
+public final class C87330jWj extends TypeToken<ActivateHelper.BnplActivateResult> {
+}

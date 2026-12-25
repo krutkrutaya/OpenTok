@@ -1,0 +1,9 @@
+package X;
+
+import com.ss.android.ugc.aweme.feed.model.Aweme;
+
+/* renamed from: X.0GNw, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes9.dex */
+public interface InterfaceC09330GNw {
+    1RPV LIZ(Aweme aweme);
+}

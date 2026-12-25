@@ -1,0 +1,20 @@
+package X;
+
+import com.bytedance.sdk.xbridge.registry.core.model.idl.XBaseResultModel;
+
+@0BEW
+/* renamed from: X.0EX4, reason: invalid class name */
+/* loaded from: D:\OpenTok\work\dex\classes8.dex */
+public interface C0EX4 extends XBaseResultModel {
+    @0BEd(isGetter = true, keyPath = "code", required = true)
+    Number getCode();
+
+    @0BEd(isGetter = true, keyPath = "msg", required = true)
+    String getMsg();
+
+    @0BEd(isGetter = false, keyPath = "code", required = true)
+    void setCode(Number number);
+
+    @0BEd(isGetter = false, keyPath = "msg", required = true)
+    void setMsg(String str);
+}

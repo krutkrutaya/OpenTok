@@ -1,0 +1,20 @@
+package X;
+
+import android.content.DialogInterface;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function0;
+
+/* renamed from: X.0VCv, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes16.dex */
+public final class DialogInterfaceOnCancelListenerC34830VCv implements DialogInterface.OnCancelListener {
+    public final /* synthetic */ Function0<Unit> LL;
+
+    public DialogInterfaceOnCancelListenerC34830VCv(Function0<Unit> function0) {
+        this.LL = function0;
+    }
+
+    @Override // android.content.DialogInterface.OnCancelListener
+    public final void onCancel(DialogInterface dialogInterface) {
+        this.LL.invoke();
+    }
+}

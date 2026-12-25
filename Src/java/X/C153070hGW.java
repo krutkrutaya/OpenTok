@@ -1,0 +1,105 @@
+package X;
+
+import android.view.View;
+import android.widget.TextView;
+import kotlin.jvm.internal.AwS509S0100000_19_I1;
+
+/* renamed from: X.0hGW, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes21.dex */
+public final class C153070hGW {
+    public final View LIZ;
+    public final View LIZIZ;
+    public final View LIZJ;
+    public final View LIZLLL;
+    public final 005n LJ;
+    public final 005n LJFF;
+    public final 005n LJI;
+    public final 005n LJII;
+    public final TextView LJIIIIZZ;
+    public final TextView LJIIIZ;
+    public final View LJIIJ;
+    public final 005n LJIIJJI;
+    public final View LJIIL;
+    public final View LJIILIIL;
+    public final 02zH LJIILJJIL = 02zF.LIZJ(new AwS509S0100000_19_I1(this, 500));
+    public final 02zH LJIILL = 02zF.LIZJ(new AwS509S0100000_19_I1(this, 499));
+    public final C153320hGv LJIILLIIL;
+    public final View LJIIZILJ;
+    public final 005n LJIJ;
+    public final C153320hGv LJIJI;
+    public final View LJIJJ;
+    public final 005n LJIJJLI;
+    public final View LJIL;
+    public final 005n LJJ;
+    public final View LJJI;
+    public final 005n LJJIFFI;
+    public final View LJJII;
+    public final 005n LJJIII;
+    public final View LJJIIJ;
+    public final 030i LJJIIJZLJL;
+    public final 030i LJJIIZ;
+    public final 030i LJJIIZI;
+    public final View LJJIJ;
+    public final View LJJIJIIJI;
+    public final C153320hGv LJJIJIIJIL;
+    public final C153320hGv LJJIJIL;
+    public final C153320hGv LJJIJL;
+    public final View LJJIJLIJ;
+    public final View LJJIL;
+    public final 005n LJJIZ;
+    public final View LJJJ;
+    public final View LJJJI;
+    public final 005n LJJJIL;
+    public final 030i LJJJJ;
+    public final View LJJJJI;
+    public final C153320hGv LJJJJIZL;
+    public final C153320hGv LJJJJJ;
+
+    public C153070hGW(View view) {
+        this.LIZ = view;
+        this.LIZIZ = view.findViewById(2131362689);
+        this.LIZJ = view.findViewById(2131380978);
+        this.LIZLLL = view.findViewById(2131380943);
+        this.LJ = view.findViewById(2131389998);
+        this.LJFF = view.findViewById(2131364992);
+        this.LJI = view.findViewById(2131368214);
+        this.LJII = view.findViewById(2131383197);
+        this.LJIIIIZZ = (TextView) view.findViewById(2131368212);
+        this.LJIIIZ = (TextView) view.findViewById(2131381802);
+        this.LJIIJ = view.findViewById(2131381805);
+        this.LJIIJJI = view.findViewById(2131381810);
+        this.LJIIL = view.findViewById(2131382820);
+        this.LJIILIIL = view.findViewById(2131382836);
+        this.LJIILLIIL = (C153320hGv) view.findViewById(2131387166);
+        this.LJIIZILJ = view.findViewById(2131385324);
+        this.LJIJ = view.findViewById(2131385325);
+        this.LJIJI = (C153320hGv) view.findViewById(2131380590);
+        this.LJIJJ = view.findViewById(2131393756);
+        this.LJIJJLI = view.findViewById(2131393764);
+        this.LJIL = view.findViewById(2131385309);
+        this.LJJ = view.findViewById(2131385310);
+        this.LJJI = view.findViewById(2131394503);
+        this.LJJIFFI = view.findViewById(2131394506);
+        this.LJJII = view.findViewById(2131394519);
+        this.LJJIII = view.findViewById(2131394525);
+        this.LJJIIJ = view.findViewById(2131394647);
+        this.LJJIIJZLJL = view.findViewById(2131394694);
+        this.LJJIIZ = view.findViewById(2131394527);
+        this.LJJIIZI = view.findViewById(2131394507);
+        this.LJJIJ = view.findViewById(2131371353);
+        this.LJJIJIIJI = view.findViewById(2131371355);
+        this.LJJIJIIJIL = (C153320hGv) view.findViewById(2131387900);
+        this.LJJIJIL = (C153320hGv) view.findViewById(2131388335);
+        this.LJJIJL = (C153320hGv) view.findViewById(2131389055);
+        this.LJJIJLIJ = view.findViewById(2131374400);
+        this.LJJIL = view.findViewById(2131375099);
+        this.LJJIZ = view.findViewById(2131375100);
+        this.LJJJ = view.findViewById(2131391950);
+        this.LJJJI = view.findViewById(2131391948);
+        this.LJJJIL = view.findViewById(2131391949);
+        this.LJJJJ = view.findViewById(2131380675);
+        this.LJJJJI = view.findViewById(2131380674);
+        this.LJJJJIZL = (C153320hGv) view.findViewById(2131380676);
+        this.LJJJJJ = (C153320hGv) view.findViewById(2131380677);
+    }
+}

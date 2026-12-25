@@ -1,0 +1,14 @@
+package X;
+
+/* renamed from: X.10Kh, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes29.dex */
+public final class C2449010Kh extends 05x6 {
+    public static final 05vu LIZ;
+
+    static {
+        C2449010Kh c2449010Kh = new C2449010Kh();
+        C2449110Ki.LIZ.getClass();
+        C10FY.LIZ.getClass();
+        LIZ = 05x6.LIZJ("ad_ucp_shop", "pdp_ucp_total_click", (String) null, new 05jz[]{c2449010Kh.LJI(new 05jz[]{C2449110Ki.LIZIZ, C2449110Ki.LIZJ, C2449110Ki.LIZLLL, C2449110Ki.LJ, C2449110Ki.LJFF, C2449110Ki.LJI, C2449110Ki.LJII, C2449110Ki.LJIIIIZZ, C2449110Ki.LJIIIZ, C2449110Ki.LJIIJ, C2449110Ki.LJIIJJI, C2449110Ki.LJIIL, C2449110Ki.LJIILIIL, C2449110Ki.LJIILJJIL, C2449110Ki.LJIILL, C2449110Ki.LJIILLIIL, C2449110Ki.LJIIZILJ, C2449110Ki.LJIJ, C2449110Ki.LJIJI, C2449110Ki.LJIJJ, C2449110Ki.LJIJJLI, C2449110Ki.LJIL, C2449110Ki.LJJ, C2449110Ki.LJJI, C2449110Ki.LJJIFFI, C2449110Ki.LJJII, C10FY.LIZIZ, C10FY.LIZJ, C10FY.LIZLLL, C10FY.LJ, C10FY.LJFF})});
+    }
+}

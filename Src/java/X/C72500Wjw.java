@@ -1,0 +1,135 @@
+package X;
+
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.Path;
+
+/* renamed from: X.0Wjw, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes16.dex */
+public final class C72500Wjw extends 05mx {
+    public final Paint LJ;
+    public final 05nN LJFF;
+
+    public C72500Wjw() {
+        ((05mx) this).LIZJ.LJIIZILJ(36.0f, 6.75f);
+        ((05mx) this).LIZJ.LJJI(2.25f, 0.0f, -4.5f);
+        ((05mx) this).LIZJ.LJIL(2.25f, 0.0f, 4.5f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(36.0f, 69.75f);
+        ((05mx) this).LIZJ.LJJI(2.25f, 0.0f, -4.5f);
+        ((05mx) this).LIZJ.LJIL(2.25f, 0.0f, 4.5f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(67.5f, 38.25f);
+        ((05mx) this).LIZJ.LJJIFFI(2.25f, 0.0f, -4.5f);
+        ((05mx) this).LIZJ.LJJ(2.25f, 0.0f, 4.5f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(2.25f, 36.0f);
+        ((05mx) this).LIZJ.LJJI(2.25f, 4.5f, 0.0f);
+        ((05mx) this).LIZJ.LJIL(2.25f, -4.5f, 0.0f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(59.86f, 15.32f);
+        ((05mx) this).LIZJ.LJJIFFI(2.25f, -3.18f, -3.18f);
+        ((05mx) this).LIZJ.LJJ(2.25f, 3.18f, 3.18f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(12.14f, 59.86f);
+        ((05mx) this).LIZJ.LJJI(2.25f, 3.18f, -3.18f);
+        ((05mx) this).LIZJ.LJIL(2.25f, -3.18f, 3.18f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(56.68f, 59.86f);
+        ((05mx) this).LIZJ.LJJIFFI(2.25f, 3.18f, -3.18f);
+        ((05mx) this).LIZJ.LJJ(2.25f, -3.18f, 3.18f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(12.14f, 12.14f);
+        ((05mx) this).LIZJ.LJJI(2.25f, 3.18f, 3.18f);
+        ((05mx) this).LIZJ.LJIL(2.25f, -3.18f, -3.18f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(67.0f, 30.02f);
+        ((05mx) this).LIZJ.LJJIFFI(2.25f, -1.16f, -4.35f);
+        ((05mx) this).LIZJ.LJJ(2.25f, 1.17f, 4.35f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(3.4f, 44.74f);
+        ((05mx) this).LIZJ.LJJI(2.25f, 4.35f, -1.17f);
+        ((05mx) this).LIZJ.LJIL(2.25f, -4.35f, 1.17f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(41.98f, 67.0f);
+        ((05mx) this).LIZJ.LJJIFFI(2.25f, 4.35f, -1.16f);
+        ((05mx) this).LIZJ.LJJ(2.25f, -4.35f, 1.17f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(27.26f, 3.4f);
+        ((05mx) this).LIZJ.LJJI(2.25f, 1.17f, 4.35f);
+        ((05mx) this).LIZJ.LJIL(2.25f, -1.17f, -4.35f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(65.84f, 46.33f);
+        ((05mx) this).LIZJ.LJJIFFI(2.25f, 1.17f, -4.35f);
+        ((05mx) this).LIZJ.LJJ(2.25f, -1.17f, 4.35f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(3.4f, 27.27f);
+        ((05mx) this).LIZJ.LJJI(2.25f, 4.35f, 1.16f);
+        ((05mx) this).LIZJ.LJIL(2.25f, -4.35f, -1.16f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(25.67f, 65.84f);
+        ((05mx) this).LIZJ.LJJIFFI(2.25f, 4.35f, 1.17f);
+        ((05mx) this).LIZJ.LJJ(2.25f, -4.35f, -1.17f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(44.74f, 3.4f);
+        ((05mx) this).LIZJ.LJJI(2.25f, -1.17f, 4.35f);
+        ((05mx) this).LIZJ.LJIL(2.25f, 1.17f, -4.35f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(62.15f, 53.7f);
+        ((05mx) this).LIZJ.LJJIFFI(2.25f, 2.25f, -3.9f);
+        ((05mx) this).LIZJ.LJJ(2.25f, -2.25f, 3.9f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(6.77f, 19.13f);
+        ((05mx) this).LIZJ.LJJI(2.25f, 3.9f, 2.25f);
+        ((05mx) this).LIZJ.LJIL(2.25f, -3.9f, -2.25f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(18.3f, 62.15f);
+        ((05mx) this).LIZJ.LJJIFFI(2.25f, 3.9f, 2.26f);
+        ((05mx) this).LIZJ.LJJ(2.25f, -3.9f, -2.26f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(52.87f, 6.77f);
+        ((05mx) this).LIZJ.LJJI(2.25f, -2.25f, 3.9f);
+        ((05mx) this).LIZJ.LJIL(2.25f, 2.25f, -3.9f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(50.63f, 61.33f);
+        ((05mx) this).LIZJ.LJJI(2.25f, 2.25f, 3.9f);
+        ((05mx) this).LIZJ.LJIL(2.25f, -2.25f, -3.9f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(18.3f, 9.85f);
+        ((05mx) this).LIZJ.LJJIFFI(2.25f, 3.9f, -2.25f);
+        ((05mx) this).LIZJ.LJJ(2.25f, -3.9f, 2.25f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(10.67f, 50.62f);
+        ((05mx) this).LIZJ.LJJI(2.25f, -3.9f, 2.25f);
+        ((05mx) this).LIZJ.LJIL(2.25f, 3.9f, -2.25f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(62.15f, 18.3f);
+        ((05mx) this).LIZJ.LJJIFFI(2.25f, 2.25f, 3.9f);
+        ((05mx) this).LIZJ.LJJ(2.25f, -2.25f, -3.9f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJIIZILJ(30.0f, 36.0f);
+        05rh.cr(((05mx) this).LIZJ);
+        ((05mx) this).LIZJ.LJJIJIL(Path.FillType.WINDING);
+        ((05mx) this).LIZ.add(((05mx) this).LIZIZ);
+        Paint paint = new Paint();
+        this.LJ = paint;
+        05nN r2 = new 05nN();
+        this.LJFF = r2;
+        r2.LJIIZILJ(36.0f, 17.27f);
+        r2.LJJI(18.73f, 0.0f, 37.46f);
+        r2.LJIL(18.73f, 0.0f, -37.46f);
+        r2.LJIIIZ();
+        r2.LJIIZILJ(20.27f, 36.0f);
+        r2.LJJIFFI(15.73f, 31.46f, 0.0f);
+        r2.LJJ(15.73f, -31.46f, 0.0f);
+        r2.LJIIIZ();
+        r2.LJJIJIL(Path.FillType.WINDING);
+        ((05mx) this).LIZ.add(paint);
+    }
+
+    public final void LIZ(Canvas canvas) {
+        LIZIZ(72.0f, 72.0f, canvas);
+        canvas.drawPath(((05mx) this).LIZJ.LIZ, ((05mx) this).LIZIZ);
+        canvas.drawPath(this.LJFF.LIZ, this.LJ);
+    }
+}

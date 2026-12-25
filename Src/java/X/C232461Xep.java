@@ -1,0 +1,57 @@
+package X;
+
+import android.content.Context;
+import com.ss.android.ugc.aweme.commercialize.quickconversion.api.shopify.model.ShopifySkuCheckoutJsProductDetail;
+import com.ss.android.ugc.aweme.commercialize.quickconversion.shopify.ShopifySkuCheckoutServiceImpl;
+import com.ss.android.ugc.aweme.feed.model.Aweme;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function1;
+
+/* renamed from: X.1Xep, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes45.dex */
+public final class C232461Xep extends 02zD implements Function1<ShopifySkuCheckoutJsProductDetail, Unit> {
+    public final /* synthetic */ ShopifySkuCheckoutServiceImpl LL;
+    public final /* synthetic */ 0372 LLJJIJI;
+    public final /* synthetic */ String LLJJIJIIJIL;
+    public final /* synthetic */ Aweme LLJJIJIL;
+    public final /* synthetic */ String LLJJJ;
+    public final /* synthetic */ Context LLJJJIL;
+    public final /* synthetic */ boolean LLJJJJ;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C232461Xep(ShopifySkuCheckoutServiceImpl shopifySkuCheckoutServiceImpl, 0372 r3, String str, Aweme aweme, String str2, Context context, boolean z) {
+        super(1);
+        this.LL = shopifySkuCheckoutServiceImpl;
+        this.LLJJIJI = r3;
+        this.LLJJIJIIJIL = str;
+        this.LLJJIJIL = aweme;
+        this.LLJJJ = str2;
+        this.LLJJJIL = context;
+        this.LLJJJJ = z;
+    }
+
+    public final Object invoke(Object obj) {
+        ShopifySkuCheckoutJsProductDetail shopifySkuCheckoutJsProductDetail = (ShopifySkuCheckoutJsProductDetail) obj;
+        ShopifySkuCheckoutServiceImpl shopifySkuCheckoutServiceImpl = this.LL;
+        0372 r0 = this.LLJJIJI;
+        shopifySkuCheckoutServiceImpl.getClass();
+        ShopifySkuCheckoutServiceImpl.LJIIJJI(r0);
+        if (shopifySkuCheckoutJsProductDetail == null) {
+            this.LL.getClass();
+            this.LL.getClass();
+            String str = this.LLJJIJIIJIL;
+            Aweme aweme = this.LLJJIJIL;
+            ShopifySkuCheckoutServiceImpl.LJIIJ(new C232491Xes(1, 0, str, aweme != null ? aweme.getAwemeRawAd() : null, this.LLJJJ));
+            ShopifySkuCheckoutServiceImpl shopifySkuCheckoutServiceImpl2 = this.LL;
+            Context context = this.LLJJJIL;
+            Aweme aweme2 = this.LLJJIJIL;
+            String str2 = this.LLJJJ;
+            shopifySkuCheckoutServiceImpl2.getClass();
+            ShopifySkuCheckoutServiceImpl.LJI(context, aweme2, str2);
+        } else {
+            C93580ZUw.LIZ.put(this.LLJJJ, shopifySkuCheckoutJsProductDetail);
+            this.LL.LJII(this.LLJJJIL, this.LLJJJ, this.LLJJIJIIJIL, this.LLJJIJIL, this.LLJJJJ, shopifySkuCheckoutJsProductDetail);
+        }
+        return Unit.LIZ;
+    }
+}

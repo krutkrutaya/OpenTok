@@ -1,0 +1,12 @@
+package X;
+
+import java.util.Comparator;
+
+/* renamed from: X.0UvL, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes16.dex */
+public final class C28610UvL<T> implements Comparator {
+    @Override // java.util.Comparator
+    public final int compare(T t, T t2) {
+        return 04q1.LIZIZ(Integer.valueOf(((0I5H) t2).LIZIZ), Integer.valueOf(((0I5H) t).LIZIZ));
+    }
+}

@@ -1,0 +1,60 @@
+package X;
+
+import com.bytedance.ies.abmock.SettingsManager;
+import com.ss.android.ugc.aweme.experiment.CommentTopBarPriorityConfig;
+import com.ss.android.ugc.aweme.experiment.CommentTopBarRefactorBizSettingsModel;
+import java.util.Collections;
+import java.util.List;
+
+/* renamed from: X.0BhM, reason: invalid class name */
+/* loaded from: D:\OpenTok\work\dex\classes7.dex */
+public final class C0BhM {
+    public static final CommentTopBarRefactorBizSettingsModel LIZ;
+
+    static {
+        CommentTopBarRefactorBizSettingsModel commentTopBarRefactorBizSettingsModel = new CommentTopBarRefactorBizSettingsModel(Collections.singletonList(3));
+        CommentTopBarRefactorBizSettingsModel commentTopBarRefactorBizSettingsModel2 = (CommentTopBarRefactorBizSettingsModel) SettingsManager.LIZLLL().LJIIIIZZ("comment_top_bar_refactor_biz_settings", CommentTopBarRefactorBizSettingsModel.class, commentTopBarRefactorBizSettingsModel);
+        if (commentTopBarRefactorBizSettingsModel2 != null) {
+            commentTopBarRefactorBizSettingsModel = commentTopBarRefactorBizSettingsModel2;
+        }
+        LIZ = commentTopBarRefactorBizSettingsModel;
+    }
+
+    public static boolean LIZ(Integer num) {
+        CommentTopBarRefactorBizSettingsModel commentTopBarRefactorBizSettingsModel = LIZ;
+        List<Integer> list = commentTopBarRefactorBizSettingsModel.bizTypeList;
+        if (list != null && list.contains(-1)) {
+            return true;
+        }
+        if (num == null) {
+            return false;
+        }
+        num.intValue();
+        CommentTopBarPriorityConfig.LIZ.getClass();
+        if (CommentTopBarPriorityConfig.LIZ()) {
+            List<Integer> list2 = CommentTopBarPriorityConfig.LIZIZ().typePriorityList;
+            return list2 != null && list2.contains(num);
+        }
+        List<Integer> list3 = commentTopBarRefactorBizSettingsModel.bizTypeList;
+        if (list3 != null) {
+            return list3.contains(num);
+        }
+        return false;
+    }
+
+    public static boolean LIZIZ(List list) {
+        List<Integer> list2 = LIZ.bizTypeList;
+        if (list2 != null && list2.contains(-1)) {
+            return true;
+        }
+        if (list != null) {
+            for (Object obj : list) {
+                List<Integer> list3 = LIZ.bizTypeList;
+                if (list3 != null && 03SI.LJJJJJL(obj, list3)) {
+                    return true;
+                }
+            }
+        }
+        return false;
+    }
+}

@@ -1,0 +1,21 @@
+package X;
+
+import com.ss.android.ugc.aweme.comment.model.Comment;
+import java.util.List;
+import kotlin.jvm.functions.Function1;
+
+/* renamed from: X.0YtZ, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes17.dex */
+public final class C81570YtZ extends 02zD implements Function1<Comment, Boolean> {
+    public final /* synthetic */ List<String> LL;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C81570YtZ(List<String> list) {
+        super(1);
+        this.LL = list;
+    }
+
+    public final Object invoke(Object obj) {
+        return Boolean.valueOf(this.LL.contains(((Comment) obj).getCid()));
+    }
+}

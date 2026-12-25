@@ -1,0 +1,19 @@
+package X;
+
+import com.bytedance.android.live.rank.impl.list.OfflineRankListFragment;
+import com.bytedance.android.livesdk.rank.list.model.RankListV2Response;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function2;
+
+/* renamed from: X.17oX, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes32.dex */
+public final /* synthetic */ class C2230117oX extends 03Js implements Function2<RankListV2Response.Data, String, Unit> {
+    public C2230117oX(Object obj) {
+        super(2, obj, OfflineRankListFragment.class, "initRank", "initRank(Lcom/bytedance/android/livesdk/rank/list/model/RankListV2Response$Data;Ljava/lang/String;)V", 0);
+    }
+
+    public final Object invoke(Object obj, Object obj2) {
+        ((OfflineRankListFragment) ((02zp) this).receiver).OY((RankListV2Response.Data) obj, (String) obj2);
+        return Unit.LIZ;
+    }
+}

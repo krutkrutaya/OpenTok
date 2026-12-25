@@ -1,0 +1,27 @@
+package X;
+
+import com.ss.android.ugc.aweme.DanmakuPresentAssem;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function2;
+
+/* renamed from: X.0T6G, reason: invalid class name */
+/* loaded from: D:\OpenTok\work\dex\classes15.dex */
+public final class C0T6G extends 02zD implements Function2<DanmakuPresentAssem, 084X<? extends String>, Unit> {
+    public C0T6G() {
+        super(2);
+    }
+
+    public final Object invoke(Object obj, Object obj2) {
+        DanmakuPresentAssem danmakuPresentAssem = (DanmakuPresentAssem) obj;
+        084X r10 = (084X) obj2;
+        if (r10 != null && r10.LIZ != null) {
+            C199480T4o c199480T4o = new C199480T4o(C0TD2.PAUSE, false, 0L, 0.0f, 28);
+            if (0Pqz.LIZ) {
+                danmakuPresentAssem.du(c199480T4o);
+            } else {
+                danmakuPresentAssem.St().Xa3(c199480T4o);
+            }
+        }
+        return Unit.LIZ;
+    }
+}

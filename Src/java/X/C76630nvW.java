@@ -1,0 +1,32 @@
+package X;
+
+import kotlin.jvm.internal.Intrinsics;
+
+/* renamed from: X.0nvW, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes24.dex */
+public final class C76630nvW implements InterfaceC76640nvX {
+    public final String LIZ;
+
+    public C76630nvW(String str) {
+        this.LIZ = str;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        return (obj instanceof C76630nvW) && Intrinsics.LJI(this.LIZ, ((C76630nvW) obj).LIZ);
+    }
+
+    public final int hashCode() {
+        return this.LIZ.hashCode();
+    }
+
+    public final String toString() {
+        StringBuilder sbLIZ = 02y4.LIZ();
+        sbLIZ.append("Paragraph(content=");
+        sbLIZ.append(this.LIZ);
+        sbLIZ.append(')');
+        return 02y4.LIZIZ(sbLIZ);
+    }
+}

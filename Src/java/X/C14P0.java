@@ -1,0 +1,24 @@
+package X;
+
+import com.ss.android.ugc.aweme.services.StoreFetchVerifyResult;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function1;
+
+/* renamed from: X.14P0, reason: invalid class name */
+/* loaded from: D:\OpenTok\work\dex\classes31.dex */
+public final class C14P0 extends C02zD implements Function1<StoreFetchVerifyResult, Unit> {
+    public final /* synthetic */ Function1<StoreFetchVerifyResult, Unit> LL;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    /* JADX WARN: Multi-variable type inference failed */
+    public C14P0(Function1<? super StoreFetchVerifyResult, Unit> function1) {
+        super(1);
+        this.LL = function1;
+    }
+
+    @Override // kotlin.jvm.functions.Function1
+    public final Unit invoke(StoreFetchVerifyResult storeFetchVerifyResult) {
+        this.LL.invoke(storeFetchVerifyResult);
+        return Unit.LIZ;
+    }
+}

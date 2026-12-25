@@ -1,0 +1,135 @@
+package X;
+
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.Path;
+
+/* renamed from: X.0WcT, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes16.dex */
+public final class C67870WcT extends 05mx {
+    public final Paint LJ;
+    public final 05nN LJFF;
+
+    public C67870WcT() {
+        ((05mx) this).LIZJ.LJIIZILJ(15.18f, 10.8f);
+        ((05mx) this).LIZJ.LJJ(4.0f, 2.47f, 0.0f);
+        ((05mx) this).LIZJ.LJIJI(0.58f, 0.2f, 1.03f, 0.52f, 1.38f, 0.81f);
+        ((05mx) this).LIZJ.LJIJI(0.33f, 0.28f, 0.7f, 0.65f, 1.07f, 1.02f);
+        ((05mx) this).LIZJ.LJIJJ(22.44f, 22.45f);
+        ((05mx) this).LIZJ.LJIJI(0.37f, 0.37f, 0.74f, 0.73f, 1.02f, 1.07f);
+        ((05mx) this).LIZJ.LJIJI(0.3f, 0.35f, 0.62f, 0.79f, 0.8f, 1.37f);
+        ((05mx) this).LIZJ.LJJ(4.0f, 0.0f, 2.47f);
+        ((05mx) this).LIZJ.LJIJI(-0.18f, 0.58f, -0.5f, 1.02f, -0.8f, 1.37f);
+        ((05mx) this).LIZJ.LJIJI(-0.28f, 0.34f, -0.65f, 0.7f, -1.02f, 1.07f);
+        ((05mx) this).LIZJ.LJIJJ(-0.45f, 0.45f);
+        ((05mx) this).LIZJ.LJIJI(-0.37f, 0.37f, -0.73f, 0.74f, -1.06f, 1.02f);
+        ((05mx) this).LIZJ.LJJ(4.0f, -3.85f, 0.8f);
+        ((05mx) this).LIZJ.LJJ(4.04f, -1.37f, -0.8f);
+        ((05mx) this).LIZJ.LJIJI(-0.33f, -0.28f, -0.7f, -0.65f, -1.07f, -1.02f);
+        ((05mx) this).LIZJ.LJIILL(12.29f, 20.43f);
+        ((05mx) this).LIZJ.LJIJI(-0.37f, -0.37f, -0.73f, -0.73f, -1.02f, -1.06f);
+        ((05mx) this).LIZJ.LJJ(4.0f, -0.8f, -3.84f);
+        ((05mx) this).LIZJ.LJIJI(0.19f, -0.59f, 0.5f, -1.03f, 0.8f, -1.38f);
+        ((05mx) this).LIZJ.LJIJI(0.29f, -0.33f, 0.65f, -0.7f, 1.02f, -1.07f);
+        ((05mx) this).LIZJ.LJIJJ(0.45f, -0.45f);
+        ((05mx) this).LIZJ.LJIJI(0.37f, -0.37f, 0.74f, -0.74f, 1.07f, -1.02f);
+        ((05mx) this).LIZJ.LJIJI(0.35f, -0.3f, 0.8f, -0.61f, 1.37f, -0.8f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJJIIZ(6.49f, 13.35f);
+        ((05mx) this).LIZJ.LJIJJ(15.9f, 15.9f);
+        ((05mx) this).LIZJ.LJIJI(0.42f, 0.42f, 0.65f, 0.65f, 0.83f, 0.8f);
+        ((05mx) this).LIZJ.LJIJJ(0.02f, 0.02f);
+        ((05mx) this).LIZJ.LJIJJ(0.02f, -0.02f);
+        ((05mx) this).LIZJ.LJIJI(0.17f, -0.15f, 0.4f, -0.38f, 0.82f, -0.8f);
+        ((05mx) this).LIZJ.LJIJJ(0.45f, -0.45f);
+        ((05mx) this).LIZJ.LJIJI(0.42f, -0.42f, 0.65f, -0.65f, 0.8f, -0.82f);
+        ((05mx) this).LIZJ.LJIJJ(0.02f, -0.03f);
+        ((05mx) this).LIZJ.LJIJJ(-0.02f, -0.02f);
+        ((05mx) this).LIZJ.LJIJI(-0.15f, -0.17f, -0.38f, -0.4f, -0.8f, -0.82f);
+        ((05mx) this).LIZJ.LJIILL(23.81f, 22.0f);
+        ((05mx) this).LIZJ.LJIJJ(-2.14f, 2.14f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJJIIZ(-5.27f, -9.49f);
+        ((05mx) this).LIZJ.LJIJI(-0.18f, 0.15f, -0.41f, 0.38f, -0.83f, 0.8f);
+        ((05mx) this).LIZJ.LJIJJ(-0.45f, 0.45f);
+        ((05mx) this).LIZJ.LJIJI(-0.42f, 0.42f, -0.65f, 0.65f, -0.8f, 0.83f);
+        ((05mx) this).LIZJ.LJIJJ(-0.01f, 0.02f);
+        ((05mx) this).LIZJ.LJIJJ(0.01f, 0.02f);
+        ((05mx) this).LIZJ.LJIJI(0.15f, 0.18f, 0.38f, 0.4f, 0.8f, 0.83f);
+        ((05mx) this).LIZJ.LJIJJ(3.72f, 3.72f);
+        ((05mx) this).LIZJ.LJIILL(21.0f, 19.18f);
+        ((05mx) this).LIZJ.LJIJJ(-3.72f, -3.72f);
+        ((05mx) this).LIZJ.LJIL(16.3f, -0.83f, -0.8f);
+        ((05mx) this).LIZJ.LJIJJ(-0.02f, -0.01f);
+        ((05mx) this).LIZJ.LJIJJ(-0.02f, 0.01f);
+        ((05mx) this).LIZJ.LJIIIZ();
+        ((05mx) this).LIZJ.LJJIJIL(Path.FillType.EVEN_ODD);
+        ((05mx) this).LIZ.add(((05mx) this).LIZIZ);
+        Paint paint = new Paint();
+        this.LJ = paint;
+        05nN r12 = new 05nN();
+        this.LJFF = r12;
+        r12.LJIIZILJ(8.49f, 21.5f);
+        r12.LJIJI(0.36f, 0.0f, 0.53f, 0.56f, 0.73f, 1.28f);
+        r12.LJIJI(0.23f, 0.77f, 0.5f, 1.73f, 1.13f, 2.36f);
+        r12.LJIJI(0.63f, 0.63f, 1.59f, 0.9f, 2.36f, 1.12f);
+        r12.LJIJI(0.72f, 0.21f, 1.29f, 0.38f, 1.29f, 0.74f);
+        r12.LJJIJ(-0.57f, 0.52f, -1.29f, 0.73f);
+        r12.LJIJI(-0.78f, 0.22f, -1.73f, 0.5f, -2.36f, 1.13f);
+        r12.LJIJI(-0.63f, 0.63f, -0.9f, 1.58f, -1.13f, 2.36f);
+        r12.LJIJI(-0.2f, 0.72f, -0.37f, 1.28f, -0.73f, 1.28f);
+        r12.LJJIJ(-0.53f, -0.56f, -0.73f, -1.28f);
+        r12.LJIJI(-0.23f, -0.78f, -0.5f, -1.73f, -1.13f, -2.36f);
+        r12.LJIJI(-0.63f, -0.63f, -1.58f, -0.9f, -2.36f, -1.13f);
+        r12.LJIJI(-0.72f, -0.2f, -1.29f, -0.37f, -1.29f, -0.73f);
+        r12.LJJIJ(0.57f, -0.53f, 1.3f, -0.74f);
+        r12.LJIJI(0.77f, -0.22f, 1.72f, -0.5f, 2.35f, -1.12f);
+        r12.LJIJI(0.63f, -0.63f, 0.9f, -1.59f, 1.13f, -2.36f);
+        r12.LJIJI(0.2f, -0.72f, 0.37f, -1.29f, 0.73f, -1.29f);
+        r12.LJIIIZ();
+        r12.LJIIZILJ(31.69f, 1.95f);
+        r12.LJIJI(0.56f, 0.0f, 0.79f, 0.97f, 1.07f, 2.17f);
+        r12.LJIJI(0.3f, 1.28f, 0.66f, 2.81f, 1.55f, 3.7f);
+        r12.LJIJI(0.89f, 0.89f, 2.42f, 1.25f, 3.7f, 1.55f);
+        r12.LJIJI(1.2f, 0.29f, 2.18f, 0.52f, 2.18f, 1.08f);
+        r12.LJJIJ(-0.98f, 0.79f, -2.18f, 1.07f);
+        r12.LJIJI(-1.28f, 0.3f, -2.82f, 0.66f, -3.7f, 1.55f);
+        r12.LJIJI(-0.89f, 0.88f, -1.25f, 2.42f, -1.55f, 3.7f);
+        r12.LJIJI(-0.28f, 1.2f, -0.51f, 2.18f, -1.07f, 2.18f);
+        r12.LJJIJ(-0.8f, -0.98f, -1.08f, -2.18f);
+        r12.LJIJI(-0.3f, -1.28f, -0.66f, -2.81f, -1.55f, -3.7f);
+        r12.LJIJI(-0.89f, -0.89f, -2.42f, -1.25f, -3.7f, -1.55f);
+        r12.LJIJI(-1.2f, -0.28f, -2.17f, -0.51f, -2.17f, -1.07f);
+        r12.LJJIJ(0.97f, -0.8f, 2.17f, -1.08f);
+        r12.LJIJI(1.28f, -0.3f, 2.81f, -0.66f, 3.7f, -1.55f);
+        r12.LJIJI(0.89f, -0.89f, 1.25f, -2.42f, 1.55f, -3.7f);
+        r12.LJIJI(0.29f, -1.2f, 0.52f, -2.17f, 1.08f, -2.17f);
+        r12.LJIIIZ();
+        r12.LJIIZILJ(7.97f, 1.95f);
+        r12.LJIJI(0.4f, 0.0f, 0.57f, 0.61f, 0.8f, 1.4f);
+        r12.LJIJI(0.25f, 0.84f, 0.55f, 1.88f, 1.23f, 2.57f);
+        r12.LJIJI(0.69f, 0.68f, 1.73f, 0.98f, 2.57f, 1.23f);
+        r12.LJIJI(0.79f, 0.23f, 1.4f, 0.4f, 1.4f, 0.8f);
+        r12.LJJIJ(-0.61f, 0.57f, -1.4f, 0.8f);
+        r12.LJIJI(-0.84f, 0.24f, -1.88f, 0.54f, -2.57f, 1.23f);
+        r12.LJIL(5.85f, -1.23f, 2.56f);
+        r12.LJIJI(-0.23f, 0.8f, -0.4f, 1.4f, -0.8f, 1.4f);
+        r12.LJJIJ(-0.57f, -0.6f, -0.8f, -1.4f);
+        r12.LJIL(5.85f, -1.23f, -2.56f);
+        r12.LJIL(5.85f, -2.57f, -1.23f);
+        r12.LJIJI(-0.78f, -0.23f, -1.4f, -0.4f, -1.4f, -0.8f);
+        r12.LJJIJ(0.62f, -0.57f, 1.4f, -0.8f);
+        r12.LJIL(5.85f, 2.57f, -1.23f);
+        r12.LJIJI(0.69f, -0.69f, 0.99f, -1.73f, 1.23f, -2.57f);
+        r12.LJIJI(0.23f, -0.79f, 0.4f, -1.4f, 0.8f, -1.4f);
+        r12.LJIIIZ();
+        r12.LJJIJIL(Path.FillType.WINDING);
+        ((05mx) this).LIZ.add(paint);
+    }
+
+    public final void LIZ(Canvas canvas) {
+        LIZIZ(48.0f, 48.0f, canvas);
+        canvas.drawPath(((05mx) this).LIZJ.LIZ, ((05mx) this).LIZIZ);
+        canvas.drawPath(this.LJFF.LIZ, this.LJ);
+    }
+}

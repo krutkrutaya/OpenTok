@@ -1,0 +1,62 @@
+package X;
+
+import com.squareup.wire.FieldEncoding;
+import com.squareup.wire.Message;
+import com.squareup.wire.ProtoAdapter;
+import com.squareup.wire.ProtoReader;
+import com.squareup.wire.ProtoWriter;
+import okio.ByteString;
+
+/* renamed from: X.1YMU, reason: invalid class name */
+/* loaded from: D:\OpenTok\work\dex\classes45.dex */
+public final class C1YMU extends Message<C1YMU, C1YMV> {
+    public static final ProtoAdapter<C1YMU> ADAPTER = new ProtoAdapter<C1YMU>() { // from class: X.1YMT
+        {
+            FieldEncoding fieldEncoding = FieldEncoding.LENGTH_DELIMITED;
+        }
+
+        public final Object decode(ProtoReader protoReader) {
+            C1YMU c1ymu = new C1YMU();
+            long jBeginMessage = protoReader.beginMessage();
+            while (true) {
+                int iNextTag = protoReader.nextTag();
+                if (iNextTag == -1) {
+                    protoReader.endMessage(jBeginMessage);
+                    return c1ymu;
+                }
+                if (iNextTag == 1) {
+                    c1ymu.banner_tips_content = (String) ProtoAdapter.STRING.decode(protoReader);
+                } else if (iNextTag != 2) {
+                    protoReader.peekFieldEncoding().rawProtoAdapter().decode(protoReader);
+                } else {
+                    c1ymu.button_text = (String) ProtoAdapter.STRING.decode(protoReader);
+                }
+            }
+        }
+
+        public final /* bridge */ /* synthetic */ void encode(ProtoWriter protoWriter, Object obj) {
+        }
+
+        public final int encodedSize(Object obj) {
+            C1YMU c1ymu = (C1YMU) obj;
+            ProtoAdapter protoAdapter = ProtoAdapter.STRING;
+            return protoAdapter.encodedSizeWithTag(1, c1ymu.banner_tips_content) + protoAdapter.encodedSizeWithTag(2, c1ymu.button_text) + c1ymu.unknownFields().size();
+        }
+    };
+    public String banner_tips_content;
+    public String button_text;
+
+    public C1YMU() {
+        super(ADAPTER, ByteString.EMPTY);
+    }
+
+    public C1YMV newBuilder() {
+        return null;
+    }
+
+    /* renamed from: newBuilder, reason: collision with other method in class */
+    public /* bridge */ /* synthetic */ Message.Builder m292newBuilder() {
+        newBuilder();
+        return null;
+    }
+}

@@ -1,0 +1,50 @@
+package X;
+
+import Y.AgS263S0100000_25_I1;
+import com.ss.android.ugc.aweme.im.sdk.chatdetail.refactor.viewmodel.BaseActionViewModel;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function2;
+
+@09Vr(c = "detailpage.actions.SpamActionKt$updateIsSpam$1", f = "SpamAction.kt", l = {76}, m = "invokeSuspend")
+/* renamed from: X.0vaq, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes27.dex */
+public final class C211680vaq extends 03z8 implements Function2<033M, 03z4<? super Unit>, Object> {
+    public int LL;
+    public final /* synthetic */ InterfaceC216490vib LLJJIJI;
+    public final /* synthetic */ BaseActionViewModel<?> LLJJIJIIJIL;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C211680vaq(InterfaceC216490vib interfaceC216490vib, BaseActionViewModel<?> baseActionViewModel, 03z4<? super C211680vaq> r4) {
+        super(2, r4);
+        this.LLJJIJI = interfaceC216490vib;
+        this.LLJJIJIIJIL = baseActionViewModel;
+    }
+
+    public final 03z4<Unit> create(Object obj, 03z4<?> r5) {
+        return new C211680vaq(this.LLJJIJI, this.LLJJIJIIJIL, r5);
+    }
+
+    public final Object invoke(Object obj, Object obj2) {
+        return create(obj, (03z4) obj2).invokeSuspend(Unit.LIZ);
+    }
+
+    public final Object invokeSuspend(Object obj) {
+        Object objLJFF = 042Q.LJFF();
+        int i = this.LL;
+        if (i == 0) {
+            042g.LIZIZ(obj);
+            03gM r3 = 07jk.LJIIZILJ(new C233600wOi(this.LLJJIJI.LJLI().LIZIZ(), 14));
+            AgS263S0100000_25_I1 agS263S0100000_25_I1 = new AgS263S0100000_25_I1(this.LLJJIJIIJIL, 57);
+            this.LL = 1;
+            if (r3.collect(agS263S0100000_25_I1, this) == objLJFF) {
+                return objLJFF;
+            }
+        } else {
+            if (i != 1) {
+                throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+            }
+            042g.LIZIZ(obj);
+        }
+        return Unit.LIZ;
+    }
+}

@@ -1,0 +1,137 @@
+package X;
+
+import com.ss.android.ugc.aweme.im.contacts.api.model.IMContact;
+import com.ss.android.ugc.aweme.im.message.content.BaseContent;
+import com.ss.android.ugc.aweme.sharer.model.SharePackage;
+import java.util.List;
+import java.util.Map;
+import java.util.Set;
+import kotlin.jvm.functions.Function1;
+
+/* renamed from: X.1VCW, reason: invalid class name */
+/* loaded from: D:\OpenTok\work\dex\classes43.dex */
+public final class C1VCW {
+    public SharePackage LIZ;
+    public final String LIZIZ;
+    public final String LIZJ;
+    public final BaseContent LIZLLL;
+    public final Map<String, String> LJ;
+    public final Map<String, String> LJFF;
+    public final C1VCT LJI;
+    public final C1VCP LJII;
+    public final 0QxD LJIIIIZZ;
+    public final 0Qyy LJIIIZ;
+    public final boolean LJIIJ;
+    public final int LJIIJJI;
+    public final String LJIIL;
+    public final 0tzq LJIILIIL;
+    public final 0R2i LJIILJJIL;
+    public final Set<IMContact> LJIILL;
+    public final boolean LJIILLIIL;
+    public final boolean LJIIZILJ;
+    public final boolean LJIJ;
+    public final boolean LJIJI;
+    public final boolean LJIJJ;
+    public final boolean LJIJJLI;
+    public final boolean LJIL;
+    public final Function1<? super List<String>, ? extends Map<String, Integer>> LJJ;
+    public final Function1<? super List<String>, ? extends Map<String, Integer>> LJJI;
+    public final boolean LJJIFFI;
+    public final boolean LJJII;
+    public final String LJJIII;
+    public final boolean LJJIIJ;
+    public final boolean LJJIIJZLJL;
+    public final boolean LJJIIZ;
+    public final 13Qw LJJIIZI;
+    public final List<1IzI> LJJIJ;
+
+    public C1VCW() {
+        throw null;
+    }
+
+    public C1VCW(SharePackage sharePackage, String str, String str2, C1VCZ c1vcz, C1VCP c1vcp, 0QxD r35, 0Qyy r36, boolean z, 0R2i r38, Set set, boolean z2, boolean z3, boolean z4, boolean z5, boolean z6, boolean z7, 0uvF r46, 0uvG r472, boolean z8, String str3, boolean z9, boolean z10, boolean z11, 13Qw r53, 03FD r54, int i, int i2) {
+        boolean z12 = z2;
+        Set set2 = set;
+        0R2i r22 = r38;
+        boolean z13 = z;
+        0Qyy r24 = r36;
+        0QxD r25 = r35;
+        C1VCP c1vcp2 = c1vcp;
+        C1VCZ c1vcz2 = c1vcz;
+        String str4 = str2;
+        03FD r1 = r54;
+        13Qw r3 = r53;
+        boolean z14 = z11;
+        boolean z15 = z10;
+        boolean z16 = z9;
+        String str5 = str3;
+        boolean z17 = z8;
+        0uvG r9 = r472;
+        0uvF r10 = r46;
+        boolean z18 = z7;
+        boolean z19 = z6;
+        boolean z20 = z5;
+        boolean z21 = z4;
+        boolean z22 = z3;
+        String str6 = (i & 2) != 0 ? null : str;
+        str4 = (i & 4) != 0 ? null : str4;
+        c1vcz2 = (i & 64) != 0 ? null : c1vcz2;
+        c1vcp2 = (i & 128) != 0 ? null : c1vcp2;
+        r25 = (i & 256) != 0 ? null : r25;
+        r24 = (i & 512) != 0 ? null : r24;
+        z13 = (i & 1024) != 0 ? false : z13;
+        int i3 = (i & 2048) != 0 ? 15 : 0;
+        r22 = (i & 16384) != 0 ? null : r22;
+        set2 = (32768 & i) != 0 ? null : set2;
+        z12 = (65536 & i) != 0 ? false : z12;
+        boolean z23 = (131072 & i) != 0;
+        z22 = (262144 & i) != 0 ? false : z22;
+        z21 = (524288 & i) != 0 ? true : z21;
+        z20 = (2097152 & i) != 0 ? true : z20;
+        z19 = (4194304 & i) != 0 ? false : z19;
+        z18 = (8388608 & i) != 0 ? false : z18;
+        r10 = (16777216 & i) != 0 ? null : r10;
+        r9 = (33554432 & i) != 0 ? null : r9;
+        z17 = (67108864 & i) != 0 ? false : z17;
+        boolean z24 = (134217728 & i) != 0;
+        str5 = (268435456 & i) != 0 ? null : str5;
+        z16 = (536870912 & i) != 0 ? false : z16;
+        z15 = (1073741824 & i) != 0 ? false : z15;
+        z14 = (i & Integer.MIN_VALUE) != 0 ? false : z14;
+        r3 = (i2 & 1) != 0 ? null : r3;
+        r1 = (i2 & 2) != 0 ? 03FD.INSTANCE : r1;
+        this.LIZ = sharePackage;
+        this.LIZIZ = str6;
+        this.LIZJ = str4;
+        this.LIZLLL = null;
+        this.LJ = null;
+        this.LJFF = null;
+        this.LJI = c1vcz2;
+        this.LJII = c1vcp2;
+        this.LJIIIIZZ = r25;
+        this.LJIIIZ = r24;
+        this.LJIIJ = z13;
+        this.LJIIJJI = i3;
+        this.LJIIL = null;
+        this.LJIILIIL = null;
+        this.LJIILJJIL = r22;
+        this.LJIILL = set2;
+        this.LJIILLIIL = z12;
+        this.LJIIZILJ = z23;
+        this.LJIJ = z22;
+        this.LJIJI = z21;
+        this.LJIJJ = z20;
+        this.LJIJJLI = z19;
+        this.LJIL = z18;
+        this.LJJ = r10;
+        this.LJJI = r9;
+        this.LJJIFFI = z17;
+        this.LJJII = z24;
+        this.LJJIII = str5;
+        this.LJJIIJ = z16;
+        this.LJJIIJZLJL = z15;
+        this.LJJIIZ = z14;
+        this.LJJIIZI = r3;
+        this.LJJIJ = r1;
+    }
+}

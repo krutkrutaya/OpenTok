@@ -1,0 +1,24 @@
+package X;
+
+import com.bytedance.ies.abmock.ClientExpManager;
+import kotlin.jvm.functions.Function0;
+import zu4.m;
+
+/* renamed from: X.03PP, reason: invalid class name */
+/* loaded from: D:\OpenTok\work\dex\classes2.dex */
+public final class C03PP extends C02zD implements Function0<Integer> {
+    public C03PP() {
+        super(0);
+    }
+
+    @Override // kotlin.jvm.functions.Function0
+    public final Integer invoke() {
+        int iLJIIL;
+        try {
+            iLJIIL = m.LJIIIZ().LJIIL(ClientExpManager.new_user_vod_opt_delay_init_exp(), "new_user_vod_opt_delay_init_exp");
+        } catch (Exception unused) {
+            iLJIIL = 0;
+        }
+        return Integer.valueOf(iLJIIL);
+    }
+}

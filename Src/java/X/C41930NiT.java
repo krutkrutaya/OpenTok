@@ -1,0 +1,16 @@
+package X;
+
+import kotlin.jvm.functions.Function1;
+
+/* renamed from: X.0NiT, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes12.dex */
+public final class C41930NiT extends 02zD implements Function1<1IDH, 1IDH> {
+    public C41930NiT() {
+        super(1);
+    }
+
+    public final Object invoke(Object obj) {
+        1IDH r2 = (1IDH) obj;
+        return 1IDH.LIZ(r2, 03SI.LLIIL(r2.LIZJ));
+    }
+}

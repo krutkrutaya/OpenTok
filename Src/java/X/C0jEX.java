@@ -1,0 +1,15 @@
+package X;
+
+import kotlin.jvm.functions.Function0;
+
+/* renamed from: X.0JEX, reason: invalid class name */
+/* loaded from: D:\OpenTok\work\dex\classes10.dex */
+public final class C0JEX extends 02zD implements Function0<String> {
+    public C0JEX() {
+        super(0);
+    }
+
+    public final Object invoke() {
+        return 080t.LIZ().splitEcomGroupType;
+    }
+}

@@ -1,0 +1,16 @@
+package X;
+
+import kotlin.Unit;
+import kotlin.jvm.functions.Function1;
+
+/* renamed from: X.0P5O, reason: invalid class name */
+/* loaded from: D:\OpenTok\work\dex\classes13.dex */
+public final class C0P5O extends 02zD implements Function1<C61920PNo, Unit> {
+    public C0P5O() {
+        super(1);
+    }
+
+    public final /* bridge */ /* synthetic */ Object invoke(Object obj) {
+        return Unit.LIZ;
+    }
+}

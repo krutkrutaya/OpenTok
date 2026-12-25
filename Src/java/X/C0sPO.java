@@ -1,0 +1,19 @@
+package X;
+
+import kotlin.Unit;
+import kotlin.jvm.functions.Function1;
+
+/* renamed from: X.0SPO, reason: invalid class name */
+/* loaded from: D:\OpenTok\work\dex\classes15.dex */
+public final class C0SPO extends 02zD implements Function1<C0SOO, Unit> {
+    public C0SPO() {
+        super(1);
+    }
+
+    public final Object invoke(Object obj) {
+        C0SOO c0soo = (C0SOO) obj;
+        c0soo.LIZ(EnumC179040SNy.ICON, new 0PND(C0SON.LIZ(new C0SPQ()), C0SON.LIZJ(new C0SPR())));
+        c0soo.LIZ(EnumC179040SNy.ICON_WITH_TEXT, new 0PND(C0SON.LIZ(new C0SPS()), C0SON.LIZJ(new C0SPT())));
+        return Unit.LIZ;
+    }
+}

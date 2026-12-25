@@ -1,0 +1,36 @@
+package webcast.api.room;
+
+import X.0HSW;
+import X.0Hat;
+import X.0HfH;
+import java.util.List;
+
+/* loaded from: D:\OpenTok\work\dex\classes17.dex */
+public final class _Stream_ProtoDecoder implements 0HSW<Stream> {
+    public static Stream LIZLLL(0Hat r5) {
+        Stream stream = new Stream();
+        long jLIZJ = r5.LIZJ();
+        while (true) {
+            int iLJI = r5.LJI();
+            if (iLJI == -1) {
+                r5.LJ(jLIZJ);
+                return stream;
+            }
+            if (iLJI != 1) {
+                0HfH.LJ(r5);
+            } else {
+                stream.size = r5.LJIIJ();
+            }
+        }
+    }
+
+    public final /* bridge */ /* synthetic */ void LIZ(Object obj) {
+    }
+
+    public final /* bridge */ /* synthetic */ void LIZIZ(0Hat r1, Object obj, List list) {
+    }
+
+    public final Object LIZJ(0Hat r2) {
+        return LIZLLL(r2);
+    }
+}

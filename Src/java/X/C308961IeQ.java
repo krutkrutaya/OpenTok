@@ -1,0 +1,22 @@
+package X;
+
+import com.ss.android.ugc.aweme.ad.feed.component.IAdComponentService;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function1;
+
+/* renamed from: X.1IeQ, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes37.dex */
+public final class C308961IeQ extends 02zD implements Function1<08ba, Unit> {
+    public final /* synthetic */ IAdComponentService LL;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C308961IeQ(IAdComponentService iAdComponentService) {
+        super(1);
+        this.LL = iAdComponentService;
+    }
+
+    public final Object invoke(Object obj) {
+        ((08CD) obj).LLJJIJIIJIL = this.LL.LJIILLIIL();
+        return Unit.LIZ;
+    }
+}

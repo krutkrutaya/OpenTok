@@ -1,0 +1,268 @@
+package X;
+
+import android.app.Activity;
+import android.content.Context;
+import android.net.Uri;
+import com.bytedance.mt.protector.impl.UriProtector;
+import com.ss.android.ugc.aweme.compliance.api.ComplianceServiceProvider;
+import com.ss.android.ugc.aweme.profile.model.User;
+import java.util.Set;
+import java.util.concurrent.ConcurrentHashMap;
+import java.util.concurrent.TimeUnit;
+import kotlin.jvm.internal.Intrinsics;
+import ni.shikatu.okhttp3.internal.url._UrlKt;
+
+/* renamed from: X.07ir, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes5.dex */
+public final class C337907ir implements InterfaceC337807iq {
+    public final C033M LIZ = C03SW.LIZ(C03SN.LIZLLL(C03LV.LIZ(), C03M1.LIZJ));
+    public final ConcurrentHashMap<0Cnk, AbstractC286807Pa<User>> LIZIZ = new ConcurrentHashMap<>();
+    public final C138803gj LIZJ;
+    public final C227503v2 LIZLLL;
+    public C2583040a LJ;
+    public C03CW LJFF;
+    public final C02zH LJI;
+    public final C02zH LJII;
+    public final C347107lr LJIIIIZZ;
+
+    public C337907ir(int i) {
+        C138803gj c138803gjLIZ = C138703gi.LIZ(new C338107it(0));
+        this.LIZJ = c138803gjLIZ;
+        this.LIZLLL = C224203uV.LIZ();
+        this.LJI = C02zF.LIZJ(new C338307iv());
+        this.LJII = C02zF.LIZJ(new C07iQ());
+        this.LJIIIIZZ = C339807jk.LIZIZ(c138803gjLIZ);
+    }
+
+    public static void LJII(02LM r2) {
+        02LM r22 = 04Ae.LIZIZ(r2);
+        Set set = 0JXm.LJII;
+        if (!0ZXw.LIZ() || r22 == null) {
+            int i = C076403Sb.LIZ;
+            06BL.LJI("@LinkRelation", "not enable showPrivacyNotice!, skip!");
+        } else if (ComplianceServiceProvider.LJJ().LJJIL()) {
+            int i2 = C076403Sb.LIZ;
+            06BL.LJI("@LinkRelation", "Hit simplify suggest account settings, skip!");
+        } else {
+            int i3 = C076403Sb.LIZ;
+            06BL.LJI("@LinkRelation", "try showPrivacyNotice!");
+            new 0JXm(r22, false).LIZ();
+        }
+    }
+
+    @Override // X.InterfaceC337807iq
+    public final void LIZ(User user) {
+        int i = C076403Sb.LIZ;
+        StringBuilder sbLIZ = 02y4.LIZ();
+        sbLIZ.append("recordRelation for login user: ");
+        sbLIZ.append(user.getUid());
+        06BL.LJI("@LinkRelation", 02y4.LIZIZ(sbLIZ));
+        0Cnk r0 = 0Fod.LJI(user);
+        if (r0 == null) {
+            return;
+        }
+        C040A.LIZLLL(this.LIZ, null, null, new 0ZYC(this, r0, (InterfaceC252503z4) null), 3);
+    }
+
+    @Override // X.InterfaceC337807iq
+    public final InterfaceC136903gQ<C338107it> LIZIZ() {
+        return this.LJIIIIZZ;
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    /* JADX WARN: Removed duplicated region for block: B:22:0x005f A[ADDED_TO_REGION] */
+    /* JADX WARN: Removed duplicated region for block: B:27:0x0068  */
+    /* JADX WARN: Removed duplicated region for block: B:32:0x0082  */
+    /* JADX WARN: Removed duplicated region for block: B:34:0x0085  */
+    /* JADX WARN: Removed duplicated region for block: B:37:0x008f  */
+    /* JADX WARN: Removed duplicated region for block: B:39:0x0092  */
+    /* JADX WARN: Removed duplicated region for block: B:42:0x00aa  */
+    /* JADX WARN: Removed duplicated region for block: B:49:0x00da  */
+    /* JADX WARN: Removed duplicated region for block: B:50:0x00e1  */
+    /* JADX WARN: Removed duplicated region for block: B:51:0x00e4  */
+    /* JADX WARN: Removed duplicated region for block: B:54:0x00f6 A[Catch: Exception -> 0x01bb, TryCatch #0 {Exception -> 0x01bb, blocks: (B:52:0x00e6, B:54:0x00f6, B:56:0x00fc, B:59:0x0106, B:58:0x0102), top: B:92:0x00e6 }] */
+    /* JADX WARN: Removed duplicated region for block: B:58:0x0102 A[Catch: Exception -> 0x01bb, TryCatch #0 {Exception -> 0x01bb, blocks: (B:52:0x00e6, B:54:0x00f6, B:56:0x00fc, B:59:0x0106, B:58:0x0102), top: B:92:0x00e6 }] */
+    /* JADX WARN: Removed duplicated region for block: B:62:0x012a  */
+    /* JADX WARN: Removed duplicated region for block: B:78:0x0193  */
+    @Override // X.InterfaceC337807iq
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public final void LIZJ(android.content.Context r28, android.net.Uri r29) {
+        /*
+            Method dump skipped, instructions count: 488
+            To view this dump add '--comments-level debug' option
+        */
+        throw new UnsupportedOperationException("Method not decompiled: X.C337907ir.LIZJ(android.content.Context, android.net.Uri):void");
+    }
+
+    public final void LIZLLL(Uri uri) {
+        C040A.LIZLLL(this.LIZ, null, null, new 0ZYF(uri, (InterfaceC252503z4) null), 3);
+        if (!Intrinsics.LJI(UriProtector.com_bytedance_mt_protector_impl_UriProtector_com_ss_android_ugc_aweme_lancet_UriLancet_getQueryParameter(uri, "utm_campaign"), "client_share")) {
+            throw new IllegalArgumentException("the link is not generated by the client!");
+        }
+        String strCom_bytedance_mt_protector_impl_UriProtector_com_ss_android_ugc_aweme_lancet_UriLancet_getQueryParameter = UriProtector.com_bytedance_mt_protector_impl_UriProtector_com_ss_android_ugc_aweme_lancet_UriLancet_getQueryParameter(uri, "user_id");
+        if (strCom_bytedance_mt_protector_impl_UriProtector_com_ss_android_ugc_aweme_lancet_UriLancet_getQueryParameter == null) {
+            strCom_bytedance_mt_protector_impl_UriProtector_com_ss_android_ugc_aweme_lancet_UriLancet_getQueryParameter = _UrlKt.FRAGMENT_ENCODE_SET;
+        }
+        if (Intrinsics.LJI(strCom_bytedance_mt_protector_impl_UriProtector_com_ss_android_ugc_aweme_lancet_UriLancet_getQueryParameter, ((AbstractC253903zI) C153603j7.LJFF()).getCurUserId())) {
+            throw new IllegalArgumentException("the share link generated by myself, ignore it!");
+        }
+        String strLIZ = 0E6e.LIZ(uri, "sec_user_id");
+        boolean z = strLIZ != null && strLIZ.length() > 0;
+        if (strCom_bytedance_mt_protector_impl_UriProtector_com_ss_android_ugc_aweme_lancet_UriLancet_getQueryParameter.length() == 0 && !z) {
+            throw new IllegalArgumentException("the share link is generated by users who is not logged in!");
+        }
+    }
+
+    public final void LJ(Uri uri) {
+        C040A.LIZLLL(this.LIZ, null, null, new 0E7c(uri, (InterfaceC252503z4) null), 3);
+        if (!Intrinsics.LJI(0E6e.LIZ(uri, "utm_campaign"), "client_share")) {
+            throw new IllegalArgumentException("the link is not generated by the client!");
+        }
+        String strLIZ = 0E6e.LIZ(uri, "user_id");
+        if (strLIZ == null) {
+            strLIZ = _UrlKt.FRAGMENT_ENCODE_SET;
+        }
+        if (Intrinsics.LJI(strLIZ, ((AbstractC253903zI) C153603j7.LJFF()).getCurUserId())) {
+            throw new IllegalArgumentException("the share link generated by myself, ignore it!");
+        }
+        String strLIZ2 = 0E6e.LIZ(uri, "sec_user_id");
+        boolean z = strLIZ2 != null && strLIZ2.length() > 0;
+        if (strLIZ.length() == 0 && !z) {
+            throw new IllegalArgumentException("the share link is generated by users who is not logged in!");
+        }
+    }
+
+    public final boolean LJFF() {
+        return ((Boolean) this.LJI.getValue()).booleanValue();
+    }
+
+    public final void LJI(Context context) {
+        Activity activityLIZIZ;
+        02LM r3 = 04Ae.LIZIZ(context);
+        04Oa r0 = C03C4.LIZIZ();
+        02LM r2 = null;
+        if (r0 != null && (activityLIZIZ = r0.LIZIZ()) != null) {
+            r2 = 04Ae.LIZIZ(activityLIZIZ);
+        }
+        StringBuilder sbLIZ = 02y4.LIZ();
+        sbLIZ.append("current activity is null: ");
+        sbLIZ.append(r2 == null);
+        06BL.LJI("@LinkRelation", 02y4.LIZIZ(sbLIZ));
+        if ((!0VVF.LIZ()) && r2 == null) {
+            return;
+        }
+        if (!Intrinsics.LJI(r3, r2) && r2 != null) {
+            LJII(r2);
+            return;
+        }
+        C03CW c03cw = this.LJFF;
+        if (c03cw != null) {
+            c03cw.dispose();
+        }
+        this.LJFF = 0VVF.LIZ() ? C564908ft.LJ(C03C4.LIZJ().LJIIL().LJLJLJ(3L, TimeUnit.SECONDS), new 0K1j(this), C564908ft.LIZJ, new 0K1k(this, context)) : C564908ft.LJ(C03C4.LIZJ().LJIIL(), C564908ft.LIZIZ, C564908ft.LIZJ, new 0ZYE(this, context));
+    }
+
+    /* JADX WARN: Removed duplicated region for block: B:11:0x002a  */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public final java.lang.Object LJIIIIZZ(int r8, java.lang.String r9, X.InterfaceC252503z4 r10) {
+        /*
+            r7 = this;
+            boolean r0 = r10 instanceof X.0ZYD
+            if (r0 == 0) goto L2a
+            r6 = r10
+            X.0ZYD r6 = (X.0ZYD) r6
+            int r2 = r6.LLJJJIL
+            r1 = -2147483648(0xffffffff80000000, float:-0.0)
+            r0 = r2 & r1
+            if (r0 == 0) goto L2a
+            int r2 = r2 - r1
+            r6.LLJJJIL = r2
+        L12:
+            java.lang.Object r5 = r6.LLJJIJIL
+            java.lang.Object r4 = X.C042Q.LJFF()
+            int r1 = r6.LLJJJIL
+            r3 = 0
+            r0 = 1
+            if (r1 == 0) goto L38
+            if (r1 != r0) goto L30
+            int r8 = r6.LLJJIJIIJIL
+            X.03v2 r2 = r6.LLJJIJI
+            java.lang.Object r9 = r6.LL
+            X.C2641042g.LIZIZ(r5)
+            goto L4c
+        L2a:
+            X.0ZYD r6 = new X.0ZYD
+            r6.<init>(r7, r10)
+            goto L12
+        L30:
+            java.lang.IllegalStateException r1 = new java.lang.IllegalStateException
+            java.lang.String r0 = "call to 'resume' before 'invoke' with coroutine"
+            r1.<init>(r0)
+            throw r1
+        L38:
+            X.C2641042g.LIZIZ(r5)
+            X.03v2 r2 = r7.LIZLLL
+            r6.LL = r9
+            r6.LLJJIJI = r2
+            r6.LLJJIJIIJIL = r8
+            r6.LLJJJIL = r0
+            java.lang.Object r0 = r2.LIZLLL(r3, r6)
+            if (r0 != r4) goto L4c
+            return r4
+        L4c:
+            java.util.concurrent.ConcurrentHashMap<X.0Cnk, X.07Pa<com.ss.android.ugc.aweme.profile.model.User>> r0 = r7.LIZIZ     // Catch: java.lang.Throwable -> La7
+            java.util.LinkedHashMap r6 = new java.util.LinkedHashMap     // Catch: java.lang.Throwable -> La7
+            r6.<init>()     // Catch: java.lang.Throwable -> La7
+            java.util.Set r0 = r0.entrySet()     // Catch: java.lang.Throwable -> La7
+            java.util.Iterator r5 = r0.iterator()     // Catch: java.lang.Throwable -> La7
+        L5b:
+            boolean r0 = r5.hasNext()     // Catch: java.lang.Throwable -> La7
+            if (r0 == 0) goto L81
+            java.lang.Object r4 = r5.next()     // Catch: java.lang.Throwable -> La7
+            java.util.Map$Entry r4 = (java.util.Map.Entry) r4     // Catch: java.lang.Throwable -> La7
+            java.lang.Object r0 = r4.getKey()     // Catch: java.lang.Throwable -> La7
+            X.0Cnk r0 = (X.0Cnk) r0     // Catch: java.lang.Throwable -> La7
+            java.lang.String r0 = r0.LIZIZ     // Catch: java.lang.Throwable -> La7
+            boolean r0 = kotlin.jvm.internal.Intrinsics.LJI(r0, r9)     // Catch: java.lang.Throwable -> La7
+            if (r0 == 0) goto L5b
+            java.lang.Object r1 = r4.getKey()     // Catch: java.lang.Throwable -> La7
+            java.lang.Object r0 = r4.getValue()     // Catch: java.lang.Throwable -> La7
+            r6.put(r1, r0)     // Catch: java.lang.Throwable -> La7
+            goto L5b
+        L81:
+            java.util.Collection r0 = r6.values()     // Catch: java.lang.Throwable -> La7
+            java.util.Iterator r1 = r0.iterator()     // Catch: java.lang.Throwable -> La7
+        L89:
+            boolean r0 = r1.hasNext()     // Catch: java.lang.Throwable -> La7
+            if (r0 == 0) goto La1
+            java.lang.Object r0 = r1.next()     // Catch: java.lang.Throwable -> La7
+            X.07Pa r0 = (X.AbstractC286807Pa) r0     // Catch: java.lang.Throwable -> La7
+            java.lang.Object r0 = r0.LIZ()     // Catch: java.lang.Throwable -> La7
+            com.ss.android.ugc.aweme.profile.model.User r0 = (com.ss.android.ugc.aweme.profile.model.User) r0     // Catch: java.lang.Throwable -> La7
+            if (r0 == 0) goto L89
+            r0.setFollowStatus(r8)     // Catch: java.lang.Throwable -> La7
+            goto L89
+        La1:
+            r2.LIZJ(r3)
+            kotlin.Unit r0 = kotlin.Unit.LIZ
+            return r0
+        La7:
+            r0 = move-exception
+            r2.LIZJ(r3)
+            throw r0
+        */
+        throw new UnsupportedOperationException("Method not decompiled: X.C337907ir.LJIIIIZZ(int, java.lang.String, X.03z4):java.lang.Object");
+    }
+
+    @Override // X.InterfaceC337807iq
+    public final void deInit() {
+        this.LIZIZ.clear();
+        C03SW.LIZJ(this.LIZ, null);
+    }
+}

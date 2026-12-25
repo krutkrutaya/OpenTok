@@ -1,0 +1,10 @@
+package ni.shikatu.kotlin.text;
+
+import ni.shikatu.kotlin.Metadata;
+
+@Metadata(d1 = {"ni/shikatu/kotlin/text/CharsKt__CharJVMKt", "ni/shikatu/kotlin/text/CharsKt__CharKt"}, k = 4, mv = {2, 4, 0}, xi = 49)
+/* loaded from: D:\OpenTok\work\dex\classes60.dex */
+public final class CharsKt extends CharsKt__CharKt {
+    private CharsKt() {
+    }
+}

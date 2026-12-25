@@ -1,0 +1,25 @@
+package X;
+
+import kotlin.Unit;
+import kotlin.jvm.functions.Function0;
+import kotlin.jvm.functions.Function1;
+
+/* renamed from: X.10PH, reason: invalid class name */
+/* loaded from: D:\OpenTok\work\dex\classes29.dex */
+public final class C10PH extends 02zD implements Function1<0d3b, Unit> {
+    public final /* synthetic */ int LL;
+    public final /* synthetic */ Function0<Unit> LLJJIJI;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C10PH(int i, Function0<Unit> function0) {
+        super(1);
+        this.LL = i;
+        this.LLJJIJI = function0;
+    }
+
+    public final Object invoke(Object obj) {
+        C29660H4b.LJJ(this.LL, "click_log_out");
+        this.LLJJIJI.invoke();
+        return Unit.LIZ;
+    }
+}

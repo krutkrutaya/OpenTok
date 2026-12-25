@@ -1,0 +1,29 @@
+package X;
+
+import com.bytedance.scene.Scene;
+
+/* renamed from: X.0u99, reason: invalid class name */
+/* loaded from: D:\OpenTok\work\dex\classes27.dex */
+public final class C0u99 implements Runnable {
+    public final /* synthetic */ Scene LL;
+    public final /* synthetic */ 1TO4 LLJJIJI;
+
+    public C0u99(1TO4 r1, Scene scene) {
+        this.LLJJIJI = r1;
+        this.LL = scene;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        boolean zLIZ;
+        02xm.LIZ("GroupSceneManager@36ed.restoreFromBundle$1");
+        try {
+            this.LLJJIJI.LIZLLL(this.LL);
+        } finally {
+            if (!zLIZ) {
+            }
+            02xm.LIZIZ("GroupSceneManager@36ed.restoreFromBundle$1");
+        }
+        02xm.LIZIZ("GroupSceneManager@36ed.restoreFromBundle$1");
+    }
+}

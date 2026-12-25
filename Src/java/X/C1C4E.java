@@ -1,0 +1,15 @@
+package X;
+
+/* renamed from: X.1c4E, reason: invalid class name */
+/* loaded from: D:\OpenTok\work\dex\classes46.dex */
+public final class C1c4E extends 05x6 {
+    public static final 05vu LIZ;
+
+    static {
+        C1c4E c1c4E = new C1c4E();
+        C1c4D c1c4D = C1c4D.LIZ;
+        c1c4D.getClass();
+        c1c4D.getClass();
+        LIZ = 05x6.LIZJ("ad_wap_stat", "close_button_click", (String) null, new 05jz[]{c1c4E.LJI(new 05jz[]{C1c4D.LIZIZ, C1c4D.LIZJ, C1c4D.LIZLLL, C1c4D.LJ, C1c4D.LJFF, C1c4D.LJI, C1c4D.LJII, C1c4D.LJIIIIZZ, C1c4D.LJIIIZ, C1c4D.LJIIJ, C1c4D.LJIIJJI, C1c4D.LJIIL, C1c4D.LJIILIIL, C1c4D.LJIILJJIL, C1c4D.LJIILL, C1c4D.LJIILLIIL, C1c4D.LJIIZILJ, C1c4D.LJIJ, C1c4D.LJIJI, C1c4D.LJIJJ, C1c4D.LJIJJLI, C1c4D.LJIL, C1c4D.LJJ, C1c4D.LJJI, C1c4D.LJJIFFI, C1c4D.LJJII, C1c4D.LJJIII, C1c4D.LJJIIJ, C1c4D.LJJIIJZLJL, C1c4D.LJJIIZ, C1c4D.LJJIIZI, C1c4D.LJJIJ, C1c4D.LJJIJIIJI, C1c4D.LJJIJIIJIL, C1c4D.LJJIJIL, C1c4D.LJJIJL, C1c4D.LJJIJLIJ, C1c4D.LJJIL, C1c4D.LJJIZ, C1c4D.LJJJ, C1c4D.LJJJI, C1c4D.LJJJIL, C1c4D.LJJJJ, C1c4D.LJJJJI, C1c4D.LJJJJIZL, C1c4D.LJJJJJ, C1c4D.LJJJJJL, C1c4D.LJJJJL, C1c4D.LJJJJLI, C1c4D.LJJJJLL, C1c4D.LJJJJZ})});
+    }
+}

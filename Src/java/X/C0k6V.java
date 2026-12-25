@@ -1,0 +1,18 @@
+package X;
+
+import com.bytedance.pumbaapro.network.NetworkAspect;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function2;
+
+/* renamed from: X.0K6V, reason: invalid class name */
+/* loaded from: D:\OpenTok\work\dex\classes11.dex */
+public final /* synthetic */ class C0K6V extends 03Js implements Function2<String, Throwable, Unit> {
+    public C0K6V(Object obj) {
+        super(2, obj, NetworkAspect.class, "auditDiagnostic", "auditDiagnostic(Ljava/lang/String;Ljava/lang/Throwable;)V", 0);
+    }
+
+    public final Object invoke(Object obj, Object obj2) {
+        ((NetworkAspect) ((02zp) this).receiver).LJIIJ((String) obj, (Throwable) obj2);
+        return Unit.LIZ;
+    }
+}

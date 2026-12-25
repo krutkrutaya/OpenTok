@@ -1,0 +1,16 @@
+package X;
+
+import android.view.View;
+import kotlin.jvm.functions.Function1;
+
+/* renamed from: X.0cn6, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes19.dex */
+public final class C204440cn6 extends 02zD implements Function1<153c, 153c> {
+    public C204440cn6() {
+        super(1);
+    }
+
+    public final Object invoke(Object obj) {
+        return 153c.LJJIFFI((153c) obj, (String) null, (View.OnClickListener) null, false, (View) null, (String) null, false, (String) null, false, false, (View.OnClickListener) null, false, false, 16777199);
+    }
+}

@@ -1,0 +1,20 @@
+package X;
+
+import android.view.View;
+
+/* renamed from: X.0rcq, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes26.dex */
+public final class ViewOnClickListenerC113620rcq implements View.OnClickListener {
+    public final /* synthetic */ 037m LL;
+
+    public ViewOnClickListenerC113620rcq(037m r1) {
+        this.LL = r1;
+    }
+
+    @Override // android.view.View.OnClickListener
+    public final void onClick(View view) {
+        037m r1 = this.LL;
+        r1.LLLI = r1.LLJL;
+        r1.LJJZZIII();
+    }
+}

@@ -1,0 +1,13 @@
+package X;
+
+import java.util.Collections;
+import java.util.List;
+
+/* renamed from: X.0EmL, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes8.dex */
+public final class C30830EmL implements InterfaceC30390Eld {
+    @Override // X.InterfaceC30390Eld
+    public final List<Class<? extends 0B1w<?, ?>>> LIZ() {
+        return Collections.singletonList(C32560Ep8.class);
+    }
+}

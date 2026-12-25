@@ -1,0 +1,34 @@
+package X;
+
+import android.text.TextPaint;
+import android.text.style.ClickableSpan;
+import android.view.View;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function0;
+
+/* renamed from: X.0ee4, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes20.dex */
+public final class C127000ee4 extends ClickableSpan {
+    public final /* synthetic */ Function0<Unit> LL;
+    public final /* synthetic */ int LLJJIJI;
+
+    public C127000ee4(int i, 0QON r2) {
+        this.LL = r2;
+        this.LLJJIJI = i;
+    }
+
+    @Override // android.text.style.ClickableSpan
+    public final void onClick(View view) {
+        this.LL.invoke();
+    }
+
+    @Override // android.text.style.ClickableSpan, android.text.style.CharacterStyle
+    public final void updateDrawState(TextPaint textPaint) {
+        super.updateDrawState(textPaint);
+        textPaint.setColor(this.LLJJIJI);
+        098M r1 = new 098M();
+        r1.LIZ(83);
+        textPaint.setTypeface(r1.getTypeface());
+        textPaint.setUnderlineText(false);
+    }
+}

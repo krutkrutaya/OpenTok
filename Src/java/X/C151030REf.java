@@ -1,0 +1,32 @@
+package X;
+
+import android.animation.Animator;
+import android.animation.AnimatorListenerAdapter;
+
+/* renamed from: X.0REf, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes14.dex */
+public final class C151030REf extends AnimatorListenerAdapter {
+    public final /* synthetic */ 0GY8 LL;
+
+    public C151030REf(0GY9 r1) {
+        this.LL = r1;
+    }
+
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationEnd(Animator animator) {
+        super.onAnimationEnd(animator);
+        0GY9 r2 = this.LL;
+        C128000fM.LJLLILLLL(8, r2.LJ);
+        ((0GY8) r2).LIZJ = 160;
+        r2.LJFF = 042y.LIZ(0.0d);
+        this.LL.LIZLLL = 1;
+    }
+
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationStart(Animator animator) {
+        super.onAnimationStart(animator);
+        0GY9 r2 = this.LL;
+        C128000fM.Id(r2.LJ, 0.0f);
+        C128000fM.R4(r2.LJ, 1.0f);
+    }
+}

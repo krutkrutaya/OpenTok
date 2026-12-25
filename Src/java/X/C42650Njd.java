@@ -1,0 +1,21 @@
+package X;
+
+import com.ss.android.ugc.aweme.comment.api.ITitlePanelCommentService;
+import com.ss.android.ugc.aweme.framework.services.PluggableExtentionKt;
+import kotlin.jvm.functions.Function0;
+
+/* renamed from: X.0Njd, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes12.dex */
+public final class C42650Njd extends 02zD implements Function0<InterfaceC42780Njq> {
+    public C42650Njd() {
+        super(0);
+    }
+
+    public final Object invoke() {
+        ITitlePanelCommentService iTitlePanelCommentService = (ITitlePanelCommentService) PluggableExtentionKt.pluggableSpi$default(ITitlePanelCommentService.class, false, false, false, 14, (Object) null);
+        if (iTitlePanelCommentService != null) {
+            return iTitlePanelCommentService.LJFF();
+        }
+        return null;
+    }
+}

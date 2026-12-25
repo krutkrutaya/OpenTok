@@ -1,0 +1,22 @@
+package X;
+
+import com.ss.android.ugc.aweme.ecommerce.tts.addressedit.us.PUDOAddressEditStrategyService;
+import kotlin.jvm.functions.Function1;
+
+/* renamed from: X.1bQ9, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes46.dex */
+public final class C328761bQ9 extends 02zD implements Function1<Integer, Boolean> {
+    public final /* synthetic */ PUDOAddressEditStrategyService LL;
+    public final /* synthetic */ 0kAv<Object> LLJJIJI;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C328761bQ9(PUDOAddressEditStrategyService pUDOAddressEditStrategyService, 0kAv<Object> r3) {
+        super(1);
+        this.LL = pUDOAddressEditStrategyService;
+        this.LLJJIJI = r3;
+    }
+
+    public final Object invoke(Object obj) {
+        return Boolean.valueOf(this.LL.LJII(((Number) obj).intValue(), -102, this.LLJJIJI));
+    }
+}

@@ -1,0 +1,73 @@
+package X;
+
+import com.bytedance.android.livesdk.model.AdLiveEnterRoomConfig;
+import com.ss.android.ugc.aweme.socialgame.api.playable.PlayableEtAttribution;
+import java.util.Map;
+
+/* renamed from: X.0S0r, reason: invalid class name and case insensitive filesystem */
+/* loaded from: D:\OpenTok\work\dex\classes15.dex */
+public final class C172990S0r {
+    public String LIZ;
+    public String LIZIZ;
+    public String LIZJ;
+    public Long LIZLLL;
+    public String LJ;
+    public String LJFF;
+    public String LJI;
+    public Boolean LJII;
+    public String LJIIIIZZ;
+    public String LJIIIZ;
+    public String LJIIJ;
+    public String LJIIJJI;
+    public String LJIIL;
+    public String LJIILIIL;
+    public String LJIILJJIL;
+    public Long LJIILL;
+    public String LJIILLIIL;
+    public long LJIJI;
+    public String LJIJJ;
+    public String LJIJJLI;
+    public int LJJ;
+    public String LJJI;
+    public String LJJIFFI;
+    public String LJJII;
+    public String LJJIII;
+    public String LJJIIJ;
+    public String LJJIIJZLJL;
+    public String LJJIIZ;
+    public String LJJIJIIJI;
+    public String LJJIJIL;
+    public AdLiveEnterRoomConfig LJJIL;
+    public int LJJIZ;
+    public int LJJJ;
+    public long LJJJI;
+    public String LJJJIL;
+    public Integer LJJJJ;
+    public Long LJJJJI;
+    public String LJJJJIZL;
+    public Map<String, String> LJJJJJ;
+    public String LJJJJJL;
+    public Integer LJJJJL;
+    public Integer LJJJJLI;
+    public Integer LJJJJLL;
+    public String LJJJLL;
+    public String LJJJLZIJ;
+    public Map<String, String> LJJJZ;
+    public Map<String, String> LJJL;
+    public String LJJLI;
+    public String LJJLIIIIJ;
+    public String LJJLIIIJ;
+    public String LJJLIIIJILLIZJL;
+    public String LJJLIIIJJI;
+    public Integer LJIIZILJ = 0;
+    public final String LJIJ = "";
+    public final int LJIL = -1;
+    public Long LJJIIZI = -1L;
+    public Long LJJIJ = -1L;
+    public int LJJIJIIJIL = -1;
+    public Long LJJIJL = -1L;
+    public Long LJJIJLIJ = -1L;
+    public final String LJJJJZ = PlayableEtAttribution.NO_SOURCE_ID;
+    public final long LJJJJZI = -1;
+    public final long LJJJLIIL = -1;
+}
