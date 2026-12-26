@@ -38,3 +38,12 @@ replay_pid*
 # === Compiled Java classes (rebuilt from Src/tools/decipher/*.java) ===
 *.class
 __pycache__/
+
+# === Signing material — never in the repo (keystore lives outside the worktree; CI reads GitHub Secrets) ===
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pk8
+*.pem
+password.txt
