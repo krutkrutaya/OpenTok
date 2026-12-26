@@ -98,7 +98,7 @@
 
     const-string v2, "aes"
 
-    const-string v3, "X5I00hk9tsNsyk5Z+JlPNCga9QrHukieRd9No9mWc9dXdjnPmEr8W8uyTTAlWkMy"
+    const-string v3, "pHcC/mUhDUvw64Mf5rQLflHhKCHq3xSrdTmOgH+EzQ8="
 
     invoke-static {v3, v1, v2}, Lcom/vapro/vae/stringfog/StringFogRuntime;->decrypt(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
@@ -627,7 +627,7 @@
 
     invoke-direct {v8}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v9, "cjZ91B/9JEfGlyq76Mj2cGo5jw0LWlY4yuE3w1zM/2tkfwLT0hLv2u96XeBcyBUD"
+    const-string v9, "LXBmEOhglI2yX0uYZY24HLoltWoMcippHfLWn/C61BHUUjDzV44A3SXhValZGV6a"
 
     const-string v10, "san2oVjth1CC39hN"
 

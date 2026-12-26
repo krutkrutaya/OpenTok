@@ -34,3 +34,7 @@ Obsidian/.obsidian/cache
 # === JVM crash dumps ===
 hs_err_pid*
 replay_pid*
+
+# === Compiled Java classes (rebuilt from Src/tools/decipher/*.java) ===
+*.class
+__pycache__/

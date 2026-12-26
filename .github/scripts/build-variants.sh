@@ -17,6 +17,8 @@ mkdir -p "$OUT"
 # --- orig: build the project as-is ---
 echo "[orig] building from $PROJECT"
 java -Xmx8g -jar "$APKTOOL_JAR" b "$PROJECT" -o "$OUT/OpenTok-orig.apk"
+echo "[orig] patching bundled mod dex"
+python3 Src/tools/fix_bundled.py "$OUT/OpenTok-orig.apk"
 echo "[orig] done: $OUT/OpenTok-orig.apk"
 
 # --- clone: patch applicationId, rebuild ---
@@ -37,6 +39,8 @@ fi
 
 echo "[clone] building from $CLONE_SRC"
 java -Xmx8g -jar "$APKTOOL_JAR" b "$CLONE_SRC" -o "$OUT/OpenTok-clone.apk"
+echo "[clone] patching bundled mod dex"
+python3 Src/tools/fix_bundled.py "$OUT/OpenTok-clone.apk"
 echo "[clone] done: $OUT/OpenTok-clone.apk"
 
 ls -la "$OUT"/*.apk

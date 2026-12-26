@@ -49,6 +49,10 @@
 - [ ] UI 1:1: same resources, same layouts, same screen logic
 - [ ] Kotlin layer: mod menu, new screens, our features (reconstruction layer)
 - [ ] **Rebranding pass**: all "TikTokYou" mentions/names → OpenTok (ModStrings en/ru/uk, labels, UA `TTMod-Config` → `OpenTok-Config`, about/community strings)
+  - [x] Tooling: `Src/tools/rebrand.py` + `Encipher.java` (StringFog AES round-trip, verified)
+  - [x] Scope found: 52 strings in `smali_assets` (bundled mod dex) + 30 in `smali_classes60` (runner). Zero in res/values — the app label `@string/m4i` = "TikTok" and stays (1:1 screenshots).
+  - [~] Patch applied to smali (in progress)
+  - [ ] Verify: rebuild `assets.dex`/`classes60.dex` via CI, decrypt back and confirm "OpenTok" strings; the raw `assets/tty/bundled/classes.dex` is the runtime payload — confirm whether the runner loads `assets.dex` or the raw dex (if raw, re-dex smali_assets with d8 and update manifest.json sha256)
 - [ ] **Full feature parity** — every TTYou feature must work identically (see [[Frontend/Full Feature Parity]]):
   region spoof, ghost mode, DM feed, feed filters, search cleanup, downloads (DASH, no watermark), save photo,
   comment stickers, caption/audio ad skip, unsent messages, profile block bypass/cleanup, auto streak, badges,

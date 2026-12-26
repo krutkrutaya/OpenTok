@@ -29,7 +29,7 @@
 
     const-string v1, "aes"
 
-    const-string v2, "LQq7/XkUA3IEkB7G8I92VxRRmfhoeiE+yN7PtmzCgOro5HeZWISEDg6YMGTP3fqO"
+    const-string v2, "syQ+QyyJcXwCaEBkmdPhS1vPKZNV1Dwz1m7iawoaIWF3G8t9qFHQdL0HwlqCUuS/"
 
     invoke-static {v2, v0, v1}, Lcom/vapro/vae/stringfog/StringFogRuntime;->decrypt(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 

@@ -912,7 +912,7 @@
 
     if-eqz v0, :cond_4
 
-    const-string v0, "cRQZnyF2BXf30zEs15d3F+X4sCH/8X50wDbqsqU6GijzmqDuqd+OAkjEdQ7TOlX5"
+    const-string v0, "qAfD0+KFsYYDma0HMKvXThMxBYGE//kAVz/93rySSVTnXQp9nz2DL3PwA7/TdH+b"
 
     const-string v1, "3IoUeJCJ0iHEEp4z"
 

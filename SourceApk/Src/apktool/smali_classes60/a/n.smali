@@ -28,7 +28,7 @@
 
     move-result-object v0
 
-    const-string v3, "PmPUJXOlflNHYzbAL19NO6EXtvKrCej/ci8LHXk9NUQ="
+    const-string v3, "06mdSlfDoWqdiJQKHUjKc8r6F1Cfdb8OJw6ppH84K/E="
 
     const-string v4, "nKsqhr6isssgz73a"
 

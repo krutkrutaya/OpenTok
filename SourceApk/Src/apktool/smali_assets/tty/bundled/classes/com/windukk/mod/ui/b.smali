@@ -49,7 +49,7 @@
 
     move-result-object v1
 
-    const-string v2, "GarNohmy1yB+9enRCvIqyKPbNj4pJR+xV7Yd0ywaUJJrgQbujBjS3R3JcV4mOmek"
+    const-string v2, "D7MFNzcbqc6Fjwj1kloaOA4JlmolOtrDlwqsgmLqav8H+3/axaXLcyznzBFrck7N"
 
     const-string v4, "p8LPE9SfudrViHMZ"
 

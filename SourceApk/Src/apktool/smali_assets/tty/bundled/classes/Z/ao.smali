@@ -23,7 +23,7 @@
 .method static constructor <clinit>()V
     .locals 5
 
-    const-string v0, "XYWanMi1Ls+xXqMoBR3BHykOYG8x8IAYleinq5ku2To="
+    const-string v0, "jBgFz58uhDAtogP8spjaq3R4zYavPFGAS2GqdhZyW8U="
 
     const-string v1, "tEx0jW8U2t4q8rk9"
 
@@ -156,7 +156,7 @@
 
     const-string v2, "aes"
 
-    const-string v3, "gWivronvwsV8NuVXt1NYfANXOb/Tx0ru5UQsg3A1QALCbhLbmD9/jQx+niCX+nSV"
+    const-string v3, "YAnjxBKkS4F2NGEnYHqMh7a8jqGEL+SrkQ7S8mafpv4b70wl94HLwhAjeuKpPQwi"
 
     invoke-static {v3, v1, v2}, Lcom/vapro/vae/stringfog/StringFogRuntime;->decrypt(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
@@ -1754,7 +1754,7 @@
 
     move-result-object v0
 
-    const-string v1, "Wy21BtdZXcrJQkif4tf0sZXReZYrL1rHY8onV52s7Nc="
+    const-string v1, "DNs0kJaXo1YZYNVB18GeI5/l3USXjLYC/rAQbCuWejg="
 
     const-string v2, "PKRwmCQgjQ5nenbE"
 

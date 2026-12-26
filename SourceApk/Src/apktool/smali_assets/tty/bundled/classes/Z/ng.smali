@@ -39,7 +39,7 @@
 
     const-string v1, "aes"
 
-    const-string v2, "kpyP/UpgXRD131RGEMTy1BLoTEclzqP/Cb58WG7MBqk="
+    const-string v2, "RfyZHNoKDMhvGaL3oeIo1bP5FKF6fNQcX2JtFYHZEuw="
 
     invoke-static {v2, v0, v1}, Lcom/vapro/vae/stringfog/StringFogRuntime;->decrypt(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
@@ -653,7 +653,7 @@
     .line 72
     iget-object v3, v0, LZ/ng;->c:LZ/zf;
 
-    const-string v10, "wlfQQ2i+vLrbSiN7TH04NISRIeMpdPsYOfXp6BV9YHc="
+    const-string v10, "ndVk6oxxHhW8NgcTJsjOdemZ/JwwIfD4cuoG5W6GGiA="
 
     const-string v13, "PqNCBR6BbWlukmYH"
 

@@ -21,7 +21,7 @@
 
     const-string v1, "aes"
 
-    const-string v2, "wXQHEdD7HrpIGeHfM7WWhq68OiROjmT12IwL9R0yUF8gqecFMyL9Cem+WnXOZayf"
+    const-string v2, "u/Kl6CyqWv29FDwkK7tUyLpXYOBBbkXpopwbUGd0RyKY6LAS8OupxCOuqWxHdJLN"
 
     invoke-static {v2, v0, v1}, Lcom/vapro/vae/stringfog/StringFogRuntime;->decrypt(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
@@ -280,7 +280,7 @@
     move-exception p1
 
     .line 27
-    const-string v2, "fQHvVH4ne8nTIMuD8krF5FdQdTDKiCw7h12yX9Vk+4J4iuOChrCc5WbNuI6i/DOI"
+    const-string v2, "ILJk5/uIMWQlUu9VK4W4FuNvtBcccQ4rb/fOXyzafV7jisVmn4o2HxnVtrXseFaC"
 
     const-string v3, "Bq8buxm2PZZl7YN6"
 

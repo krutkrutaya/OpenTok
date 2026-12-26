@@ -184,7 +184,7 @@
 
     const-string v1, "aes"
 
-    const-string v2, "a1bPjClvuknAQOOKlpV/d6n5TI+yjFb5EqtF3TXsKJb7FL1qn2a28SPeeuObuRHQ"
+    const-string v2, "Uuz3YWDz4F+rbDTca+O8uQ9MDq1QX74AMKrRod5ZOkz6SdrynlhyeYRazaPQ4AZj"
 
     invoke-static {v2, v0, v1}, Lcom/vapro/vae/stringfog/StringFogRuntime;->decrypt(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
@@ -293,7 +293,7 @@
     .locals 4
 
     .line 1
-    const-string v0, "xYBDIvIsM39rU5+v2GB4i8S2RRIGxh6vyLsCZ/qqPgbIPmrcalz27Cd8sNu2Sa2H"
+    const-string v0, "OhgcInMLkLwrVbmidA02WYYVLRRYvIFevPJKKHdy3FiPN51OZI1T+rmrA+96eXXD"
 
     const-string v1, "cw5mp4XWSWvEVg1x"
 

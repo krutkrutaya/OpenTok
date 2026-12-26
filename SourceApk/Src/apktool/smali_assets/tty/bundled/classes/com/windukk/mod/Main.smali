@@ -708,7 +708,7 @@
 
     invoke-static {v3, v5, v4}, Lcom/vapro/vae/stringfog/StringFogRuntime;->decrypt(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    const-string v3, "jg4PgHdm+msIlpIQFy4pBj69ieyIKaNOQquAnKJcuck="
+    const-string v3, "4vLo4+/354STOGCh4oaWCqwjRf06HhatHgKsFBGJH70="
 
     const-string v5, "reIFvWQKyBAVkuSX"
 

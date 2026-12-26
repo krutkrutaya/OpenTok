@@ -2109,7 +2109,7 @@
     :cond_0
     new-instance p0, Ljava/io/IOException;
 
-    const-string p1, "M0kuMnX58IF6aJSFiqoArd5esQIK8YrxKRthKYPtDrqjX/4hjPmTSakuCaGm9nhk"
+    const-string p1, "AOgzMvVZKeTKhoKAKzaB6apqPUw+CtiOpaL+N34kvwGU3Gq9F7inHBxt798ROfKm"
 
     const-string p2, "1qAbK0mtyUd1sXH5"
 
