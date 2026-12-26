@@ -46,3 +46,12 @@ See [[Updates/Updating the TTYou Client]]. Summary: new APK → apktool/jadx →
 - Keep repo under the GitHub size limit — watch `SourceApk/Src/apktool/smali*` growth; archive to Releases if needed.
 - CI must always be green before merge to `main`.
 - Test on a real arm64 device before every release (login, feed, region spoof, downloads).
+
+## Release history
+
+- `v48.2.4-open.1` (2026-12-26): first OpenTok-branded release (rebranded TikTokYou 5.3 base).
+  - `assets/tty` → `assets/ot`, `tty_badges`/`tty_banners` → `ot_badges`/`ot_banners` (runtime paths re-encrypted inside StringFog strings)
+  - 116 mod strings re-encrypted → "OpenTok" (`Src/tools/rebrand.py` + `Encipher.java`, AES round-trip verified)
+  - `fix_bundled.py`: post-build swap of apktool's compiled `assets.dex` into `assets/ot/bundled/classes.dex` + `manifest.json` sha256 refresh (wired into `build-variants.sh`)
+  - both flavors signed (RSA 4096, alias `opentok`, cert `CN=OpenTok`), `apksigner verify` OK, zip integrity OK, `SHA256SUMS` attached to GitHub Releases
+  - signing CI fix: `Expose build-tools on PATH` in `release.yml` (zipalign/apksigner/aapt2), `sign-apks.sh` signs via temp `--out` file, secret values trimmed of `\r`
