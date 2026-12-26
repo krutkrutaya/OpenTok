@@ -17,6 +17,7 @@ for variant in orig clone; do
         exit 1
     fi
     echo "[sign] zipalign $IN"
+    rm -f "$OUT"
     zipalign -f -p 4 "$IN" "$OUT"
     echo "[sign] apksigner $OUT"
     apksigner sign \
@@ -27,6 +28,7 @@ for variant in orig clone; do
         --v1-signing-enabled true \
         --v2-signing-enabled true \
         --v3-signing-enabled true \
-        --out "$OUT" "$OUT"
+        --out "$OUT.signed" "$OUT"
+    mv -f "$OUT.signed" "$OUT"
     echo "[sign] done: $OUT"
 done

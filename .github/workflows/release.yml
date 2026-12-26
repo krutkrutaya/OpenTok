@@ -34,6 +34,16 @@ jobs:
         with:
           packages: 'build-tools;34.0.0'
 
+      - name: Expose build-tools on PATH
+        run: |
+          BT="$ANDROID_HOME/build-tools/34.0.0"
+          if [ ! -x "$BT/zipalign" ]; then
+            BT="$(ls -d "$ANDROID_HOME"/build-tools/* 2>/dev/null | sort -V | tail -n 1)"
+          fi
+          echo "build-tools: $BT"
+          test -x "$BT/zipalign" && test -x "$BT/apksigner" && test -x "$BT/aapt2"
+          echo "$BT" >> "$GITHUB_PATH"
+
       - name: Download apktool
         run: |
           curl -sL -o apktool.jar https://github.com/iBotPeaches/Apktool/releases/download/v2.12.1/apktool_2.12.1.jar
@@ -57,6 +67,10 @@ jobs:
           KEY_PASSWORD: ${{ secrets.APK_KEY_PASSWORD }}
         run: |
           set -e
+          KEYSTORE_B64="${KEYSTORE_B64//$'\r'}"
+          KEYSTORE_PASSWORD="${KEYSTORE_PASSWORD//$'\r'}"
+          KEY_ALIAS="${KEY_ALIAS//$'\r'}"
+          KEY_PASSWORD="${KEY_PASSWORD//$'\r'}"
           if [ -z "$KEYSTORE_B64" ]; then
             echo "::error::APK signing secrets are not configured (APK_KEYSTORE_B64, APK_KEYSTORE_PASSWORD, APK_KEY_ALIAS, APK_KEY_PASSWORD)"
             exit 1
