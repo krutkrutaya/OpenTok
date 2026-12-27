@@ -55,3 +55,8 @@ See [[Updates/Updating the TTYou Client]]. Summary: new APK → apktool/jadx →
   - `fix_bundled.py`: post-build swap of apktool's compiled `assets.dex` into `assets/ot/bundled/classes.dex` + `manifest.json` sha256 refresh (wired into `build-variants.sh`)
   - both flavors signed (RSA 4096, alias `opentok`, cert `CN=OpenTok`), `apksigner verify` OK, zip integrity OK, `SHA256SUMS` attached to GitHub Releases
   - signing CI fix: `Expose build-tools on PATH` in `release.yml` (zipalign/apksigner/aapt2), `sign-apks.sh` signs via temp `--out` file, secret values trimmed of `\r`
+
+- `v48.2.4-open.2` (2026-12-27): OpenTok icon set + clone install fix.
+  - `Src/tools/make_icon.py`: B&W TikTok-note icon (white note, grayscale glitch offsets, near-black tile); regenerates legacy mipmaps, adaptive layers, `drawable*/icon.png`, `ttmod_settings_icon`, all 8 `ttmod_launcher_*` variants, `assets/mod_icons/*` logos/avatars/update icons, `support_sheet/*` illustrations, `ot_banners/test.png`
+  - `Src/tools/clone_patch.py`: clone variant renames package, provider authorities, custom permissions, taskAffinity, app-owned schemes, `SHARE_PROVIDER_AUTHORITY1233` and FB provider authority (manifest + 2 smali constants); wired into `build-variants.sh`
+  - both signed APKs + `SHA256SUMS` attached to the release
