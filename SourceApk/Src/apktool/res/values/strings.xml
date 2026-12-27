@@ -117,9 +117,9 @@
     <string name="ecd">Tap every day for extra bonus</string>
     <string name="ece">Bonus</string>
     <string name="ecl">androidx.startup</string>
-    <string name="ecx">TikTok</string>
+    <string name="ecx">OpenTok</string>
     <string name="ecy">@string/ecz</string>
-    <string name="ecz">TikTok</string>
+    <string name="ecz">OpenTok</string>
     <string name="ed1">\#TikTok</string>
     <string name="efs">[{ \"relation\": [\"delegate_permission/common.handle_all_urls\"], \"target\": { \"namespace\": \"web\", \"site\": \"https://www.tiktok.com\" } }, {\"include\": \"https://tiktok.com/.well-known/assetlinks.json\"}]</string>
     <string name="efw">Search for an account to mention</string>
@@ -659,7 +659,7 @@
     <string name="google_storage_bucket">musically-c51f4.appspot.com</string>
     <string name="lpc">OK</string>
     <string name="m46">%dh</string>
-    <string name="m4i">TikTok</string>
+    <string name="m4i">OpenTok</string>
     <string name="m6i" />
     <string name="m6j" />
     <string name="m6y">Open</string>
@@ -955,7 +955,7 @@
     <string name="ttlive_mutliTopLIVE_tabName_hangout">Hangout</string>
     <string name="ttlive_topLive_nearbyTab_tabDefault">Nearby</string>
     <string name="ttshortcut_shortcute_icon_name">TikTok Camera</string>
-    <string name="ttshortcut_widget_name">TikTok</string>
+    <string name="ttshortcut_widget_name">OpenTok</string>
     <string name="uikit_chat_list_empty">No messages yet</string>
     <string name="uikit_no_following">Not following anyone yet</string>
     <string name="unBlock">Unblock</string>

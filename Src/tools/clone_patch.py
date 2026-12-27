@@ -118,10 +118,30 @@ SMALI_PATCHES = (
     ),
 )
 
+# StringFog payloads in the bundled mod dex that gate the signature spoof on
+# the original package name. Without this the clone (com.opentok.app) never
+# gets the spoofed TikTok signature and dies on startup signature checks.
+# (relative path, old payload, new payload)  new payload = enc("com.opentok.app", key)
+MOD_DEX = "smali_assets/tty/bundled/classes"
+SF_PATCHES = (
+    (f"{MOD_DEX}/Z/bg.smali",
+     '"Fs3+YtwJ09hJycIWBQJv5CGVzxMzVb83GrxAd9Wq7BrczWAAtzLYbW7ivIcPJGLG"',
+     '"UWw0tX47mg7N59YxSk0ENqNNHRq7Nuhyvjs2eOMgOjY="'),
+    (f"{MOD_DEX}/Z/bg$e.smali",
+     '"u/TSQkKcUOdcqtuthSru7YTKLbXyajZ/Asc7zTVJr/XRKqoBdZIbqAcRz5MS2Mf/"',
+     '"4WNKgq3OmKE+SabQY5i8ZdRiU33+LdQOHoVvdAkbSfc="'),
+    (f"{MOD_DEX}/Z/bg$f.smali",
+     '"3smmLx+Acw98KMJ+YZ4CL1pT9Eromg0i84qd8BW3wUaWF8w4aToqQfiR4KdRueb0"',
+     '"Q4DXLDdOQALsqwnapJoowwfZySrO/Jqe4j0uFlT8DIM="'),
+    (f"{MOD_DEX}/Z/el.smali",
+     '"BtnxoZXIdxpEoBviYUZakAvjvoyN2mkJ+Qvgve9cwTxWbCBZwuFOKX+UIp/rdx8i"',
+     '"mOkEhP3R9KZ9dpAcTE7sWlCdFsH7yJ0sFVXEJeIIDug="'),
+)
+
 
 def patch_smali(project):
     done = 0
-    for rel, old, new in SMALI_PATCHES:
+    for rel, old, new in SMALI_PATCHES + SF_PATCHES:
         p = os.path.join(project, rel.replace("/", os.sep))
         if not os.path.exists(p):
             print(f"clone_patch: warn: missing {rel}")
