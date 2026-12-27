@@ -20,7 +20,7 @@
                 <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="2" app:gcz="bk0" />
                 <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:gravity="center" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/vl" n1:text="@null" n1:maxLines="2" app:gcz="bjq" />
             </LinearLayout>
-            <FrameLayout n1:layout_width="@dimen/vn" n1:layout_height="@dimen/w9" n1:layout_marginTop="@dimen/vi" app:c55="50%" c7n="12dp+(eqe.height>eqf.height?eqe.bottom:eqf.bottom)">
+            <FrameLayout n1:layout_width="@dimen/vn" n1:layout_height="@dimen/w9" n1:layout_marginTop="@dimen/vi" app:c55="50%" app:c7n="12dp+(eqe.height>eqf.height?eqe.bottom:eqf.bottom)">
                 <View n1:layout_gravity="start" n1:id="@id/eq4" n1:background="@drawable/ams" n1:layout_width="@dimen/w9" n1:layout_height="@dimen/w9" />
                 <View n1:layout_gravity="end" n1:id="@id/eq5" n1:background="@drawable/ams" n1:layout_width="@dimen/w9" n1:layout_height="@dimen/w9" n1:alpha="0.5" />
             </FrameLayout>

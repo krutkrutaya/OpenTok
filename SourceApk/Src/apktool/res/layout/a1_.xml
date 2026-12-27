@@ -12,7 +12,7 @@
                 </FrameLayout>
                 <FrameLayout n1:id="@id/h7g" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
             </LinearLayout>
-            <X.0311 n1:ellipsize="end" n1:gravity="start|center" n1:id="@id/wyd" n1:focusable="true" n1:focusableInTouchMode="true" n1:layout_height="fill_parent" n1:lines="1" n1:inputType="textNoSuggestions" n1:imeOptions="actionSearch" n1:textAlignment="viewStart" app:c76="msc.width + 12dp" c7f="100% - ((mrc.width > 0)? mrc.width : 12dp)" />
+            <X.0311 n1:ellipsize="end" n1:gravity="start|center" n1:id="@id/wyd" n1:focusable="true" n1:focusableInTouchMode="true" n1:layout_height="fill_parent" n1:lines="1" n1:inputType="textNoSuggestions" n1:imeOptions="actionSearch" n1:textAlignment="viewStart" app:c76="msc.width + 12dp" app:c7f="100% - ((mrc.width > 0)? mrc.width : 12dp)" />
         </X.0Aev>
         <FrameLayout n1:id="@id/j5b" n1:layout_width="wrap_content" n1:layout_height="fill_parent" />
     </LinearLayout>

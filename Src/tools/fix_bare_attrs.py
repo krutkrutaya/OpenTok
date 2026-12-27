@@ -32,7 +32,7 @@ if os.path.exists(ATTRS):
         attr_names.add(m.group(1))
 print('attr names:', len(attr_names))
 
-TAG_RE = re.compile(r'<[^>]*>')
+TAG_RE = re.compile(r'<(?:[^>"\']|"[^"]*"|\'[^\']*\')*>')
 ATTR_RE = re.compile(r'([A-Za-z_][\w:.\-]*)="([^"]*)"')
 
 
@@ -51,6 +51,8 @@ changed_files = 0
 total_attrs = 0
 skipped = 0
 for dp, dn, fn in os.walk(ROOT):
+    if os.path.basename(dp) == 'values':
+        continue
     for f in fn:
         if not f.endswith('.xml'):
             continue
@@ -59,20 +61,16 @@ for dp, dn, fn in os.walk(ROOT):
             s = open(p, encoding='utf-8').read()
         except Exception:
             continue
-        if 'xmlns=""' not in s:
-            continue
         need_ns = [False]
         tags = TAG_RE.findall(s)
         # count bare attrs replaced
         before = s
         s = TAG_RE.sub(lambda m: fix_tag(m.group(0), need_ns), s)
 
-        # remove the empty default namespace
-        s2 = s.replace(' xmlns=""', '').replace('xmlns="" ', '')
-        if s2 == s and need_ns[0]:
-            # xmlns="" was not in a standard position; just drop all occurrences
-            s2 = s.replace('xmlns=""', '')
-        s = s2
+        # remove the empty default namespace if present
+        s = s.replace(' xmlns=""', '').replace('xmlns="" ', '')
+        s = s.replace('xmlns=""', '')
+        s2 = s
 
         if not need_ns[0]:
             skipped += 1
