@@ -60,3 +60,7 @@ See [[Updates/Updating the TTYou Client]]. Summary: new APK → apktool/jadx →
   - `Src/tools/make_icon.py`: B&W TikTok-note icon (white note, grayscale glitch offsets, near-black tile); regenerates legacy mipmaps, adaptive layers, `drawable*/icon.png`, `ttmod_settings_icon`, all 8 `ttmod_launcher_*` variants, `assets/mod_icons/*` logos/avatars/update icons, `support_sheet/*` illustrations, `ot_banners/test.png`
   - `Src/tools/clone_patch.py`: clone variant renames package, provider authorities, custom permissions, taskAffinity, app-owned schemes, `SHARE_PROVIDER_AUTHORITY1233` and FB provider authority (manifest + 2 smali constants); wired into `build-variants.sh`
   - both signed APKs + `SHA256SUMS` attached to the release
+
+- `v48.2.4-open.3` (2026-12-27): clone crash fix + app name OpenTok.
+  - app label/alias names → OpenTok (`set_app_name.py`)
+  - `clone_patch.py` re-encrypts 4 StringFog payloads (`Z/bg`, `Z/bg$e`, `Z/bg$f`, `Z/el`) so the mod's signature-spoof hook also accepts `com.opentok.app`
