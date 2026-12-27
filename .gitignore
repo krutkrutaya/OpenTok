@@ -7,7 +7,7 @@ AGENTS.md
 # === Source APK and work areas ===
 SourceApk/*
 !SourceApk/Src/
-work/
+/work/
 *.apk
 
 # === Downloaded archives / installers ===
