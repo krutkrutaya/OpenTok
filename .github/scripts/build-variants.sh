@@ -21,7 +21,7 @@ echo "[orig] patching bundled mod dex"
 python3 Src/tools/fix_bundled.py "$OUT/OpenTok-orig.apk"
 echo "[orig] done: $OUT/OpenTok-orig.apk"
 
-# --- clone: patch applicationId, rebuild ---
+# --- clone: patch applicationId + all conflicting identifiers, rebuild ---
 CLONE_SRC="$OUT/clone-src"
 rm -rf "$CLONE_SRC"
 cp -a "$PROJECT" "$CLONE_SRC"
@@ -31,11 +31,9 @@ if ! grep -q "package=\"$ORIG_ID\"" "$MANIFEST"; then
     echo "error: $ORIG_ID not found in manifest" >&2
     exit 1
 fi
-sed -i "s/package=\"$ORIG_ID\"/package=\"$CLONE_ID\"/" "$MANIFEST"
-# apktool.yml keeps the original package name; keep it in sync for reproducibility
-if [ -f "$CLONE_SRC/apktool.yml" ]; then
-    sed -i "s/renamedComponents: true/renamedComponents: true/" "$CLONE_SRC/apktool.yml" || true
-fi
+
+echo "[clone] patching identifiers"
+python3 Src/tools/clone_patch.py "$CLONE_SRC"
 
 echo "[clone] building from $CLONE_SRC"
 java -Xmx8g -jar "$APKTOOL_JAR" b "$CLONE_SRC" -o "$OUT/OpenTok-clone.apk"
