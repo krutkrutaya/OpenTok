@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent"
+  xmlns:n1="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
     <LinearLayout n1:orientation="vertical" n1:id="@id/pxz" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
         <View n1:id="@id/pxx" n1:background="?a2u" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:alpha="0.85" />
         <LinearLayout n1:orientation="horizontal" n1:id="@id/pxw" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
@@ -10,8 +10,8 @@
         </LinearLayout>
         <View n1:id="@id/pxy" n1:background="?a2u" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" n1:alpha="0.85" />
     </LinearLayout>
-    <androidx.cardview.widget.CardView n1:layout_gravity="end" n1:id="@id/py3" n1:visibility="gone" n1:layout_width="340.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="20.0dip" n1:layout_marginRight="20.0dip" n1:layout_marginHorizontal="20.0dip" bj2="?a2s" bj3="30.0dip" bj4="5.0dip" bj8="true">
-        <X.0cex n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="60.0dip" fp5="30.0dip">
+    <androidx.cardview.widget.CardView n1:layout_gravity="end" n1:id="@id/py3" n1:visibility="gone" n1:layout_width="340.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="20.0dip" n1:layout_marginRight="20.0dip" n1:layout_marginHorizontal="20.0dip" app:bj2="?a2s" app:bj3="30.0dip" app:bj4="5.0dip" app:bj8="true">
+        <X.0cex n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="60.0dip" app:fp5="30.0dip">
             <ViewStub n1:id="@id/f93" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
         </X.0cex>
     </androidx.cardview.widget.CardView>

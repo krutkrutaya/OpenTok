@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
-<X.02Ko n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:fillViewport="true" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
+<X.02Ko n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:fillViewport="true"
+  xmlns:n1="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
     <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
         <X.0329 n1:textColor="?f8n" n1:ellipsize="end" n1:background="?c9r" n1:paddingTop="12.0dip" n1:paddingBottom="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip" style="@style/a_j" />
         <X.0329 n1:textColor="?f3k" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:text="@null" n1:textAlignment="viewStart" n1:paddingStart="16.0dip" style="@style/a_y" />
         <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/fps" n1:layout_width="fill_parent" n1:layout_height="72.0dip" n1:layout_marginTop="4.0dip" n1:alpha="0.4">
-            <ImageView n1:id="@id/nir" n1:background="@drawable/fc9" n1:paddingLeft="3.5dip" n1:paddingTop="3.5dip" n1:paddingRight="3.5dip" n1:paddingBottom="3.5dip" n1:layout_width="0.0dip" n1:layout_height="51.0dip" n1:src="@drawable/fby" n1:scaleType="fitXY" n1:paddingStart="3.5dip" n1:paddingEnd="3.5dip" n1:layout_marginStart="16.0dip" c5d="sac" c5k="@id/nhq" c62="sac" c66="sac" />
-            <LinearLayout n1:orientation="horizontal" n1:id="@id/pkd" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="@id/nir" c5w="@id/nir" c60="@id/nir" c66="@id/nir">
+            <ImageView n1:id="@id/nir" n1:background="@drawable/fc9" n1:paddingLeft="3.5dip" n1:paddingTop="3.5dip" n1:paddingRight="3.5dip" n1:paddingBottom="3.5dip" n1:layout_width="0.0dip" n1:layout_height="51.0dip" n1:src="@drawable/fby" n1:scaleType="fitXY" n1:paddingStart="3.5dip" n1:paddingEnd="3.5dip" n1:layout_marginStart="16.0dip" app:c5d="sac" app:c5k="@id/nhq" app:c62="sac" app:c66="sac" />
+            <LinearLayout n1:orientation="horizontal" n1:id="@id/pkd" n1:layout_width="wrap_content" n1:layout_height="wrap_content" app:c5d="@id/nir" app:c5w="@id/nir" app:c60="@id/nir" app:c66="@id/nir">
                 <ImageView n1:id="@id/nrw" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:src="@drawable/fbx" />
                 <X.030i n1:textColor="?f5l" n1:layout_gravity="center_vertical" n1:id="@id/tv_panel" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="8.0dip" style="@style/a_l" />
             </LinearLayout>
-            <ImageView n1:id="@id/nhq" n1:paddingLeft="3.5dip" n1:paddingTop="3.5dip" n1:paddingRight="3.5dip" n1:paddingBottom="3.5dip" n1:layout_width="0.0dip" n1:layout_height="48.0dip" n1:src="@drawable/fbv" n1:scaleType="fitXY" n1:paddingStart="3.5dip" n1:paddingEnd="3.5dip" n1:layout_marginStart="3.0dip" n1:layout_marginEnd="16.0dip" c5d="sac" c5j="sac" c61="@id/nir" c66="sac" />
-            <LinearLayout n1:orientation="horizontal" n1:id="@id/pk3" n1:layout_width="wrap_content" n1:layout_height="wrap_content" c5d="@id/nhq" c5w="@id/nhq" c60="@id/nhq" c66="@id/nhq">
+            <ImageView n1:id="@id/nhq" n1:paddingLeft="3.5dip" n1:paddingTop="3.5dip" n1:paddingRight="3.5dip" n1:paddingBottom="3.5dip" n1:layout_width="0.0dip" n1:layout_height="48.0dip" n1:src="@drawable/fbv" n1:scaleType="fitXY" n1:paddingStart="3.5dip" n1:paddingEnd="3.5dip" n1:layout_marginStart="3.0dip" n1:layout_marginEnd="16.0dip" app:c5d="sac" app:c5j="sac" app:c61="@id/nir" app:c66="sac" />
+            <LinearLayout n1:orientation="horizontal" n1:id="@id/pk3" n1:layout_width="wrap_content" n1:layout_height="wrap_content" app:c5d="@id/nhq" app:c5w="@id/nhq" app:c60="@id/nhq" app:c66="@id/nhq">
                 <ImageView n1:id="@id/nk8" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:src="@drawable/fbw" />
                 <X.030i n1:textColor="?f5l" n1:layout_gravity="center_vertical" n1:id="@id/tv_grid" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="8.0dip" style="@style/a_l" />
             </LinearLayout>

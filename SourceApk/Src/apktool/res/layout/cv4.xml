@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
+<LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent"
+  xmlns:n1="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
     <include layout="@layout/ctr" />
-    <com.bytedance.tux.icon.TuxIconView n1:id="@id/c3o" n1:background="@drawable/ccq" n1:visibility="gone" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:layout_marginTop="16.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_add_to_story" gdq="17.0dip" ge3="18.0dip" ggv="?a30" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/c3o" n1:background="@drawable/ccq" n1:visibility="gone" n1:layout_width="36.0dip" n1:layout_height="36.0dip" n1:layout_marginTop="16.0dip" n1:importantForAccessibility="no" app:gdn="@raw/icon_add_to_story" app:gdq="17.0dip" app:ge3="18.0dip" app:ggv="?a30" />
 </LinearLayout>

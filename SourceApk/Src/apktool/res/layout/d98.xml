@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:id="@id/k5d" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
+<FrameLayout n1:id="@id/k5d" n1:layout_width="fill_parent" n1:layout_height="fill_parent"
+  xmlns:n1="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
     <LinearLayout n1:orientation="vertical" n1:id="@id/pre" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginBottom="58.0dip">
         <FrameLayout n1:id="@id/s9y" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
         <RelativeLayout n1:id="@id/k5e" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0">
@@ -8,8 +8,8 @@
             <X.05hh n1:id="@id/z0u" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_below="@id/vnu" />
         </RelativeLayout>
         <View n1:id="@id/g4s" n1:background="?oa" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="1.0px" />
-        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="center" n1:id="@id/g3u" n1:background="?cb" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="56.0dip" n1:text="@null" gcz="bjq" />
-        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="center" n1:id="@id/g30" n1:background="?cb" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="56.0dip" n1:text="@null" gcz="bjq" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="center" n1:id="@id/g3u" n1:background="?cb" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="56.0dip" n1:text="@null" app:gcz="bjq" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:gravity="center" n1:id="@id/g30" n1:background="?cb" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="56.0dip" n1:text="@null" app:gcz="bjq" />
     </LinearLayout>
     <FrameLayout n1:gravity="bottom" n1:layout_gravity="bottom" n1:id="@id/g5_" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
     <X.05hh n1:id="@id/g8y" n1:background="?cb" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />

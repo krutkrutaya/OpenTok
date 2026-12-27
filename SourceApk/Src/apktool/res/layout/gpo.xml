@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:id="@id/touch_outside" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.1bmO n1:layout_gravity="bottom" n1:orientation="vertical" n1:id="@id/bq9" n1:background="?g9_" n1:layout_width="fill_parent" n1:layout_height="wrap_content" g7f="@dimen/a9n" g7m="@dimen/a9n">
+<FrameLayout n1:id="@id/touch_outside" n1:layout_width="fill_parent" n1:layout_height="fill_parent"
+  xmlns:n1="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <X.1bmO n1:layout_gravity="bottom" n1:orientation="vertical" n1:id="@id/bq9" n1:background="?g9_" n1:layout_width="fill_parent" n1:layout_height="wrap_content" app:g7f="@dimen/a9n" app:g7m="@dimen/a9n">
         <LinearLayout n1:orientation="vertical" n1:id="@id/r97" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:showDividers="middle">
             <X.034t n1:id="@id/vv4" n1:layout_width="fill_parent" n1:layout_height="wrap_content" style="@style/a3z" />
             <X.034t n1:id="@id/spx" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" style="@style/a3z" />

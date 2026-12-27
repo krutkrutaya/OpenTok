@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<com.ss.android.ugc.feed.platform.componentmanager.view.InteractAreaRootLayout n1:id="@id/widget_container" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
+<com.ss.android.ugc.feed.platform.componentmanager.view.InteractAreaRootLayout n1:id="@id/widget_container" n1:layout_width="fill_parent" n1:layout_height="fill_parent"
+  xmlns:n1="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
     <FrameLayout n1:id="@id/knt" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginBottom="47.0dip" n1:layout_alignParentBottom="true" />
     <include n1:id="@id/jq4" layout="@layout/bmd" />
     <com.ss.android.ugc.feed.platform.cell.interact.view.InteractCheckDrawRelativeLayout n1:id="@id/top_widget_container" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_above="@id/mxd">
@@ -20,9 +20,9 @@
     <X.065d n1:orientation="vertical" n1:id="@id/mxd" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="47.0dip" n1:layout_alignParentBottom="true" n1:layout_alignParentStart="true" />
     <ViewStub n1:id="@id/vs_tako_entrance" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="47.0dip" n1:layout_alignParentBottom="true" n1:layout_alignParentEnd="true" />
     <FrameLayout n1:id="@id/mxk" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_alignBottom="@id/mxd" />
-    <X.00TR n1:layout_width="0.0dip" n1:layout_height="0.0dip" bcl="com.ss.android.ugc.aweme.experiment.ViewStubOptExperimentV2" bcm="@id/vs_debugInfoContainer" bcn="@id/hcs" bco="@layout/bsk" />
-    <X.00TR n1:layout_width="0.0dip" n1:layout_height="0.0dip" bcl="com.ss.android.ugc.aweme.experiment.ViewStubOptExperimentV2" bcm="@id/vs_tv_restrict" bcn="@id/tv_restrict" bco="@layout/bsp" />
-    <X.00TR n1:layout_width="0.0dip" n1:layout_height="0.0dip" bcl="com.ss.android.ugc.aweme.experiment.ViewStubOptExperimentV2" bcm="@id/vs_txt_prohibited" bcn="@id/txt_prohibited" bco="@layout/bsq" />
-    <X.00TR n1:layout_width="0.0dip" n1:layout_height="0.0dip" bcl="com.ss.android.ugc.aweme.experiment.ViewStubOptExperimentV2" bcm="@id/vs_bottom_widget_container" bcn="@id/e9h" bco="@layout/bsj" />
+    <X.00TR n1:layout_width="0.0dip" n1:layout_height="0.0dip" app:bcl="com.ss.android.ugc.aweme.experiment.ViewStubOptExperimentV2" app:bcm="@id/vs_debugInfoContainer" app:bcn="@id/hcs" app:bco="@layout/bsk" />
+    <X.00TR n1:layout_width="0.0dip" n1:layout_height="0.0dip" app:bcl="com.ss.android.ugc.aweme.experiment.ViewStubOptExperimentV2" app:bcm="@id/vs_tv_restrict" app:bcn="@id/tv_restrict" app:bco="@layout/bsp" />
+    <X.00TR n1:layout_width="0.0dip" n1:layout_height="0.0dip" app:bcl="com.ss.android.ugc.aweme.experiment.ViewStubOptExperimentV2" app:bcm="@id/vs_txt_prohibited" app:bcn="@id/txt_prohibited" app:bco="@layout/bsq" />
+    <X.00TR n1:layout_width="0.0dip" n1:layout_height="0.0dip" app:bcl="com.ss.android.ugc.aweme.experiment.ViewStubOptExperimentV2" app:bcm="@id/vs_bottom_widget_container" app:bcn="@id/e9h" app:bco="@layout/bsj" />
     <X.05uE n1:id="@id/knq" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginBottom="47.0dip" n1:layout_alignParentBottom="true" />
 </com.ss.android.ugc.feed.platform.componentmanager.view.InteractAreaRootLayout>

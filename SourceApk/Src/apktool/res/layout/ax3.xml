@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/fym" n1:layout_width="70.0dip" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.ss.android.ugc.aweme.avatar.AvatarComponentView n1:id="@id/fyl" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginBottom="26.0dip" c5j="sac" c62="sac" c66="sac" gbo="y5j" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:id="@id/fyp" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:layout_marginBottom="8.0dip" n1:maxLines="1" n1:textAlignment="viewStart" n1:layout_marginStart="3.0dip" n1:layout_marginEnd="3.0dip" c5_="true" c5d="sac" c5j="sac" c62="sac" c65="@id/fyl" gcz="bkr" />
-    <View n1:id="@id/fyo" n1:layout_width="20.0dip" n1:layout_height="20.0dip" c5d="@id/fyn" c5j="@id/fyn" c62="@id/fyn" c66="@id/fyn" />
-    <com.bytedance.tux.icon.TuxIconView n1:id="@id/fyn" n1:layout_width="16.0dip" n1:layout_height="16.0dip" c5j="@id/fyl" c66="@id/fyl" />
+<androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/fym" n1:layout_width="70.0dip" n1:layout_height="wrap_content"
+  xmlns:n1="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ss.android.ugc.aweme.avatar.AvatarComponentView n1:id="@id/fyl" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginBottom="26.0dip" app:c5j="sac" app:c62="sac" app:c66="sac" app:gbo="y5j" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:ellipsize="end" n1:id="@id/fyp" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="4.0dip" n1:layout_marginBottom="8.0dip" n1:maxLines="1" n1:textAlignment="viewStart" n1:layout_marginStart="3.0dip" n1:layout_marginEnd="3.0dip" app:c5_="true" app:c5d="sac" app:c5j="sac" app:c62="sac" app:c65="@id/fyl" app:gcz="bkr" />
+    <View n1:id="@id/fyo" n1:layout_width="20.0dip" n1:layout_height="20.0dip" app:c5d="@id/fyn" app:c5j="@id/fyn" app:c62="@id/fyn" app:c66="@id/fyn" />
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/fyn" n1:layout_width="16.0dip" n1:layout_height="16.0dip" app:c5j="@id/fyl" app:c66="@id/fyl" />
 </androidx.constraintlayout.widget.ConstraintLayout>

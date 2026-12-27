@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:orientation="vertical" n1:id="@id/wge" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
+<LinearLayout n1:orientation="vertical" n1:id="@id/wge" n1:layout_width="fill_parent" n1:layout_height="wrap_content"
+  xmlns:n1="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
     <FrameLayout n1:id="@id/k71" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
         <FrameLayout n1:id="@id/ddo" n1:layout_width="50.0dip" n1:layout_height="60.0dip">
-            <androidx.appcompat.widget.AppCompatImageView n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="18.0dip" n1:layout_marginStart="16.0dip" fx5="@drawable/f8h" />
+            <androidx.appcompat.widget.AppCompatImageView n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginTop="18.0dip" n1:layout_marginStart="16.0dip" app:fx5="@drawable/f8h" />
         </FrameLayout>
-        <X.030i n1:textSize="17.0sp" n1:textColor="?f8i" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/title" n1:layout_width="wrap_content" n1:layout_height="60.0dip" n1:text="@null" bxt="qcv" />
+        <X.030i n1:textSize="17.0sp" n1:textColor="?f8i" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/title" n1:layout_width="wrap_content" n1:layout_height="60.0dip" n1:text="@null" app:bxt="qcv" />
     </FrameLayout>
     <FrameLayout n1:background="@drawable/ec7" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginBottom="16.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip">
         <X.02Ko n1:layout_width="fill_parent" n1:layout_height="fill_parent">
@@ -39,7 +39,7 @@
                     <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
                         <X.030i n1:textSize="@dimen/vl" n1:ellipsize="end" n1:gravity="top" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:maxLines="1" n1:layout_weight="1.0" n1:lineSpacingExtra="3.0sp" style="@style/a_x" />
                         <View n1:id="@id/w62" n1:background="@drawable/exz" n1:visibility="gone" n1:layout_width="8.0dip" n1:layout_height="8.0dip" n1:layout_marginRight="7.0dip" n1:layout_marginEnd="7.0dip" />
-                        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/w9j" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginEnd="16.0dip" bzt="?d8h" c0a="?f8j" />
+                        <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/w9j" n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginEnd="16.0dip" app:bzt="?d8h" app:c0a="?f8j" />
                     </LinearLayout>
                     <X.030i n1:textSize="13.0sp" n1:textColor="?f8p" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/wb" n1:text="@null" n1:lineSpacingExtra="3.0sp" />
                 </LinearLayout>

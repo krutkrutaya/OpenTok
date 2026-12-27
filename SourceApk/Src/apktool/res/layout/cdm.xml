@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<merge n1:paddingBottom="@dimen/yn" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.tux.icon.TuxIconView n1:id="@id/ilz" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_margin="4.0dip" n1:contentDescription="close" c5j="sac" c66="sac" gdn="@raw/icon_x_mark" ggv="?a33" />
-    <X.031L n1:ellipsize="end" n1:id="@id/ilc" n1:layout_width="wrap_content" n1:layout_height="24.0dip" n1:text="@null" n1:paddingStart="@dimen/yd" n1:paddingEnd="@dimen/yd" n1:layout_marginEnd="@dimen/yn" c5d="sac" c5j="sac" c5s="1.0" gc9="tiny" gca="ufs" gcz="bkh" />
-    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/inr" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginStart="2.0dip" c5k="@id/ilz" c5s="0.0" c62="sac" c66="sac" c67="0.0" c6_="wrap">
-        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/ink" n1:layout_width="15.0dip" n1:layout_height="15.0dip" n1:contentDescription="avatar" c5d="sac" c62="sac" c66="sac" />
-        <com.bytedance.tux.input.TuxTextView n1:textColor="?a31" n1:ellipsize="end" n1:id="@id/inq" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="@dimen/y8" c5d="@id/ink" c5j="sac" c5s="0.0" c61="@id/ink" c66="@id/ink" c6_="wrap" gcz="bka" />
+<merge n1:paddingBottom="@dimen/yn" n1:layout_width="fill_parent" n1:layout_height="wrap_content"
+  xmlns:n1="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.bytedance.tux.icon.TuxIconView n1:id="@id/ilz" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_margin="4.0dip" n1:contentDescription="close" app:c5j="sac" app:c66="sac" app:gdn="@raw/icon_x_mark" app:ggv="?a33" />
+    <X.031L n1:ellipsize="end" n1:id="@id/ilc" n1:layout_width="wrap_content" n1:layout_height="24.0dip" n1:text="@null" n1:paddingStart="@dimen/yd" n1:paddingEnd="@dimen/yd" n1:layout_marginEnd="@dimen/yn" app:c5d="sac" app:c5j="sac" app:c5s="1.0" app:gc9="tiny" app:gca="ufs" app:gcz="bkh" />
+    <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/inr" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" n1:layout_marginStart="2.0dip" app:c5k="@id/ilz" app:c5s="0.0" app:c62="sac" app:c66="sac" app:c67="0.0" app:c6_="wrap">
+        <com.bytedance.lighten.loader.SmartImageView n1:id="@id/ink" n1:layout_width="15.0dip" n1:layout_height="15.0dip" n1:contentDescription="avatar" app:c5d="sac" app:c62="sac" app:c66="sac" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a31" n1:ellipsize="end" n1:id="@id/inq" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_marginStart="@dimen/y8" app:c5d="@id/ink" app:c5j="sac" app:c5s="0.0" app:c61="@id/ink" app:c66="@id/ink" app:c6_="wrap" app:gcz="bka" />
     </androidx.constraintlayout.widget.ConstraintLayout>
-    <LinearLayout n1:orientation="horizontal" n1:id="@id/inm" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/yn" n1:layout_marginEnd="@dimen/yn" c5d="sac" c5k="@id/ilc" c5s="0.0" c62="sac" c65="@id/inr" />
+    <LinearLayout n1:orientation="horizontal" n1:id="@id/inm" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/yn" n1:layout_marginEnd="@dimen/yn" app:c5d="sac" app:c5k="@id/ilc" app:c5s="0.0" app:c62="sac" app:c65="@id/inr" />
 </merge>

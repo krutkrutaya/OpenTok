@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:theme="@style/yz" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
+<FrameLayout n1:theme="@style/yz" n1:layout_width="fill_parent" n1:layout_height="fill_parent"
+  xmlns:n1="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
     <X.02Kn n1:layout_width="fill_parent" n1:layout_height="fill_parent">
         <View n1:id="@id/z77" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:soundEffectsEnabled="false" n1:importantForAccessibility="no" />
         <FrameLayout n1:layout_gravity="bottom" n1:id="@id/z3n" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
@@ -14,9 +14,9 @@
                     <LinearLayout n1:orientation="vertical" n1:id="@id/mp3" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
                         <LinearLayout n1:orientation="horizontal" n1:id="@id/z6v" n1:paddingTop="4.0dip" n1:paddingBottom="4.0dip" n1:layout_width="fill_parent" n1:layout_height="44.0dip" n1:paddingStart="8.0dip" n1:paddingEnd="8.0dip">
                             <FrameLayout n1:id="@id/z6c" n1:layout_width="@dimen/ap0" n1:layout_height="36.0dip" n1:contentDescription="@null">
-                                <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:layout_width="22.0dip" n1:layout_height="22.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_magnifying_glass" ggv="?a0p" />
+                                <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:layout_width="22.0dip" n1:layout_height="22.0dip" n1:importantForAccessibility="no" app:gdn="@raw/icon_magnifying_glass" app:ggv="?a0p" />
                             </FrameLayout>
-                            <com.ss.android.ugc.tools.view.style.StyleTabLayout n1:id="@id/z6t" n1:layout_width="0.0dip" n1:layout_height="36.0dip" n1:layout_weight="1.0" g14="ff8" g1e="0.0dip" g1g="@dimen/ap0" g1h="@dimen/ap0" g1i="wqy" g1l="0.0dip" g1m="0.0dip" />
+                            <com.ss.android.ugc.tools.view.style.StyleTabLayout n1:id="@id/z6t" n1:layout_width="0.0dip" n1:layout_height="36.0dip" n1:layout_weight="1.0" app:g14="ff8" app:g1e="0.0dip" app:g1g="@dimen/ap0" app:g1h="@dimen/ap0" app:g1i="wqy" app:g1l="0.0dip" app:g1m="0.0dip" />
                         </LinearLayout>
                         <com.ss.android.ugc.tools.infosticker.view.internal.main.InfoSafeSwipeViewPager n1:id="@id/mpt" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
                     </LinearLayout>

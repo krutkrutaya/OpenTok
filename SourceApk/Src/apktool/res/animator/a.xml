@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<selector xmlns="">
-    <item n1:state_enabled="true" fzl="true" fzm="false"
+<selector xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item n1:state_enabled="true" app:fzl="true" app:fzm="false"
       xmlns:n1="http://schemas.android.com/apk/res/android">
         <objectAnimator n1:duration="@integer/ag" n1:valueTo="0.0dip" n1:valueType="floatType" n1:propertyName="elevation" />
     </item>

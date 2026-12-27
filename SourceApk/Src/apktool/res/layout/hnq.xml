@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <View n1:id="@id/top_overlay" n1:background="@color/a6j" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="167.0dip" c5j="sac" c62="sac" c66="sac" />
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent"
+  xmlns:n1="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View n1:id="@id/top_overlay" n1:background="@color/a6j" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="167.0dip" app:c5j="sac" app:c62="sac" app:c66="sac" />
     <View n1:layout_gravity="bottom" n1:id="@id/e6z" n1:background="@color/a6j" n1:visibility="invisible" n1:layout_width="fill_parent" n1:layout_height="307.0dip" />
     <FrameLayout n1:layout_gravity="bottom" n1:id="@id/lcn" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="325.0dip">
         <LinearLayout n1:layout_gravity="center|bottom" n1:orientation="vertical" n1:id="@id/jkn" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content">

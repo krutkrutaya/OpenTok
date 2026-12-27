@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
+<RelativeLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent"
+  xmlns:n1="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
     <RelativeLayout n1:orientation="horizontal" n1:id="@id/sma" n1:clipChildren="false" n1:layout_width="wrap_content" n1:layout_height="44.0dip">
         <androidx.constraintlayout.widget.ConstraintLayout n1:id="@id/ugl" n1:layout_width="44.0dip" n1:layout_height="44.0dip" n1:layout_alignParentTop="true" n1:contentDescription="Privacy Setting" n1:layout_marginEnd="10.0dip" n1:layout_alignParentEnd="true">
-            <LinearLayout n1:id="@id/ugk" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:scaleType="centerCrop" n1:layout_centerInParent="true" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+            <LinearLayout n1:id="@id/ugk" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:scaleType="centerCrop" n1:layout_centerInParent="true" app:c5d="sac" app:c5j="sac" app:c62="sac" app:c66="sac" />
         </androidx.constraintlayout.widget.ConstraintLayout>
         <androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="44.0dip" n1:layout_height="44.0dip" n1:layout_alignTop="@id/ugl" n1:contentDescription="Send to DM" n1:layout_toStartOf="@id/ugl">
-            <LinearLayout n1:id="@id/xsb" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:scaleType="centerCrop" n1:layout_centerInParent="true" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+            <LinearLayout n1:id="@id/xsb" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:scaleType="centerCrop" n1:layout_centerInParent="true" app:c5d="sac" app:c5j="sac" app:c62="sac" app:c66="sac" />
         </androidx.constraintlayout.widget.ConstraintLayout>
     </RelativeLayout>
     <LinearLayout n1:id="@id/smb" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_alignTop="@id/snl" n1:layout_alignBottom="@id/snl" n1:layout_alignParentStart="true" />
-    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/tool_bar_slide_guide_tv" n1:background="?a0j" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="58.0dip" n1:text="@null" n1:layout_above="@id/snl" gcz="bke" />
+    <com.bytedance.tux.input.TuxTextView n1:textColor="?f6" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/tool_bar_slide_guide_tv" n1:background="?a0j" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="58.0dip" n1:text="@null" n1:layout_above="@id/snl" app:gcz="bke" />
     <HorizontalScrollView n1:id="@id/snl" n1:scrollbars="none" n1:fadingEdge="horizontal" n1:fadingEdgeLength="44.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_alignParentBottom="true" n1:requiresFadingEdge="horizontal" n1:layout_toEndOf="@id/smb">
         <LinearLayout n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="fill_parent">
             <FrameLayout n1:id="@id/ybg" n1:layout_width="8.0dip" n1:layout_height="fill_parent" />

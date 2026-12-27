@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<X.11sf n1:orientation="horizontal" n1:id="@id/tjk" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.033c n1:id="@id/tjf" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" c5e="sac" c5j="sac" c62="sac" />
+<X.11sf n1:orientation="horizontal" n1:id="@id/tjk" n1:layout_width="fill_parent" n1:layout_height="wrap_content"
+  xmlns:n1="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <X.033c n1:id="@id/tjf" n1:layout_width="fill_parent" n1:layout_height="wrap_content" app:c5d="sac" app:c5e="sac" app:c5j="sac" app:c62="sac" />
     <FrameLayout n1:id="@id/tjl" n1:layout_width="75.0dip" n1:layout_height="fill_parent">
-        <X.0BAq n1:textColor="?a33" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/view_on_map" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bk_" gdp="@raw/icon_chevron_right_slim_thin_ltr" gds="14.399994dip" gdv="2.8299866dip" ge5="7.1999817dip" ggx="?a33" />
+        <X.0BAq n1:textColor="?a33" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/view_on_map" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" app:gcz="bk_" app:gdp="@raw/icon_chevron_right_slim_thin_ltr" app:gds="14.399994dip" app:gdv="2.8299866dip" app:ge5="7.1999817dip" app:ggx="?a33" />
     </FrameLayout>
 </X.11sf>

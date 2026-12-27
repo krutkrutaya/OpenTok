@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
+<androidx.constraintlayout.widget.ConstraintLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent"
+  xmlns:n1="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
     <androidx.appcompat.widget.LinearLayoutCompat n1:orientation="vertical" n1:background="?es" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
         <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="175.0">
             <View n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="35.0" />
@@ -9,10 +9,10 @@
         <FrameLayout n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="507.0">
             <X.0LfG n1:id="@id/f3s" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
             <FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layoutDirection="ltr">
-                <ImageView n1:layout_gravity="start|top" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_margin="24.0dip" fx5="@drawable/etb" />
-                <ImageView n1:layout_gravity="end|top" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_margin="24.0dip" fx5="@drawable/etd" />
-                <ImageView n1:layout_gravity="start|bottom" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_margin="24.0dip" fx5="@drawable/eta" />
-                <ImageView n1:layout_gravity="end|bottom" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_margin="24.0dip" fx5="@drawable/etc" />
+                <ImageView n1:layout_gravity="start|top" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_margin="24.0dip" app:fx5="@drawable/etb" />
+                <ImageView n1:layout_gravity="end|top" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_margin="24.0dip" app:fx5="@drawable/etd" />
+                <ImageView n1:layout_gravity="start|bottom" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_margin="24.0dip" app:fx5="@drawable/eta" />
+                <ImageView n1:layout_gravity="end|bottom" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_margin="24.0dip" app:fx5="@drawable/etc" />
             </FrameLayout>
         </FrameLayout>
         <RelativeLayout n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="156.0">
@@ -21,5 +21,5 @@
         </RelativeLayout>
         <View n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="34.0" />
     </androidx.appcompat.widget.LinearLayoutCompat>
-    <X.01de n1:layout_gravity="center" n1:id="@id/ttlive_kyc_card_flip_lottie_view" n1:visibility="gone" n1:layout_width="247.0dip" n1:layout_height="500.0dip" n1:scaleType="centerCrop" c5d="sac" c5w="sac" c60="sac" c66="sac" fc2="false" />
+    <X.01de n1:layout_gravity="center" n1:id="@id/ttlive_kyc_card_flip_lottie_view" n1:visibility="gone" n1:layout_width="247.0dip" n1:layout_height="500.0dip" n1:scaleType="centerCrop" app:c5d="sac" app:c5w="sac" app:c60="sac" app:c66="sac" app:fc2="false" />
 </androidx.constraintlayout.widget.ConstraintLayout>

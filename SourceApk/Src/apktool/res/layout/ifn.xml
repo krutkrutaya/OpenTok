@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<X.02Kn n1:id="@id/hff" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.033v n1:id="@id/hfe" n1:background="@null" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:elevation="0.0dip" bu3="0.0dip" c89="false">
-        <LinearLayout n1:orientation="vertical" n1:paddingTop="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c7g="wpw">
+<X.02Kn n1:id="@id/hff" n1:layout_width="fill_parent" n1:layout_height="fill_parent"
+  xmlns:n1="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <X.033v n1:id="@id/hfe" n1:background="@null" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:elevation="0.0dip" app:bu3="0.0dip" app:c89="false">
+        <LinearLayout n1:orientation="vertical" n1:paddingTop="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" app:c7g="wpw">
             <FrameLayout n1:id="@id/hfd" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="16.0dip" n1:layout_marginRight="16.0dip" n1:layout_marginBottom="16.0dip" n1:layout_marginHorizontal="16.0dip" />
             <X.030i n1:textColor="?fan" n1:id="@id/hfm" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" n1:layout_marginStart="20.0dip" style="@style/a_h" />
             <FrameLayout n1:id="@id/hfl" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="16.0dip" n1:layout_marginBottom="20.0dip" />

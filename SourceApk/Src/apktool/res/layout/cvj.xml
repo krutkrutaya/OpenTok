@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:id="@id/fim" n1:background="?a0z" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:splitMotionEvents="false" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
+<FrameLayout n1:id="@id/fim" n1:background="?a0z" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:splitMotionEvents="false"
+  xmlns:n1="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
     <FrameLayout n1:id="@id/fin" n1:clipChildren="false" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
         <com.bytedance.lighten.loader.SmartImageView n1:id="@id/fj0" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:alpha="0.0" n1:importantForAccessibility="no" />
         <com.bytedance.lighten.loader.SmartImageView n1:id="@id/fj1" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:alpha="0.0" n1:importantForAccessibility="no" />
@@ -20,12 +20,12 @@
                                 <LinearLayout n1:orientation="vertical" n1:id="@id/top_floating_notice" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
                                 <LinearLayout n1:layout_gravity="end" n1:orientation="vertical" n1:id="@id/unread_tips_container" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip">
                                     <LinearLayout n1:gravity="center_horizontal" n1:layout_gravity="end" n1:orientation="horizontal" n1:id="@id/unread_mention_tips" n1:padding="8.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_margin="@dimen/wb" n1:elevation="8.0dip">
-                                        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:importantForAccessibility="no" gdn="@raw/icon_chevron_up_double_fill" gdq="12.0dip" ge3="12.0dip" ggv="?a3_" />
-                                        <com.bytedance.tux.input.TuxTextView n1:textColor="?a3_" n1:layout_gravity="center_vertical" n1:id="@id/unread_mention_count" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="2.0dip" gcz="bke" />
+                                        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:importantForAccessibility="no" app:gdn="@raw/icon_chevron_up_double_fill" app:gdq="12.0dip" app:ge3="12.0dip" app:ggv="?a3_" />
+                                        <com.bytedance.tux.input.TuxTextView n1:textColor="?a3_" n1:layout_gravity="center_vertical" n1:id="@id/unread_mention_count" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="2.0dip" app:gcz="bke" />
                                     </LinearLayout>
                                     <LinearLayout n1:gravity="center_horizontal" n1:layout_gravity="end" n1:orientation="horizontal" n1:id="@id/unread_message_tips" n1:padding="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="8.0dip" n1:layout_marginTop="8.0dip" n1:layout_marginRight="8.0dip" n1:layout_marginBottom="12.0dip" n1:elevation="8.0dip">
-                                        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:importantForAccessibility="no" gdn="@raw/icon_chevron_up_double_fill" gdq="12.0dip" ge3="12.0dip" ggv="?a3_" />
-                                        <com.bytedance.tux.input.TuxTextView n1:textColor="?a3_" n1:layout_gravity="center_vertical" n1:id="@id/unread_message_count" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="2.0dip" gcz="bke" />
+                                        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center_vertical" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:importantForAccessibility="no" app:gdn="@raw/icon_chevron_up_double_fill" app:gdq="12.0dip" app:ge3="12.0dip" app:ggv="?a3_" />
+                                        <com.bytedance.tux.input.TuxTextView n1:textColor="?a3_" n1:layout_gravity="center_vertical" n1:id="@id/unread_message_count" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginStart="2.0dip" app:gcz="bke" />
                                     </LinearLayout>
                                 </LinearLayout>
                             </LinearLayout>
