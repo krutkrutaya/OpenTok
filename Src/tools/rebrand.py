@@ -42,6 +42,8 @@ SUBSTITUTIONS = [
 
 CONST = re.compile(r'const-string (v\d+|p\d+), "([^"]*)"')
 INVOKE = re.compile(r'invoke-static \{([^}]+)\}, Lcom/vapro/vae/stringfog/StringFogRuntime;->decrypt')
+# Helper pattern: La/c;->a(String payload, String key, String "aes", StringBuilder, String suffix)
+HELPER = re.compile(r'invoke-static \{([^}]+)\}, La/c;->a\(')
 
 
 def encipher(mode, text, key):
@@ -64,12 +66,20 @@ def process_file(path, dry_run):
             continue
         mi = INVOKE.search(t)
         if not mi:
-            continue
-        args = [a.strip() for a in mi.group(1).split(",")]
-        if len(args) != 3:
-            continue
-        payload = regs.get(args[0])
-        key = regs.get(args[1])
+            mh = HELPER.search(t)
+            if not mh:
+                continue
+            args = [a.strip() for a in mh.group(1).split(",")]
+            if len(args) < 2:
+                continue
+            payload = regs.get(args[0])
+            key = regs.get(args[1])
+        else:
+            args = [a.strip() for a in mi.group(1).split(",")]
+            if len(args) != 3:
+                continue
+            payload = regs.get(args[0])
+            key = regs.get(args[1])
         if not payload or not key:
             continue
         try:
