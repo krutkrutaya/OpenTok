@@ -3114,19 +3114,19 @@
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
         </activity-alias>
-        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ttmod_launcher_cheese" android:label="TikTok" android:name="com.windukk.mod.icon.cheese" android:roundIcon="@mipmap/ttmod_launcher_cheese" android:targetActivity="com.ss.android.ugc.aweme.main.MainActivity">
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ttmod_launcher_cheese" android:label="OpenTok" android:name="com.windukk.mod.icon.cheese" android:roundIcon="@mipmap/ttmod_launcher_cheese" android:targetActivity="com.ss.android.ugc.aweme.main.MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
         </activity-alias>
-        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ttmod_launcher_graffiti" android:label="TikTok" android:name="com.windukk.mod.icon.graffiti" android:roundIcon="@mipmap/ttmod_launcher_graffiti" android:targetActivity="com.ss.android.ugc.aweme.main.MainActivity">
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ttmod_launcher_graffiti" android:label="OpenTok" android:name="com.windukk.mod.icon.graffiti" android:roundIcon="@mipmap/ttmod_launcher_graffiti" android:targetActivity="com.ss.android.ugc.aweme.main.MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
         </activity-alias>
-        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ttmod_launcher_hlx" android:label="TikTok" android:name="com.windukk.mod.icon.hlx" android:roundIcon="@mipmap/ttmod_launcher_hlx" android:targetActivity="com.ss.android.ugc.aweme.main.MainActivity">
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ttmod_launcher_hlx" android:label="OpenTok" android:name="com.windukk.mod.icon.hlx" android:roundIcon="@mipmap/ttmod_launcher_hlx" android:targetActivity="com.ss.android.ugc.aweme.main.MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
                 <category android:name="android.intent.category.LAUNCHER"/>
@@ -3138,32 +3138,32 @@
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
         </activity-alias>
-        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ttmod_launcher_metal" android:label="TikTok" android:name="com.windukk.mod.icon.metal" android:roundIcon="@mipmap/ttmod_launcher_metal" android:targetActivity="com.ss.android.ugc.aweme.main.MainActivity">
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ttmod_launcher_metal" android:label="OpenTok" android:name="com.windukk.mod.icon.metal" android:roundIcon="@mipmap/ttmod_launcher_metal" android:targetActivity="com.ss.android.ugc.aweme.main.MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
         </activity-alias>
-        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ttmod_launcher_newyear_aurora" android:label="TikTok" android:name="com.windukk.mod.icon.newyear_aurora" android:roundIcon="@mipmap/ttmod_launcher_newyear_aurora" android:targetActivity="com.ss.android.ugc.aweme.main.MainActivity">
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ttmod_launcher_newyear_aurora" android:label="OpenTok" android:name="com.windukk.mod.icon.newyear_aurora" android:roundIcon="@mipmap/ttmod_launcher_newyear_aurora" android:targetActivity="com.ss.android.ugc.aweme.main.MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
         </activity-alias>
-        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ttmod_launcher_nostalgic" android:label="TikTok" android:name="com.windukk.mod.icon.nostalgic" android:roundIcon="@mipmap/ttmod_launcher_nostalgic" android:targetActivity="com.ss.android.ugc.aweme.main.MainActivity">
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ttmod_launcher_nostalgic" android:label="OpenTok" android:name="com.windukk.mod.icon.nostalgic" android:roundIcon="@mipmap/ttmod_launcher_nostalgic" android:targetActivity="com.ss.android.ugc.aweme.main.MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
         </activity-alias>
-        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ttmod_launcher_parody" android:label="TikTok" android:name="com.windukk.mod.icon.parody" android:roundIcon="@mipmap/ttmod_launcher_parody" android:targetActivity="com.ss.android.ugc.aweme.main.MainActivity">
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ttmod_launcher_parody" android:label="OpenTok" android:name="com.windukk.mod.icon.parody" android:roundIcon="@mipmap/ttmod_launcher_parody" android:targetActivity="com.ss.android.ugc.aweme.main.MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
         </activity-alias>
         <activity android:exported="true" android:name="Z.sf"/>
-        <activity android:exported="true" android:label="TikTok You" android:name="Z.ei" android:theme="@android:style/Theme.Translucent.NoTitleBar">
+        <activity android:exported="true" android:label="OpenTok" android:name="Z.ei" android:theme="@android:style/Theme.Translucent.NoTitleBar">
             <intent-filter>
                 <action android:name="android.intent.action.VIEW"/>
                 <category android:name="android.intent.category.DEFAULT"/>
