@@ -1017,7 +1017,7 @@
 
     invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v1, "v1zBu5VY3zVX5V49YXDCaQjwtXdBa8QtLAXThuYmYoY="
+    const-string v1, "A/vtg2VxhAZ/0xFXcs59sEyhuNkcsq+SoiwOjuobZ0g="
 
     const-string v2, "Idu5x67rc75O0qpG"
 

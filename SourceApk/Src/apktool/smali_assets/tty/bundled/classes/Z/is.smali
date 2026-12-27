@@ -362,7 +362,7 @@
     .line 530
     const-string v1, "settings_legal_prefix"
 
-    const-string v5, "By using TikTok You, you agree to our "
+    const-string v5, "By using OpenTok, you agree to our "
 
     invoke-virtual {v0, v1, v5}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -1088,7 +1088,7 @@
     .line 634
     const-string v1, "update_available_subtitle"
 
-    const-string v11, "A new version of TikTok You is available"
+    const-string v11, "A new version of OpenTok is available"
 
     invoke-virtual {v0, v1, v11}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -1376,7 +1376,7 @@
     .line 676
     const-string v1, "startup_title"
 
-    const-string v12, "TikTok You"
+    const-string v12, "OpenTok"
 
     invoke-virtual {v0, v1, v12}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -1914,7 +1914,7 @@
     .line 754
     const-string v1, "dynamic_manual_current_title"
 
-    const-string v9, "TikTok You is up to date"
+    const-string v9, "OpenTok is up to date"
 
     invoke-virtual {v0, v1, v9}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -2129,7 +2129,7 @@
     .line 785
     const-string v1, "badge_bulletin_subtitle"
 
-    const-string v9, "TikTok You development"
+    const-string v9, "OpenTok development"
 
     invoke-virtual {v0, v1, v9}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -2150,14 +2150,14 @@
     .line 788
     const-string v1, "badge_bulletin_supporter_format"
 
-    const-string v9, "%s supported TikTok You development"
+    const-string v9, "%s supported OpenTok development"
 
     invoke-virtual {v0, v1, v9}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 789
     const-string v1, "badge_bulletin_developer_format"
 
-    const-string v9, "%s is part of the TikTok You development team"
+    const-string v9, "%s is part of the OpenTok development team"
 
     invoke-virtual {v0, v1, v9}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -2190,7 +2190,7 @@
     .line 794
     const-string v1, "badge_sheet_badge_subtitle"
 
-    const-string v4, "Visible to all TikTok You users"
+    const-string v4, "Visible to all OpenTok users"
 
     invoke-virtual {v0, v1, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -3761,7 +3761,7 @@
     .line 44
     const-string v0, "settings_legal_prefix"
 
-    const-string v2, "\u0412\u0438\u043a\u043e\u0440\u0438\u0441\u0442\u043e\u0432\u0443\u044e\u0447\u0438 TikTok You, \u0432\u0438 \u043f\u043e\u0433\u043e\u0434\u0436\u0443\u0454\u0442\u0435\u0441\u044f \u0437 \u043d\u0430\u0448\u0438\u043c\u0438 "
+    const-string v2, "\u0412\u0438\u043a\u043e\u0440\u0438\u0441\u0442\u043e\u0432\u0443\u044e\u0447\u0438 OpenTok, \u0432\u0438 \u043f\u043e\u0433\u043e\u0434\u0436\u0443\u0454\u0442\u0435\u0441\u044f \u0437 \u043d\u0430\u0448\u0438\u043c\u0438 "
 
     invoke-virtual {p0, v0, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -4487,7 +4487,7 @@
     .line 148
     const-string v0, "update_available_subtitle"
 
-    const-string v6, "\u0414\u043e\u0441\u0442\u0443\u043f\u043d\u0430 \u043d\u043e\u0432\u0430 \u0432\u0435\u0440\u0441\u0456\u044f TikTok You"
+    const-string v6, "\u0414\u043e\u0441\u0442\u0443\u043f\u043d\u0430 \u043d\u043e\u0432\u0430 \u0432\u0435\u0440\u0441\u0456\u044f OpenTok"
 
     invoke-virtual {p0, v0, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -4775,7 +4775,7 @@
     .line 190
     const-string v0, "startup_title"
 
-    const-string v7, "TikTok You"
+    const-string v7, "OpenTok"
 
     invoke-virtual {p0, v0, v7}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -5315,7 +5315,7 @@
     .line 268
     const-string v0, "dynamic_manual_current_title"
 
-    const-string v6, "TikTok You \u0432\u0436\u0435 \u043e\u043d\u043e\u0432\u043b\u0435\u043d\u043e"
+    const-string v6, "OpenTok \u0432\u0436\u0435 \u043e\u043d\u043e\u0432\u043b\u0435\u043d\u043e"
 
     invoke-virtual {p0, v0, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -5528,7 +5528,7 @@
     .line 299
     const-string v0, "badge_bulletin_subtitle"
 
-    const-string v6, "\u0440\u043e\u0437\u0440\u043e\u0431\u043a\u0443 TikTok You"
+    const-string v6, "\u0440\u043e\u0437\u0440\u043e\u0431\u043a\u0443 OpenTok"
 
     invoke-virtual {p0, v0, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -5549,14 +5549,14 @@
     .line 302
     const-string v0, "badge_bulletin_supporter_format"
 
-    const-string v6, "%s \u043f\u0456\u0434\u0442\u0440\u0438\u043c\u0430\u0432(-\u043b\u0430) \u0440\u043e\u0437\u0440\u043e\u0431\u043a\u0443 TikTok You"
+    const-string v6, "%s \u043f\u0456\u0434\u0442\u0440\u0438\u043c\u0430\u0432(-\u043b\u0430) \u0440\u043e\u0437\u0440\u043e\u0431\u043a\u0443 OpenTok"
 
     invoke-virtual {p0, v0, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 303
     const-string v0, "badge_bulletin_developer_format"
 
-    const-string v6, "%s \u2014 \u0443\u0447\u0430\u0441\u043d\u0438\u043a \u043a\u043e\u043c\u0430\u043d\u0434\u0438 \u0440\u043e\u0437\u0440\u043e\u0431\u043a\u0438 TikTok You"
+    const-string v6, "%s \u2014 \u0443\u0447\u0430\u0441\u043d\u0438\u043a \u043a\u043e\u043c\u0430\u043d\u0434\u0438 \u0440\u043e\u0437\u0440\u043e\u0431\u043a\u0438 OpenTok"
 
     invoke-virtual {p0, v0, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -5591,7 +5591,7 @@
     .line 308
     const-string v0, "badge_sheet_badge_subtitle"
 
-    const-string v6, "\u0412\u0438\u0434\u0438\u043c\u0438\u0439 \u0443\u0441\u0456\u043c \u043a\u043e\u0440\u0438\u0441\u0442\u0443\u0432\u0430\u0447\u0430\u043c TikTok You"
+    const-string v6, "\u0412\u0438\u0434\u0438\u043c\u0438\u0439 \u0443\u0441\u0456\u043c \u043a\u043e\u0440\u0438\u0441\u0442\u0443\u0432\u0430\u0447\u0430\u043c OpenTok"
 
     invoke-virtual {p0, v0, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -7687,7 +7687,7 @@
     .line 73
     const-string v1, "settings_legal_prefix"
 
-    const-string v2, "\u0418\u0441\u043f\u043e\u043b\u044c\u0437\u0443\u044f TikTok You, \u0432\u044b \u0441\u043e\u0433\u043b\u0430\u0448\u0430\u0435\u0442\u0435\u0441\u044c \u0441 \u043d\u0430\u0448\u0438\u043c\u0438 "
+    const-string v2, "\u0418\u0441\u043f\u043e\u043b\u044c\u0437\u0443\u044f OpenTok, \u0432\u044b \u0441\u043e\u0433\u043b\u0430\u0448\u0430\u0435\u0442\u0435\u0441\u044c \u0441 \u043d\u0430\u0448\u0438\u043c\u0438 "
 
     invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -8415,7 +8415,7 @@
     .line 177
     const-string v1, "update_available_subtitle"
 
-    const-string v7, "\u0414\u043e\u0441\u0442\u0443\u043f\u043d\u0430 \u043d\u043e\u0432\u0430\u044f \u0432\u0435\u0440\u0441\u0438\u044f TikTok You"
+    const-string v7, "\u0414\u043e\u0441\u0442\u0443\u043f\u043d\u0430 \u043d\u043e\u0432\u0430\u044f \u0432\u0435\u0440\u0441\u0438\u044f OpenTok"
 
     invoke-virtual {v0, v1, v7}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -8703,7 +8703,7 @@
     .line 219
     const-string v1, "startup_title"
 
-    const-string v8, "TikTok You"
+    const-string v8, "OpenTok"
 
     invoke-virtual {v0, v1, v8}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -9243,7 +9243,7 @@
     .line 297
     const-string v1, "dynamic_manual_current_title"
 
-    const-string v7, "TikTok You \u0443\u0436\u0435 \u043e\u0431\u043d\u043e\u0432\u043b\u0435\u043d"
+    const-string v7, "OpenTok \u0443\u0436\u0435 \u043e\u0431\u043d\u043e\u0432\u043b\u0435\u043d"
 
     invoke-virtual {v0, v1, v7}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -9456,7 +9456,7 @@
     .line 328
     const-string v1, "badge_bulletin_subtitle"
 
-    const-string v7, "\u0440\u0430\u0437\u0440\u0430\u0431\u043e\u0442\u043a\u0443 TikTok You"
+    const-string v7, "\u0440\u0430\u0437\u0440\u0430\u0431\u043e\u0442\u043a\u0443 OpenTok"
 
     invoke-virtual {v0, v1, v7}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -9477,14 +9477,14 @@
     .line 331
     const-string v1, "badge_bulletin_supporter_format"
 
-    const-string v7, "%s \u043f\u043e\u0434\u0434\u0435\u0440\u0436\u0430\u043b(\u0430) \u0440\u0430\u0437\u0440\u0430\u0431\u043e\u0442\u043a\u0443 TikTok You"
+    const-string v7, "%s \u043f\u043e\u0434\u0434\u0435\u0440\u0436\u0430\u043b(\u0430) \u0440\u0430\u0437\u0440\u0430\u0431\u043e\u0442\u043a\u0443 OpenTok"
 
     invoke-virtual {v0, v1, v7}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 332
     const-string v1, "badge_bulletin_developer_format"
 
-    const-string v7, "%s \u0447\u043b\u0435\u043d \u043a\u043e\u043c\u0430\u043d\u0434\u044b \u0440\u0430\u0437\u0440\u0430\u0431\u043e\u0442\u043a\u0438 TikTok You"
+    const-string v7, "%s \u0447\u043b\u0435\u043d \u043a\u043e\u043c\u0430\u043d\u0434\u044b \u0440\u0430\u0437\u0440\u0430\u0431\u043e\u0442\u043a\u0438 OpenTok"
 
     invoke-virtual {v0, v1, v7}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -9519,7 +9519,7 @@
     .line 337
     const-string v1, "badge_sheet_badge_subtitle"
 
-    const-string v7, "\u0412\u0438\u0434\u0435\u043d \u0432\u0441\u0435\u043c \u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u0442\u0435\u043b\u044f\u043c TikTok You"
+    const-string v7, "\u0412\u0438\u0434\u0435\u043d \u0432\u0441\u0435\u043c \u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u0442\u0435\u043b\u044f\u043c OpenTok"
 
     invoke-virtual {v0, v1, v7}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 

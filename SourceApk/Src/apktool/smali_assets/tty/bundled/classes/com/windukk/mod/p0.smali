@@ -221,7 +221,7 @@
 
     invoke-direct {v1, p0}, Lcom/windukk/mod/p0$$ExternalSyntheticLambda1;-><init>(Lcom/windukk/mod/p0;)V
 
-    const-string v3, "+M7Xh0t83pxB0Vr9Q5GZfyIW2vai6ktSz8HLwAgSrR6KpgUqjAOUwsidQ9eVWf71"
+    const-string v3, "33f3bAdlwlq1QeYqcRzOwLN3qNBCH9UN2VsAVtKLVnQ="
 
     const-string v4, "tNiHtWLtPmygeOC0"
 
@@ -942,7 +942,7 @@
 
     const-string v3, "aes"
 
-    const-string v4, "NFVBVHClf21RJMaiREDMo7b4HLHEsro2ox4T+mKgKUy7fldPCvB5m/vxnzPvloG2"
+    const-string v4, "sLrL5WV/JuSMA40QCZZn2Vuif+sOjs3J0NQJPAUiz6diM5ai/9cjZAnRcHl3/Xvi"
 
     invoke-static {v4, v2, v3}, Lcom/vapro/vae/stringfog/StringFogRuntime;->decrypt(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 

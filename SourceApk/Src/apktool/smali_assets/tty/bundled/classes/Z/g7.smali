@@ -335,7 +335,7 @@
     .line 93
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string v3, "ttmod_logs_"
+    const-string v3, "opentok_logs_"
 
     invoke-direct {v0, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -531,7 +531,7 @@
     if-lt v0, v1, :cond_4
 
     .line 121
-    const-string v0, "/TikTokYou/"
+    const-string v0, "/OpenTok/"
 
     new-instance v1, Landroid/content/ContentValues;
 
@@ -558,7 +558,7 @@
 
     move-result-object p3
 
-    const-string v5, "/TikTokYou"
+    const-string v5, "/OpenTok"
 
     invoke-virtual {p3, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -808,7 +808,7 @@
     :cond_5
     new-instance p0, Ljava/io/File;
 
-    const-string v0, "TikTokYou"
+    const-string v0, "OpenTok"
 
     invoke-direct {p0, p3, v0}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
 
@@ -1635,7 +1635,7 @@
 
     new-instance v2, Ljava/lang/StringBuilder;
 
-    const-string v3, "ttmod_logs_"
+    const-string v3, "opentok_logs_"
 
     invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
