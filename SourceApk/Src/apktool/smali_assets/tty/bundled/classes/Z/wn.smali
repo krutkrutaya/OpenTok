@@ -13,7 +13,7 @@
 .method static constructor <clinit>()V
     .locals 4
 
-    const-string v0, "XdTJm2gqPIU6yyA3Mp+R17hlyr96ClYlxd99x6cm7vQ="
+    const-string v0, "VtKM4Q5FgKa++LR5y+KK7khLikptvx79PwjOJbyfjbs="
 
     const-string v1, "gVOSoSZV3dyBM3aX"
 
@@ -253,7 +253,7 @@
 
     move-result-object v0
 
-    const-string v1, "+nRi3mh5Z8HHMBA1Pu6uJ2TWM5Zornm9jPAUuJ+pVl4="
+    const-string v1, "oB6zZVzoh/o/e1ONWljA7QsxIwF/gaw3lcIKiUQ3YB8="
 
     const-string v2, "Jro98kP9Mh1g8La5"
 

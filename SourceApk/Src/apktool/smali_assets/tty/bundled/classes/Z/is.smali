@@ -1760,7 +1760,7 @@
     .line 732
     const-string v1, "dynamic_import_signed"
 
-    const-string v3, "Install .ttydyn"
+    const-string v3, "Install .otdyn"
 
     invoke-virtual {v0, v1, v3}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -2038,7 +2038,7 @@
     .line 772
     const-string v1, "dynamic_error_not_package"
 
-    const-string v6, "Open a mod update file \u2014 it has the .ttydyn extension."
+    const-string v6, "Open a mod update file \u2014 it has the .otdyn extension."
 
     invoke-virtual {v0, v1, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -5163,7 +5163,7 @@
     .line 246
     const-string v0, "dynamic_import_signed"
 
-    const-string v8, "\u0412\u0441\u0442\u0430\u043d\u043e\u0432\u0438\u0442\u0438 .ttydyn"
+    const-string v8, "\u0412\u0441\u0442\u0430\u043d\u043e\u0432\u0438\u0442\u0438 .otdyn"
 
     invoke-virtual {p0, v0, v8}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -5439,7 +5439,7 @@
     .line 286
     const-string v0, "dynamic_error_not_package"
 
-    const-string v4, "\u0412\u0456\u0434\u043a\u0440\u0438\u0439\u0442\u0435 \u0444\u0430\u0439\u043b \u043e\u043d\u043e\u0432\u043b\u0435\u043d\u043d\u044f \u043c\u043e\u0434\u0430 \u2014 \u0432\u0456\u043d \u043c\u0430\u0454 \u0440\u043e\u0437\u0448\u0438\u0440\u0435\u043d\u043d\u044f .ttydyn."
+    const-string v4, "\u0412\u0456\u0434\u043a\u0440\u0438\u0439\u0442\u0435 \u0444\u0430\u0439\u043b \u043e\u043d\u043e\u0432\u043b\u0435\u043d\u043d\u044f \u043c\u043e\u0434\u0430 \u2014 \u0432\u0456\u043d \u043c\u0430\u0454 \u0440\u043e\u0437\u0448\u0438\u0440\u0435\u043d\u043d\u044f .otdyn."
 
     invoke-virtual {p0, v0, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -9091,7 +9091,7 @@
     .line 275
     const-string v1, "dynamic_import_signed"
 
-    const-string v9, "\u0423\u0441\u0442\u0430\u043d\u043e\u0432\u0438\u0442\u044c .ttydyn"
+    const-string v9, "\u0423\u0441\u0442\u0430\u043d\u043e\u0432\u0438\u0442\u044c .otdyn"
 
     invoke-virtual {v0, v1, v9}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -9367,7 +9367,7 @@
     .line 315
     const-string v1, "dynamic_error_not_package"
 
-    const-string v5, "\u041e\u0442\u043a\u0440\u043e\u0439\u0442\u0435 \u0444\u0430\u0439\u043b \u043e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u044f \u043c\u043e\u0434\u0430 \u2014 \u0443 \u043d\u0435\u0433\u043e \u0440\u0430\u0441\u0448\u0438\u0440\u0435\u043d\u0438\u0435 .ttydyn."
+    const-string v5, "\u041e\u0442\u043a\u0440\u043e\u0439\u0442\u0435 \u0444\u0430\u0439\u043b \u043e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u044f \u043c\u043e\u0434\u0430 \u2014 \u0443 \u043d\u0435\u0433\u043e \u0440\u0430\u0441\u0448\u0438\u0440\u0435\u043d\u0438\u0435 .otdyn."
 
     invoke-virtual {v0, v1, v5}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 

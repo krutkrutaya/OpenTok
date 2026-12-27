@@ -279,7 +279,7 @@
     :goto_0
     new-instance v1, Ljava/io/File;
 
-    const-string v2, "tty_log_exports"
+    const-string v2, "ot_log_exports"
 
     invoke-direct {v1, v0, v2}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
 

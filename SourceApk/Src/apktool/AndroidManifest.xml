@@ -3172,11 +3172,11 @@
                 <data android:scheme="file"/>
                 <data android:mimeType="*/*"/>
                 <data android:host="*"/>
-                <data android:pathPattern=".*\\.ttydyn"/>
-                <data android:pathPattern=".*\\..*\\.ttydyn"/>
-                <data android:pathPattern=".*\\..*\\..*\\.ttydyn"/>
-                <data android:pathPattern=".*\\..*\\..*\\..*\\.ttydyn"/>
-                <data android:pathPattern=".*\\..*\\..*\\..*\\..*\\.ttydyn"/>
+                <data android:pathPattern=".*\\.otdyn"/>
+                <data android:pathPattern=".*\\..*\\.otdyn"/>
+                <data android:pathPattern=".*\\..*\\..*\\.otdyn"/>
+                <data android:pathPattern=".*\\..*\\..*\\..*\\.otdyn"/>
+                <data android:pathPattern=".*\\..*\\..*\\..*\\..*\\.otdyn"/>
             </intent-filter>
         </activity>
         <activity android:exported="false" android:name="Z.af"/>
