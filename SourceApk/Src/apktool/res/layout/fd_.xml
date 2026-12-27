@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:orientation="vertical" n1:id="@id/wzf" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
+<LinearLayout n1:orientation="vertical" n1:id="@id/wzf" n1:background="?cb" n1:layout_width="fill_parent" n1:layout_height="fill_parent"
+  xmlns:n1="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
     <FrameLayout n1:id="@id/ka0" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0">
         <X.02Kn n1:layout_width="fill_parent" n1:layout_height="fill_parent">
-            <X.033v n1:id="@id/wvc" n1:background="@null" n1:visibility="gone" n1:fadingEdge="none" n1:layout_width="fill_parent" n1:layout_height="wrap_content" bu3="0.0dip">
-                <LinearLayout n1:orientation="vertical" n1:id="@id/k2s" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c7g="wpw|j8t|yeu" />
+            <X.033v n1:id="@id/wvc" n1:background="@null" n1:visibility="gone" n1:fadingEdge="none" n1:layout_width="fill_parent" n1:layout_height="wrap_content" app:bu3="0.0dip">
+                <LinearLayout n1:orientation="vertical" n1:id="@id/k2s" n1:layout_width="fill_parent" n1:layout_height="wrap_content" app:c7g="wpw|j8t|yeu" />
             </X.033v>
-            <X.0REz n1:id="@id/vpj" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c53="@null">
+            <X.0REz n1:id="@id/vpj" n1:layout_width="fill_parent" n1:layout_height="fill_parent" app:c53="@null">
                 <FrameLayout n1:id="@id/vo4" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
                     <X.07ZM n1:layout_gravity="center" n1:id="@id/wwh" n1:layout_width="32.0dip" n1:layout_height="32.0dip" />
                     <X.0RF7 n1:id="@id/ovp" n1:paddingTop="8.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />

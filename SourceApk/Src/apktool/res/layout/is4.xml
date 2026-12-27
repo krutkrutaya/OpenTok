@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:background="?a11" n1:focusable="true" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:importantForAccessibility="noHideDescendants" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.02Ko n1:scrollbars="none" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:fillViewport="true" n1:overScrollMode="never" c5e="@id/y8g" c66="sac">
+<androidx.constraintlayout.widget.ConstraintLayout n1:background="?a11" n1:focusable="true" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:importantForAccessibility="noHideDescendants"
+  xmlns:n1="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <X.02Ko n1:scrollbars="none" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:fillViewport="true" n1:overScrollMode="never" app:c5e="@id/y8g" app:c66="sac">
         <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
             <View n1:background="?a1e" n1:layout_width="140.0dip" n1:layout_height="140.0dip" />
             <include layout="@layout/is3" />
@@ -13,5 +13,5 @@
             </LinearLayout>
         </LinearLayout>
     </X.02Ko>
-    <include n1:id="@id/y8g" n1:layout_width="fill_parent" n1:layout_height="wrap_content" c5d="sac" layout="@layout/irz" />
+    <include n1:id="@id/y8g" n1:layout_width="fill_parent" n1:layout_height="wrap_content" app:c5d="sac" layout="@layout/irz" />
 </androidx.constraintlayout.widget.ConstraintLayout>

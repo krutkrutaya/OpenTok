@@ -1,28 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:orientation="vertical" n1:background="?a11" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
+<LinearLayout n1:orientation="vertical" n1:background="?a11" n1:layout_width="fill_parent" n1:layout_height="wrap_content"
+  xmlns:n1="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
     <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/o9j" n1:paddingTop="16.0dip" n1:paddingBottom="8.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip">
-        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_weight="1.0" gcz="bjl" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@null" n1:layout_weight="1.0" app:gcz="bjl" />
     </LinearLayout>
     <LinearLayout n1:orientation="vertical" n1:background="?a11" n1:paddingTop="8.0dip" n1:paddingBottom="0.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="16.0dip" n1:paddingEnd="16.0dip">
         <LinearLayout n1:orientation="vertical" n1:id="@id/w4w" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
             <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/o9b" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="16.0dip">
-                <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tvOverallRating" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="4.0dip" gcz="bjh" />
-                <X.120e n1:id="@id/vcj" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="4.0dip" gfd="?ov" gfe="4.9" gff="?a1d" ght="16.0dip" ghu="2.0dip" />
-                <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/tvRatingSeparator" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="·" n1:layout_marginEnd="4.0dip" gcz="bkg" />
-                <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/tvReviewsNum" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="4.0dip" gcz="bk_" />
-                <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/tvGlobalReviews" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bk_" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tvOverallRating" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="4.0dip" app:gcz="bjh" />
+                <X.120e n1:id="@id/vcj" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="4.0dip" app:gfd="?ov" app:gfe="4.9" app:gff="?a1d" app:ght="16.0dip" app:ghu="2.0dip" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/tvRatingSeparator" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="·" n1:layout_marginEnd="4.0dip" app:gcz="bkg" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/tvReviewsNum" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginEnd="4.0dip" app:gcz="bk_" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:id="@id/tvGlobalReviews" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" app:gcz="bk_" />
             </LinearLayout>
         </LinearLayout>
         <LinearLayout n1:orientation="vertical" n1:id="@id/cb2" n1:background="?a11" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
             <LinearLayout n1:orientation="vertical" n1:id="@id/cb1" n1:background="@drawable/fnn" n1:padding="12.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="16.0dip">
                 <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="8.0dip">
-                    <com.bytedance.tux.icon.TuxIconView n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="8.0dip" gdn="@drawable/fnm" gdq="16.0dip" ge3="16.0dip" />
-                    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" gcz="bke" />
+                    <com.bytedance.tux.icon.TuxIconView n1:layout_width="16.0dip" n1:layout_height="16.0dip" n1:importantForAccessibility="no" n1:layout_marginEnd="8.0dip" app:gdn="@drawable/fnm" app:gdq="16.0dip" app:ge3="16.0dip" />
+                    <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="@null" app:gcz="bke" />
                 </LinearLayout>
-                <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tvAiSummary" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="8.0dip" gcz="bkc" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:id="@id/tvAiSummary" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="8.0dip" app:gcz="bkc" />
                 <X.0ahD n1:id="@id/cb3" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
-                <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tvAiSourceCount" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" gcz="bkg" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a33" n1:id="@id/tvAiSourceCount" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" app:gcz="bkg" />
             </LinearLayout>
         </LinearLayout>
     </LinearLayout>

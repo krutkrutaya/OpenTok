@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<com.ss.android.ugc.aweme.feed.VideoViewCellRootView n1:id="@id/view_rootview" n1:background="?es" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
+<com.ss.android.ugc.aweme.feed.VideoViewCellRootView n1:id="@id/view_rootview" n1:background="?es" n1:layout_width="fill_parent" n1:layout_height="fill_parent"
+  xmlns:n1="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
     <X.05jq n1:id="@id/long_press_layout" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
     <X.05sy n1:id="@id/player_view_pager" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
     <include n1:id="@id/video_container_area" layout="@layout/bs8" />
@@ -8,8 +8,8 @@
     <X.061C n1:id="@id/qyr" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
     <FrameLayout n1:layout_gravity="center_horizontal" n1:id="@id/su5" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
     <include n1:id="@id/video_sticker_container_area" layout="@layout/bsa" />
-    <X.00TR n1:layout_width="0.0dip" n1:layout_height="0.0dip" bcl="com.ss.android.ugc.aweme.experiment.FollowFeedCombineOptimizeExp" bcm="@id/vs_hud_view" bcn="@id/lux" bco="@layout/iyq" />
-    <X.00TR n1:layout_width="0.0dip" n1:layout_height="0.0dip" bcl="com.ss.android.ugc.aweme.experiment.FollowFeedCombineOptimizeExp" bcm="@id/vs_xigua_task_evening_iv" bcn="@id/xigua_task_evening_iv" bco="@layout/iyr" />
+    <X.00TR n1:layout_width="0.0dip" n1:layout_height="0.0dip" app:bcl="com.ss.android.ugc.aweme.experiment.FollowFeedCombineOptimizeExp" app:bcm="@id/vs_hud_view" app:bcn="@id/lux" app:bco="@layout/iyq" />
+    <X.00TR n1:layout_width="0.0dip" n1:layout_height="0.0dip" app:bcl="com.ss.android.ugc.aweme.experiment.FollowFeedCombineOptimizeExp" app:bcm="@id/vs_xigua_task_evening_iv" app:bcn="@id/xigua_task_evening_iv" app:bco="@layout/iyr" />
     <ViewStub n1:id="@id/bwz" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
     <ViewStub n1:id="@id/pxo" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
     <X.061w n1:id="@id/jsz" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
@@ -21,11 +21,11 @@
     <FrameLayout n1:id="@id/ld1" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
     <include n1:id="@id/widget_container" layout="@layout/bnh" />
     <FrameLayout n1:id="@id/su6" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
-    <X.00TR n1:layout_width="0.0dip" n1:layout_height="0.0dip" bcl="com.ss.android.ugc.aweme.experiment.FollowFeedViewStubExperiment" bcm="@id/vs_micro_app_video_cardview" bcn="@id/qja" bco="@layout/boh" />
+    <X.00TR n1:layout_width="0.0dip" n1:layout_height="0.0dip" app:bcl="com.ss.android.ugc.aweme.experiment.FollowFeedViewStubExperiment" app:bcm="@id/vs_micro_app_video_cardview" app:bcn="@id/qja" app:bco="@layout/boh" />
     <FrameLayout n1:layout_gravity="start|bottom" n1:id="@id/gak" n1:visibility="gone" n1:layout_width="272.0dip" n1:layout_height="139.0dip" n1:layout_marginBottom="40.0dip" />
     <ViewStub n1:id="@id/jt8" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
     <FrameLayout n1:id="@id/bwg" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
-        <X.00TR n1:layout_width="0.0dip" n1:layout_height="0.0dip" bcl="com.ss.android.ugc.aweme.experiment.FollowFeedCombineOptimizeExp" bcm="@id/vs_feed_ad_layout" bcn="@id/jt3" bco="@layout/bnq" />
+        <X.00TR n1:layout_width="0.0dip" n1:layout_height="0.0dip" app:bcl="com.ss.android.ugc.aweme.experiment.FollowFeedCombineOptimizeExp" app:bcm="@id/vs_feed_ad_layout" app:bcn="@id/jt3" app:bco="@layout/bnq" />
         <ViewStub n1:id="@id/view_stub_ad_mask" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
     </FrameLayout>
     <FrameLayout n1:id="@id/jry" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />

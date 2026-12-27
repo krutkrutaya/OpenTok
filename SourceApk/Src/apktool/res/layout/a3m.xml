@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
-<X.13E0 n1:id="@id/vrh" n1:background="?a0t" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
+<X.13E0 n1:id="@id/vrh" n1:background="?a0t" n1:layout_width="fill_parent" n1:layout_height="fill_parent"
+  xmlns:n1="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
     <FrameLayout n1:id="@id/qma" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
     <FrameLayout n1:id="@id/qnq" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
     <FrameLayout n1:id="@id/qmb" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
         <RelativeLayout n1:id="@id/qp4" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
-            <X.05hh n1:id="@id/qp5" n1:background="?a0t" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_below="@id/vrj" gec="k2n" />
-            <include n1:id="@id/qnf" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_below="@id/vrj" gec="k2n" layout="@layout/e3m" />
+            <X.05hh n1:id="@id/qp5" n1:background="?a0t" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_below="@id/vrj" app:gec="k2n" />
+            <include n1:id="@id/qnf" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_below="@id/vrj" app:gec="k2n" layout="@layout/e3m" />
             <LinearLayout n1:gravity="center" n1:orientation="horizontal" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginBottom="112.0dip" n1:layout_alignParentBottom="true" n1:layout_centerHorizontal="true">
-                <X.031L n1:gravity="center" n1:id="@id/vow" n1:paddingLeft="24.0dip" n1:paddingTop="14.0dip" n1:paddingRight="24.0dip" n1:paddingBottom="14.0dip" n1:visibility="gone" n1:layout_width="146.0dip" n1:layout_height="@dimen/w6" n1:layout_marginRight="24.0dip" n1:text="@null" gcz="bjl" />
-                <X.031L n1:gravity="center" n1:id="@id/ouq" n1:paddingLeft="24.0dip" n1:paddingTop="14.0dip" n1:paddingRight="24.0dip" n1:paddingBottom="14.0dip" n1:visibility="gone" n1:layout_width="146.0dip" n1:layout_height="@dimen/w6" n1:text="@null" gcz="bjl" ggv="?a1g" />
+                <X.031L n1:gravity="center" n1:id="@id/vow" n1:paddingLeft="24.0dip" n1:paddingTop="14.0dip" n1:paddingRight="24.0dip" n1:paddingBottom="14.0dip" n1:visibility="gone" n1:layout_width="146.0dip" n1:layout_height="@dimen/w6" n1:layout_marginRight="24.0dip" n1:text="@null" app:gcz="bjl" />
+                <X.031L n1:gravity="center" n1:id="@id/ouq" n1:paddingLeft="24.0dip" n1:paddingTop="14.0dip" n1:paddingRight="24.0dip" n1:paddingBottom="14.0dip" n1:visibility="gone" n1:layout_width="146.0dip" n1:layout_height="@dimen/w6" n1:text="@null" app:gcz="bjl" app:ggv="?a1g" />
             </LinearLayout>
         </RelativeLayout>
         <RelativeLayout n1:id="@id/qo1" n1:background="?a11" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
@@ -80,6 +80,6 @@
             <TextView n1:textSize="13.0sp" n1:textColor="@android:color/white" n1:id="@id/qmc" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="5.0dip" n1:text="Client Cache: N/A" />
             <TextView n1:textSize="13.0sp" n1:textColor="@android:color/white" n1:id="@id/qmq" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
         </LinearLayout>
-        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|top" n1:id="@id/qmo" n1:layout_width="10.0dip" n1:layout_height="10.0dip" n1:layout_marginTop="5.0dip" n1:contentDescription="operation_close" n1:layout_marginEnd="5.0dip" gdn="@raw/icon_x_mark" ggv="@android:color/white" />
+        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="end|top" n1:id="@id/qmo" n1:layout_width="10.0dip" n1:layout_height="10.0dip" n1:layout_marginTop="5.0dip" n1:contentDescription="operation_close" n1:layout_marginEnd="5.0dip" app:gdn="@raw/icon_x_mark" app:ggv="@android:color/white" />
     </FrameLayout>
 </X.13E0>

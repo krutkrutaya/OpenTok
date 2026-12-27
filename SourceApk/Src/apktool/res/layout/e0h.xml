@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
+<FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent"
+  xmlns:n1="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
     <X.035X n1:id="@id/pvd" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
     <FrameLayout n1:id="@id/pvg" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
-    <X.05hh n1:id="@id/pvi" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" b8g="?a32" b8i="?a30" gec="luy" />
+    <X.05hh n1:id="@id/pvi" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" app:b8g="?a32" app:b8i="?a30" app:gec="luy" />
 </FrameLayout>

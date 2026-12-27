@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout n1:gravity="center" n1:orientation="vertical" n1:background="@drawable/e48" n1:paddingBottom="46.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="end" n1:id="@id/m0u" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="14.0dip" n1:layout_marginEnd="16.0dip" bzt="?ez8" />
+<LinearLayout n1:gravity="center" n1:orientation="vertical" n1:background="@drawable/e48" n1:paddingBottom="46.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content"
+  xmlns:n1="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:layout_gravity="end" n1:id="@id/m0u" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:layout_marginTop="14.0dip" n1:layout_marginEnd="16.0dip" app:bzt="?ez8" />
     <X.030i n1:textColor="@color/cy" n1:gravity="center" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="16.0dip" n1:layout_marginRight="32.0dip" n1:text="@null" n1:layout_marginHorizontal="32.0dip" style="@style/rr" />
     <X.030i n1:textColor="@color/cy" n1:gravity="center" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="12.0dip" n1:layout_marginRight="32.0dip" n1:text="@null" n1:layout_marginHorizontal="32.0dip" style="@style/a_j" />
     <View n1:background="@color/bu" n1:layout_width="fill_parent" n1:layout_height="0.5dip" n1:layout_marginLeft="32.0dip" n1:layout_marginTop="20.5dip" n1:layout_marginRight="32.0dip" n1:layout_marginHorizontal="32.0dip" />

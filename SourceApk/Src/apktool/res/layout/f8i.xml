@@ -1,25 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
-<X.0c6T n1:id="@id/wge" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <LinearLayout n1:orientation="vertical" n1:id="@id/hnu" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c53="com.ss.android.ugc.tools.view.widget.ViewPagerBottomSheetBehavior">
+<X.0c6T n1:id="@id/wge" n1:layout_width="fill_parent" n1:layout_height="fill_parent"
+  xmlns:n1="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout n1:orientation="vertical" n1:id="@id/hnu" n1:layout_width="fill_parent" n1:layout_height="fill_parent" app:c53="com.ss.android.ugc.tools.view.widget.ViewPagerBottomSheetBehavior">
         <android.widget.Space n1:id="@id/yq2" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
         <RelativeLayout n1:id="@id/cjh" n1:background="@drawable/b1w" n1:layout_width="fill_parent" n1:layout_height="48.0dip">
-            <com.bytedance.tux.icon.TuxIconView n1:id="@id/ddr" n1:padding="8.0dip" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:scaleType="centerInside" n1:layout_centerVertical="true" n1:contentDescription="@null" n1:layout_marginStart="8.0dip" gdn="@raw/icon_x_mark" gdq="24.0dip" ge3="24.0dip" ggv="?a30" />
+            <com.bytedance.tux.icon.TuxIconView n1:id="@id/ddr" n1:padding="8.0dip" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:scaleType="centerInside" n1:layout_centerVertical="true" n1:contentDescription="@null" n1:layout_marginStart="8.0dip" app:gdn="@raw/icon_x_mark" app:gdq="24.0dip" app:ge3="24.0dip" app:ggv="?a30" />
             <LinearLayout n1:gravity="center" n1:orientation="horizontal" n1:id="@id/fgi" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_centerInParent="true" n1:layout_marginEnd="40.0dip">
-                <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/tv_title" n1:layout_width="wrap_content" n1:layout_height="48.0dip" n1:text="@null" n1:maxLines="1" n1:layout_marginEnd="4.0dip" gcz="bjo" />
-                <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/nyt" n1:layout_width="16.0dip" n1:layout_height="fill_parent" n1:importantForAccessibility="no" gdn="@raw/icon_chevron_down_fill" gdq="16.0dip" ge3="16.0dip" ggv="?a30" />
+                <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/tv_title" n1:layout_width="wrap_content" n1:layout_height="48.0dip" n1:text="@null" n1:maxLines="1" n1:layout_marginEnd="4.0dip" app:gcz="bjo" />
+                <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/nyt" n1:layout_width="16.0dip" n1:layout_height="fill_parent" n1:importantForAccessibility="no" app:gdn="@raw/icon_chevron_down_fill" app:gdq="16.0dip" app:ge3="16.0dip" app:ggv="?a30" />
             </LinearLayout>
             <ViewStub n1:id="@id/view_stub_sure_text_view" n1:layout="@layout/adj" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:layout_marginTop="10.0dip" n1:drawablePadding="3.0dip" n1:layout_marginEnd="16.0dip" n1:layout_alignParentEnd="true" />
             <ViewStub n1:gravity="center" n1:id="@id/view_stub_multi_select" n1:layout="@layout/iy3" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:layout_marginEnd="8.0dip" n1:layout_alignParentEnd="true" />
             <ViewStub n1:id="@id/view_stub_text_to_image" n1:layout="@layout/dfx" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:layout_marginEnd="8.0dip" n1:layout_toEndOf="@id/fgi" n1:layout_alignParentEnd="true" />
             <ViewStub n1:id="@id/view_stub_album_drafts_entrance" n1:layout="@layout/dfw" n1:layout_width="wrap_content" n1:layout_height="32.0dip" n1:layout_centerVertical="true" n1:layout_marginEnd="16.0dip" n1:layout_alignParentEnd="true" />
         </RelativeLayout>
-        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:gravity="center" n1:id="@id/album_header_title" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="40.0dip" n1:layout_marginTop="2.0dip" n1:text="@null" gcz="bjs" />
+        <com.bytedance.tux.input.TuxTextView n1:textColor="?a32" n1:gravity="center" n1:id="@id/album_header_title" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="40.0dip" n1:layout_marginTop="2.0dip" n1:text="@null" app:gcz="bjs" />
         <ViewStub n1:id="@id/j_9" n1:visibility="gone" n1:layout="@layout/a6x" n1:layout_width="fill_parent" n1:layout_height="48.0dip" />
         <RelativeLayout n1:id="@id/kjr" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
             <FrameLayout n1:id="@id/gp2" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_above="@id/qqr">
                 <LinearLayout n1:orientation="vertical" n1:id="@id/cja" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
-                    <X.03G6 n1:id="@id/qcr" n1:layout_width="fill_parent" n1:layout_height="45.0dip" ggf="text" />
+                    <X.03G6 n1:id="@id/qcr" n1:layout_width="fill_parent" n1:layout_height="45.0dip" app:ggf="text" />
                     <ViewStub n1:id="@id/view_stub_tns_notice" n1:layout="@layout/iya" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
                     <ViewStub n1:id="@id/view_stub_photo_educate_notice" n1:layout="@layout/iy4" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
                     <ViewStub n1:id="@id/view_stub_sticky_top_notice" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />

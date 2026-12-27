@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<X.11w4 n1:id="@id/rba" n1:layout_width="fill_parent" n1:layout_height="fill_parent" gd0="true" gf6="rwp" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
+<X.11w4 n1:id="@id/rba" n1:layout_width="fill_parent" n1:layout_height="fill_parent" app:gd0="true" app:gf6="rwp"
+  xmlns:n1="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
     <X.032S n1:id="@id/u97" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
 </X.11w4>

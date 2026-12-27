@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:id="@id/jif" n1:focusable="true" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
+<FrameLayout n1:id="@id/jif" n1:focusable="true" n1:clickable="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent"
+  xmlns:n1="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
     <View n1:id="@id/jih" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:importantForAccessibility="no" />
     <LinearLayout n1:layout_gravity="center|bottom" n1:orientation="vertical" n1:id="@id/ji7" n1:focusable="true" n1:clickable="true" n1:clipChildren="false" n1:layout_width="fill_parent" n1:layout_height="455.0dip" n1:layout_marginBottom="12.0dip" n1:layout_marginStart="16.0dip" n1:layout_marginEnd="16.0dip">
         <FrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
-            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/jij" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="28.0dip" n1:text="@null" n1:maxLines="2" n1:layout_marginStart="28.0dip" gcz="bje" />
+            <com.bytedance.tux.input.TuxTextView n1:textColor="?a30" n1:ellipsize="end" n1:id="@id/jij" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="28.0dip" n1:text="@null" n1:maxLines="2" n1:layout_marginStart="28.0dip" app:gcz="bje" />
             <FrameLayout n1:layout_gravity="end|top" n1:id="@id/ji9" n1:paddingTop="24.0dip" n1:paddingBottom="4.0dip" n1:layout_width="56.0dip" n1:layout_height="56.0dip" n1:contentDescription="@null" n1:paddingStart="4.0dip" n1:paddingEnd="24.0dip">
                 <FrameLayout n1:layout_gravity="center" n1:id="@id/ji8" n1:padding="4.0dip" n1:layout_width="28.0dip" n1:layout_height="28.0dip">
-                    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:importantForAccessibility="no" gdn="@raw/icon_x_mark_small" gdq="20.0dip" ge3="20.0dip" ggv="?a32" />
+                    <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:layout_width="20.0dip" n1:layout_height="20.0dip" n1:importantForAccessibility="no" app:gdn="@raw/icon_x_mark_small" app:gdq="20.0dip" app:ge3="20.0dip" app:ggv="?a32" />
                 </FrameLayout>
             </FrameLayout>
         </FrameLayout>
@@ -19,8 +19,8 @@
             <View n1:layout_gravity="bottom" n1:id="@id/jic" n1:layout_width="fill_parent" n1:layout_height="30.0dip" />
         </FrameLayout>
         <LinearLayout n1:orientation="vertical" n1:id="@id/ji_" n1:paddingBottom="0.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="28.0dip" n1:paddingEnd="28.0dip">
-            <X.031L n1:enabled="false" n1:id="@id/jig" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" gc6="true" gc9="o7y" gca="ufs" />
-            <X.031L n1:id="@id/jie" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="24.0dip" n1:text="@null" gc9="o7y" gca="x7g" />
+            <X.031L n1:enabled="false" n1:id="@id/jig" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="@null" app:gc6="true" app:gc9="o7y" app:gca="ufs" />
+            <X.031L n1:id="@id/jie" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginBottom="24.0dip" n1:text="@null" app:gc9="o7y" app:gca="x7g" />
         </LinearLayout>
     </LinearLayout>
 </FrameLayout>

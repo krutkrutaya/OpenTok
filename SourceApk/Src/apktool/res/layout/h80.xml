@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <LinearLayout n1:id="@id/ldd" n1:layout_width="wrap_content" n1:layout_height="0.0dip" c5j="sac" c62="sac" c66="sac">
+<androidx.constraintlayout.widget.ConstraintLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent"
+  xmlns:n1="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout n1:id="@id/ldd" n1:layout_width="wrap_content" n1:layout_height="0.0dip" app:c5j="sac" app:c62="sac" app:c66="sac">
         <X.02Ko n1:id="@id/raa" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
             <LinearLayout n1:gravity="center" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
                 <ImageView n1:id="@id/ldc" n1:layout_width="210.0dip" n1:layout_height="168.0dip" n1:layout_marginTop="40.0dip" />

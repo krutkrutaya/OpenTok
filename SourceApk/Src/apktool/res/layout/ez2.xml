@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout n1:background="?a0z" n1:focusable="true" n1:focusableInTouchMode="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
+<RelativeLayout n1:background="?a0z" n1:focusable="true" n1:focusableInTouchMode="true" n1:layout_width="fill_parent" n1:layout_height="fill_parent"
+  xmlns:n1="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
     <include n1:id="@id/usf" layout="@layout/f1m" />
     <ScrollView n1:id="@id/wqx" n1:background="?a0z" n1:scrollbars="none" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_below="@id/usf">
         <RelativeLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
@@ -11,13 +11,13 @@
                     <FrameLayout n1:id="@id/mdu" n1:layout_width="112.0dip" n1:layout_height="112.0dip" n1:layout_centerHorizontal="true">
                         <com.ss.android.ugc.aweme.avatar.AvatarComponentView n1:layout_gravity="center" n1:id="@id/lkg" n1:layout_width="112.0dip" n1:layout_height="112.0dip" />
                         <X.039s n1:id="@id/lkl" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
-                        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/lkk" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:contentDescription="camera_icon" gdn="@raw/icon_camera_fill" ggv="?a1f" />
+                        <com.bytedance.tux.icon.TuxIconView n1:layout_gravity="center" n1:id="@id/lkk" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:contentDescription="camera_icon" app:gdn="@raw/icon_camera_fill" app:ggv="?a1f" />
                     </FrameLayout>
-                    <com.bytedance.tux.input.TuxTextView n1:textColor="?a3a" n1:gravity="center" n1:id="@id/text_edit_avatar" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:text="@null" n1:layout_below="@id/mdu" n1:layout_centerHorizontal="true" gcz="bjs" />
+                    <com.bytedance.tux.input.TuxTextView n1:textColor="?a3a" n1:gravity="center" n1:id="@id/text_edit_avatar" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:text="@null" n1:layout_below="@id/mdu" n1:layout_centerHorizontal="true" app:gcz="bjs" />
                 </RelativeLayout>
             </LinearLayout>
             <include n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="20.0dip" n1:layout_below="@id/d_u" layout="@layout/f1l" />
         </RelativeLayout>
     </ScrollView>
-    <X.05hh n1:id="@id/z0u" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" c5d="sac" c5j="sac" c62="sac" c66="sac" />
+    <X.05hh n1:id="@id/z0u" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" app:c5d="sac" app:c5j="sac" app:c62="sac" app:c66="sac" />
 </RelativeLayout>

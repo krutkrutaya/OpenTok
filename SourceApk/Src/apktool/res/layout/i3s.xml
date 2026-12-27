@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<merge n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
-    <X.0353 n1:id="@id/lyr" n1:layout_width="50.0dip" n1:layout_height="50.0dip" c62="sac" c66="sac" />
-    <X.030i n1:textSize="15.0dip" n1:textColor="?fan" n1:id="@id/title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="3.0dip" n1:layout_marginStart="16.0dip" c59="true" c5_="true" c5k="@id/cy4" c5s="0.0" c61="@id/lyr" c66="@id/lyr" style="@style/a_l" />
-    <X.030i n1:textColor="?fap" n1:id="@id/zld" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="1.0dip" c5_="true" c5k="@id/cy4" c5s="0.0" c62="@id/title" c65="@id/title" style="@style/a_v" />
-    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/cy4" n1:visibility="gone" n1:layout_width="8.0dip" n1:layout_height="16.0dip" n1:layout_marginEnd="0.0dip" bzt="?d8l" c0a="?faq" c5e="@id/jk6" c5j="sac" c61="@id/tv_notice" c66="sac" />
-    <FrameLayout n1:id="@id/jk6" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" c5_="true" c5j="sac" c62="@id/title" c65="@id/zld" />
+<merge n1:layout_width="fill_parent" n1:layout_height="wrap_content"
+  xmlns:n1="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <X.0353 n1:id="@id/lyr" n1:layout_width="50.0dip" n1:layout_height="50.0dip" app:c62="sac" app:c66="sac" />
+    <X.030i n1:textSize="15.0dip" n1:textColor="?fan" n1:id="@id/title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="3.0dip" n1:layout_marginStart="16.0dip" app:c59="true" app:c5_="true" app:c5k="@id/cy4" app:c5s="0.0" app:c61="@id/lyr" app:c66="@id/lyr" style="@style/a_l" />
+    <X.030i n1:textColor="?fap" n1:id="@id/zld" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="1.0dip" app:c5_="true" app:c5k="@id/cy4" app:c5s="0.0" app:c62="@id/title" app:c65="@id/title" style="@style/a_v" />
+    <com.bytedance.android.live.design.view.icon.LiveIconView n1:id="@id/cy4" n1:visibility="gone" n1:layout_width="8.0dip" n1:layout_height="16.0dip" n1:layout_marginEnd="0.0dip" app:bzt="?d8l" app:c0a="?faq" app:c5e="@id/jk6" app:c5j="sac" app:c61="@id/tv_notice" app:c66="sac" />
+    <FrameLayout n1:id="@id/jk6" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="8.0dip" app:c5_="true" app:c5j="sac" app:c62="@id/title" app:c65="@id/zld" />
 </merge>

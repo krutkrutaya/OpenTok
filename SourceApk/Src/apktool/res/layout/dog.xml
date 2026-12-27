@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout n1:id="@id/hs8" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
-  xmlns:n1="http://schemas.android.com/apk/res/android">
+<FrameLayout n1:id="@id/hs8" n1:layout_width="fill_parent" n1:layout_height="fill_parent"
+  xmlns:n1="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
     <ImageView n1:layout_gravity="center" n1:id="@id/ps9" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:src="@drawable/cp3" />
-    <androidx.cardview.widget.CardView n1:layout_gravity="center" n1:id="@id/f_s" n1:visibility="invisible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" bj3="6.0dip" bj7="false" bj8="false">
+    <androidx.cardview.widget.CardView n1:layout_gravity="center" n1:id="@id/f_s" n1:visibility="invisible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" app:bj3="6.0dip" app:bj7="false" app:bj8="false">
         <X.1QQ7 n1:id="@id/verify_webview" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
         <RelativeLayout n1:layout_gravity="center" n1:id="@id/view_feedback" n1:background="#ffffffff" n1:visibility="gone" n1:layout_width="300.0dip" n1:layout_height="304.0dip">
             <LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:background="#00000000" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
